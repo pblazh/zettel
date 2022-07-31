@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "zettel/ascii-encoding.md",
+            "file": "reading_list.md",
             "mode": "source",
             "source": false
           }
@@ -77,7 +77,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "zettel/ascii-encoding.md",
+                "file": "reading_list.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -94,7 +94,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "zettel/ascii-encoding.md",
+                "file": "reading_list.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -117,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "zettel/ascii-encoding.md"
+                "file": "reading_list.md"
               }
             }
           }
@@ -127,8 +127,9 @@
     "direction": "horizontal",
     "width": 300
   },
-  "active": "b22fb07a2ef96508",
+  "active": "05c2a0762bae80f9",
   "lastOpenFiles": [
+    "zettel/ascii-encoding.md",
     "zettel/Domain-Driven Design Distilled.md",
     "templates/note.md",
     "templates/quote.md",
