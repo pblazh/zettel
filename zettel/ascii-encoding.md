@@ -23,5 +23,5 @@ Case sensitivity is the 6th bit
 
 Delete is punch all holes in a punch curd row
 ```C
-delte = 1111111
+delete = 1111111
 ```
