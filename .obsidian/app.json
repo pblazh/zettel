@@ -1,9 +1,0 @@
-{
-  "newFileLocation": "folder",
-  "newFileFolderPath": "zettel",
-  "spellcheck": true,
-  "vimMode": true,
-  "alwaysUpdateLinks": true,
-  "useMarkdownLinks": false,
-  "attachmentFolderPath": "files"
-}
