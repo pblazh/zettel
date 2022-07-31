@@ -1,7 +1,7 @@
 2022-07-3111:54
-Tags: quote
+tags: quote
 
-#Types of non relational databases
+# Types of non relational databases
 
 Non-relational databases are grouped into four categories:
 - key-value stores
@@ -9,7 +9,7 @@ Non-relational databases are grouped into four categories:
 - column stores
 - graph stores
 
-#references
+## References:
 [[System Design Interview – An insider's guide]] page 10
 
 

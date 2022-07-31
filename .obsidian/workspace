@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "zettel/Domain-Driven Design Distilled.md",
+            "file": "zettel/types of scaling.md",
             "mode": "source",
             "source": false
           }
@@ -77,7 +77,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "zettel/Domain-Driven Design Distilled.md",
+                "file": "zettel/types of scaling.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -94,7 +94,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "zettel/Domain-Driven Design Distilled.md",
+                "file": "zettel/types of scaling.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -117,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "zettel/Domain-Driven Design Distilled.md"
+                "file": "zettel/types of scaling.md"
               }
             }
           }
@@ -130,12 +130,12 @@
   },
   "active": "b22fb07a2ef96508",
   "lastOpenFiles": [
-    "zettel/System Design Interview – An insider's guide.md",
     "zettel/types of non relational databases.md",
-    "zettel/types of scaling.md",
-    "templates/book.md",
+    "zettel/System Design Interview – An insider's guide.md",
     "zettel/Domain-Driven Design Distilled.md",
     "templates/quote.md",
+    "templates/book.md",
+    "zettel/types of scaling.md",
     "zettel/2022-07-31.md"
   ]
 }

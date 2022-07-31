@@ -1,11 +1,11 @@
 {{date:YYYY-MM-DD}}{{time:HH:mm}}
-Tags: book
+tags: book
 
-#{{title}}
+# {{title}}
 
 author:
 pub date:  YYYY-MM-DD
 ISBN: 
 
-#Quotes:
+## Quotes:
 - quote
