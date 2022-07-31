@@ -1,0 +1,129 @@
+{
+  "main": {
+    "id": "a7343dbd5ecaafa0",
+    "type": "split",
+    "children": [
+      {
+        "id": "af279730014acad2",
+        "type": "leaf",
+        "state": {
+          "type": "empty",
+          "state": {}
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e38fcae2ddc0426a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f65645a9b7b4bb5c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "950fbdeca5b14b41",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "91d2fe5f2c7af42d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "c0e3fd5396dc8f08",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8b8bd96f90e177e8",
+    "type": "split",
+    "children": [
+      {
+        "id": "6d12a19dde940a74",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c9742327528127ad",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              }
+            }
+          },
+          {
+            "id": "d406b6b2e0f5e53e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "d4fa08251820ceab",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "b09fedde411230f6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "active": "950fbdeca5b14b41",
+  "lastOpenFiles": [
+    "System Design Interview – An insider's guide.md",
+    "types of scaling.md",
+    "types of non relational databases.md",
+    "2022-07-31.md"
+  ]
+}
