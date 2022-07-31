@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "zettel/types of scaling.md",
+            "file": "zettel/ascii-encoding.md",
             "mode": "source",
             "source": false
           }
@@ -77,7 +77,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "zettel/types of scaling.md",
+                "file": "zettel/ascii-encoding.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -94,7 +94,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "zettel/types of scaling.md",
+                "file": "zettel/ascii-encoding.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -117,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "zettel/types of scaling.md"
+                "file": "zettel/ascii-encoding.md"
               }
             }
           }
@@ -125,16 +125,16 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "active": "b22fb07a2ef96508",
   "lastOpenFiles": [
-    "zettel/types of non relational databases.md",
-    "zettel/System Design Interview – An insider's guide.md",
     "zettel/Domain-Driven Design Distilled.md",
+    "templates/note.md",
     "templates/quote.md",
+    "zettel/System Design Interview – An insider's guide.md",
     "templates/book.md",
+    "zettel/types of non relational databases.md",
     "zettel/types of scaling.md",
     "zettel/2022-07-31.md"
   ]

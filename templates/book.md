@@ -1,5 +1,5 @@
 {{date:YYYY-MM-DD}}{{time:HH:mm}}
-tags: book
+tags: #book
 
 # {{title}}
 
@@ -8,4 +8,3 @@ pub date:  YYYY-MM-DD
 ISBN: 
 
 ## Quotes:
-- quote

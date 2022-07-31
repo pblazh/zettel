@@ -1,5 +1,5 @@
 {{date:YYYY-MM-DD}}{{time:HH:mm}}
-tags: quote
+tags: #quote
 
 #{{title}}
 

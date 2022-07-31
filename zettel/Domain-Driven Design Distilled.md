@@ -1,5 +1,5 @@
 2022-07-31 11:44
-tags: book
+tags: #book #CS
 
 # Domain-Driven Design Distilled
 
