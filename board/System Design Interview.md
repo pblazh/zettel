@@ -6,7 +6,6 @@ kanban-plugin: basic
 
 ## TODO
 
-- [ ] 04. Design a rate limiter
 - [ ] 05. Design consistent hashing
 - [ ] 06. Design a key-value store
 - [ ] 07. Design a unique id generator in distributed systems
@@ -23,14 +22,15 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
-- [ ] 03. A framework for system design interviews
 
 
 ## DONE
 
 **Complete**
-- [x] 01. From zero to millions of users
-- [x] 02. Back to the envelope estimation
+- [x] From zero to millions of users
+- [x] Back to the envelope estimation
+- [x] [[Framework for system design interviews]]
+- [x] [[Design a rate limiter]]
 
 
 
