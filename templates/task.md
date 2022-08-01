@@ -2,5 +2,3 @@
 tags: #task
 
 # {{title}}
-
-### Description:
