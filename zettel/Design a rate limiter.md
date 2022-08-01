@@ -28,3 +28,8 @@ tags: #task
 >	For each request calculate window beginning 
 >	Calculate the counter state
 >	If counter is zero drop request
+
+## Possible issues:
+- Synchronisation
+- Performance
+- Accuracy
