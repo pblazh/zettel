@@ -1,6 +1,6 @@
 {{date:YYYY-MM-DD}}{{time:HH:mm}}
 tags: #quote
 
-#{{title}}
+# {{title}}
 
 ## References:
