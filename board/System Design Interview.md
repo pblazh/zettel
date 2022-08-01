@@ -18,6 +18,7 @@ kanban-plugin: basic
 - [ ] 14. Design youtube
 - [ ] 15. Design google drive
 - [ ] 16. The learning continues
+- [ ] [[Rate limiter implementation]]
 
 
 ## IN PROGRESS
