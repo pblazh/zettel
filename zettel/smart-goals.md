@@ -1,5 +1,5 @@
 2022-08-0107:14
-tags: #note
+tags: #note #management
 
 #smart-goals
 SMART goals stands for 
