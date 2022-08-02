@@ -2,11 +2,7 @@
 tags: #note #CS 
 
 # CAP theorem
-**C**onsistency
-**A**vailability
-**P**artition tolerance
-
-Only maximum two of those properties could be provided by distributed system
+> Only maximum two of those properties could be provided by distributed system
 
 ### Consistency
 All clients see the same data at the same time no matter which node they are connected to
