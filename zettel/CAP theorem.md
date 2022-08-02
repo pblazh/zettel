@@ -8,7 +8,7 @@ tags: #note #CS
 All clients see the same data at the same time no matter which node they are connected to
 
 ### Availability
-All clients will be responded no matter which node they are connected to
+All clients will be responded no matter if some nodes are down
 
 ### Partition tolerance
-System continues to operate even if some nodes are down
+System continues to operate even if connection between some nodes is down
