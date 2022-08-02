@@ -6,7 +6,6 @@ kanban-plugin: basic
 
 ## TODO
 
-- [ ] 05. Design consistent hashing
 - [ ] 06. Design a key-value store
 - [ ] 07. Design a unique id generator in distributed systems
 - [ ] 08. Design a url shortener
@@ -23,6 +22,7 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
+- [ ] 05. Design consistent hashing
 
 
 ## DONE
