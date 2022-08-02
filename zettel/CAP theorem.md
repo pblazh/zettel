@@ -9,7 +9,7 @@ tags: #note #CS
 Only maximum two of those properties could be provided by distributed system
 
 ### Consistency
-All clients see the same data no matter which node they are connected to
+All clients see the same data at the same time no matter which node they are connected to
 
 ### Availability
 All clients will be responded no matter which node they are connected to
