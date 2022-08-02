@@ -6,6 +6,7 @@ kanban-plugin: basic
 
 ## TODO
 
+- [ ] System VS Application
 - [ ] Coupling
 - [ ] Intro into messaging
 - [ ] Sagas
