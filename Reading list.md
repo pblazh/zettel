@@ -14,11 +14,11 @@ TABLE author FROM "zettel" WHERE contains(tags, "book")
 
 
 # Wathing list
-- https://www.youtube.com/watch?v=srQt1NAHYC0
-- https://www.youtube.com/watch?v=oquuPOkz8xo
-- https://www.deconstructconf.com/2019/dan-abramov-the-wet-codebase
-
+- [Event sourcing -- Udi Dahan](https://www.youtube.com/watch?v=-iuMjjKQnhg)
+- [Functional Design Patterns -- Scott Wlaschin](https://www.youtube.com/watch?v=srQt1NAHYC0)
+- [ The power of composition -- Scott Wlaschin](https://www.youtube.com/watch?v=oquuPOkz8xo)
+- [Codebase deconstruct -- Dan Abramov](https://www.deconstructconf.com/2019/dan-abramov-the-wet-codebase)
 
 # Watching Coding interview
-- https://www.youtube.com/watch?v=rw4s4M3hFfs
-- https://www.youtube.com/watch?v=PIeiiceWe_w
+- [Google Coding Interview With A Normal Software Engineer](https://www.youtube.com/watch?v=rw4s4M3hFfs)
+- [Google Coding Interview With A Facebook Software Engineer](https://www.youtube.com/watch?v=PIeiiceWe_w)
