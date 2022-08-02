@@ -1,5 +1,5 @@
 2022-08-0115:02
-tags: #task #quote 
+tags: #task #fCS #system-design  
 
 # A framework for system design interviews
 
