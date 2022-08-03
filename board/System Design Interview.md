@@ -21,7 +21,7 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
-- [ ] Design a key-value store
+- [ ] [[Design a key-value store]]
 
 
 ## DONE

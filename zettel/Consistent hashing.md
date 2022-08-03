@@ -10,7 +10,7 @@ Consistent hashing in an algorithm such as if you have to rehash the minimum num
 If we have hashed value from 0 to 255 it made into a ring where after 255 is 0 again. Each bucket is placed on that circle. To find a value **b** we go clockwise until meet next bucket, **C** in this case
 
 ```mermaid
-flowchart LR  
+flowchart LR
 	a((a))
 	b((b))
 	c((c))
@@ -42,3 +42,6 @@ flowchart LR
     B3-->C3
     C3-->A1
 ```
+
+
+> Bucket with a bigger capacity could have more nodes put in the hash ring

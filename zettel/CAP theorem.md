@@ -12,3 +12,15 @@ All clients will be responded no matter if some nodes are down
 
 ### Partition tolerance
 System continues to operate even if connection between some nodes is down
+
+
+#### Example
+```mermaid
+flowchart LR
+B <--> A
+A x--x C
+C x--x B
+```
+
+If we have a partitioned system then we have to chose one of the other properties: **Availability** or **Consistency**. 
+If C goes down we could select **Availability** over **Consistency** and allow reading a possibly obsolete data from A or chose **Consistency** over **Availability** and block all the operations until **C** is up

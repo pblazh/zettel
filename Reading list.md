@@ -4,13 +4,14 @@ TABLE author FROM "zettel" WHERE contains(tags, "book")
 ```
 
 # Reading list
-1. Computer Science Distilled: Learn the Art of Solving Computational Problems (Wladston Ferreira Filho)
-2. Functional Thinking: Paradigm Over Syntax (Neal Ford)
-3. Patterns of enterprise application architecture (Martin Fowler)
-4.  The Pragmatic Programmer: From Journeyman to Master (Andrew Hunt)
-5. Designing Data-Intensive Applications (Martin Kleppmann)
-6.   [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
-7.   Structure and Interpretation of Computer Programs
+1. Learning Patterns -- Lydia Hallie, Addy Osmani
+2. Computer Science Distilled: Learn the Art of Solving Computational Problems (Wladston Ferreira Filho)
+3. Functional Thinking: Paradigm Over Syntax (Neal Ford)
+4. Patterns of enterprise application architecture (Martin Fowler)
+5.  The Pragmatic Programmer: From Journeyman to Master (Andrew Hunt)
+6. Designing Data-Intensive Applications (Martin Kleppmann)
+7.   [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
+8.   Structure and Interpretation of Computer Programs
 
 
 # Wathing list
