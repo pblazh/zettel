@@ -1,5 +1,5 @@
 2022-08-0115:48
-tags: #task #CS #system-design
+tags: #CS #system-design
 
 # Design a rate limiter
 

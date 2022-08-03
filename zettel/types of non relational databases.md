@@ -1,5 +1,5 @@
 2022-07-3111:54
-tags: #quote #CS
+tags: #CS #system-design 
 
 # Types of non relational databases
 

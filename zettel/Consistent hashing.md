@@ -1,5 +1,5 @@
 2022-08-0215:26
-tags: #task #CS #system-design
+tags: #CS #system-design
 
 #  Consistent hashing
 
@@ -37,10 +37,7 @@ flowchart LR
     C1-->A2
     A2-->B2
     B2-->C2
-    C2-->A3
-    A3-->B3
-    B3-->C3
-    C3-->A1
+    C2-->A1
 ```
 
 

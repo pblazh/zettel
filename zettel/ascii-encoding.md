@@ -1,5 +1,5 @@
 2022-07-3117:09
-tags: #note #CS #hack
+tags: #CS #hack
 
 # ascii-encoding
 Last four bits of the ASCII number symbols are representing those numbers

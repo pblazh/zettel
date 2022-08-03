@@ -1,5 +1,5 @@
 2022-08-0215:54
-tags: #note #CS 
+tags: #CS  #system-design 
 
 # CAP theorem
 > Only maximum two of those properties could be provided by distributed system
