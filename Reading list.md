@@ -15,3 +15,4 @@ TABLE author as "Author", length(rate) as "R" FROM "zettel" WHERE contains(tags,
 # Watching Coding interview
 - [Google Coding Interview With A Normal Software Engineer](https://www.youtube.com/watch?v=rw4s4M3hFfs)
 - [Google Coding Interview With A Facebook Software Engineer](https://www.youtube.com/watch?v=PIeiiceWe_w)
+- [Graph Algorithms for Technical Interviews](https://www.youtube.com/watch?v=tWVWeAqZ0WU)
