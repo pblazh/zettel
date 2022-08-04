@@ -15,7 +15,7 @@ If problem is halved on each iteration as the binary search, the Big O is usuall
 ```python
 def some(a: list[int]) -> void:
 	for e in a:
-		do(e)
+		print(e)
 ```
 An action **do** is performed on each element of an array. So Big O is equal ==O(n)==
 
@@ -23,7 +23,7 @@ An action **do** is performed on each element of an array. So Big O is equal ==O
 def some(a: list[int]) -> void:
 	for e in a:
 		for k in a:
-			do(e + k)
+			print(e + k)
 ```
 The inner loop has a complexity of ==O(n)== and it is performed for an each iteration of an outer loop which is ==n== times. So the Big O is O(n * n) which is ==O(n ^ 2)== 
 
@@ -31,7 +31,7 @@ The inner loop has a complexity of ==O(n)== and it is performed for an each iter
 def some(a: list[int], b: list[int]) -> void:
 	for e in a:
 		for k in b:
-			do(e + k)
+			print(e + k)
 ```
 Here arrays are different so it is ==O( n * m )==
 ### Trees
@@ -61,3 +61,4 @@ So for this it is equal ==O(2 ^ n)==
 - One insertion is O(1)
 - After N insertions where is a resize which is O(N)
 The total is O(1) because you can see it as on insertion is O(1) of insertion itself + O(1) of a future resize so total is O(1 + 1) which = ==O(1)==
+
