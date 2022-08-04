@@ -6,7 +6,6 @@ kanban-plugin: basic
 
 ## TODO
 
-- [ ] Big O
 - [ ] Technical questions
 - [ ] Data structures: Arrays and strings
 - [ ] Data structures: Linked lists
@@ -22,6 +21,7 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
+- [ ] [[Big O]]
 
 
 ## DONE
