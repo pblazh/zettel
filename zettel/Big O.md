@@ -17,7 +17,7 @@ void some(a int[]){
 	}
 }
 ```
-An action **do** is performed on each element of a array. So Big O is equal ==O(n)==
+An action **do** is performed on each element of an array. So Big O is equal ==O(n)==
 
 ```Java
 void some(a int[]){
