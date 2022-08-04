@@ -1,9 +1,11 @@
 ---
-date: 2022-07-31 11:44
-tags: book, CS
-author: Alex Xu
-pub_date: 2020-06-12
-ISBN: 979-8664653403
+created: 2022.07.31
+tags: book CS
+read: false
+
+author:   Alex Xu
+pub_date: 2016.05.01
+ISBN:     979-8664653403
 ---
 
 # System Design Interview – An insider's guide

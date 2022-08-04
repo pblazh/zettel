@@ -1,4 +1,6 @@
-{{date:YYYY-MM-DD}}{{time:HH:mm}}
-tags: #note
+---
+created: {{date:YYYY-MM-DD}} {{time:HH:mm}}
+tags: note
+---
 
 # {{title}}
