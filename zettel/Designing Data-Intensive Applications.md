@@ -2,6 +2,7 @@
 created: 2022.08.04
 tags: book CS
 read: false
+rate: +
 
 author:   Martin Kleppmann
 ISBN:     1449373321
