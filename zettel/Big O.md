@@ -12,34 +12,31 @@ If problem is halved on each iteration as the binary search, the Big O is usuall
 ### Loops
 ```python
 def some(a: list[int]) -> void:
-	for(e in a):
+	for e in a:
 		do(e)
 ```
 An action **do** is performed on each element of an array. So Big O is equal ==O(n)==
 
 ```python
 def some(a: list[int]) -> void:
-	for(e in a):
-		for(k in a):
+	for e in a:
+		for k in a:
 			do(e + k)
 ```
 The inner loop has a complexity of ==O(n)== and it is performed for an each iteration of an outer loop which is ==n== times. So the Big O is O(n * n) which is ==O(n ^ 2)== 
 
 ```python
 def some(a: list[int], b: list[int]) -> void:
-	for(e in a):
-		for(k in b):
+	for e in a:
+		for k in b:
 			do(e + k)
 ```
 Here arrays are different so it is ==O( n * m )==
 ### Trees
 ```python
 def fib(n: int) -> int :
-	if(n <= 0) 
-		return 0
-	if(n == 1) 
-		return 1
-
+	if n <= 0:  return 0
+	if n == 1:  return 1
 	return fib(n-1) + fib(n-2)
 ```
 
