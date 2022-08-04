@@ -26,3 +26,44 @@ OS virtualisation system reboot       | 423 years
 Hardware virtualisation system reboot | 4,000 years 
 Physical system reboot                | 32,000 years 
 
+#### Bandwidth is not a problem
+- 1 gigabit = 128mb / per second = 64mb + TCP = 32 + serialisation
+- If there is performance issue new server instance spawned, bandwidth /= number of servers
+- Storage capacity grew *=1000 where bandwidth grew *=10
+- Prefetch or not is battle latency against bandwidth
+
+
+##### Segregating APIs by performance
+Each API has a long running and a fast critical endpoints. They could be segregated by importance 
+
+```mermaid
+classDiagram  
+class User  {
+    report() slow
+    freeze() critical
+}
+	
+class Business  {
+    report() slow
+    freeze() critical
+}
+
+
+class Critical  {
+    freezeUser() critical
+    freezeBusines() critical
+}
+
+class Slow  {
+    reportUser() slow
+    reportBusiness() slow
+}
+
+Critical --> User
+Critical --> Business
+
+Slow --> User
+Slow --> Business
+```
+
+#### The network is secure
