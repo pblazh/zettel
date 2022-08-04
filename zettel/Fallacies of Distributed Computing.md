@@ -1,5 +1,7 @@
-2022-08-0217:21
-tags: #CS #system-design
+---
+created: 2022.08.02
+tags: note CS system-design
+---
 
 # Fallacies of Distributed Computing
 #### Network is reliable

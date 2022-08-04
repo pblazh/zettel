@@ -1,5 +1,7 @@
-2022-08-0115:48
-tags: #CS #system-design
+---
+created: 2022.08.01
+tags: note CS system-design
+---
 
 # Design a rate limiter
 

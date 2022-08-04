@@ -1,5 +1,7 @@
-2022-08-0115:02
-tags: #fCS #system-design  
+---
+created: 2022.08.01
+tags: note CS system-design  
+---
 
 # A framework for system design interviews
 

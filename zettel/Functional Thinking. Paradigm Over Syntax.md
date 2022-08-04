@@ -1,6 +1,6 @@
 ---
 created: 2022.08.04
-tags: book CS
+tags: note book CS
 read: false
 rate: +
 

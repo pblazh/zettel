@@ -1,5 +1,7 @@
-2022-08-0215:26
-tags: #CS #system-design
+---
+created: 2022.08.02
+tags: note CS system-design
+---
 
 #  Consistent hashing
 

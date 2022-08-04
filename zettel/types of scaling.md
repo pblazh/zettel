@@ -1,5 +1,7 @@
-2022-07-3111:58
-tags: #CS #system-design 
+---
+created: 2022-07-31
+tags: note CS system-design 
+---
 
 # Types of scaling
 

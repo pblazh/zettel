@@ -1,5 +1,7 @@
-2022-08-0315:25
-tags: #CS #system-design 
+---
+created: 2022.08.03
+tags: note CS system-design 
+---
 
 # Design a key-value store
 
