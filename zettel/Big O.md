@@ -1,5 +1,5 @@
 2022-08-0414:53
-tags: #task
+tags: #CS #coding-interview
 
 # Big O
 Main values for the Big O
