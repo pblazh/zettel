@@ -19,7 +19,19 @@ Each pease of date contains a version which is a pair (Server, Version) if clien
 [[hash tree]]
 ### System architecture diagram 
 ![[key-value-architcture.png]]
-![[key-value-node-architecture.png]]
+
+```mermaid
+classDiagram  
+class Node  {
+    Client API
+	Conflict resolution
+	Replication
+	Failure detection
+	Failure repair mechanism
+	Storage engin
+}
+```
+
 ### Write path 
 1. Log
 2. Write to memory

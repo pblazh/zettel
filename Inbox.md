@@ -9,6 +9,5 @@ tags: inbox
 - TCP three way handshake
 - [SSTable (Sorted string table)](https://www.igvita.com/2012/02/06/sstable-and-log-structured-storage-leveldb/)
 - [[Gossip protocol]]
-- [Boom filter](https://www.igvita.com/2012/02/06/sstable-and-log-structured-storage-leveldb/)
-- [Hash tree](https://en.wikipedia.org/wiki/Merkle_tree)
+-[Boom filter](https://www.igvita.com/2012/02/06/sstable-and-log-structured-storage-leveldb/)
 
