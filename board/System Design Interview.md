@@ -6,7 +6,6 @@ kanban-plugin: basic
 
 ## TODO
 
-- [ ] Design a unique id generator in distributed systems
 - [ ] Design a url shortener
 - [ ] Design a web crawler
 - [ ] Design a notification system
@@ -21,7 +20,7 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
-- [ ] [[Design a key-value store]]
+- [ ] Design a unique id generator in distributed systems
 
 
 ## DONE
@@ -32,6 +31,7 @@ kanban-plugin: basic
 - [x] [[Framework for system design interviews]]
 - [x] [[Design a rate limiter]]
 - [x] [[Consistent hashing]]
+- [x] [[Design a key-value store]]
 
 
 
