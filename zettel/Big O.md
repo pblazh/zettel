@@ -62,3 +62,8 @@ So for this it is equal ==O(2 ^ n)==
 - After N insertions where is a resize which is O(N)
 The total is O(1) because you can see it as on insertion is O(1) of insertion itself + O(1) of a future resize so total is O(1 + 1) which = ==O(1)==
 
+### Memoisation
+It usually transforms ==O(n ^ m)== into ==O(n)==
+
+### Sorting
+It could be done at best at ==O(n log n)==
