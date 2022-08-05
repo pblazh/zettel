@@ -21,12 +21,12 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
-- [ ] [[Big O]]
 
 
 ## DONE
 
 **Complete**
+- [x] [[Big O]]
 
 
 
