@@ -1,7 +1,7 @@
 ---
 created: 2022.08.04
-tags: note CS coding-interview
 ---
+#note #CS #coding-interview
 
 # Big O
 Main values for the Big O

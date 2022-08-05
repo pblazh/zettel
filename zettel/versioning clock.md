@@ -1,7 +1,7 @@
 ---
 created: 2022.08.05
-tags: note
 ---
+#note #CS #system-design 
 
 # Versioning clock
 A technique used to detect insistency of data in distributed systems.

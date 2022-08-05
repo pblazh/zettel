@@ -1,7 +1,7 @@
 ---
 created: 2022.08.03
-tags: quote CS
 ---
+#quote #CS
 
 # Cloud servers are the cattle
 Dedicated server is a pet. You give it a name, you take it to to a vet. Cloud servers is the cattle. One hundred died, who cares...

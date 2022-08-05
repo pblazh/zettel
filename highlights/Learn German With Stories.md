@@ -4,7 +4,7 @@ kindle-sync:
   title: 'Learn German With Stories: Café in Berlin – 10 Short Stories For Beginners'
   author: André Klein
   asin: B00F33E3C0
-  lastAnnotatedDate: '2020-05-23'
+  lastAnnotatedDate: '2022-08-04'
   bookImageUrl: 'https://m.media-amazon.com/images/I/81Wf7zLPkNL._SY160.jpg'
   highlightsCount: 2
 ---

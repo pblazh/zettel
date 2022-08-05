@@ -1,15 +1,15 @@
 ---
 created: 2022.08.03
-tags: note CS system-design 
 ---
+#note #CS #system-design 
 
 # Design a key-value store
 
 ### Data partition 
- Use multiple nodes and [[consistent hashing]]
+ Use multiple nodes and [[Consistent hashing]]
 ### Data replication 
 ### Consistency 
-Use [[quorum consensus]]
+Use [[Quorum consensus]]
 
 ### Inconsistency resolution 
 #### Versioning
@@ -33,9 +33,9 @@ Each pease of date contains a version which is a pair (Server, Version) if clien
 | ------------------------ | -------------------------------------------------------------|
 | Store big data           | Use consistent hashing and multiple nodes                    |
 | High availability read   | Data replication                                             |
-| High availability writes | Versioning and conflict resolution with [[versioning clock]] |
-| Tunable consistency      | [[quorum consensus]]                                             |
-| Temporal failures        | [[gossip protocol]], [[sloppy quorum]]                               |
+| High availability writes | Versioning and conflict resolution with [[Versioning clock]] |
+| Tunable consistency      | [[Quorum consensus]]                                             |
+| Temporal failures        | [[gossip protocol]], [[Sloppy quorum]]                               |
 | Permanent failures       | [[hash tree]]                                                    | 
 
 

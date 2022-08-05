@@ -31,7 +31,7 @@ kanban-plugin: basic
 - [x] Back to the envelope estimation
 - [x] [[Framework for system design interviews]]
 - [x] [[Design a rate limiter]]
-- [x] [[consistent hashing]]
+- [x] [[Consistent hashing]]
 
 
 

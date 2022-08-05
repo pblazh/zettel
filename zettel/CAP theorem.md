@@ -1,7 +1,7 @@
 ---
 created: 2022.08.02
-tags: note CS system-design 
 ---
+#note #CS #system-design 
 
 # CAP theorem
 > Only maximum two of those properties could be provided by distributed system

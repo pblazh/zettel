@@ -12,5 +12,5 @@ ISBN:     979-8664653403
 # System Design Interview – An insider's guide
 
 ## Quotes:
-- [[types of non relational databases]]
-- [[types of scaling]]
+- [[Types of non relational databases]]
+- [[Types of scaling]]
