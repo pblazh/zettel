@@ -6,7 +6,6 @@ kanban-plugin: basic
 
 ## TODO
 
-- [ ] Technical questions
 - [ ] Data structures: Arrays and strings
 - [ ] Data structures: Linked lists
 - [ ] Data structures: Stacks and Queues
@@ -21,6 +20,7 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
+- [ ] Technical questions
 
 
 ## DONE
