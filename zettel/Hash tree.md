@@ -4,32 +4,32 @@ created: 2022.08.05
 #note #data-structure #algorithm
 
 # Hash tree
-> Merkle tree
+> Another name is Merkle tree
  
 Hash tree is a tree where each node contains a hash of its content if it is a leaf or a hash of a sum of hashes of its children
 
 ```mermaid
 classDiagram  
-class A  {
-    h : hash(B.h + C.h)
+class A{
+    h : hash(B.h + C.h)
 }
-class B  {
-    h : hash(D.h + E.h)
+class B{
+    h : hash(D.h + E.h)
 }
-class C  {
-    h : hash(F.h + G.h)
+class C{
+    h : hash(F.h + G.h)
 }
-class D  {
-    h : hash('D')
+class D{
+    h : hash('D')
 }
-class E  {
-    h : hash('E')
+class E{
+    h : hash('E')
 }
-class F  {
-    h : hash('F')
+class F{
+    h : hash('F')
 }
-class G  {
-    h : hash('G')
+class G{
+    h : hash('G')
 }
 
 

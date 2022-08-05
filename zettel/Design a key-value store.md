@@ -22,13 +22,13 @@ Each pease of date contains a version which is a pair (Server, Version) if clien
 
 ```mermaid
 classDiagram  
-class Node  {
-    Client API
-	Conflict resolution
-	Replication
-	Failure detection
-	Failure repair mechanism
-	Storage engin
+class Node{
+    Client API
+    Conflict resolution
+    Replication
+    Failure detection
+    Failure repair mechanism
+    Storage enginr
 }
 ```
 
