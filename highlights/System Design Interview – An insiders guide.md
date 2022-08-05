@@ -4,9 +4,9 @@ kindle-sync:
   title: System Design Interview – An insider's guide
   author: Alex Xu
   asin: B08B3FWYBX
-  lastAnnotatedDate: '2022-08-04'
+  lastAnnotatedDate: '2022-08-05'
   bookImageUrl: 'https://m.media-amazon.com/images/I/615KGTRs1OL._SY160.jpg'
-  highlightsCount: 2
+  highlightsCount: 5
 ---
 # System Design Interview – An insiders guide
 ## Metadata
@@ -22,5 +22,25 @@ Join and de-normalization
 
 ---
 Failure detection — location: [1598](kindle://book?action=open&asin=B08B3FWYBX&location=1598) ^ref-32205
+
+---
+
+Handling temporary failures — location: [1624](kindle://book?action=open&asin=B08B3FWYBX&location=1624) ^ref-59085
+
+---
+Gossip protocol works as follows: •Each node maintains a node membership list, which contains member IDs and heartbeat counters. •Each node periodically increments its heartbeat counter. •Each node periodically sends heartbeats to a set of random nodes, which in turn propagate to another set of nodes. •Once nodes receive heartbeats, membership list is updated to the latest info. — location: [1604](kindle://book?action=open&asin=B08B3FWYBX&location=1604) ^ref-54513
+
+---
+“A hash tree or Merkle tree is a tree in which every non-leaf node is labeled with the hash of the labels or values (in case of leaves) of its child nodes. Hash trees allow efficient and secure verification of the contents of large data structures”. — location: [1642](kindle://book?action=open&asin=B08B3FWYBX&location=1642) ^ref-29217
+
+---
+System architecture diagram — location: [1667](kindle://book?action=open&asin=B08B3FWYBX&location=1667) ^ref-45255
+
+---
+Write path — location: [1684](kindle://book?action=open&asin=B08B3FWYBX&location=1684) ^ref-25595
+
+---
+
+CHAPTER 7: DESIGN A UNIQUE ID GENERATOR IN DISTRIBUTED SYSTEMS — location: [1734](kindle://book?action=open&asin=B08B3FWYBX&location=1734) ^ref-33575
 
 ---
