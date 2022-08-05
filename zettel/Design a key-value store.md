@@ -6,25 +6,37 @@ tags: note CS system-design
 # Design a key-value store
 
 ### Data partition 
+ Use multiple nodes and [[consistent hashing]]
 ### Data replication 
 ### Consistency 
-Introduce a read and write quorum. Only after successful write on **N** replicas the write operation considered successful, etc.
-#### Example
-	Where: 
-	- Rq is a read quorum
-	- Wq is a write quorum
-	- N is a number of replica nodes
-	
-Configuration | suitable for	
---------------|---
-Rq=1, Wq>=1   | system is optimised for a fast read
-Rq>=1, Wq=1   | system is optimised for a fast write
-Rq>1, Wq>1    | system is optimised for consistency
-Rq+Wq > N     | system has a strong consistency
+Use [[quorum consensus]]
+
 ### Inconsistency resolution 
 #### Versioning
 Each pease of date contains a version which is a pair (Server, Version) if client get the value, update and write is back, version is compared with the one existing on a server if it is the same value is update and version is incremented. If version is different it means the client operates on the obsolete data and updating is rejected forcing the client refetch data and resolve a conflict by itself.
 ### Handling failures 
+[[gossip protocol]]
+[[hash tree]]
 ### System architecture diagram 
+![[key-value-architcture.png]]
+![[key-value-node-architecture.png]]
 ### Write path 
+1. Log
+2. Write to memory
+3. If memory is full dump on a disk
 ### Read path 
+1. Read from  memory
+2. If it was not found in the memory read from the disk [[Bloom filter]]
+
+## Key features
+| Feature                  | technique                                                    |
+| ------------------------ | -------------------------------------------------------------|
+| Store big data           | Use consistent hashing and multiple nodes                    |
+| High availability read   | Data replication                                             |
+| High availability writes | Versioning and conflict resolution with [[versioning clock]] |
+| Tunable consistency      | [[quorum consensus]]                                             |
+| Temporal failures        | [[gossip protocol]], [[sloppy quorum]]                               |
+| Permanent failures       | [[hash tree]]                                                    | 
+
+
+
