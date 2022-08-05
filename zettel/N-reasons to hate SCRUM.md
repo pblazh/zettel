@@ -1,7 +1,7 @@
 ---
 created: 2022.08.05
-tags: note management
 ---
+#note #management
 
 # N reasons to hate SCRUM
 

@@ -2,7 +2,6 @@
 created: 2022.08.05
 tags: note
 ---
-
 #system-design 
 
 # Quorum consensus

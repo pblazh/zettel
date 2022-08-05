@@ -1,7 +1,7 @@
 ---
 created: 2022.08.01
-tags: note management
 ---
+#note #management
 
 ==SMART== goals stands for 
 - **S**pecific,
