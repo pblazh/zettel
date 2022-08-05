@@ -15,7 +15,7 @@ Use [[Quorum consensus]]
 #### Versioning
 Each pease of date contains a version which is a pair (Server, Version) if client get the value, update and write is back, version is compared with the one existing on a server if it is the same value is update and version is incremented. If version is different it means the client operates on the obsolete data and updating is rejected forcing the client refetch data and resolve a conflict by itself.
 ### Handling failures 
-[[gossip protocol]]
+[[Gossip protocol]]
 [[hash tree]]
 ### System architecture diagram 
 ![[key-value-architcture.png]]
@@ -35,8 +35,8 @@ Each pease of date contains a version which is a pair (Server, Version) if clien
 | High availability read   | Data replication                                             |
 | High availability writes | Versioning and conflict resolution with [[Versioning clock]] |
 | Tunable consistency      | [[Quorum consensus]]                                             |
-| Temporal failures        | [[gossip protocol]], [[Sloppy quorum]]                               |
-| Permanent failures       | [[hash tree]]                                                    | 
+| Temporal failures        | [[Gossip protocol]], [[Sloppy quorum]]                               |
+| Permanent failures       | [[Hash tree]]                                                    | 
 
 
 

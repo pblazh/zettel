@@ -1,10 +1,10 @@
 # Reading list
 ```dataview
-TABLE author as Author, length(rate) as R FROM "zettel" WHERE contains(tags, "book") and read = false SORT rate DESC
+TABLE author as Author, length(rate) as R FROM #book SORT rate DESC
 ```
 #  Read Books
 ```dataview
-TABLE author as "Author", length(rate) as "R" FROM "zettel" WHERE contains(tags, "book") and read = true SORT rate DESC
+TABLE author as "Author", length(rate) as "R" FROM #book WHERE read = true SORT rate DESC
 ```
 # Wathing list
 - [Event sourcing -- Udi Dahan](https://www.youtube.com/watch?v=-iuMjjKQnhg)
