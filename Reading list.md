@@ -15,6 +15,7 @@ TABLE author as "Author", length(rate) as "R" FROM #book WHERE read = true SORT 
 - [Professional Micro-Frontend Shared State Setup](https://www.youtube.com/watch?v=432thqUKs-Y)
 
 # Watching Coding interview
+- [System Design Interview - Distributed Cache](https://www.youtube.com/watch?v=iuqZvajTOyA)
 - [FAANG System Design Interview](https://www.youtube.com/watch?v=M4lR_Va97cQ)
 - [Dynamic Programming - Learn to Solve Algorithmic Problems](https://www.youtube.com/watch?v=oBt53YbR9Kk)
 - [Greedy Algorithms Tutorial](https://www.youtube.com/watch?v=bC7o8P_Ste4)
