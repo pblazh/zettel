@@ -3,6 +3,8 @@ created: 2022.08.02
 ---
 #note #CS #system-design
 
+> [Source](https://learn.particular.net/courses/take/distributed-systems-design-fundamentals-online/)
+
 # Fallacies of Distributed Computing
 #### Network is reliable
 - Start code with a solution what happened if network fails.
@@ -11,22 +13,22 @@ created: 2022.08.02
 - Consider using some message queue solution
 
 #### Latency is not a problem
-Operation                             | time
---------------------------------------|-----
-One cpu cycle                         | 1 seconds
-Level 1 cache access                  | 3 seconds
-Level 2 cache access                  | 9 seconds
-Level 3 cache access                  | 43 seconds
-Main memory access DRAM               | 6 minutes
-Solid state drive access              | 2-6 days 
-Rational disk access                  | 1-12 month 
-Internet San Francisco to NY          | 4 years 
-Internet San Francisco to UK          | 8 years 
-Internet San Francisco to AU          | 19 years 
-TCP packet retransmit                 | 105-317 years 
-OS virtualisation system reboot       | 423 years 
-Hardware virtualisation system reboot | 4,000 years 
-Physical system reboot                | 32,000 years 
+| Operation                             | time          |
+|---------------------------------------|---------------|
+| One cpu cycle                         | 1 seconds     |
+| Level 1 cache access                  | 3 seconds     |
+| Level 2 cache access                  | 9 seconds     |
+| Level 3 cache access                  | 43 seconds    |
+| Main memory access DRAM               | 6 minutes     |
+| Solid state drive access              | 2-6 days      |
+| Rational disk access                  | 1-12 month    |
+| Internet San Francisco to NY          | 4 years       |
+| Internet San Francisco to UK          | 8 years       |
+| Internet San Francisco to AU          | 19 years      |
+| TCP packet retransmit                 | 105-317 years |
+| OS virtualisation system reboot       | 423 years     | 
+| Hardware virtualisation system reboot | 4,000 years   |
+| Physical system reboot                | 32,000 years  |
 
 #### Bandwidth is not a problem
 - 1 gigabit = 128mb / per second = 64mb + TCP = 32 + serialisation
@@ -69,3 +71,35 @@ Slow --> Business
 ```
 
 #### The network is secure
+ - Prepare for being hacked in advance. PR, lawyers and only after that back-ups etc
+
+#### The network topology won't change
+- Not only servers but also clients could change network address any time
+
+> Could cause timeouts and even being used in DDOS if server holds address of a client and it unexpectedly disappears, causing waiting for an http timeout 
+
+To avoid a [[Distributed monolith]] do performance tests early.
+
+#### The admin will know what to do
+The more configurable a system is the less chance somebody knows how the system works
+
+- Slow down development, do not postpone decisions, document extensively etc...
+- Regularly rollout system from scratch to check if it still works
+- To create a  highly available service [^SLA]  make sure it is possible to have different version run on different nodes simultaneously. Plan backward compatibility in advance. 
+- Make sure it is possible take down one part of a system instead of taking down the system entirely
+- Log wisely not excessively
+
+#### Transport cost is not a problem
+- Quite often the most cpu intensive operation of a system is serialisation / deserialisation
+- Moving data across systems could have its cost. 
+> [!EXAMPLE]-
+> A system has an automatic backup -- it's good
+> It also has a network connection backup, if land network is not available switch over a cellular network -- which is also good
+> **But** making a backup could unexpectedly cost a lot of money, if switching on the cellular network happened
+#### Then network is homogeneous
+#### The system is atomic
+#### The system is finished
+#### Business logic should be centralised
+
+
+[^SLA]: [[Service level agreement]]
