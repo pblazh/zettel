@@ -7,7 +7,7 @@ TABLE author as Author, length(rate) as R FROM #book SORT rate DESC
 TABLE author as "Author", length(rate) as "R" FROM #book WHERE read = true SORT rate DESC
 ```
 # Wathing list
-- [Event sourcing -- Udi Dahan](https://www.youtube.com/watch?v=-iuMjjKQnhg)
+- [Event sourcing](https://www.youtube.com/watch?v=-iuMjjKQnhg) by [[Udi Dahan]]
 - [Functional Design Patterns -- Scott Wlaschin](https://www.youtube.com/watch?v=srQt1NAHYC0)
 - [ The power of composition -- Scott Wlaschin](https://www.youtube.com/watch?v=oquuPOkz8xo)
 - [Codebase deconstruct -- Dan Abramov](https://www.deconstructconf.com/2019/dan-abramov-the-wet-codebase)
