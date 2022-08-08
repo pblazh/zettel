@@ -96,8 +96,13 @@ The more configurable a system is the less chance somebody knows how the system 
 > A system has an automatic backup -- it's good
 > It also has a network connection backup, if land network is not available switch over a cellular network -- which is also good
 > **But** making a backup could unexpectedly cost a lot of money, if switching on the cellular network happened
+
 #### Then network is homogeneous
+Even though network is build on the same standards different parts might implement them differently
+
 #### The system is atomic
+The system contains multiple parts and it's extremely difficult to say if some changes in one part will break another part. For example sharing data through a database could errors, especially if json is stored in varchar column ;)
+
 #### The system is finished
 #### Business logic should be centralised
 

@@ -23,3 +23,6 @@ TABLE author as "Author", length(rate) as "R" FROM #book WHERE read = true SORT 
 - [Graph Algorithms for Technical Interviews](https://www.youtube.com/watch?v=tWVWeAqZ0WU)
 - [Google Coding Interview With A Normal Software Engineer](https://www.youtube.com/watch?v=rw4s4M3hFfs)
 - [Google Coding Interview With A Facebook Software Engineer](https://www.youtube.com/watch?v=PIeiiceWe_w)
+
+# Articles
+[Udi Dahan]
