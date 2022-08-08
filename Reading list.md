@@ -25,4 +25,4 @@ TABLE author as "Author", length(rate) as "R" FROM #book WHERE read = true SORT 
 - [Google Coding Interview With A Facebook Software Engineer](https://www.youtube.com/watch?v=PIeiiceWe_w)
 
 # Articles
-[Udi Dahan](https://udidahan.com/articles/)
+[Articles](https://udidahan.com/articles/) by [[Udi Dahan]]
