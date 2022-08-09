@@ -19,7 +19,6 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
-- [ ] [[Design a url shortener]]
 
 
 ## DONE
@@ -32,6 +31,7 @@ kanban-plugin: basic
 - [x] [[Consistent hashing]]
 - [x] [[Design a key-value store]]
 - [x] [[Design a unique id generator in distributed systems]]
+- [x] [[Design a url shortener]]
 
 
 
