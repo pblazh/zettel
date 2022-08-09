@@ -6,7 +6,6 @@ kanban-plugin: basic
 
 ## TODO
 
-- [ ] Design a web crawler
 - [ ] Design a notification system
 - [ ] Design a news feed system
 - [ ] Design a chat system
@@ -19,6 +18,7 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
+- [ ] [[Design a web crawler]]
 
 
 ## DONE
