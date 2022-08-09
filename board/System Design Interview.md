@@ -6,7 +6,6 @@ kanban-plugin: basic
 
 ## TODO
 
-- [ ] Design a notification system
 - [ ] Design a news feed system
 - [ ] Design a chat system
 - [ ] Design a search autocomplete system
@@ -18,7 +17,7 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
-- [ ] [[Design a web crawler]]
+- [ ] Design a notification system
 
 
 ## DONE
@@ -32,6 +31,7 @@ kanban-plugin: basic
 - [x] [[Design a key-value store]]
 - [x] [[Design a unique id generator in distributed systems]]
 - [x] [[Design a url shortener]]
+- [x] [[Design a web crawler]]
 
 
 
