@@ -1,7 +1,7 @@
 ---
 created: {{date:YYYY.MM.DD}}
 read: false
-rate: "*"
+rate: +
 
 author:   Unknown
 ISBN:     Unknown
