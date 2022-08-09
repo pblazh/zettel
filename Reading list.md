@@ -6,7 +6,7 @@ TABLE author as Author, length(rate) as R FROM #book SORT rate DESC
 ```dataview
 TABLE author as "Author", length(rate) as "R" FROM #book WHERE read = true SORT rate DESC
 ```
-# Wathing list
+# Watching list
 - [Event sourcing](https://www.youtube.com/watch?v=-iuMjjKQnhg) by [[Udi Dahan]]
 - [Functional Design Patterns -- Scott Wlaschin](https://www.youtube.com/watch?v=srQt1NAHYC0)
 - [ The power of composition -- Scott Wlaschin](https://www.youtube.com/watch?v=oquuPOkz8xo)
@@ -26,3 +26,8 @@ TABLE author as "Author", length(rate) as "R" FROM #book WHERE read = true SORT 
 
 # Articles
 [Articles](https://udidahan.com/articles/) by [[Udi Dahan]]
+[Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter)
+
+
+# Tutorials
+- [A RESTful Tutorial](https://www.restapitutorial.com/index.html)
