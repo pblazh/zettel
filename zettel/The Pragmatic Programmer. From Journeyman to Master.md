@@ -1,7 +1,7 @@
 ---
 created: 2022.08.04
 read: true
-rate: +++
+rate: ++
 
 author:   Andrew Hunt
 ISBN:     9780201616224

@@ -1,6 +1,6 @@
 # Reading list
 ```dataview
-TABLE author as Author, length(rate) as R FROM #book SORT rate DESC
+TABLE author as Author, length(rate) as R FROM #book WHERE read = false SORT rate DESC
 ```
 #  Read Books
 ```dataview

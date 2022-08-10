@@ -1,7 +1,7 @@
 ---
 created: 2022.08.04
 read: false
-rate: ++
+rate: +++
 
 author:   Vaughn Vernon
 pub_date: 2016.05.01
