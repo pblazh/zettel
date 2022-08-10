@@ -1,0 +1,28 @@
+---
+created: 2022.08.10
+---
+#note #CS
+
+# Byzantine Generals Problem
+A classical problem presented within the field of distributed systems is the Byzantine Generals Problem. In it, we observe two allied armies positioned on either side of a valley. Within the valley is a fortified city. Each army has a general with one acting as commander. Both armies must attack at the same time or face defeat by the city’s defenders. 
+
+## Idea
+In addition to sending a message, wait for a confirmation.
+
+## First scenario
+1. A sends a message
+2. The message got lost
+3. An attack can not be performed
+
+## Second  scenario
+1. A sends a message
+2. B receives it and send a confirmation
+3. The confirmation message got lost
+4. B attacks, but A didn't
+
+## Third  scenario
+1. A sends a message
+2. B receives it and send a confirmation
+3. A receives it and send a confirmation
+4. The confirmation message got lost
+6. A attacks, but B didn't

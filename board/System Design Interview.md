@@ -17,7 +17,7 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
-- [ ] Design a notification system
+- [ ] [[Design a notification system]]
 
 
 ## DONE

@@ -27,6 +27,7 @@ TABLE author as "Author", length(rate) as "R" FROM #book WHERE read = true SORT 
 # Articles
 [Articles](https://udidahan.com/articles/) by [[Udi Dahan]]
 [Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter)
+[[Impossibility of Distributed Consensus with One Faulty Process]]
 
 
 # Tutorials
