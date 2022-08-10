@@ -10,5 +10,4 @@ pub_date: 2021.01.01
 #book #CS #react
 
 # Learning Patterns
-
-## Quotes:
+> Authors:   Lydia Hallie, Addy Osmani

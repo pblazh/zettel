@@ -4,11 +4,10 @@ read: true
 rate: +++++
 
 author:  Harold Abelson, Gerald Jay Sussman, Julie Sussman
+published: 1996.09.01
 ISBN:     0262510871
-pub_date: 1996.09.01
 ---
 #book #CS
 
 # Structure and Interpretation of Computer Programs
-
-## Quotes:
+> Authors:  Harold Abelson, Gerald Jay Sussman, Julie Sussman

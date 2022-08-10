@@ -18,6 +18,6 @@ and
 adding more instances
 
 ## References:
-[[System Design Interview – An insider's guide]]  page 11
+[[System Design Interview – An insider's guide]] 
 
 

@@ -10,3 +10,8 @@ Non-relational databases are grouped into four categories:
 - document stores
 - column stores
 - graph stores
+
+
+
+## References:
+[[System Design Interview – An insider's guide]]

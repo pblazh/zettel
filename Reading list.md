@@ -6,6 +6,21 @@ TABLE author as Author, length(rate) as R FROM #book WHERE read = false SORT rat
 ```dataview
 TABLE author as "Author", length(rate) as "R" FROM #book WHERE read = true SORT rate DESC
 ```
+
+#  Articles
+```dataview
+TABLE author as "Author", length(rate) as "R" FROM #article WHERE read = false SORT rate DESC
+```
+# Articles to see
+
+[Articles](https://udidahan.com/articles/) by [[Udi Dahan]]
+[Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter)
+
+#  Read Articles
+```dataview
+TABLE author as "Author", length(rate) as "R" FROM #article WHERE read = true SORT rate DESC
+```
+
 # Watching list
 - [Event sourcing](https://www.youtube.com/watch?v=-iuMjjKQnhg) by [[Udi Dahan]]
 - [Functional Design Patterns -- Scott Wlaschin](https://www.youtube.com/watch?v=srQt1NAHYC0)
@@ -23,12 +38,6 @@ TABLE author as "Author", length(rate) as "R" FROM #book WHERE read = true SORT 
 - [Graph Algorithms for Technical Interviews](https://www.youtube.com/watch?v=tWVWeAqZ0WU)
 - [Google Coding Interview With A Normal Software Engineer](https://www.youtube.com/watch?v=rw4s4M3hFfs)
 - [Google Coding Interview With A Facebook Software Engineer](https://www.youtube.com/watch?v=PIeiiceWe_w)
-
-# Articles
-[Articles](https://udidahan.com/articles/) by [[Udi Dahan]]
-[Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter)
-[[Impossibility of Distributed Consensus with One Faulty Process]]
-
 
 # Tutorials
 - [A RESTful Tutorial](https://www.restapitutorial.com/index.html)

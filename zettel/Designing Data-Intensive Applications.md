@@ -5,10 +5,10 @@ rate: +
 
 author:   Martin Kleppmann
 ISBN:     1449373321
-pub_date: 0000.00.00
+published: 0000.00.00
 ---
 #book #CS
 
 # Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems
 
-## Quotes:
+> Author:   Martin Kleppmann

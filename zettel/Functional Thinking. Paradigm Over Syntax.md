@@ -5,10 +5,9 @@ rate: +
 
 author:   Neal Ford
 ISBN:     1449365515
-pub_date: 2014.08.19
+published: 2014.08.19
 ---
 #book #CS
 
 # Functional Thinking: Paradigm Over Syntax
-
-## Quotes:
+> Author:   Neal Ford

@@ -4,11 +4,10 @@ read: true
 rate: ++
 
 author:   Andrew Hunt
+published: 1999.10.30
 ISBN:     9780201616224
-pub_date: 1999.10.30
 ---
 #book #CS
 
 # The Pragmatic Programmer: From Journeyman to Master
-
-## Quotes:
+> Author:   Andrew Hunt

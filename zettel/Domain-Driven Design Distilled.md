@@ -4,12 +4,10 @@ read: false
 rate: +++
 
 author:   Vaughn Vernon
-pub_date: 2016.05.01
+published: 2016.05.01
 ISBN:     9780134434964
 ---
 #book #CS
 
 # Domain-Driven Design Distilled
-
-## Quotes:
-
+> Author:   Vaughn Vernon
