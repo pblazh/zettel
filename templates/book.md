@@ -4,10 +4,10 @@ read: false
 rate: +
 
 author:   Unknown
-ISBN:     Unknown
 published: 0000.00.00
+ISBN:     Unknown
 ---
 #book
 
 # {{title}}
-> Author
+> Author: Unknown
