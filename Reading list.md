@@ -1,6 +1,6 @@
 # Reading list
 ```dataview
-TABLE author as Author, length(rate) as R FROM #book WHERE read = false and !startswith(file.path, "template") SORT rate DESC
+TABLE author as Author, length(rate) as R FROM #book  and "zettel" WHERE read = false SORT rate DESC
 ```
 #  Read Books
 ```dataview
@@ -9,7 +9,7 @@ TABLE author as "Author", length(rate) as "R" FROM #book WHERE read = true SORT 
 
 #  Articles
 ```dataview
-TABLE author as "Author", length(rate) as "R" FROM #article WHERE read = false and !startswith(file.path, "template") SORT rate DESC
+TABLE author as "Author", length(rate) as "R" FROM #article and "zettel" WHERE read = false SORT rate DESC
 ```
 # Articles to see
 
@@ -23,6 +23,8 @@ TABLE author as "Author", length(rate) as "R" FROM #article WHERE read = true SO
 
 # Watching list
 - [Event sourcing](https://www.youtube.com/watch?v=-iuMjjKQnhg) by [[Udi Dahan]]
+- [Clean architecture and  Domain-Driven Design](https://www.youtube.com/watch?v=fx6NWIgjH7w)
+- [Clean architecture workshop](https://www.youtube.com/watch?v=cZYezl_2mZk)
 - [Functional Design Patterns -- Scott Wlaschin](https://www.youtube.com/watch?v=srQt1NAHYC0)
 - [ The power of composition -- Scott Wlaschin](https://www.youtube.com/watch?v=oquuPOkz8xo)
 - [Codebase deconstruct -- Dan Abramov](https://www.deconstructconf.com/2019/dan-abramov-the-wet-codebase)
