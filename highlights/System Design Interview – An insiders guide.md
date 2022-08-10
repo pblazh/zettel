@@ -4,9 +4,9 @@ kindle-sync:
   title: System Design Interview – An insider's guide
   author: Alex Xu
   asin: B08B3FWYBX
-  lastAnnotatedDate: '2022-08-05'
+  lastAnnotatedDate: '2022-08-10'
   bookImageUrl: 'https://m.media-amazon.com/images/I/615KGTRs1OL._SY160.jpg'
-  highlightsCount: 5
+  highlightsCount: 2
 ---
 # System Design Interview – An insiders guide
 ## Metadata
@@ -45,5 +45,9 @@ Write path — location: [1684](kindle://book?action=open&asin=B08B3FWYBX&locati
 ---
 
 CHAPTER 7: DESIGN A UNIQUE ID GENERATOR IN DISTRIBUTED SYSTEMS — location: [1734](kindle://book?action=open&asin=B08B3FWYBX&location=1734) ^ref-33575
+
+---
+
+CHAPTER 11: DESIGN A NEWS FEED SYSTEM — location: [2653](kindle://book?action=open&asin=B08B3FWYBX&location=2653) ^ref-21537
 
 ---

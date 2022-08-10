@@ -1,6 +1,6 @@
 # Reading list
 ```dataview
-TABLE author as Author, length(rate) as R FROM #book WHERE read = false and !contains(file.path, "template") SORT rate DESC
+TABLE author as Author, length(rate) as R FROM #book WHERE read = false and !startswith(file.path, "template") SORT rate DESC
 ```
 #  Read Books
 ```dataview
@@ -9,7 +9,7 @@ TABLE author as "Author", length(rate) as "R" FROM #book WHERE read = true SORT 
 
 #  Articles
 ```dataview
-TABLE author as "Author", length(rate) as "R" FROM #article WHERE read = false and !contains(file.path, "template") SORT rate DESC
+TABLE author as "Author", length(rate) as "R" FROM #article WHERE read = false and !startswith(file.path, "template") SORT rate DESC
 ```
 # Articles to see
 
