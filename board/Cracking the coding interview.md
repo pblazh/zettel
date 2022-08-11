@@ -20,7 +20,7 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
-- [ ] Technical questions
+- [ ] Technical questions<br>- [ ] Linked list<br>- [ ] Trie<br>- [ ] Heap<br>- [ ] Vector<br>- [ ] Merge sort<br>- [ ] Quick sort
 
 
 ## DONE
