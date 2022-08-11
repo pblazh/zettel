@@ -15,13 +15,13 @@ progress: PENDING
 Go over list and store which number could make pair with the current one.
 
 ```python
-def main(lst, k):
+def main(lst, k): # O(n)
     storage = {}
 
-    def get_pair(x):
+    def get_pair(x): # O(log n)
         return storage.get(x, [])
 
-    def store(k, x):
+    def store(k, x): # O(log n)
         less = x - k
         more = x + k
 
@@ -35,7 +35,7 @@ def main(lst, k):
         more_bucket.append(x)
 
     counter = 0
-    for x in lst:
+    for x in lst: # O(n)
         pair = get_pair(x)
         counter += len(pair)
         store(k, x)
@@ -46,6 +46,6 @@ result = main([ 1, 7, 5, 9, 2, 12, 3], 2)
 
 
 print(result)
-print('done')
+print('\n')
 
 ```
