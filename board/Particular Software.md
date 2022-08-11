@@ -6,7 +6,7 @@ kanban-plugin: basic
 
 ## TODO
 
-- [ ] Coupling
+- [ ] Coupling<br>- [ ] Intro<br>- [ ] Afferent and Efferent<br>- [ ] Platform, Spatial and Temporal coupling<br>- [ ] Platform coupling solution<br>- [ ] Temporal coupling solution<br>- [ ] Spatial coupling solution<br>- [ ] Summary
 - [ ] Intro into messaging
 - [ ] Sagas
 

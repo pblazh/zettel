@@ -104,6 +104,12 @@ Even though network is build on the same standards different parts might impleme
 The system contains multiple parts and it's extremely difficult to say if some changes in one part will break another part. For example sharing data through a database could errors, especially if json is stored in varchar column ;)
 
 #### The system is finished
+There is no such thing as finished software. If it's not being developed it's a dead one.
+If so there is no such thing as maintenance. Software is a long living product.
+
+> [!QUESTION] The question why most senior developers develop the system in the beginning while it is still small and simple, and left to juniors when it becomes monstrous and convoluted?
+
+> [!QUESTION] If you say that only full rewrite could save the system, do you have facts that something changed so the system built for the second time would be different from the previous one. ("I'm smarter than them" does not work)
 #### Business logic should be centralised
 
 
