@@ -16,20 +16,19 @@ def encode(input):
     if not input: return input
 
     output = ""
-    counter = 1
-    last = input[0]
+    counter = 0
+    last = ""
 
-    for ch in input[1:]:
+    for ch in input:
         counter += 1
         if ch != last:
-            output += dump(counter-1, last)
+            output += dump(counter - 1, last)
             counter = 1
             last = ch
 
     output += dump(counter, last)
     return output
 
-print(encode("aabccccd"))
 assert encode("aabccccd") == "2ab4cd"
 assert encode("abc") == "abc"
 assert encode("a") == "a"
