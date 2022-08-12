@@ -13,8 +13,10 @@ TABLE author as "Author", length(rate) as "R" FROM #article and "zettel" WHERE r
 ```
 # Articles to see
 
-[Articles](https://udidahan.com/articles/) by [[Udi Dahan]]
-[Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter)
+- [React useImperativeHandler](https://reactjs.org/docs/hooks-reference.html#usedeferredvalue)
+- [React. useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition)
+- [Articles](https://udidahan.com/articles/) by [[Udi Dahan]]
+- [Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter)
 
 #  Read Articles
 ```dataview
@@ -26,7 +28,7 @@ TABLE author as "Author", length(rate) as "R" FROM #article WHERE read = true SO
 - [Clean architecture and  Domain-Driven Design](https://www.youtube.com/watch?v=fx6NWIgjH7w)
 - [Clean architecture workshop](https://www.youtube.com/watch?v=cZYezl_2mZk)
 - [Functional Design Patterns -- Scott Wlaschin](https://www.youtube.com/watch?v=srQt1NAHYC0)
-- [ The power of composition -- Scott Wlaschin](https://www.youtube.com/watch?v=oquuPOkz8xo)
+- [The power of composition -- Scott Wlaschin](https://www.youtube.com/watch?v=oquuPOkz8xo)
 - [Codebase deconstruct -- Dan Abramov](https://www.deconstructconf.com/2019/dan-abramov-the-wet-codebase)
 - [Five Module Federation/Micro-Frontend Mistakes](https://www.youtube.com/watch?v=0WIFW3s2fDM)
 - [Professional Micro-Frontend Shared State Setup](https://www.youtube.com/watch?v=432thqUKs-Y)
