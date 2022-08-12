@@ -9,7 +9,7 @@ Given a bigger and a smaller strings find all the permutations of the smaller on
 ###### Given:
 `abc` and `dabcdddcbadd`
 ###### Find:
- `d`abc`ddd`cba`dd
+ `d`abc`ddd`cba`dd`
 
 ```Python
 def find_permutations(pattern, input):
