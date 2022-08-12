@@ -2,7 +2,7 @@
 created: 2022.08.11
 progress: DONE
 ---
-#coding-task 
+#coding-task #array
 
 # Number of pairs
  Given an array of distinct integer values, count the number of  pairs of integers that have difference `k` 
