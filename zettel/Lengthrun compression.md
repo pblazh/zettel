@@ -20,9 +20,10 @@ def encode(input):
     last = ""
 
     for ch in input:
-        counter += 1
-        if ch != last:
-            output += dump(counter - 1, last)
+        if ch == last:
+            counter += 1
+        else:
+            output += dump(counter, last)
             counter = 1
             last = ch
 
