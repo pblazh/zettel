@@ -1,6 +1,6 @@
 ---
 created: 2022.08.11
-progress: PENDING
+progress: TODO
 ---
 #coding-task #array #string
 
