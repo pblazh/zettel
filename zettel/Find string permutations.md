@@ -12,9 +12,12 @@ Given a bigger and a smaller strings find all the permutations of the smaller on
  `d`abc`ddd`cba`dd`
 
 ```Python
-def find_permutations(pattern, input):
+def permutations(pattern, input):
+    first = pattern[0]
+    
     return []
 
 print(permutations("abc", "dabcdddcbadd"))
+assert permutations("abc", "dabcdddcbadd") == ['abc', 'cba']
 print("\n")
 ```
