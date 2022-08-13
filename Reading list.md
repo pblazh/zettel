@@ -42,6 +42,7 @@ TABLE author as "Author", length(rate) as "R" FROM #article WHERE read = true SO
 - [Graph Algorithms for Technical Interviews](https://www.youtube.com/watch?v=tWVWeAqZ0WU)
 - [Google Coding Interview With A Normal Software Engineer](https://www.youtube.com/watch?v=rw4s4M3hFfs)
 - [Google Coding Interview With A Facebook Software Engineer](https://www.youtube.com/watch?v=PIeiiceWe_w)
+- [Google Coding Interview With A High School Student](https://www.youtube.com/watch?v=qz9tKlF431k)
 
 # Tutorials
 - [A RESTful Tutorial](https://www.restapitutorial.com/index.html)

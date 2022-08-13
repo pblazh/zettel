@@ -1,6 +1,6 @@
 ---
 created: 2022.08.11
-progress: PENDING
+progress: DONE
 ---
 #coding-task #array 
 
@@ -17,16 +17,17 @@ Rotate matrix in place.
 #### Solution:
 ```Python
 def clear_matrix(matirx, x, y):
-    pass
+    for i in range(len(matrix)):
+        matrix[i][x] = 0 
 
-matrix = [
-          [1, 2, 3],
-          [4, 5, 6],
-          [7, 8, 9],
-        ]
+    for i in range(len(matrix[0])):
+        matrix[y][i] = 0 
 
+
+matrix = [ [1, 2, 3], [4, 5, 6], [7, 8, 9]]
 clear_matrix(matrix, 1, 1)
-print(matrix)
+
+assert matrix == [[1, 0, 3], [0, 0, 0], [7, 0, 9]]
 print("\n")
 ```
 
