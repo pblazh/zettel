@@ -1,6 +1,6 @@
 ---
 created: 2022.08.11
-progress: TODO
+progress: DONE
 ---
 #coding-task  #string
 
@@ -14,10 +14,10 @@ Generate all the permutations of characters in a string.
 
 ```Python
 def is_unique(input):
-    return True
+    return len(input) == len(set(input))
 
-print(is_unique("abc"))
-print("\n")
+assert is_unique("abc")
+assert not is_unique("abac")
 ```
 
 > [[Cracking the coding interview]] 1.1

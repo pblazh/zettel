@@ -4,7 +4,7 @@ progress: TODO
 ---
 #coding-task #queue #stack
 
-# My queue
+# Make a queue made of stacks
 Implement a queue using two stacks.
 
 ```Python
