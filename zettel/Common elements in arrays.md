@@ -1,6 +1,6 @@
 ---
 created: 2022.08.11
-progress: TODO
+progress: PENDING
 ---
 #coding-task #array
 
@@ -14,10 +14,50 @@ progress: TODO
 >[!HINT]-
 >Consider sorting,  binary search, hash table
 
+#### Solution #1:
+Transform first array into a hash-map and then iterate through the second array checking if element is in the hash-map.
 ```Python
 def find_common(a, b):
-    return []
+    a_ = {}
+    common = []
 
-print(find_common([13, 35, 27, 49 55, 40, 59], [ 55, 17, 39, 40,58, 60, 35]))
-print("\n")
+    for item in a:
+        a_[item] = True
+
+    for item in b:
+        if item in a_:
+            common.append(item)
+
+    return common
+
+assert find_common(
+   [13, 35, 27, 49, 55, 40, 59], [ 55, 17, 39, 40, 58, 60, 35]
+   ) == [55, 40, 35]
+```
+#### Solution #2:
+Sort arrays and them advance through them using two pointers, while compare elements.
+```Python
+def find_common(a, b):
+    a = sorted(a)
+    b = sorted(b)
+
+    i = j = 0
+    common = []
+    while i < len(a) and j < len(b):
+        if a[i] == b[j]:
+            common.append(a[i])
+            i += 1
+            j += 1
+            continue
+        
+        if a[i] < b[j]:
+            i += 1
+        else:
+            j += 1
+
+    return common
+
+assert find_common(
+   [13, 35, 27, 49, 55, 40, 59], [ 55, 17, 39, 40, 58, 60, 35]
+   ) == [35, 40, 55]
 ```
