@@ -34,6 +34,7 @@ TABLE author as "Author", length(rate) as "R" FROM #article WHERE read = true SO
 - [Professional Micro-Frontend Shared State Setup](https://www.youtube.com/watch?v=432thqUKs-Y)
 
 # Watching Coding interview
+- [How I Failed the Google Coding Interview](https://www.youtube.com/watch?v=4SUJt3dP2Jc)
 - [System Design Interview - Distributed Cache](https://www.youtube.com/watch?v=iuqZvajTOyA)
 - [Google Systems Design Interview With An Ex-Googler](https://www.youtube.com/watch?v=q0KGYwNbf-0)
 - [FAANG System Design Interview](https://www.youtube.com/watch?v=M4lR_Va97cQ)
