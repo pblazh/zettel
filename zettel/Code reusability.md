@@ -7,3 +7,10 @@ created: 2022.08.14
 The more reusable code --> it's used in more places --> more dependencies --> most likely something will break because some dependencies changed.
 
 This way DRY contradicts Single Responsibility principle.
+
+### Example:
+Consider the situation when some business logic rule repeated at a few files.  The main fear is not a repetition per se, but a possibility in case of changes to forget one file.
+
+One solution is to implement it once and have an import it with all the disadvantages of it.
+### Alternative:
+Another solution is to use Issue tracker and properly formed PRs.
