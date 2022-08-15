@@ -14,3 +14,5 @@ Consider the situation when some business logic rule repeated at a few files.  T
 One solution is to implement it once and have an import it with all the disadvantages of it.
 ### Alternative:
 Another solution is to use Issue tracker and properly formed PRs.
+
+> See [[DRY vs WET]]

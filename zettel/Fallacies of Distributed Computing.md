@@ -13,22 +13,7 @@ created: 2022.08.02
 - Consider using some message queue solution
 
 #### Latency is not a problem
-| Operation                             | time          |
-|---------------------------------------|---------------|
-| One cpu cycle                         | 1 seconds     |
-| Level 1 cache access                  | 3 seconds     |
-| Level 2 cache access                  | 9 seconds     |
-| Level 3 cache access                  | 43 seconds    |
-| Main memory access DRAM               | 6 minutes     |
-| Solid state drive access              | 2-6 days      |
-| Rational disk access                  | 1-12 month    |
-| Internet San Francisco to NY          | 4 years       |
-| Internet San Francisco to UK          | 8 years       |
-| Internet San Francisco to AU          | 19 years      |
-| TCP packet retransmit                 | 105-317 years |
-| OS virtualisation system reboot       | 423 years     | 
-| Hardware virtualisation system reboot | 4,000 years   |
-| Physical system reboot                | 32,000 years  |
+Everything is fast, but some things are much slower than others and a system as fast as it's slowest part. See [[Latency of computer operations]]. So the real problem are bottlenecks.
 
 #### Bandwidth is not a problem
 - 1 gigabit = 128mb / per second = 64mb + TCP = 32 + serialisation
@@ -36,39 +21,7 @@ created: 2022.08.02
 - Storage capacity grew *=1000 where bandwidth grew *=10
 - Prefetch or not is battle latency against bandwidth
 
-
-##### Segregating APIs by performance
-Each API has a long running and a fast critical endpoints. They could be segregated by importance 
-
-```mermaid
-classDiagram  
-class User  {
-    report() slow
-    freeze() critical
-}
-	
-class Business  {
-    report() slow
-    freeze() critical
-}
-
-
-class Critical  {
-    freezeUser() critical
-    freezeBusines() critical
-}
-
-class Slow  {
-    reportUser() slow
-    reportBusiness() slow
-}
-
-Critical --> User
-Critical --> Business
-
-Slow --> User
-Slow --> Business
-```
+[[Segregating APIs by performance]]
 
 #### The network is secure
  - Prepare for being hacked in advance. PR, lawyers and only after that back-ups etc
@@ -82,6 +35,7 @@ To avoid a [[Distributed monolith]] do performance tests early.
 
 #### The admin will know what to do
 The more configurable a system is the less chance somebody knows how the system works
+[[Software configurability]]
 
 - Slow down development, do not postpone decisions, document extensively etc...
 - Regularly rollout system from scratch to check if it still works
@@ -111,6 +65,8 @@ If so there is no such thing as maintenance. Software is a long living product.
 
 > [!QUESTION] If you say that only full rewrite could save the system, do you have facts that something changed so the system built for the second time would be different from the previous one. ("I'm smarter than them" does not work)
 #### Business logic should be centralised
-
+[[Software configurability]]
+[[DRY vs WET]]
+[[Code reusability]]
 
 [^SLA]: [[Service level agreement]]

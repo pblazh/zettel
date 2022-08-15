@@ -21,11 +21,11 @@ def find_common(a, b):
     a_ = {}
     common = []
 
-    for item in a:
+    for item in a: # O(n)
         a_[item] = True
 
-    for item in b:
-        if item in a_:
+    for item in b: # O(n)
+        if item in a_: # O(1)
             common.append(item)
 
     return common
@@ -38,12 +38,12 @@ assert find_common(
 Sort arrays and them advance through them using two pointers, while compare elements.
 ```Python
 def find_common(a, b):
-    a = sorted(a)
-    b = sorted(b)
+    a = sorted(a) # O(n log n)
+    b = sorted(b) # O(n log n)
 
     i = j = 0
     common = []
-    while i < len(a) and j < len(b):
+    while i < len(a) and j < len(b): # O(n)
         if a[i] == b[j]:
             common.append(a[i])
             i += 1
