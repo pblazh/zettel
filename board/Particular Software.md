@@ -12,7 +12,7 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
-- [ ] Coupling<br>- [ ] Intro<br>- [ ] Afferent and Efferent<br>- [ ] Platform, Spatial and Temporal coupling<br>- [ ] Platform coupling solution<br>- [ ] Temporal coupling solution<br>- [ ] Spatial coupling solution<br>- [ ] Summary
+- [ ] [[Coupling]]<br>- [ ] Afferent and Efferent<br>- [ ] Platform, Spatial and Temporal coupling<br>- [ ] Platform coupling solution<br>- [ ] Temporal coupling solution<br>- [ ] Spatial coupling solution<br>- [ ] Summary
 
 
 ## DONE
