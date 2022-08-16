@@ -2,23 +2,70 @@
 created: 2022.08.13
 progress: TODO
 ---
+
 #coding-task #linked-list
 
 # Is linked list a palindrome
+
 Check is given Is linked list a palindrome.
 
 ###### Example:
-`('a', 'b', 'c', 'b', 'a')`  is  a palindrome
-`('a', 'b', 'c')`  is not
+
+`('a', 'b', 'c', 'b', 'a')` is a palindrome
+`('a', 'b', 'c')` is not
+
+###### Solution:
+
+Copy a linked list into reversed and than compare with the original
 
 ```Python
-def is_palindrome(lst):
+from dataclasses import dataclass
+
+@dataclass
+class Node():
+    value: int
+    next = None
+
+def to_str(node):
+    out = ""
+    while node:
+        out += f"{node.value}->"
+        node = node.next
+    return out
+
+def append(root, right):
+    root.next = right
+    return right
+
+def is_palindrome(node):
+    forward = node
+    backward = None
+    while forward is not None:
+        back = Node(forward.value)
+        append(back, backward)
+
+        backward = back
+        forward = forward.next
+
+    forward = node
+    while forward is not None and backward is not None:
+        if forward.value != backward.value:
+            return False
+        forward = forward.next
+        backward = backward.next
+
     return True
 
-assert is_palindrome(Llist('a', 'b', 'c', 'b', 'a'))
-assert not is_palindrome(Llist('a', 'b', 'c'))
+head = Node(1)
+tail = append(head, Node(2))
+tail = append(tail, Node(3))
+tail = append(tail, Node(2))
+tail = append(tail, Node(1))
+
+assert is_palindrome(head)
 
 print("\n")
 ```
 
 > [[Cracking the coding interview]] 2.6
+
