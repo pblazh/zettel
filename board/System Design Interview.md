@@ -6,7 +6,6 @@ kanban-plugin: basic
 
 ## TODO
 
-- [ ] Design youtube
 - [ ] Design google drive
 - [ ] The learning continues
 - [ ] [[Rate limiter implementation]]
@@ -14,7 +13,7 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
-- [ ] [[Design a search autocomplete system]]
+- [ ] Design youtube
 
 
 ## DONE
@@ -32,6 +31,7 @@ kanban-plugin: basic
 - [x] [[Design a notification system]]
 - [x] Design a news feed system
 - [x] Design a chat system
+- [x] [[Design a search autocomplete system]]
 
 
 
