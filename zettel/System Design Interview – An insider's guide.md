@@ -13,5 +13,5 @@ ISBN:     979-8664653403
 > Author:   Alex Xu
 
 ## Quotes:
-- [[Types of non relational databases]]
+- [[Types of databases]]
 - [[Types of scaling]]
