@@ -13,7 +13,7 @@ How would you solve the problem if temporary buffer is not allowed?
 def dedup(lst):
     return lst
 
-assert dedup(LList(1, 5, 4, 2, 1, 5)) == LList(1, 5, 4, 2)
+assert dedup(List(1, 5, 4, 2, 1, 5)) == List(1, 5, 4, 2)
 
 print("\n")
 ```

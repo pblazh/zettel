@@ -3,7 +3,7 @@ created: 2022.08.15
 ---
 #note #CS #system-design 
 
-# Coupling
+# Code coupling
 
 Coupling is a measurement of dependencies
 
@@ -64,3 +64,8 @@ Imaging a situation when `A` is calling 5 methods of `B`
 It means that `A` efferent coupling is 5 as `B` violates the single responsibility principle 5 times, `A` depends on 5 different things.
 
 However it means that `B` afferent coupling is still 1. As if `B` changes it'll break one module `A` which depends on it.
+
+>[!INFO] See
+>[[Platform coupling]]
+>[[Temporal coupling]]
+>[[Spatial coupling]]
