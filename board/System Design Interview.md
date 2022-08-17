@@ -14,7 +14,7 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
-- [ ] Design a search autocomplete system
+- [ ] [[Design a search autocomplete system]]
 
 
 ## DONE

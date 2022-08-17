@@ -17,6 +17,7 @@ TABLE author as "Author", length(rate) as "R" FROM #article and "zettel" WHERE r
 - [React. useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition)
 - [Articles](https://udidahan.com/articles/) by [[Udi Dahan]]
 - [Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter)
+- [How We Built Prefixy](https://medium.com/@prefixyteam/how-we-built-prefixy-a-scalable-prefix-search-service-for-powering-autocomplete-c20f98e2eff1)
 
 #  Read Articles
 ```dataview
