@@ -6,8 +6,6 @@ kanban-plugin: basic
 
 ## TODO
 
-- [ ] Design a chat system
-- [ ] Design a search autocomplete system
 - [ ] Design youtube
 - [ ] Design google drive
 - [ ] The learning continues
@@ -16,7 +14,7 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
-- [ ] Design a news feed system
+- [ ] Design a search autocomplete system
 
 
 ## DONE
@@ -32,6 +30,8 @@ kanban-plugin: basic
 - [x] [[Design a url shortener]]
 - [x] [[Design a web crawler]]
 - [x] [[Design a notification system]]
+- [x] Design a news feed system
+- [x] Design a chat system
 
 
 
