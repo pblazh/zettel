@@ -1,6 +1,6 @@
 ---
 created: 2022.08.13
-progress: DONE
+progress: FOLLOW
 ---
 
 #coding-task #linked-list
@@ -71,6 +71,9 @@ assert to_str(head) == "1->2->2->1->"
 
 print("\n")
 ```
+
+### Follow up:
+Remove the value if only link to a node is given, and it is not the last and the first node
 
 > [[Cracking the coding interview]] 2.3
 

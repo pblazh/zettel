@@ -1,6 +1,6 @@
 ---
 created: 2022.08.13
-progress: TODO
+progress: DONE
 ---
 #coding-task #linked-list  
 
@@ -9,6 +9,51 @@ Remove duplicates from unsorted linked list.
 How would you solve the problem if temporary buffer is not allowed?
 
 #### Solution:
+Iterate with one pointer from the beginning to the end and in the nested loop iterate with a second pointer from the first pointer to the end looking for collisions
+
+```Python
+from dataclasses import dataclass
+
+@dataclass
+class Node():
+    value: int
+    next = None
+
+def to_str(node):
+    out = ""
+    while node:
+        out += f"{node.value}->"
+        node = node.next
+    return out
+
+def append(root, right):
+    root.next = right
+    return right
+
+def remove_duplicates(node):
+    while node:
+        left = node 
+        right = node.next 
+        if not right:
+            return 
+        while right:
+            if right.value == node.value:
+                left.next = right.next 
+            left = left.next
+            right = right.next
+        node = node.next
+
+head = Node(1)
+tail = append(head, Node(2))
+tail = append(tail, Node(3))
+tail = append(tail, Node(2))
+tail = append(tail, Node(1))
+
+remove_duplicates(head)
+assert to_str(head) == "1->2->3->"
+```
+
+#### Insertion sort
 ```Python
 from dataclasses import dataclass
 
@@ -48,16 +93,6 @@ def sort_list(head):
         rest = rest.next
     return sorted_list
 
-def dedup(head):
-    previous = head
-    current = head.next
-    while current:
-        if previous.value == current.value:
-            previous.next = current.next
-            current = current.next
-        previous = previous.next
-        current = current.next
-
 
 head = Node(1)
 tail = append(head, Node(2))
@@ -66,11 +101,7 @@ tail = append(tail, Node(2))
 tail = append(tail, Node(1))
 
 sorted_list = sort_list(head)
-dedup(sorted_list)
-# print(to_str(sorted_list))
-assert to_str(sorted_list) == "1->2->3->"
-
-print("\n")
+assert to_str(sorted_list) == "1->1->2->2->3->"
 ```
 
 > [[Cracking the coding interview]] 2.1

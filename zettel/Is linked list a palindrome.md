@@ -1,6 +1,6 @@
 ---
 created: 2022.08.13
-progress: DONE
+progress: FOLLOW
 ---
 
 #coding-task #linked-list
@@ -66,6 +66,9 @@ assert is_palindrome(head)
 
 print("\n")
 ```
+
+### Follow up:
+You could copy only the first half of the list and then compare.
 
 > [[Cracking the coding interview]] 2.6
 
