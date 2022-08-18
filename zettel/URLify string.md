@@ -1,6 +1,6 @@
 ---
 created: 2022.08.11
-progress: TODO
+progress: DONE
 ---
 #coding-task #string 
 
@@ -13,11 +13,21 @@ Write a function to replace all the spaces in a string with `%20`. Use an array 
 `abc%20def%20g
 
 ```Python
-def urlify(input):
-    return input
+def urlfy(arr):
+    i = 0
+    while i < len(arr):
+        char = arr[i]
+        if char == ' ':
+            j = len(arr)-1
+            while j > i+2:
+                arr[j] = arr[j - 2]
+                j-=1
+            arr[i:i+3] = ['%', '2', '0']
+            i+=2
+        i+=1
+    return arr
 
-print(urlify(['a','b'',c',' ','d','e','f',' ','g',None, None, None, None]))
-print("\n")
+assert (''.join(urlfy(list('abc d e    ')))) == 'abc%20d%20e'
 ```
 
 > [[Cracking the coding interview]] 1.3
