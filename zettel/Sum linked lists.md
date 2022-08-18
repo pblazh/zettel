@@ -1,6 +1,6 @@
 ---
 created: 2022.08.13
-progress: TODO
+progress: PENDING
 ---
 #coding-task #linked-list
 
