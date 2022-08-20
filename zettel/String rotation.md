@@ -1,6 +1,6 @@
 ---
 created: 2022.08.11
-progress: TODO
+progress: DONE
 ---
 #coding-task #string 
 
@@ -10,9 +10,9 @@ Assume you have a function `is_substring(a:str, b:str) -> bool` Check if a is ro
 #### Solution:
 ```Python
 def is_rotation(a, b):
-    return True
+    return len(a) == len(b) and (a in (b * 2))
 
-assert is_rotation("watterbottle", "erbottlewat")
+assert is_rotation("waterbottle", "erbottlewat")
 assert not is_rotation("watterbottle", "milkbottle")
 ```
 
