@@ -25,6 +25,7 @@ TABLE author as "Author", length(rate) as "R" FROM #article WHERE read = true SO
 ```
 
 # Watching list
+- [What is DDD - Eric Evans - DDD Europe 2019](https://www.youtube.com/watch?v=pMuiVlnGqjk)
 - [Многоликий DDD](https://www.youtube.com/watch?v=NSN-NXfbEqM)
 - [Event sourcing](https://www.youtube.com/watch?v=-iuMjjKQnhg) by [[Udi Dahan]]
 - [Microservices and Rules Engines – a blast from the past](https://www.youtube.com/watch?v=Fuac__g928E)
