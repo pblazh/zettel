@@ -36,6 +36,7 @@ TABLE author as "Author", length(rate) as "R" FROM #article WHERE read = true SO
 - [Codebase deconstruct -- Dan Abramov](https://www.deconstructconf.com/2019/dan-abramov-the-wet-codebase)
 - [Five Module Federation/Micro-Frontend Mistakes](https://www.youtube.com/watch?v=0WIFW3s2fDM)
 - [Professional Micro-Frontend Shared State Setup](https://www.youtube.com/watch?v=432thqUKs-Y)
+- [The spelled-out intro to neural networks and backpropagation](https://www.youtube.com/watch?v=VMj-3S1tku0)
 
 # Watching Coding interview
 - [How I Failed the Google Coding Interview](https://www.youtube.com/watch?v=4SUJt3dP2Jc)
