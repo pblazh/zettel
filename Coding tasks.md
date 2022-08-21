@@ -2,7 +2,7 @@
 
 
 ```dataviewjs
-const tasks = dv.pages("#coding-task")
+const tasks = dv.pages('"zettel" and #coding-task')
 const done = tasks.where(b => b.progress == "DONE")
 const pending = tasks.where(b => b.progress == "PENDING")
 const follow = tasks.where(b => b.progress == "FOLLOW")
@@ -51,7 +51,7 @@ TABLE FROM #coding-task  WHERE progress = "FOLLOW" SORT created DESC
 
 ## Todo
 ```dataview
-TABLE FROM #coding-task  WHERE progress = "TODO" SORT created DESC
+TABLE FROM #coding-task and "zettel" WHERE progress = "TODO" SORT created DESC
 ```
 ## Done
 ```dataview
