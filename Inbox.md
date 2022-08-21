@@ -2,6 +2,7 @@
 
 - ACID constraints
 - Service locator
+- CQRS
 - [Micro front-end comparison](https://blog.bitsrc.io/microfrontend-pattern-comparison-c50a9d2e4172)
 - [Meta programming with proxies](https://exploringjs.com/deep-js/ch_proxies.html)
 - [Wrap rest in graphql](https://www.youtube.com/watch?v=CA_ZVf5lbWI)

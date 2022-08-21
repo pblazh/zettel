@@ -6,19 +6,19 @@ kanban-plugin: basic
 
 ## TODO
 
-- [ ] Intro into messaging
 - [ ] Sagas
 
 
 ## IN PROGRESS
 
-- [ ] [[Code coupling]]<br>- [x] Afferent and Efferent<br>- [x] Platform, Spatial and Temporal coupling<br>- [x] Platform coupling solution<br>- [ ] Temporal coupling solution<br>- [ ] Spatial coupling solution<br>- [ ] Summary
+- [ ] Intro into messaging<br>- [ ] Why messaging<br>- [ ] One way<br>- [ ] Messaging vs RPC<br>- [ ] Service interfaces vs Strongly-typed messages<br>- [ ] Fault tolerance<br>- [ ] Auditing<br>- [ ] Web service invocation
 
 
 ## DONE
 
 **Complete**
 - [x] [[Fallacies of Distributed Computing]]<br>- [x] System VS Application<br>- [x] Network is reliable<br>- [x] Latency is not a problem<br>- [x] Bandwidth is not a system<br>- [x] The network is secure<br>- [x] The network topology won't change<br>- [x] The admin will know what to do<br>- [x] Transport cost is not a problem<br>- [x] Then network is homogenious<br>- [x] The system is atomic<br>- [x] The system is finished<br>- [x] Business logic should be centralised
+- [x] [[Code coupling]]<br>- [x] Afferent and Efferent<br>- [x] Platform, Spatial and Temporal coupling<br>- [x] Platform coupling solution<br>- [x] Temporal coupling solution<br>- [x] Spatial coupling solution<br>- [x] Summary
 
 
 

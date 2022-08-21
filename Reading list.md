@@ -14,7 +14,10 @@ TABLE author as "Author", length(rate) as "R" FROM #article and "zettel" WHERE r
 # Articles to see
 
 - [React useImperativeHandler](https://reactjs.org/docs/hooks-reference.html#usedeferredvalue)
+- [I caught an exception](https://particular.net/blog/but-all-my-errors-are-severe)
+- [Architectural principles](https://docs.particular.net/nservicebus/architecture/principles)
 - [React. useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition)
+- [Messaging](https://docs.particular.net/nservicebus/messaging/)
 - [Articles](https://udidahan.com/articles/) by [[Udi Dahan]]
 - [Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter)
 - [How We Built Prefixy](https://medium.com/@prefixyteam/how-we-built-prefixy-a-scalable-prefix-search-service-for-powering-autocomplete-c20f98e2eff1)
