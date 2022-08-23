@@ -1,6 +1,6 @@
 ---
 created: 2022.07.31
-read: false
+read: true
 rate: ++++
 
 author:   Alex Xu
