@@ -21,6 +21,7 @@ TABLE author as "Author", length(rate) as "R" FROM #article and "zettel" WHERE r
 - [Articles](https://udidahan.com/articles/) by [[Udi Dahan]]
 - [Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter)
 - [How We Built Prefixy](https://medium.com/@prefixyteam/how-we-built-prefixy-a-scalable-prefix-search-service-for-powering-autocomplete-c20f98e2eff1)
+- [Why software is eating the world](https://www.wsj.com/articles/SB10001424053111903480904576512250915629460)
 
 #  Read Articles
 ```dataview
