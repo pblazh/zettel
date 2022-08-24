@@ -11,7 +11,7 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
-- [ ] Intro into messaging<br>- [ ] Why messaging<br>- [ ] One way<br>- [ ] Messaging vs RPC<br>- [ ] Service interfaces vs Strongly-typed messages<br>- [ ] Fault tolerance<br>- [ ] Auditing<br>- [ ] Web service invocation
+- [ ] Intro into messaging<br>- [ ] Why messaging<br>- [ ] One way<br>- [ ] Messaging vs RPC<br>- [ ] Service interfaces vs Strongly-typed messages<br>- [ ] Fault tolerance<br>- [ ] Auditing<br>- [ ] Web service invocation<br><br>[[Messaging]]
 
 
 ## DONE
