@@ -4,9 +4,9 @@ kindle-sync:
   title: Domain-Driven Design Distilled
   author: Vernon Vaughn
   asin: B01JJSGE5S
-  lastAnnotatedDate: '2022-08-23'
+  lastAnnotatedDate: '2022-08-24'
   bookImageUrl: 'https://m.media-amazon.com/images/I/51UKWkQFyoL._SY160.jpg'
-  highlightsCount: 15
+  highlightsCount: 10
 ---
 # Domain-Driven Design Distilled
 ## Metadata
@@ -60,5 +60,12 @@ Big Ball of Mud is not something to be proud of. It’s a monolith, and worse. T
 
 ---
 [WSJ] Andreessen, Marc. “Why Software Is Eating the World.” Wall Street Journal, August 20, 2011. — location: [1896](kindle://book?action=open&asin=B01JJSGE5S&location=1896) ^ref-49736
+
+---
+
+You will find in many cases that you should name each persona involved in the scenario and give some distinguishing attribute to other concepts such as to the backlog item and sprint. This will help to make your scenario more concrete and less like a set of statements about acceptance criteria. Still, — location: [585](kindle://book?action=open&asin=B01JJSGE5S&location=585) ^ref-63918
+
+---
+Putting Scenarios to Work — location: [625](kindle://book?action=open&asin=B01JJSGE5S&location=625) ^ref-45537
 
 ---
