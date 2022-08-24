@@ -56,3 +56,6 @@ TABLE author as "Author", length(rate) as "R" FROM #article WHERE read = true SO
 
 # Tutorials
 - [A RESTful Tutorial](https://www.restapitutorial.com/index.html)
+
+# Other
+[[Tech company blogs]]
