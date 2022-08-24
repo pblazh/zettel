@@ -12,3 +12,5 @@ One of the key properties of a bounding context is an [[Ubiquitous language]]
 > [!IMPORTANT] 
 > - Always have a proper `domain expert` in a team.
 > - DDD is used when business model is complex. Never make it more complex when it should be by bringing technical complexity in.
+> - With one bounded context should work only one team
+

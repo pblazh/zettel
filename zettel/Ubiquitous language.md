@@ -11,5 +11,8 @@ Ubiquitous language is built in a communication between developers and `domain e
 - Business has a priority in establishing domains and it's language
 - It has to be a common ground where everybody fill comfortable.
 
+### DOs
+Language has to be `strict`, `exact`, `tight` and spoken by **`every member`** of the team.
+
 ### DON'Ts
 Do not encode context by prefixing terms. They should be `name`, `address` not `userName` and `userAddress` that prevents those terms from leaking out from the domain. See [[Leaking abstraction]]
