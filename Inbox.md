@@ -1,6 +1,6 @@
 # Inbox
 
-- ACID constraints
+- [ACID constraints](https://habr.com/ru/post/684570/)
 - Service locator
 - CQRS
 - [Micro front-end comparison](https://blog.bitsrc.io/microfrontend-pattern-comparison-c50a9d2e4172)
