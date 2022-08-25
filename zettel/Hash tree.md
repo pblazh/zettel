@@ -48,3 +48,6 @@ It leaf is reached copy value from the source tree and update all the hashes up 
 
 ### Reference
 [Hash tree](https://en.wikipedia.org/wiki/Merkle_tree)
+
+
+See other [[Tree]]s

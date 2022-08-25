@@ -3,7 +3,7 @@ created: 2022.08.17
 ---
 #note #CS #data-structure 
 
-# Trie data structure
+ Trie data structure
 Prefix tree. Optimal for re`TRIE`val words matching prefix.
 
 ```mermaid
