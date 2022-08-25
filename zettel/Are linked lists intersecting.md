@@ -2,7 +2,7 @@
 created: 2022.08.13
 progress: TODO
 ---
-#note
+#coding-task 
 
 # Are linked lists intersecting
 Two linked lists are intersecting if they contains at leas one common node. (By reference, not by value)
