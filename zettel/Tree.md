@@ -11,6 +11,11 @@ A tree where a node could have up to 2 children
 
 ##### Binary search tree
 A `binary tree` where a left node and all its descendants are smaller or equal the node value and right child and its descendants are bigger.
+See [[If tree is binary search]]
+
+##### Balanced tree
+A  tree where the maximum difference of children sizes is 1.
+See [[If tree is balanced]]
 
 ##### Complete binary tree
 A `binary tree` where all levels except the last one is full and the last level is field from left to right
