@@ -20,3 +20,5 @@
 -  Merge sort
 -  Quick sort
 
+Redux is a state machine in disguise
+
