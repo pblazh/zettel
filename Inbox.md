@@ -1,6 +1,7 @@
 # Inbox
 
 - [ACID constraints](https://habr.com/ru/post/684570/)
+- Defer vs Async vs DomReady event
 - Service locator
 - CQRS
 - [Micro front-end comparison](https://blog.bitsrc.io/microfrontend-pattern-comparison-c50a9d2e4172)
@@ -18,4 +19,6 @@
 -  Vector
 -  Merge sort
 -  Quick sort
+
+Redux is a state machine in disguise
 
