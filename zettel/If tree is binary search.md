@@ -33,16 +33,21 @@ def is_BST(tree, i=0):
     if not own:
         return sys.max_int, -sys.max_int, True
 
+    depth = 0
+
 
     min_left, max_left, left_is_bst = is_BST(tree, 1)
     min_right, max_right, right_is_bst = is_BST(tree, 2)
 
-    return (
-        max_left <= own 
-        and left_is_bst 
-        and min_right > own 
-        and right_is_bst
-    )
+    return 
+        min(min_left, min_right), 
+        max(max_left, max_right),
+        (
+            max_left <= own 
+            and left_is_bst 
+            and min_right > own 
+            and right_is_bst
+        )
 
 
 print(is_BST(BST))
