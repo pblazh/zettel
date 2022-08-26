@@ -1,5 +1,6 @@
 # Inbox
 
+- Defer vs Async vs DomReady event
 - ACID constraints
 - Service locator
 - CQRS
