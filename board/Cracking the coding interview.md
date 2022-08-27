@@ -6,9 +6,9 @@ kanban-plugin: basic
 
 ## TODO
 
-- [ ] Data structures: Arrays and strings
-- [ ] Data structures: Linked lists
-- [ ] Data structures: Stacks and Queues
+- [x] Data structures: Arrays and strings
+- [x] Data structures: Linked lists
+- [x] Data structures: Stacks and Queues
 - [ ] Data structures: Trees and graphs
 - [ ] Concepts: Bits manipulations
 - [ ] Concepts: Math and Logic
@@ -20,7 +20,7 @@ kanban-plugin: basic
 
 ## IN PROGRESS
 
-- [ ] Technical questions<br>- [x] Linked list<br>- [ ] Trie<br>- [ ] Heap<br>- [ ] Vector<br>- [ ] Merge sort<br>- [ ] Quick sort
+- [ ] Technical questions<br>- [x] Linked list<br>- [x] Trie<br>- [ ] Heap<br>- [ ] Vector<br>- [ ] Merge sort<br>- [ ] Quick sort
 
 
 ## DONE
