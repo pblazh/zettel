@@ -1,6 +1,6 @@
 ---
 created: 2022.08.27
-progress: TODO
+progress: DONE
 ---
 #coding-task 
 
@@ -22,9 +22,35 @@ OUTPUT
 ```
 
 #### Solution:
-Solution description
-```Python
+Distance between keys is equal which is more distance over x or over y
 
-assert True
-print('\n')
+```Python
+from collections import namedtuple
+Pos = namedtuple('Pos', 'x y')
+
+def get_position(keyboard, s):
+    n = keyboard.find(s)
+    return Pos(n % 3, n // 3)
+
+def get_distance(a, b):
+    dx = abs(a.x - b.x)
+    dy = abs(a.y - b.y)
+    return max(dx, dy)
+
+def input_time(path, keyboard):
+    if len(path) == 0:
+        return 0
+
+    t = 0
+    last_position = get_position(keyboard, path[0])
+    for key in path[1:]:
+        next_position = get_position(keyboard, key)
+        t += get_distance(last_position, next_position)
+
+        last_position = next_position
+
+    return t
+
+assert input_time('423692', '923857614') == 8
+print('Done\n')
 ```

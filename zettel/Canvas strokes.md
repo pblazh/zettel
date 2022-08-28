@@ -1,6 +1,6 @@
 ---
 created: 2022.08.27
-progress: TODO
+progress: DONE
 ---
 #coding-task #array 
 
@@ -18,9 +18,38 @@ Each string represents a row of the picture and each letter represents a cell's 
 ```
 
 #### Solution:
-Solution description
+Use recursive call to fill nearest cells and skip already visited. Count how many time an unvisited cell to paint was found
+
 ```Python
 
-assert True
-print('\n')
+def get_strokes(picture):
+    strokes = 0
+    visited = [[False for y in x] for x in picture]
+    
+    def fill(y, x, color):
+        inside_rows = 0 <= y < len(visited)
+        inside_columns = 0 <= x < len(visited[0])
+
+        if (not inside_rows 
+            or not inside_columns
+            or visited[y][x] 
+            or color != picture[y][x]):
+            return
+
+        visited[y][x] = True 
+        fill(y-1, x, color)
+        fill(y+1, x, color)
+        fill(y, x-1, color)
+        fill(y, x+1, color)
+
+    for y, line in enumerate(picture):
+        for x, pixel in enumerate(line):
+            if not visited[y][x]:
+                fill(y, x, pixel)
+                strokes += 1
+
+    return strokes
+
+assert get_strokes(["aabba", "aabba", "aaacb"]) == 5
+print('Done\n')
 ```
