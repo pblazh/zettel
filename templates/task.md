@@ -12,5 +12,5 @@ Solution description
 ```Python
 
 assert True
-print('\n')
+print('done\n')
 ```
