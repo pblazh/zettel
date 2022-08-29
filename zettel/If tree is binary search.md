@@ -79,7 +79,7 @@ def is_BST(tree):
 
 assert is_BST(BST)
 assert not is_BST(NOT_BST)
-print('\n')
+print('Done\n')
 
 ```
 
