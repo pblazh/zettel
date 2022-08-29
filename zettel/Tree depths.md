@@ -1,8 +1,8 @@
 ---
 created: 2022.08.25
-progress: TODO
+progress: DONE
 ---
-#coding-task 
+#coding-task #tree #linked-list 
 
 # Tree depths
 Create a linked list of linked lists of nodes of a tree, so each linked list represents one depth
@@ -38,11 +38,83 @@ flowchart TB
 ```
 
 #### Solution:
-Solution description
+
 ```Python
 
-assert True
-print('\n')
+from collections import namedtuple
+from queue import Queue
+
+TNode = namedtuple("TNode", "value, left, right")
+LNode = namedtuple("LNode", "value, next")
+DNode = namedtuple("DNode", "depth, node")
+
+#       BST
+#        8   
+#      /   \
+#     4     10
+#    / \    / \
+#   2   6  9  12
+#  / \
+# 0   3
+
+#      Expected
+# [
+#    8 -> None,
+#    4 -> 10 -> None,
+#    2 -> 6 -> 9 -> 12 -> None,
+#    0 -> 3 -> None,
+# ]
+
+tree = TNode(8, 
+                TNode(4, 
+                    TNode(2, 
+                        TNode(0, None, None),
+                        TNode(3, None, None)), 
+                    TNode(6, None, None)), 
+                TNode(10, 
+                    TNode(9, None, None), 
+                    TNode(12, None, None)))
+
+def build_depths(tree):
+    depths = []
+    queue = Queue()
+    queue.put(DNode(0, tree))
+
+    while not queue.empty():
+        current = queue.get()
+        depth = current.depth
+        node = current.node
+
+        # ensure depth array has enough space
+        if len(depths) < depth+1:
+            depths.extend([None] * (depth - len(depths) + 1))
+
+        if depths[depth]:
+            depths[depth] = LNode(node.value, depths[depth])
+        else:
+            depths[depth] = LNode(node.value, None)
+
+        # append children to a queue
+        if current.node.left:
+            queue.put(DNode(depth+1, node.left))
+
+        if current.node.right:
+            queue.put(DNode(depth+1, node.right))
+
+                
+
+    return depths
+
+depths = build_depths(tree)
+out_str = '\n'.join([str(d) for d in depths])
+
+expected_str = '''LNode(value=8, next=None)
+LNode(value=10, next=LNode(value=4, next=None))
+LNode(value=12, next=LNode(value=9, next=LNode(value=6, next=LNode(value=2, next=None))))
+LNode(value=3, next=LNode(value=0, next=None))'''
+
+assert out_str == expected_str
+print('Done\n')
 ```
 
 >  [[Cracking the coding interview]] 4.3
