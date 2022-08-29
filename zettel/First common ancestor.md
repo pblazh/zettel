@@ -1,6 +1,6 @@
 ---
 created: 2022.08.25
-progress: PENDING
+progress: DONE
 ---
 #coding-task #tree 
 
@@ -8,12 +8,12 @@ progress: PENDING
 Find a common ancestor of two nodes in a [[Tree#Binary search tree]].
 
 #### Solution:
-Solution description
+Going to to bottom, turning left or right until the node where have to turn in opposite directions. There has  to be and additional check if nodes could not belong to the same tree.
+
 ```Python
-import sys
 from collections import namedtuple
 
-Node = namedtuple("Node", "value left right")
+Node = namedtuple("Node", "value, left, right")
 
 #       BST
 #        8   
@@ -24,12 +24,12 @@ Node = namedtuple("Node", "value left right")
 #  / \
 # 0   3
 
-zero =  Node(0, None, None), 
-three =  Node(3, None, None), 
-two =  Node(2, zero, three), 
-six =  Node(6, None, None), 
-nine =  Node(9, None, None), 
-twelve =  Node(12, None, None), 
+zero =  Node(0, None, None)
+three =  Node(3, None, None) 
+two =  Node(2, zero, three) 
+six =  Node(6, None, None) 
+nine =  Node(9, None, None) 
+twelve =  Node(12, None, None) 
 
 BST = Node(8, 
                 Node(4, 
@@ -39,11 +39,21 @@ BST = Node(8,
                     nine, 
                     twelve))
 
-def first_common_ancestor(a, b):
+def first_common_ancestor(tree, a, b):
+    if a == b: return a
+
+    while tree:
+        if a.value < tree.value and b.value < tree.value:
+            tree = tree.left
+        elif a.value > tree.value and b.value > tree.value:
+            tree = tree.right
+        else:
+            return tree
     return None
 
-assert True
-print('\n')
+assert first_common_ancestor(BST, zero, six).value == 4
+assert first_common_ancestor(BST, zero, twelve).value == 8
+print('Done\n')
 ```
 
 > [[Cracking the coding interview]] 4.8

@@ -14,7 +14,7 @@ A `binary tree` where a left node and all its descendants are smaller or equal t
 See [[If tree is binary search]]
 
 ##### Balanced tree
-A  tree where the maximum difference of children sizes is 1.
+A  tree where the difference between branches is not big. What does big means is different for different purposes.
 See [[If tree is balanced]]
 
 ##### Complete binary tree
