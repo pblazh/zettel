@@ -1,23 +1,60 @@
 ---
 created: 2022.08.13
-progress: TODO
+progress: DONE
 ---
 #coding-task 
 
 # Are linked lists intersecting
 Two linked lists are intersecting if they contains at leas one common node. (By reference, not by value)
 
+#### Solution:
+If lists are intersecting they have the same last node.
+
 ```Python
-def are_intersecting(a, b):
-    return None
+from collections import namedtuple
 
-common = Node('common')
-a = Llist(Node('a'), common, Node('b'))
-b = Llist(Node('c'), Node('d'), common)
+Node = namedtuple('Node', 'value, next')
 
-assert are_intersecting(a, b) == common
+tail = Node('d',Node('e',Node('f', None)))
+left = Node('a',Node('b',Node('c', tail)))
+right = Node('B',Node('C', tail))
+middle = Node('B',Node('C', None))
 
-print("\n")
+def count_till_last(a):
+    '''Find a last node and count the length'''
+    cnt = 0
+    while a.next is not None:    
+        a = a.next
+        cnt += 1
+    return a, cnt
+
+def get_intersection(a, b):
+    a_last, a_cnt = count_till_last(a)
+    b_last, b_cnt = count_till_last(b)
+
+    if a_last is not b_last:
+        return None
+  
+    # Skip the longest list to be able traverse 
+    # simultaneously and compare nodes
+    if a_cnt > b_cnt:
+        for _ in range(a_cnt - b_cnt):
+            a = a.next
+    elif b_cnt > a_cnt:
+        for _ in range(b_cnt - a_cnt):
+            b = b.next
+    
+    # Looking for a fork
+    while a is not b:
+        a = a.next
+        b = b.next
+
+    return a
+
+assert get_intersection(left, right) == tail
+assert get_intersection(left, middle) == None
+
+print('Done\n')
 ```
 
 > [[Cracking the coding interview]] 2.7
