@@ -27,6 +27,9 @@ flowchart TB
 ```
 Tree is stored in an array. Parent node is `child node index // 2`. Children is `parent index * 2 + 1 + 2`
 
+When inserting append to the end and then swap with parent node as long as parent value is bigger than a child value.
+
+When popping. Return the head. Put the last element in the head position and sink it down swapping with a smaller child as long as parent node value is bigger than  child node value.
 
 ```Python
 
@@ -56,14 +59,20 @@ class Heap:
         l = len(self._store)
         while n < l:
             left, right = Heap.get_children(n)
-            if left < l and self._store[left] < self._store[n]:
+
+            val = self._store[n]
+            l_val = self._store[left] if left < l else None
+            r_val = self._store[right] if right < l else None
+
+            if left < l and l_val < val and (r_val is None or l_val < r_val):
                 self._swap(n, left)
                 n = left
-            elif right < l and self._store[right] < self._store[n]:
+            elif right < l and r_val < val:
                 self._swap(n, right)
                 n = right
             else:
                 return 
+
         
     def push(self, value):
         self._store.append(value)
@@ -71,7 +80,7 @@ class Heap:
 
     def pop(self):
         value = self._store[0]
-        self._store[0] = self._store[len(self._store) - 1]
+        self._swap(0, len(self._store) - 1)
         self._store.pop()
 
         self._sink_down()
@@ -87,17 +96,11 @@ heap.push(3)
 heap.push(2)
 heap.push(4)
 
-print( heap.pop())
-print( heap.pop())
-print( heap.pop())
-print( heap.pop())
-print( heap.pop())
-
-# assert heap.pop() == 1
-# assert heap.pop() == 2
-# assert heap.pop() == 3
-# assert heap.pop() == 4
-# assert heap.pop() == 5
+assert heap.pop() == 1
+assert heap.pop() == 2
+assert heap.pop() == 3
+assert heap.pop() == 4
+assert heap.pop() == 5
 
 print('Done\n')
 ```
