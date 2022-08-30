@@ -21,7 +21,6 @@ class Trie:
     def children(n):
         return n * 2 + 1, n * 2 + 2
 
-
     def __init__(self):
         self._store = []
         pass
