@@ -8,11 +8,98 @@ progress: PENDING
 Create a minimum heap tree
 
 #### Solution:
-Solution description
+```mermaid
+flowchart TB
+0 --> 1
+0 --> 2
+1 --> 3
+1 --> 4
+2 --> 5
+2 --> 6
+3 --> 7
+3 --> 8
+4 --> 9
+4 --> 10
+5 --> 11
+5 --> 12
+6 --> 13
+6 --> 14
+```
+Tree is stored in an array. Parent node is `child node index // 2`. Children is `parent index * 2 + 1 + 2`
+
+
 ```Python
 
-assert True
-print('\n')
+class Heap:
+    @staticmethod
+    def get_parent(n):
+        return n // 2
+
+    @staticmethod
+    def get_children(n):
+        return n * 2 + 1, n * 2 + 2
+
+    def _swap(self, a, b):
+        self._store[a], self._store[b] = self._store[b], self._store[a]
+    
+    def _float_up(self):
+        n = len(self._store) - 1
+        while n > 0:
+            p = Heap.get_parent(n)
+            if self._store[p] > self._store[n]:
+                self._swap(n, p)
+            else:
+                return
+
+    def _sink_down(self):
+        n = 0
+        l = len(self._store)
+        while n < l:
+            left, right = Heap.get_children(n)
+            if left < l and self._store[left] < self._store[n]:
+                self._swap(n, left)
+                n = left
+            elif right < l and self._store[right] < self._store[n]:
+                self._swap(n, right)
+                n = right
+            else:
+                return 
+        
+    def push(self, value):
+        self._store.append(value)
+        self._float_up()
+
+    def pop(self):
+        value = self._store[0]
+        self._store[0] = self._store[len(self._store) - 1]
+        self._store.pop()
+
+        self._sink_down()
+        return value
+
+    def __init__(self):
+        self._store = []
+
+heap = Heap()
+heap.push(5)
+heap.push(1)
+heap.push(3)
+heap.push(2)
+heap.push(4)
+
+print( heap.pop())
+print( heap.pop())
+print( heap.pop())
+print( heap.pop())
+print( heap.pop())
+
+# assert heap.pop() == 1
+# assert heap.pop() == 2
+# assert heap.pop() == 3
+# assert heap.pop() == 4
+# assert heap.pop() == 5
+
+print('Done\n')
 ```
 
 >  [[Cracking the coding interview]] 4.2
