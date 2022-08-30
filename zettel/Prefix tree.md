@@ -31,6 +31,16 @@ class Trie:
     def find(self, prefix):
         return []
 
+
+trie = Trie()
+trie.push('tree')
+trie.push('try')
+trie.push('true')
+trie.push('win')
+trie.push('wish')
+
+print(trie.find('tr'))
+
 assert True
 print('\n')
 ```
