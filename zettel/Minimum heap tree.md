@@ -1,6 +1,6 @@
 ---
 created: 2022.08.25
-progress: PENDING
+progress: DONE
 ---
 #coding-task #data-structure #tree
 
