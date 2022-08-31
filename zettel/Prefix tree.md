@@ -8,9 +8,15 @@ progress: PENDING
 Implement a [[Trie data structure]]
 
 #### Solution:
-For a tree in an array see [[Minimum heap tree]]
 
 ```Python
+
+class Node:
+    def __init__(self, value):
+        self.value = value
+        self.children = {}
+    def get_child(self, ch):
+        return self.get(ch, None)
 
 class Trie:
     @staticmethod
@@ -22,13 +28,17 @@ class Trie:
         return n * 2 + 1, n * 2 + 2
 
     def __init__(self):
-        self._store = []
+        self._root = Node('')
         pass
 
     def push(self, word):
         pass
 
     def find(self, prefix):
+        n = self._root
+        for k in prefix:
+           pass 
+            
         return []
 
 

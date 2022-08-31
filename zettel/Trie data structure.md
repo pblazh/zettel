@@ -21,3 +21,5 @@ wi-->win
 wi-->wis
 wis-->wish
 ```
+
+See [[Radix tree]]
