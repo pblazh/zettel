@@ -11,7 +11,7 @@ Implement a [[Trie data structure]]
 
 ```Python
 
-class Node:
+class Leaf:
     def __init__(self, value):
         self.value = value
         self._leaf = True
@@ -24,7 +24,10 @@ class Node:
         self._children = {}
 
     def get_child(self, ch):
-        return self.children.get(ch, None)
+        return self._children.get(ch, None)
+
+    def add_child(self, ch, node):
+        self._children[ch] = node
 
     def is_leaf(self):
         return self.leaf
@@ -92,6 +95,8 @@ class Trie:
             else:
                 n = next
         return Trie.collect(node)
+    def debug (self):
+        print(Trie.collect(self._root))
 
 
 trie = Trie()
@@ -100,6 +105,7 @@ trie.push('try')
 trie.push('true')
 trie.push('win')
 trie.push('wish')
+trie.debug()
 
 print(trie.find('tr'))
 
