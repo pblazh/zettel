@@ -14,9 +14,32 @@ Implement a [[Trie data structure]]
 class Node:
     def __init__(self, value):
         self.value = value
-        self.children = {}
+        self._leaf = True
+
+class Node:
+    def __init__(self, value):
+        self.value = value
+        self._leaf = False
+        self.leaf = None
+        self._children = {}
+
     def get_child(self, ch):
-        return self.get(ch, None)
+        return self.children.get(ch, None)
+
+    def is_leaf(self):
+        return self.leaf
+
+    def collect(self):
+        out = []
+        q = [self]
+        while len(q) > 0:
+            current = q.pop()
+            if current.is_leaf():
+                out.append(current.value)
+                continue
+
+            q.extend(current._children.values())
+        return out
 
 class Trie:
     @staticmethod
@@ -24,22 +47,51 @@ class Trie:
         return n // 2
 
     @staticmethod
-    def children(n):
-        return n * 2 + 1, n * 2 + 2
+    def collect(node):
+        out = []
+        q = [node]
+        while len(q) > 0:
+            current = q.pop()
+            if current.is_leaf():
+                out.append(current.value)
+                continue
+
+            q.extend(current._children.values())
+        return out
 
     def __init__(self):
         self._root = Node('')
         pass
 
+
     def push(self, word):
-        pass
+        node = self._root
+        for i, k in enumerate(word):
+            next = node.get_child(k)
+            if next is None:
+                if i == len(word) - 1:
+                    next = Leaf(word)
+                    node.leaf = next
+                    break
+
+                next = Node(k)
+                node.add_child(k, next)
+            node = next
+          
+        node.leaf = Leaf(word)
 
     def find(self, prefix):
-        n = self._root
-        for k in prefix:
-           pass 
-            
-        return []
+        node = self._root
+        for i, k in enumerate(prefix):
+            if node.is_leaf() and node.value.starts_with(prefix):
+                return Trie.collect(node)
+
+            next = node.get_child(k)
+            if next is None:
+                return []
+            else:
+                n = next
+        return Trie.collect(node)
 
 
 trie = Trie()
