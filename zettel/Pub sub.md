@@ -1,7 +1,7 @@
 ---
 created: 2022.08.21
 ---
-#note #CS #system-design 
+#note #CS #system-design #messaging 
 
 # Pub sub
 One source of truth is applicable to the pub/sub pattern as well. There has to be no more than `one` `logical` publisher.
