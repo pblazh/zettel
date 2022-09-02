@@ -1,6 +1,8 @@
 # Inbox
 
 - [ACID constraints](https://habr.com/ru/post/684570/)
+- [[Versioning clock]]
+- CQRS
 - Defer vs Async vs DomReady event
 - Service locator
 - CQRS
