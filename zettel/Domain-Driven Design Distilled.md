@@ -1,6 +1,6 @@
 ---
 created: 2022.08.04
-read: false
+read: true
 rate: +++
 
 author:   Vaughn Vernon
