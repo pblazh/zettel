@@ -6,9 +6,9 @@ kindle-sync:
     Scalable, and Maintainable Systems
   author: Martin Kleppmann
   asin: B06XPJML5D
-  lastAnnotatedDate: '2022-09-09'
+  lastAnnotatedDate: '2022-09-13'
   bookImageUrl: 'https://m.media-amazon.com/images/I/91YfNb49PLL._SY160.jpg'
-  highlightsCount: 76
+  highlightsCount: 80
 ---
 # Designing Data-Intensive Applications
 ## Metadata
@@ -244,5 +244,22 @@ Avro provides optional code generation for statically typed programming language
 
 ---
 They can be much more compact than the various “binary JSON” variants, since they can omit field names from the encoded data. The schema is a valuable form of documentation, and because the schema is required for decoding, you can be sure that it is up to date (whereas manually maintained documentation may easily diverge from reality). Keeping a database of schemas allows you to check forward and backward compatibility of schema changes, before anything is deployed. For users of statically typed programming languages, the ability to generate code from the schema is useful, since it enables type checking at compile time. — location: [4004](kindle://book?action=open&asin=B06XPJML5D&location=4004) ^ref-47449
+
+---
+
+However, there is an additional snag. Say you add a field to a record schema, and the newer code writes a value for that new field to the database. Subsequently, an older version of the code (which doesn’t yet know about the new field) reads the record, updates it, and writes it back. In this situation, the desirable behavior is usually for the old code to keep the new field intact, even though it couldn’t be interpreted. — location: [4045](kindle://book?action=open&asin=B06XPJML5D&location=4045) ^ref-8265
+
+---
+A database generally allows any value to be updated at any time. — location: [4055](kindle://book?action=open&asin=B06XPJML5D&location=4055) ^ref-54610
+
+You might have an inconsistent record as a result
+
+---
+the five-year-old data will still be there, in the original encoding, unless you have explicitly rewritten it since then. This observation is sometimes summed up as data outlives code. — location: [4058](kindle://book?action=open&asin=B06XPJML5D&location=4058) ^ref-60712
+
+---
+take a snapshot of your database from time to time, say for backup purposes — location: [4073](kindle://book?action=open&asin=B06XPJML5D&location=4073) ^ref-19638
+
+a backup might have an extremely old format as well
 
 ---
