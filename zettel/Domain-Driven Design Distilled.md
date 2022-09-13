@@ -11,3 +11,6 @@ ISBN:     9780134434964
 
 # Domain-Driven Design Distilled
 > Author:   Vaughn Vernon
+
+### Quotes:
+[[highlights/Domain-Driven Design Distilled]]
