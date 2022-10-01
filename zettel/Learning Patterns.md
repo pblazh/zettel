@@ -1,7 +1,7 @@
 ---
 created: 2022.08.04
 read: false
-rate: +++
+rate: 
 
 author:   Lydia Hallie, Addy Osmani
 ISBN:     Unknown
