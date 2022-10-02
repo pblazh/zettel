@@ -11,9 +11,9 @@ It's kind of a meeting with developers and domain experts where while processing
 - Commands causing the changes which produce those events
 - Roles of Actors which can run those commands
 - Processes which are started by those commands
-- [[Agregate]]s
+- [[Aggregate]]s
 - [[Entity]]s
-- Combine [[Agregate]]s into models
+- Combine [[Aggregate]]s into models
 
 > [! IMPORTANT ]
 > Notice that entities are considered last opposite to the popular practice of starting by constructing a UML diagram of entities. Business processes comes first as they existed in reality even before design process started.

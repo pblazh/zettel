@@ -5,6 +5,6 @@ created: 2022.09.01
 
 # Transactional transparency
 
-It is a rule that no transaction could leave an [[Agregate]] in an inconsistent state.
+It is a rule that no transaction could leave an [[Aggregate]] in an inconsistent state.
 
 Transaction here is not necessarily a database transaction, it could be an event handling or whatever.
