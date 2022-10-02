@@ -56,7 +56,7 @@ flowchart TB
 The big O for a tree is usually is O(`branches` ^ n) 
 So for this it is equal ==O(2 ^ n)==
 
-### Amortised time
+### Amortized time
 **What is big O for insertion into an ArrayList?**
 - One insertion is O(1)
 - After N insertions where is a resize which is O(N)

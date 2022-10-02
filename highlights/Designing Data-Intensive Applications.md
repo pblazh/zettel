@@ -6,9 +6,9 @@ kindle-sync:
     Scalable, and Maintainable Systems
   author: Martin Kleppmann
   asin: B06XPJML5D
-  lastAnnotatedDate: '2022-09-13'
+  lastAnnotatedDate: '2022-09-21'
   bookImageUrl: 'https://m.media-amazon.com/images/I/91YfNb49PLL._SY160.jpg'
-  highlightsCount: 80
+  highlightsCount: 87
 ---
 # Designing Data-Intensive Applications
 ## Metadata
@@ -261,5 +261,27 @@ the five-year-old data will still be there, in the original encoding, unless you
 take a snapshot of your database from time to time, say for backup purposes — location: [4073](kindle://book?action=open&asin=B06XPJML5D&location=4073) ^ref-19638
 
 a backup might have an extremely old format as well
+
+---
+
+This way of building applications has traditionally been called a service-oriented architecture (SOA), more recently refined and rebranded as microservices architecture — location: [4111](kindle://book?action=open&asin=B06XPJML5D&location=4111) ^ref-37230
+
+---
+For RESTful APIs, common approaches are to use a version number in the URL or in the HTTP Accept header. For services that use API keys to identify a particular client, another option is to store a client’s requested API version on the server — location: [4269](kindle://book?action=open&asin=B06XPJML5D&location=4269) ^ref-54717
+
+---
+The actor model is a programming model for concurrency in a single process. — location: [4326](kindle://book?action=open&asin=B06XPJML5D&location=4326) ^ref-11984
+
+---
+Roy Thomas Fielding: “REST APIs Must Be Hypertext-Driven,” roy.gbiv.com, October 20 2008. — location: [4504](kindle://book?action=open&asin=B06XPJML5D&location=4504) ^ref-12731
+
+---
+[40] “OpenAPI Specification (fka Swagger RESTful API Documentation Specification) Version 2.0,” swagger.io, September 8, 2014. — location: [4516](kindle://book?action=open&asin=B06XPJML5D&location=4516) ^ref-46566
+
+---
+the strongest consistency models in common use, linearizability, — location: [9928](kindle://book?action=open&asin=B06XPJML5D&location=9928) ^ref-43177
+
+---
+This is the idea behind linearizability [6] (also known as atomic consistency [7], strong consistency, immediate consistency, or external consistency [8]). — location: [9941](kindle://book?action=open&asin=B06XPJML5D&location=9941) ^ref-15148
 
 ---
