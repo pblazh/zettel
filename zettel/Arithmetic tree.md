@@ -10,9 +10,8 @@ Given a [[Tree#Binary tree]] which contains integer numbers and a number find al
 #### Solution:
 Solution description
 ```python
-
 assert True
-print('\n')
+print('Hello')
 ```
 
 > [[Cracking the coding interview]] 4.12
