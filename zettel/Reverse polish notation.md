@@ -10,7 +10,7 @@ Create a calculator to calculate in a reverse polish notation
 #### Solution:
 Read tokens one by one. If token is number push it to stack, if token is an operation get operands from the stack and push result back
 
-```Python
+```python
 from string import digits
 
 def calculate(input):

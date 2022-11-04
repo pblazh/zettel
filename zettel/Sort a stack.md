@@ -2,16 +2,18 @@
 created: 2022.08.13
 progress: DONE
 ---
+
 #coding-task #stack
 
 # Sort a stack
+
 Sort a stack so minimal elements are on the top. You might use another temporal stack, but no other data structures.
 
-
 #### Solution
+
 When pushing use insertion sort with a temporal stack
 
-```Python
+```python
 class Stack():
     def __init__(self):
         self._store = []
@@ -59,11 +61,12 @@ for n in [2, 1, 3, 0]:
     out.append(str(stack))
 
 assert out == [
-        '[2]', 
-        '[2, 1]', 
-        '[3, 2, 1]', 
+        '[2]',
+        '[2, 1]',
+        '[3, 2, 1]',
         '[3, 2, 1, 0]'
     ]
 ```
 
 > [[Cracking the coding interview]] 3.5
+

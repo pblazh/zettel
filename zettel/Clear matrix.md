@@ -2,12 +2,15 @@
 created: 2022.08.11
 progress: DONE
 ---
-#coding-task #array 
+
+#coding-task #array
 
 # Clear matrix
+
 Rotate matrix in place.
 
 #### Example:
+
 ```
 1 2 3          1 0 3
 4 5 6 + 1,1 -> 0 0 0
@@ -15,13 +18,14 @@ Rotate matrix in place.
 ```
 
 #### Solution:
-```Python
+
+```python
 def clear_matrix(matirx, x, y):
     for i in range(len(matrix)):
-        matrix[i][x] = 0 
+        matrix[i][x] = 0
 
     for i in range(len(matrix[0])):
-        matrix[y][i] = 0 
+        matrix[y][i] = 0
 
 
 matrix = [ [1, 2, 3], [4, 5, 6], [7, 8, 9]]
@@ -32,3 +36,4 @@ print("\n")
 ```
 
 > [[Cracking the coding interview]] 1.8
+

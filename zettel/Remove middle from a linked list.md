@@ -30,7 +30,7 @@ flowchart LR
 
 #### Solution:
 
-```Python
+```python
 from dataclasses import dataclass
 
 @dataclass

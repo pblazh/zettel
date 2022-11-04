@@ -2,15 +2,18 @@
 created: 2022.08.13
 progress: DONE
 ---
-#coding-task 
+
+#coding-task
 
 # Are linked lists intersecting
+
 Two linked lists are intersecting if they contains at leas one common node. (By reference, not by value)
 
 #### Solution:
+
 If lists are intersecting they have the same last node.
 
-```Python
+```python
 from collections import namedtuple
 
 Node = namedtuple('Node', 'value, next')
@@ -23,7 +26,7 @@ middle = Node('B',Node('C', None))
 def count_till_last(a):
     '''Find a last node and count the length'''
     cnt = 0
-    while a.next is not None:    
+    while a.next is not None:
         a = a.next
         cnt += 1
     return a, cnt
@@ -34,8 +37,8 @@ def get_intersection(a, b):
 
     if a_last is not b_last:
         return None
-  
-    # Skip the longest list to be able traverse 
+
+    # Skip the longest list to be able traverse
     # simultaneously and compare nodes
     if a_cnt > b_cnt:
         for _ in range(a_cnt - b_cnt):
@@ -43,7 +46,7 @@ def get_intersection(a, b):
     elif b_cnt > a_cnt:
         for _ in range(b_cnt - a_cnt):
             b = b.next
-    
+
     # Looking for a fork
     while a is not b:
         a = a.next
@@ -58,3 +61,4 @@ print('Done\n')
 ```
 
 > [[Cracking the coding interview]] 2.7
+

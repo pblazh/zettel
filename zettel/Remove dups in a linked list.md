@@ -2,16 +2,19 @@
 created: 2022.08.13
 progress: DONE
 ---
-#coding-task #linked-list  
+
+#coding-task #linked-list
 
 # Remove dups in a linked list
+
 Remove duplicates from unsorted linked list.
 How would you solve the problem if temporary buffer is not allowed?
 
 #### Solution:
+
 Iterate with one pointer from the beginning to the end and in the nested loop iterate with a second pointer from the first pointer to the end looking for collisions
 
-```Python
+```python
 from dataclasses import dataclass
 
 @dataclass
@@ -32,13 +35,13 @@ def append(root, right):
 
 def remove_duplicates(node):
     while node:
-        left = node 
-        right = node.next 
+        left = node
+        right = node.next
         if not right:
-            return 
+            return
         while right:
             if right.value == node.value:
-                left.next = right.next 
+                left.next = right.next
             left = left.next
             right = right.next
         node = node.next
@@ -54,7 +57,8 @@ assert to_str(head) == "1->2->3->"
 ```
 
 #### Insertion sort
-```Python
+
+```python
 from dataclasses import dataclass
 
 @dataclass

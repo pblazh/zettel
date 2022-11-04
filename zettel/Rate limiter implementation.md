@@ -1,6 +1,7 @@
 ---
 created: 2022.08.01
 ---
+
 #reading #CS
 
 # Rate limiter implementation
@@ -13,18 +14,18 @@ For these use cases, using persistent memory stores like mysql is a bad idea bec
 
 **Various Levels:** There are different levels at which one can design rate limiters. Listing a few…
 
--   Rate limiter in a single machine, single threaded scenario
--   Rate limiter in a single machine, multi threaded scenario — Handling race conditions
--   Rate limiter in a distributed scenario —Distributed Cache Usage like redis
--   Rate limiter from client side —Prevent network calls from client to server for all the excess requests.
+- Rate limiter in a single machine, single threaded scenario
+- Rate limiter in a single machine, multi threaded scenario — Handling race conditions
+- Rate limiter in a distributed scenario —Distributed Cache Usage like redis
+- Rate limiter from client side —Prevent network calls from client to server for all the excess requests.
 
 There are different designs to implement rate limiters, some of which are described below…
 
 ## **Fixed window counters**
 
--   This is a very rudimentary way to tackle the rate limiting problem
--   There is one bucket for each of the unit time window.
--   Each bucket maintains the count of number of requests in that particular window
+- This is a very rudimentary way to tackle the rate limiting problem
+- There is one bucket for each of the unit time window.
+- Each bucket maintains the count of number of requests in that particular window
 
 For example, a rate limiter for a service that allows only 10 requests per an hour will have the data model like below. Here, the buckets are the windows of one hour, with values storing the counts of the requests seen in that hour.
 
@@ -40,20 +41,20 @@ Time Complexity: O(1) — Get and simple atomic increment operation
 
 ## Pros
 
--   Easy to implement
--   Less memory footprint, ’cause all that is being done is storing the counts
--   Can use inbuilt concurrency with redis like technologies
+- Easy to implement
+- Less memory footprint, ’cause all that is being done is storing the counts
+- Can use inbuilt concurrency with redis like technologies
 
 ## Cons
 
--   This in incorrect. Explanation: In the above case, if all the 7 requests in the 1AM-2AM bucket occurs from 1:30AM-2AM, and all the 8 requests from 2AM-3AM bucket occur from 2AM-2:30AM, then effectively we have 15(7 + 8) requests in the time range of 1:30AM-2:30AM, which is violating the condition of 10req/hr
+- This in incorrect. Explanation: In the above case, if all the 7 requests in the 1AM-2AM bucket occurs from 1:30AM-2AM, and all the 8 requests from 2AM-3AM bucket occur from 2AM-2:30AM, then effectively we have 15(7 + 8) requests in the time range of 1:30AM-2:30AM, which is violating the condition of 10req/hr
 
 ## Sliding window logs
 
--   For every user, a queue of timestamps representing the times at which all the historical calls have occurred within the timespan of recent most window is maintained.
--   When ever a new request occurs, a check is made for any timestamps older than the window time and these are deleted as they are no longer relevant(Instead of doing this at every request, this step can also be done periodically after every ‘n’ mins or when a certain length of the queue is reached)
--   The new timestamp is appended to the user’s queue
--   If the number of elements in the queue is not more than that of the allowed count, the request is let through, else an exception is raised.
+- For every user, a queue of timestamps representing the times at which all the historical calls have occurred within the timespan of recent most window is maintained.
+- When ever a new request occurs, a check is made for any timestamps older than the window time and these are deleted as they are no longer relevant(Instead of doing this at every request, this step can also be done periodically after every ‘n’ mins or when a certain length of the queue is reached)
+- The new timestamp is appended to the user’s queue
+- If the number of elements in the queue is not more than that of the allowed count, the request is let through, else an exception is raised.
 
 Space Complexity: O(Max requests seen in a window time) — Stores all the timestamps of the requests in a time window
 
@@ -61,12 +62,12 @@ Time Complexity: O(Max requests seen in a window time)— Deleting a subset of t
 
 ## Pros
 
--   Works perfectly
+- Works perfectly
 
 ## Cons
 
--   High memory footprint. All the request timestamps needs to be maintained for a window time, thus requires lots of memory to handle multiple users or large window times
--   High time complexity for removing the older timestamps
+- High memory footprint. All the request timestamps needs to be maintained for a window time, thus requires lots of memory to handle multiple users or large window times
+- High time complexity for removing the older timestamps
 
 ## Data Modelling
 
@@ -74,7 +75,7 @@ Time Complexity: O(Max requests seen in a window time)— Deleting a subset of t
 
 ### In memory Design (Single machine with multiple threads)
 
-```Python
+```python
 import time
 import threading
 from collections import deque
@@ -91,12 +92,12 @@ class RequestTimestamps(object):
 
 	# eviction of timestamps older than the window time
 	def evictOlderTimestamps(self, currentTimestamp):
-		while len(self.timestamps) != 0 and (currentTimestamp - 
+		while len(self.timestamps) != 0 and (currentTimestamp -
 				self.timestamps[0] > self.windowTimeInSec):
 			self.timestamps.popleft()
 
 class SlidingWindowLogsRateLimiter(object):
-	
+
 	def __init__(self):
 		self.lock = threading.Lock()
 		self.ratelimiterMap = {}
@@ -138,11 +139,11 @@ class SlidingWindowLogsRateLimiter(object):
 			return True
 ```
 
-
 The following solutions use redis based pipelines which provide ways to use optimistic locking in redis. One can go through [redis transactions](https://redis.io/topics/transactions), to get a gist of concurrency in redis. _The below data modelling is optional._
 
 ### Sliding Window Logs — Redis Design
-```Python
+
+```python
 import time
 import redis
 
@@ -161,7 +162,7 @@ class SlidingWindowLogRatelimiter(object):
             "requests": 2,
 	    "window_time": 30
 	}
-	
+
 	timestamps
 	----------
 	"userid_timestamps": sorted_set([
@@ -202,9 +203,9 @@ class SlidingWindowLogRatelimiter(object):
 		self.con.delete(userId + self.METADATA_SUFFIX, userId + self.TIMESTAMPS)
 
 	# Atomically add an element to the timestamps and return the total number of requests
-	# in the current window time. 
+	# in the current window time.
 	def addTimeStampAtomicallyAndReturnSize(self, userId, timestamp):
-		# Transaction holds an optimistic lock over the redis entries userId + self.METADATA_SUFFIX 
+		# Transaction holds an optimistic lock over the redis entries userId + self.METADATA_SUFFIX
 		# and userId + self.TIMESTAMPS. The changes in _addNewTimestampAndReturnTotalCount
 		# are committed only if none of these entries get changed through out
 		_, size = self.con.transaction(
@@ -212,7 +213,7 @@ class SlidingWindowLogRatelimiter(object):
 			userId + self.METADATA_SUFFIX, userId + self.TIMESTAMPS
 		)
 		return size
-	
+
 	def _addNewTimestampAndReturnTotalCount(self, userId, timestamp, redisPipeline):
 		# A two element array with first one representing success of adding an element into
 		# sorted set and other as the count of the sorted set is returned by this method
@@ -221,12 +222,12 @@ class SlidingWindowLogRatelimiter(object):
 		redisPipeline.zcount(userId + self.TIMESTAMPS, 0, self.INF)
 
 	# decide to allow a service call or not
-	# we use sorted sets datastructure in redis for storing our timestamps. 
+	# we use sorted sets datastructure in redis for storing our timestamps.
 	# For more info, visit https://redis.io/topics/data-types
 	def shouldAllowServiceCall(self, userId):
 		maxRequests, unitTime = self.getRateForUser(userId)
 		currentTimestamp = self.getCurrentTimestampInSec()
-		# evict older entries 
+		# evict older entries
 		oldestPossibleEntry = currentTimestamp - unitTime
 		# removes all the keys from start to oldest bucket
 		self.con.zremrangebyscore(userId + self.TIMESTAMPS, 0, oldestPossibleEntry)
@@ -241,9 +242,9 @@ class SlidingWindowLogRatelimiter(object):
 
 ## Sliding window counters
 
--   This is a hybrid of Fixed Window Counters and Sliding Window logs
--   The entire window time is broken down into smaller buckets. The size of each bucket depends on how much elasticity is allowed for the rate limiter
--   Each bucket stores the request count corresponding to the bucket range.
+- This is a hybrid of Fixed Window Counters and Sliding Window logs
+- The entire window time is broken down into smaller buckets. The size of each bucket depends on how much elasticity is allowed for the rate limiter
+- Each bucket stores the request count corresponding to the bucket range.
 
 For example, in order to build a rate limiter of 100 req/hr, say a bucket size of 20 mins is chosen, then there are 3 buckets in the unit time
 
@@ -267,17 +268,17 @@ Time Complexity: O(1) — Fetch the recent bucket, increment and check against t
 
 ## Pros
 
--   No large memory footprint as only the counts are stored
+- No large memory footprint as only the counts are stored
 
 ## Cons
 
--   Works only for not-so-strict look back window times, especially for smaller unit times
+- Works only for not-so-strict look back window times, especially for smaller unit times
 
 ## Data Modelling
 
 ### Sliding Window Counters — **Single machine with multiple threads**
 
-```Python
+```python
 import time
 import threading
 
@@ -353,7 +354,8 @@ class SlidingWindowCounterRateLimiter(object):
 ```
 
 ### Sliding Window Counters — Redis Design
-```Python
+
+```python
 import time
 import redis
 
@@ -372,7 +374,7 @@ class SlidingWindowCounterRateLimiter(object):
             "requests": 2,
 	    "window_time": 30
 	}
-	
+
 	counts
 	-------
 	"userid_counts": {
@@ -384,7 +386,7 @@ class SlidingWindowCounterRateLimiter(object):
 	WINDOW_TIME = "window_time" # key in the metadata representing the window time
 	METADATA_SUFFIX = "_metadata" # metadata suffix
 	COUNTS = "_counts" # count buckets suffix
-	
+
 	def __init__(self, bucketSize=10):
 		# bucket size can be coarser than 10 sec based on the window size.
 		self.bucketSize = bucketSize # in seconds
@@ -393,7 +395,7 @@ class SlidingWindowCounterRateLimiter(object):
 	# current timestamp in seconds.
 	@classmethod
 	def getCurrentTimestampInSec(cls):
-		return int(round(time.time()))	
+		return int(round(time.time()))
 
 	def getBucket(self, timestamp, windowTimeInSec):
 		factor = windowTimeInSec / self.bucketSize
@@ -414,7 +416,7 @@ class SlidingWindowCounterRateLimiter(object):
 		if val is None:
 			raise Exception("Un-registered user: " + userId)
 		return int(val[self.REQUESTS]), int(val[self.WINDOW_TIME])
-	
+
 	# Removes a user's metadata and timestamps.
 	def removeUser(self, userId):
 		self.con.delete(userId + self.METADATA_SUFFIX, userId + self.COUNTS)
@@ -430,7 +432,7 @@ class SlidingWindowCounterRateLimiter(object):
 		currentBucketCount = int(count)
 		redisPipeline.multi()
 		redisPipeline.hmset(userId + self.COUNTS, {bucket: currentBucketCount + 1})
-		redisPipeline.hvals(userId + self.COUNTS)	
+		redisPipeline.hvals(userId + self.COUNTS)
 
 	# Deciding if the rate has been crossed.
 	# we're using redis hashes to store the counts.
@@ -447,7 +449,7 @@ class SlidingWindowCounterRateLimiter(object):
 		currentBucket = self.getBucket(currentTimestamp, windowTime)
 		# transaction holds an optimistic lock over the redis entries
 		# userId + self.METADATA_SUFFIX, userId + self.COUNTS.
-		# The changes in _incrementAHashKeyValByUnitAmotically are committed only 
+		# The changes in _incrementAHashKeyValByUnitAmotically are committed only
 		# if none of these entries get changed.
 		_, requests = self.con.transaction(
 		    lambda pipe: self.
@@ -460,4 +462,6 @@ class SlidingWindowCounterRateLimiter(object):
 ```
 
 ### Reference:
+
 https://medium.com/@saisandeepmopuri/system-design-rate-limiter-and-data-modelling-9304b0d18250
+

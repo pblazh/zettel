@@ -10,7 +10,7 @@ Task description
 #### Solution:
 Solution description
 
-```Python
+```python
 
 assert True
 print('Done\n')

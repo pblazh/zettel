@@ -2,17 +2,19 @@
 created: 2022.08.13
 progress: DONE
 ---
+
 #coding-task #queue #stack
 
 # Make a queue made of stacks
+
 Implement a queue using two stacks.
 
-```Python
+```python
 class Queue():
 	def __init__(self):
 		self._is_push = True
-		self._pop_stack = []	
-		self._push_stack = []	
+		self._pop_stack = []
+		self._push_stack = []
 
 	def _copy(self, src, dst):
 		while len(src) > 0:
@@ -44,3 +46,4 @@ print("success\n")
 ```
 
 > [[Cracking the coding interview]] 3.4
+

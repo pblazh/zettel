@@ -2,17 +2,22 @@
 created: 2022.08.11
 progress: DONE
 ---
-#coding-task #string 
 
-# URLify a  string
+#coding-task #string
+
+# URLify a string
+
 Write a function to replace all the spaces in a string with `%20`. Use an array of characters with an additional empty space in the end.
 
 ###### Given:
-`abc def g    `
+
+`abc def g `
+
 ###### Returns:
+
 `abc%20def%20g
 
-```Python
+```python
 def urlfy(arr):
     i = 0
     while i < len(arr):

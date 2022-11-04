@@ -2,22 +2,25 @@
 created: 2022.08.25
 progress: DONE
 ---
-#coding-task 
+
+#coding-task
 
 # If tree is binary search
+
 Check if a tree is a [[Tree#Binary search tree]]
 
 #### Solution:
+
 Go recursively and check if left subtree is BST and right subtree is BST and max left value <= own value and min right value > than own value
 
-```Python
+```python
 import sys
 from collections import namedtuple
 
 Node = namedtuple("Node", "value, left right")
 
 #       BST
-#        8   
+#        8
 #      /   \
 #     4     10
 #    / \    / \
@@ -25,18 +28,18 @@ Node = namedtuple("Node", "value, left right")
 #  / \
 # 0   3
 
-BST = Node(8, 
-                Node(4, 
-                    Node(2, 
-                        Node(0, None, None), 
-                        Node(3, None, None)), 
-                    Node(6, None, None)), 
-                Node(10, 
-                    Node(9, None, None), 
+BST = Node(8,
+                Node(4,
+                    Node(2,
+                        Node(0, None, None),
+                        Node(3, None, None)),
+                    Node(6, None, None)),
+                Node(10,
+                    Node(9, None, None),
                     Node(12, None, None)))
 
 #   NOT BST
-#        8   
+#        8
 #      /   \
 #     4     10
 #    / \    / \
@@ -44,32 +47,32 @@ BST = Node(8,
 #  / \
 # 0   3
 
-NOT_BST = Node(8, 
-                Node(4, 
-                    Node(2, 
-                        Node(0, None, None), 
-                        Node(3, None, None)), 
-                    Node(6, None, None)), 
-                Node(10, 
-                    Node(9, None, None), 
+NOT_BST = Node(8,
+                Node(4,
+                    Node(2,
+                        Node(0, None, None),
+                        Node(3, None, None)),
+                    Node(6, None, None)),
+                Node(10,
+                    Node(9, None, None),
                     Node(1, None, None)))
 
 def is_BST(tree):
     def is_BST_rec(tree):
-        if not tree: 
+        if not tree:
             return True, sys.maxsize, -sys.maxsize
 
         bst_left, min_left, max_left = is_BST_rec(tree.left)
         bst_right, min_right, max_right = is_BST_rec(tree.right)
 
         is_bst = (
-            max_left <= tree.value 
+            max_left <= tree.value
             and bst_left
-            and min_right > tree.value 
+            and min_right > tree.value
             and bst_right
         )
 
-        minimum = min(min_left, min_right, tree.value) 
+        minimum = min(min_left, min_right, tree.value)
         maximum = max(max_left, max_right, tree.value)
 
         return is_bst, minimum, maximum
@@ -84,3 +87,4 @@ print('Done\n')
 ```
 
 > [[Cracking the coding interview]] 4.5
+

@@ -2,13 +2,16 @@
 created: 2022.08.11
 progress: DONE
 ---
-#coding-task #string 
+
+#coding-task #string
 
 # Check if a string is rotation of an another string
+
 Assume you have a function `is_substring(a:str, b:str) -> bool` Check if a is rotation of a b using only one call of the `is_substing`
 
 #### Solution:
-```Python
+
+```python
 def is_rotation(a, b):
     return len(a) == len(b) and (a in (b * 2))
 
@@ -17,3 +20,4 @@ assert not is_rotation("watterbottle", "milkbottle")
 ```
 
 > [[Cracking the coding interview]] 1.9
+

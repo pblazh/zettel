@@ -2,20 +2,23 @@
 created: 2022.08.25
 progress: DONE
 ---
-#coding-task 
+
+#coding-task
 
 # Is a binary search subtree
+
 Given two [[Tree#Binary search tree]]s where the first one is very big. Determine if the second one is a subtree of the first.
 
 #### Solution:
-```Python
+
+```python
 import sys
 from collections import namedtuple
 
 Node = namedtuple("Node", "value, left right")
 
 #       BST
-#        8   
+#        8
 #      /   \
 #     4     10
 #    / \    / \
@@ -23,16 +26,16 @@ Node = namedtuple("Node", "value, left right")
 #  / \
 # 0   3
 
-sub =  Node(10, 
-            Node(9, None, None), 
+sub =  Node(10,
+            Node(9, None, None),
             Node(12, None, None))
 
-tree = Node(8, 
-                Node(4, 
-                    Node(2, 
-                        Node(0, None, None), 
-                        Node(3, None, None)), 
-                    Node(6, None, None)), 
+tree = Node(8,
+                Node(4,
+                    Node(2,
+                        Node(0, None, None),
+                        Node(3, None, None)),
+                    Node(6, None, None)),
                 sub)
 
 def is_sub_tree(tree, sub):
@@ -43,7 +46,7 @@ def is_sub_tree(tree, sub):
             tree = tree.right
         else:
             return True
-    
+
     return False
 
 assert is_sub_tree(tree, sub)
@@ -53,3 +56,4 @@ print('Done\n')
 ```
 
 > [[Cracking the coding interview]] 4.10
+

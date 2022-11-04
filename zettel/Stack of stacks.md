@@ -2,12 +2,14 @@
 created: 2022.08.13
 progress: DONE
 ---
+
 #coding-task #stack
 
 # Stack of stacks
+
 Given a data structure `stack with a limited capacity` implement a stack with unlimited capacity, ie stack of stacks.
 
-```Python
+```python
 class Stack:
     def __init__(self, capcity):
         self._capacity = capcity
@@ -48,3 +50,4 @@ print("done\n")
 ```
 
 > [[Cracking the coding interview]] 3.3
+

@@ -2,19 +2,24 @@
 created: 2022.08.11
 progress: DONE
 ---
+
 #coding-task #array #string
 
 # Generate string permutations
-Generate all the permutations of characters in a string. 
+
+Generate all the permutations of characters in a string.
 
 ###### Given:
+
 `abc`
+
 ###### Generate:
- `abc`, `acb`, `bac`, `bca`, `cab`, `cba`,
+
+`abc`, `acb`, `bac`, `bca`, `cab`, `cba`,
 
 Permutation is `one of the characters` + `permutated rest`
 
-```Python
+```python
 
 def permutations(input, cache={}):
     if len(input) == 1:
@@ -35,3 +40,4 @@ def permutations(input, cache={}):
 print(permutations("abcd"))
 print("\n")
 ```
+

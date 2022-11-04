@@ -2,31 +2,36 @@
 created: 2022.08.13
 progress: FOLLOW
 ---
-#coding-task #linked-list  
+
+#coding-task #linked-list
 
 # Partition a linked list
+
 #### Example
+
 Given: a list and a value partition the list by that value
 
 ```
 5 and 3 -> 5 -> 8 -> 5 -> 10 -> 2 -> 1
-````
+```
 
 Result
+
 ```
 3 -> 1 -> 2 -> 5 -> 5 -> 8 -> 10
-````
+```
 
 #### Solution #1:
+
 Iterate over a given linked list and create three lists with elements which are less, more or equal to a given value. Then glue those three lists together.
 
-```Python
+```python
 from dataclasses import dataclass
 
 @dataclass
 class Node():
     value: int
-    next = None 
+    next = None
 
 def to_str(node):
     out = ""
@@ -71,9 +76,12 @@ print("\n")
 ```
 
 #### Solution #2:
+
 Iterate over the linked link and all the elements which are smaller than `n` prepend to the beginning of the list, and all the ones which are bigger append to the end.
 
 #### Solution #3:
+
 Solve recursively
 
 > [[Cracking the coding interview]] 2.4
+

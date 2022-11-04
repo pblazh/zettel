@@ -2,21 +2,28 @@
 created: 2022.08.11
 progress: DONE
 ---
+
 #coding-task #array
 
 # Find common elements in arrays
+
 ###### Given:
+
 `[13, 35, 27, 49 55, 40, 59]`
 `[ 55, 17, 39, 40,58, 60, 35]`
-###### Find:
- `35, 40, 55`,
 
->[!HINT]-
->Consider sorting,  binary search, hash table
+###### Find:
+
+`35, 40, 55`,
+
+> [!HINT]-
+> Consider sorting, binary search, hash table
 
 #### Solution #1:
+
 Transform first array into a hash-map and then iterate through the second array checking if element is in the hash-map.
-```Python
+
+```python
 def find_common(a, b):
     a_ = {}
     common = []
@@ -34,9 +41,12 @@ assert find_common(
    [13, 35, 27, 49, 55, 40, 59], [ 55, 17, 39, 40, 58, 60, 35]
    ) == [55, 40, 35]
 ```
+
 #### Solution #2:
+
 Sort arrays and them advance through them using two pointers, while compare elements.
-```Python
+
+```python
 def find_common(a, b):
     a = sorted(a) # O(n log n)
     b = sorted(b) # O(n log n)
@@ -49,7 +59,7 @@ def find_common(a, b):
             i += 1
             j += 1
             continue
-        
+
         if a[i] < b[j]:
             i += 1
         else:
@@ -61,3 +71,4 @@ assert find_common(
    [13, 35, 27, 49, 55, 40, 59], [ 55, 17, 39, 40, 58, 60, 35]
    ) == [35, 40, 55]
 ```
+

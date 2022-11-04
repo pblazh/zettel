@@ -2,41 +2,45 @@
 created: 2022.08.27
 progress: DONE
 ---
-#coding-task #array 
+
+#coding-task #array
 
 # Canvas strokes
-Digital graphics tools often make available a "bucket fill" tool that will only paint adjacent cells . In one `fill`, a modified bucket tool recolours adjacent cells (connected horizontally or vertically but not diagonally) that have the same colour. Given a picture represented as a 2-dimensional array of letters representing colours, find the minimum number of fills to completely repaint the picture. 
+
+Digital graphics tools often make available a "bucket fill" tool that will only paint adjacent cells . In one `fill`, a modified bucket tool recolours adjacent cells (connected horizontally or vertically but not diagonally) that have the same colour. Given a picture represented as a 2-dimensional array of letters representing colours, find the minimum number of fills to completely repaint the picture.
 
 #### Example:
-picture= ["aabba", "aabba", "aaacb"] 
+
+picture= ["aabba", "aabba", "aaacb"]
 Each string represents a row of the picture and each letter represents a cell's colour. The diagram below shows the 5 fills needed to repaint the picture. It takes two fills each for `a` and `b`, and one for `c`. The array picture is shown below
 
 ```
  a a b b a      1 1 2 2 3
- a a b b a -->  1 1 2 2 3 
+ a a b b a -->  1 1 2 2 3
  a a a c b      1 1 1 4 5
 ```
 
 #### Solution:
+
 Use recursive call to fill nearest cells and skip already visited. Count how many time an unvisited cell to paint was found
 
-```Python
+```python
 
 def get_strokes(picture):
     strokes = 0
     visited = [[False for y in x] for x in picture]
-    
+
     def fill(y, x, color):
         inside_rows = 0 <= y < len(visited)
         inside_columns = 0 <= x < len(visited[0])
 
-        if (not inside_rows 
+        if (not inside_rows
             or not inside_columns
-            or visited[y][x] 
+            or visited[y][x]
             or color != picture[y][x]):
             return
 
-        visited[y][x] = True 
+        visited[y][x] = True
         fill(y-1, x, color)
         fill(y+1, x, color)
         fill(y, x-1, color)

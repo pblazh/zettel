@@ -39,7 +39,7 @@ flowchart TB
 
 #### Solution:
 
-```Python
+```python
 
 from collections import namedtuple
 from queue import Queue

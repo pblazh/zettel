@@ -2,13 +2,16 @@
 created: 2022.08.11
 progress: DONE
 ---
-#coding-task #string 
+
+#coding-task #string
 
 # Length run compression
+
 Create a function to compress string by counting repetitions
 
 #### Example:
-```Python
+
+```python
 def dump(counter, ch):
     return f'{counter}{ch}' if counter > 1 else ch
 
@@ -37,3 +40,4 @@ assert encode("") == ""
 ```
 
 > [[Cracking the coding interview]] 1.6
+

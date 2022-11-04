@@ -2,21 +2,24 @@
 created: 2022.08.25
 progress: DONE
 ---
-#coding-task #tree 
+
+#coding-task #tree
 
 # First common ancestor
+
 Find a common ancestor of two nodes in a [[Tree#Binary search tree]].
 
 #### Solution:
-Going to to bottom, turning left or right until the node where have to turn in opposite directions. There has  to be and additional check if nodes could not belong to the same tree.
 
-```Python
+Going to to bottom, turning left or right until the node where have to turn in opposite directions. There has to be and additional check if nodes could not belong to the same tree.
+
+```python
 from collections import namedtuple
 
 Node = namedtuple("Node", "value, left, right")
 
 #       BST
-#        8   
+#        8
 #      /   \
 #     4     10
 #    / \    / \
@@ -25,18 +28,18 @@ Node = namedtuple("Node", "value, left, right")
 # 0   3
 
 zero =  Node(0, None, None)
-three =  Node(3, None, None) 
-two =  Node(2, zero, three) 
-six =  Node(6, None, None) 
-nine =  Node(9, None, None) 
-twelve =  Node(12, None, None) 
+three =  Node(3, None, None)
+two =  Node(2, zero, three)
+six =  Node(6, None, None)
+nine =  Node(9, None, None)
+twelve =  Node(12, None, None)
 
-BST = Node(8, 
-                Node(4, 
-                    two, 
-                    six), 
-                Node(10, 
-                    nine, 
+BST = Node(8,
+                Node(4,
+                    two,
+                    six),
+                Node(10,
+                    nine,
                     twelve))
 
 def first_common_ancestor(tree, a, b):
@@ -57,3 +60,4 @@ print('Done\n')
 ```
 
 > [[Cracking the coding interview]] 4.8
+

@@ -10,7 +10,7 @@ Check if tree is a [[Tree#Balanced tree]] Here the tree is balanced means the de
 #### Solution:
 Go recursively and calculate and if balanced
 
-```Python
+```python
 from collections import namedtuple
 
 Node = namedtuple("Node", "value, left, right")

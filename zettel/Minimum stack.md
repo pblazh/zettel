@@ -2,15 +2,18 @@
 created: 2022.08.11
 progress: DONE
 ---
+
 #coding-task #data-structure
 
 # Create a minimum stack
+
 Create a stack which in addition to pop has `min` which returns a minimum element.
 
 #### Solution:
+
 Have a stack of the minimal values. Each time pushed value is less or equal last minimum push it to the minimums stack. Each time pop value which is equal last minimum pop it from the minimums stack as well.
 
-```Python
+```python
 class MinStack():
     def __init__(self):
         self._min = []
@@ -45,15 +48,16 @@ for _ in range(3):
 
 
 assert out == [
-        '<2 [2]>', 
-        '<1 [2, 1]>', 
-        '<1 [2, 1, 3]>', 
-        '<0 [2, 1, 3, 0]>', 
-        '<1 [2, 1, 3]>', 
-        '<1 [2, 1]>', 
+        '<2 [2]>',
+        '<1 [2, 1]>',
+        '<1 [2, 1, 3]>',
+        '<0 [2, 1, 3, 0]>',
+        '<1 [2, 1, 3]>',
+        '<1 [2, 1]>',
         '<2 [2]>'
         ]
 
 ```
 
 > [[Cracking the coding interview]] 3.2
+

@@ -9,7 +9,7 @@ Implement a [[Trie data structure]]
 
 #### Solution:
 
-```Python
+```python
 
 class Leaf:
     def __init__(self, value):

@@ -2,19 +2,22 @@
 created: 2022.08.11
 progress: DONE
 ---
-#coding-task #string 
+
+#coding-task #string
 
 # One away
+
 There is three ways to edit a string: remove, add and replace. Create a function which checks if one string could be transformed into another in one move.
 
 #### Solution:
-Go through strings symbol by symbol. 
+
+Go through strings symbol by symbol.
+
 - If difference is found for a second time return `False`
 - If difference is found for a fist time and strings have the same length, just remember the fact and move further
 - If difference is found for a fist time and one string is longer shift it on one position, remember the fact and move further
 
-
-```Python
+```python
 def is_one_away(a, b):
     if abs(len(a) - len(b)) > 1:
         return False
@@ -26,7 +29,7 @@ def is_one_away(a, b):
         if a[a_ptr] != b[b_ptr]:
             if found:
                 return False
-            
+
             found = True
 
             if len(a) > len(b):
@@ -51,3 +54,4 @@ print('\n')
 ```
 
 > [[Cracking the coding interview]] 1.5
+

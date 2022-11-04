@@ -2,12 +2,15 @@
 created: 2022.08.11
 progress: DONE
 ---
-#coding-task #array 
+
+#coding-task #array
 
 # Rotate matrix
+
 Rotate matrix in place.
 
 #### Example:
+
 ```
 1 2 3      7 4 1
 4 5 6  ->  8 5 2
@@ -15,7 +18,9 @@ Rotate matrix in place.
 ```
 
 #### Solution:
+
 For each node calculate four other nodes on the same ring and move values clockwise. Do that in a loop in a next order
+
 ```
 1 2 3 4 0
 0 5 6 0 0
@@ -24,7 +29,7 @@ For each node calculate four other nodes on the same ring and move values clockw
 0 0 0 0 0
 ```
 
-```Python
+```python
 import math as m
 given = [
     ['00', '01', '02', '03', '04', '05', '06'],
@@ -55,7 +60,7 @@ def rotate_ring(m, last, y, x):
 
 def rotate(m):
     assert len(m) == len(m[0])
-    
+
     l = len(m)
     for y in range(l//2):
         for x in range(l-(y*2)-1):
@@ -69,3 +74,4 @@ print("\n")
 ```
 
 > [[Cracking the coding interview]] 1.7
+

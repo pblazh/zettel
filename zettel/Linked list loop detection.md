@@ -2,24 +2,30 @@
 created: 2022.08.13
 progress: DONE
 ---
-#coding-task #linked-list  
+
+#coding-task #linked-list
 
 # Linked list loop detection
+
 Make a function which given a linked list with a loop returns a first element of the loop.
 
 #### Example:
+
 ```mermaid
 flowchart LR
 A --> B --> C --> D --> E --> F --> G --> C
 ```
 
 Given this linked list returns:
+
 ```mermaid
 flowchart LR
 C
 ```
+
 #### Solution:
-```Python
+
+```python
 from dataclasses import dataclass
 
 @dataclass
@@ -64,13 +70,15 @@ print("\n")
 ```
 
 #### Detect a beginning of a loop:
+
 When standing inside the loop:
+
 - count a length of a loop by moving one pointer till intersected with another one counting steps
 - set one pointer to the beginning of a list and another one loops length steps futher
 - move this simultaneously with a pace of one
-- as distance between those pointers is the length of a loop that means that when the left pointer is on a beginning of a loop the second one is `n + loop`  which means exactly same point.
+- as distance between those pointers is the length of a loop that means that when the left pointer is on a beginning of a loop the second one is `n + loop` which means exactly same point.
 
-```Python
+```python
 from dataclasses import dataclass
 
 @dataclass
@@ -97,7 +105,7 @@ def get_loop(lst):
         fast = fast.next.next if fast.next else fast.next
         if slow == fast:
             break
-    
+
     if not fast: # there is no loop
         return None
 
@@ -118,7 +126,7 @@ def get_loop(lst):
     while slow != fast:
         slow = slow.next
         fast = fast.next
-        
+
     return fast
 
 c = Node('C')
@@ -136,4 +144,5 @@ assert get_loop(head).value == 'C'
 print('\n')
 ```
 
->   [[Cracking the coding interview]] 2.8
+> [[Cracking the coding interview]] 2.8
+

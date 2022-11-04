@@ -18,7 +18,7 @@ Check is given Is linked list a palindrome.
 
 Copy a linked list into reversed and than compare with the original
 
-```Python
+```python
 from dataclasses import dataclass
 
 @dataclass

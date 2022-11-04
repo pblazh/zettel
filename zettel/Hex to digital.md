@@ -10,7 +10,7 @@ Write a function `htoi` to transform a string with hex digit into a string with 
 #### Solution:
 Notice recursive `itoa`
 
-```Python
+```python
 
 def htoi(a):
     return '0123456789ABCDEF'.find(a)

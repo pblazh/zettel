@@ -2,12 +2,15 @@
 created: 2022.08.25
 progress: DONE
 ---
+
 #coding-task #data-structure #tree
 
 # Minimum heap tree
+
 Create a minimum heap tree
 
 #### Solution:
+
 ```mermaid
 flowchart TB
 0 --> 1
@@ -25,13 +28,14 @@ flowchart TB
 6 --> 13
 6 --> 14
 ```
+
 Tree is stored in an array. Parent node is `child node index // 2`. Children is `parent index * 2 + 1 + 2`
 
 When inserting append to the end and then swap with parent node as long as parent value is bigger than a child value.
 
-When popping. Return the head. Put the last element in the head position and sink it down swapping with a smaller child as long as parent node value is bigger than  child node value.
+When popping. Return the head. Put the last element in the head position and sink it down swapping with a smaller child as long as parent node value is bigger than child node value.
 
-```Python
+```python
 
 class Heap:
     @staticmethod
@@ -44,7 +48,7 @@ class Heap:
 
     def _swap(self, a, b):
         self._store[a], self._store[b] = self._store[b], self._store[a]
-    
+
     def _float_up(self):
         n = len(self._store) - 1
         while n > 0:
@@ -71,9 +75,9 @@ class Heap:
                 self._swap(n, right)
                 n = right
             else:
-                return 
+                return
 
-        
+
     def push(self, value):
         self._store.append(value)
         self._float_up()
@@ -105,4 +109,5 @@ assert heap.pop() == 5
 print('Done\n')
 ```
 
->  [[Cracking the coding interview]] 4.2
+> [[Cracking the coding interview]] 4.2
+

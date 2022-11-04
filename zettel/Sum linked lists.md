@@ -2,20 +2,24 @@
 created: 2022.08.13
 progress: DONE
 ---
+
 #coding-task #linked-list
 
 # Sum linked lists
+
 Given that numbers are represented as linked lists where each digit is a node and nodes are in reverse order. Make a function which calculates sum and return a linked list of result.
 
 ###### Example:
-`(7, 1, 6) + (5, 9, 2) = 617 + 295 = 912 = (2, 1, 9)` 
+
+`(7, 1, 6) + (5, 9, 2) = 617 + 295 = 912 = (2, 1, 9)`
 
 Make function to sum linked lists stored in a forward order.
 
 ###### Example:
-`(6, 1, 7) + (2, 9, 5) = 617 + 295 = 912 = (9, 1, 2)` 
 
-```Python
+`(6, 1, 7) + (2, 9, 5) = 617 + 295 = 912 = (9, 1, 2)`
+
+```python
 from dataclasses import dataclass
 
 @dataclass
@@ -36,7 +40,7 @@ def append(root, right):
 
 def Llist(lst):
     head = None
-    tail = None 
+    tail = None
     for n in lst:
         next = Node(n)
         if head:
