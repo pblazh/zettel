@@ -4,6 +4,8 @@ created: 2022.08.05
 #note #CS #system-design 
 
 # Versioning clock
+Also known as **optimistic lock**
+
 A technique used to detect insistency of data in distributed systems.
 Each pease of data contains a version label which is a pair (Server, Version)
 
