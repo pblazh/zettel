@@ -15,7 +15,7 @@ const fetcher = tries =>
       ? Promise.reject(`Err: ${tries}`) 
       : Promise.resolve('Success')
 
-const autoFetcher = async (tries, executor) => {
+const autoRetry = async (tries, executor) => {
   while (tries) {
     try {
       return await executor()
@@ -28,8 +28,9 @@ const autoFetcher = async (tries, executor) => {
   }
 }
 
-autoFetcher(2, fetcher(3)).then(console.log).catch(console.error)
-console.log('Done')
+autoRetry(2, fetcher(3))
+    .then(console.log)
+    .catch(console.error)
 ```
 
 #### Promise solution:
@@ -39,12 +40,13 @@ const fetcher = (tries) => () =>
     ? Promise.reject(`Err: ${tries}`)
     : Promise.resolve("Success");
 
-const autoFetcher = async (tries, executor) =>
+const autoRetry = async (tries, executor) =>
   tries > 1
     ? executor().catch(() => autoFetcher(--tries, executor))
     : executor();
 
 
-autoFetcher(3, fetcher(3)).then(console.log).catch(console.error);
-console.log("Done");
+autoRetry(3, fetcher(3))
+    .then(console.log)
+    .catch(console.error);
 ```
