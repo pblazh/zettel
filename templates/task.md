@@ -11,7 +11,6 @@ Task description
 Solution description
 
 ```python
-
 assert True
 print('Done')
 ```

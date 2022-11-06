@@ -1,7 +1,4 @@
-# Notes
-- Convey law. Instead of waiting architecture mimic the organization structure, structure the organisation according to the architecture
 # Inbox
-
 - [ACID constraints](https://habr.com/ru/post/684570/)
 - CQRS
 - Defer vs Async vs DomReady event
