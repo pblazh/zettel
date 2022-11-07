@@ -1,6 +1,9 @@
 ---
 created: 2022.11.04
 read: false
+current: true
+page: 42
+pages: 295
 rate: ++++++
 
 author:    Luca Mezzalira

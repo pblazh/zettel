@@ -1,6 +1,9 @@
 ---
 created: {{date:YYYY.MM.DD}}
 read: false
+current: false
+page: 0
+pages: 0
 rate: +
 
 author:   Unknown
