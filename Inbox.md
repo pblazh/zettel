@@ -1,4 +1,5 @@
 # Inbox
+- [[JS dev job requirements]]
 - [ACID constraints](https://habr.com/ru/post/684570/)
 - CQRS
 - Defer vs Async vs DomReady event
