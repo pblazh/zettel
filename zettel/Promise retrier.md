@@ -2,7 +2,7 @@
 created: 2022.11.06
 progress: DONE
 ---
-#coding-task 
+#coding-task #JS
 
 # Promise retrier
 Create a function witch tries to run an executer a number of times or until is successful

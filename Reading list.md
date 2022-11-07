@@ -3,8 +3,6 @@
 
 ##  Current
 ```dataviewjs
-
-// TABLE author as Author, page, pages FROM #book and "zettel" WHERE current = true SORT rate DESC
 const books = dv.pages('"zettel" and #book')
 const current = books.where(b => b.current == true)
 const read = books.where(b => b.read == true)
@@ -18,22 +16,20 @@ const chartData = {
       ...current.values.map(x => x.file.name),
       ...toRead.values.map(x => x.file.name),
       ],
-      datasets: [
-      {
+      datasets: [{
         label: 'Books',
         data: [
-            ...read.values.map(c => 100),
-            ...current.values.map(c => Math.round(c.page/c.pages*100)),
+            ...read.values.map(() => 100),
+            ...current.values.map(x => Math.round(x.page/x.pages*100)),
             ...toRead.values.map(x => 0),
         ],
         borderWidth:0,
         backgroundColor: [
-          ...read.values.map(c => '#689d6a'),
-          ...current.values.map(c => '#8ec07c'),
+          ...read.values.map(() => '#689d6a'),
+          ...current.values.map(() => '#8ec07c'),
           '#665c54',
         ],
-      },
-      ]
+      }]
     }
 }
 
