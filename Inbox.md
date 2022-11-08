@@ -1,5 +1,6 @@
 # Inbox
 - [[JS dev job requirements]]
+- [PM2](https://github.com/Unitech/pm2)
 - [ACID constraints](https://habr.com/ru/post/684570/)
 - CQRS
 - Defer vs Async vs DomReady event
