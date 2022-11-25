@@ -1,5 +1,6 @@
 # Inbox
 - [[JS dev job requirements]]
+- NGrok
 -  Process manager/balancer for node. [PM2](https://github.com/Unitech/pm2)
 - [ACID constraints](https://habr.com/ru/post/684570/)
 - CQRS
@@ -21,3 +22,10 @@
 
 Redux is a state machine in disguise
 
+# Ideas
+- Time management
+    - pomodoro
+    - lousy planner
+* Study tracker. Track study directions
+- Working with Kindle highlights
+- Build a pretty genealogical tree
