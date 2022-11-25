@@ -28,4 +28,5 @@ Redux is a state machine in disguise
     - lousy planner
 * Study tracker. Track study directions
 - Working with Kindle highlights
+- Reading tracker
 - Build a pretty genealogical tree
