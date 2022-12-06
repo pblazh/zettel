@@ -12,7 +12,7 @@ created: 2022-07-31
  - + simple
  - + predictable
  - - has a hard limit
- - - has no redundancy
+ - - has no [[redundancy]]
 and
 **Horizontal (scaling out):**
 adding more instances
