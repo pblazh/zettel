@@ -6,7 +6,7 @@ created: 2022.08.03
 # Design a key-value store
 
 ### Data partition 
- Use multiple nodes and [[Consistent hashing]]
+ Use multiple nodes and [[Consistent hashing]] or [[Rendezvous hashing]]
 ### Data replication 
 ### Consistency 
 Use [[Quorum consensus]]

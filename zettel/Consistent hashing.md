@@ -44,3 +44,6 @@ flowchart LR
 
 
 > Bucket with a bigger capacity could have more nodes put in the hash ring
+
+
+>[!INFO] See also [[Rendezvous hashing]]
