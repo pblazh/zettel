@@ -31,3 +31,4 @@ Redux is a state machine in disguise
 - Reading tracker
 - Build a pretty genealogical tree
 - Driving emulator using google maps
+- Dyktando
