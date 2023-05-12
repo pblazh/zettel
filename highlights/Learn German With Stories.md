@@ -4,7 +4,7 @@ kindle-sync:
   title: 'Learn German With Stories: Café in Berlin – 10 Short Stories For Beginners'
   author: André Klein
   asin: B00F33E3C0
-  lastAnnotatedDate: '2022-08-04'
+  lastAnnotatedDate: '2023-02-17'
   bookImageUrl: 'https://m.media-amazon.com/images/I/81Wf7zLPkNL._SY160.jpg'
   highlightsCount: 2
 ---
@@ -20,5 +20,9 @@ ohne Moos nix los: no mon(ey), no fun, — location: [959](kindle://book?action=
 
 ---
 To access these bonus materials go to learnoutlive.com/bonus-dld1 — location: [1470](kindle://book?action=open&asin=B00F33E3C0&location=1470) ^ref-60535
+
+---
+
+To access these bonus materials go to learnoutlive.com/bonus-dld — location: [591](kindle://book?action=open&asin=B00F33E3C0&location=591) ^ref-11913
 
 ---
