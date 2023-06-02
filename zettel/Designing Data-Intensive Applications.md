@@ -1,6 +1,7 @@
 ---
 created: 2022.08.04
 read: false
+current: true
 rate: ++++
 
 author:   Martin Kleppmann

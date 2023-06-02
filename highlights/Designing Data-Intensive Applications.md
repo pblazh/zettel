@@ -6,9 +6,9 @@ kindle-sync:
     Scalable, and Maintainable Systems
   author: Martin Kleppmann
   asin: B06XPJML5D
-  lastAnnotatedDate: '2022-09-21'
+  lastAnnotatedDate: '2023-05-27'
   bookImageUrl: 'https://m.media-amazon.com/images/I/91YfNb49PLL._SY160.jpg'
-  highlightsCount: 87
+  highlightsCount: 88
 ---
 # Designing Data-Intensive Applications
 ## Metadata
@@ -40,6 +40,9 @@ In an early-stage startup or an unproven product it’s usually more important t
 
 ---
 Operability Make it easy for operations teams to keep the system running smoothly. Simplicity Make it easy for new engineers to understand the system, by removing as much complexity as possible from the system. (Note this is not the same as simplicity of the user interface.) Evolvability Make it easy for engineers to make changes to the system in the future, adapting it for unanticipated use cases as requirements change. Also known as extensibility, modifiability, or plasticity. — location: [644](kindle://book?action=open&asin=B06XPJML5D&location=644) ^ref-35524
+
+---
+complexity as accidental if it is not inherent in the problem that the software solves (as seen by the users) but arises only from the implementation. — location: [697](kindle://book?action=open&asin=B06XPJML5D&location=697) ^ref-25204
 
 ---
 Laurie Voss: “AWS: The Good, the Bad and the Ugly,” blog.awe.sm, December 18, 2012. — location: [783](kindle://book?action=open&asin=B06XPJML5D&location=783) ^ref-17070

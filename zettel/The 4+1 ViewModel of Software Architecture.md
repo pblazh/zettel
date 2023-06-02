@@ -12,5 +12,6 @@ pub_date: 1995.11.01
 > Author: Philippe Kruchten
 
 [Wikipedia](https://en.wikipedia.org/wiki/4%2B1_architectural_view_model)
+[[4+1view-architecture.pdf]]
 
 ![[4+1view-architecture.pdf]]

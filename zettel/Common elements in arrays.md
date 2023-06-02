@@ -17,7 +17,7 @@ progress: DONE
 `35, 40, 55`,
 
 > [!HINT]-
-> Consider sorting, binary search, hash table
+> Consider sorting, binary search, [[Hash table]]
 
 #### Solution #1:
 
