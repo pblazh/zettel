@@ -1,6 +1,6 @@
 ---
 created: 2023.07.14_09:12:55
-updated: 2023.07.25_06:34:45
+updated: 2023.07.28_09:23:07
 ---
 
 #note #CS #database
@@ -19,3 +19,4 @@ But in such case data might not be located in a continues block of drive which i
 
 > [!INFO] See
 > [[Database]]
+> [[Quadtree]]

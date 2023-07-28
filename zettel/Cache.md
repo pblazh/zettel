@@ -1,6 +1,6 @@
 ---
 created: 2023.07.12_08:08:08
-updated: 2023.07.25_06:28:25
+updated: 2023.07.28_03:28:13
 ---
 
 #note #system-design #system-design-bit  #database
@@ -119,5 +119,6 @@ App ->> Cache: Read 2
 The policy by which values get evicted or removed from a cache. Popular cache eviction policies include [[LRU]] (least-recently used), [[FIFO]] (first in first out), and [[LFU]] (least-frequently used).
 
 > [!INFO] See
+> [[Write ahead log]]
 > [[System Design]]
 > [[Database]]
