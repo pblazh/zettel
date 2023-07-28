@@ -1,5 +1,6 @@
 ---
-created: 2022.09.01
+created: 2022.09.13_11:02:15
+updated: 2023.07.14_02:46:23
 ---
 
 #note
@@ -8,7 +9,7 @@ created: 2022.09.01
 
 An aggregate consists from [[Entity]]s and [[Value object]]s and itself a building block for a [[Bounded context]]. One entity has to be an aggregate root.
 
-The main property of an Aggregate is a [[Transactional transparency]] and it be considered to decide what [[Entity]]s are combined into one aggregate.
+The main property of an Aggregate is a [[Transactional transparency]] and it be considered to decide what [[Entity]]s are combined into one aggregate, so it's main reason is to keep entities consistent.
 
 > [!IMPORTANT]
 >

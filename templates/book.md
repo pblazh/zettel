@@ -1,5 +1,6 @@
 ---
-created: {{date:YYYY.MM.DD}}
+created: {{date:YYYY.MM.DD_HH:mm:ss}}
+updated: {{date:YYYY.MM.DD_HH:mm:ss}}
 read: false
 current: false
 page: 0
@@ -14,3 +15,6 @@ ISBN:     Unknown
 
 # {{title}}
 > Author: Unknown
+
+> [!INFO] See
+> [[Reading list]]

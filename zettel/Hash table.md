@@ -1,16 +1,22 @@
 ---
-created: 2023.06.02
+created: 2023.06.02_11:40:48
+updated: 2023.07.25_06:31:51
 ---
-#note #CS
 
-# Hash table
+#note #CS #data-structure
+
+# Hash table [[Data structure]]
 
 Collision resolution methods:
+
 ## With linked lists
+
 All the items with the same hash keep in a linked list and iterate over it to find a key
 
 ## Linear
+
 Store all the values in an array. Calculate an index from the hash. If place is already occupied check if next place is empty. When found there are no empty space recreate a table for bigger capacity
 
 ## Square
+
 Similar to linear but insert consequence element into index which is calculated hash + powers of 2 ie. n+2, 4, 8 etc

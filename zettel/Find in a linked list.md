@@ -1,6 +1,7 @@
 ---
-created: 2022.08.13
+created: 2022.08.17_06:57:25
 progress: DONE
+updated: 2023.07.25_06:31:01
 ---
 
 #coding-task #linked-list
@@ -60,5 +61,7 @@ assert find_nth_before(list, 2) == 3
 print("\n")
 ```
 
+> [!INFO] See
 > [[Cracking the coding interview]] 2.2
+> [[Coding tasks]]
 

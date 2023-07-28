@@ -1,6 +1,7 @@
 ---
-created: 2022.08.27
+created: 2022.08.27_08:41:10
 progress: DONE
+updated: 2023.07.23_07:30:11
 ---
 
 #coding-task #array
@@ -57,3 +58,5 @@ def get_strokes(picture):
 assert get_strokes(["aabba", "aabba", "aaacb"]) == 5
 print('Done\n')
 ```
+
+> See [[Coding tasks]]

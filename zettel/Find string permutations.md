@@ -1,6 +1,7 @@
 ---
-created: 2022.08.11
+created: 2022.08.18_04:08:24
 progress: TODO
+updated: 2023.07.25_06:31:02
 ---
 
 #coding-task #array #string
@@ -28,3 +29,5 @@ assert permutations("abc", "dabcdddcbadd") == ['abc', 'cba']
 print("\n")
 ```
 
+> [!INFO] See
+> [[Coding tasks]]

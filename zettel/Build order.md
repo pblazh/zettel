@@ -1,6 +1,7 @@
 ---
-created: 2022.08.25
+created: 2022.08.25_03:57:58
 progress: TODO
+updated: 2023.07.25_06:29:25
 ---
 
 #coding-task #tree
@@ -19,5 +20,7 @@ assert True
 print('\n')
 ```
 
+> [!INFO] See
 > [[Cracking the coding interview]] 4.7
+> [[Coding tasks]]
 

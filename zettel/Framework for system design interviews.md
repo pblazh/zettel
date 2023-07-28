@@ -1,22 +1,26 @@
 ---
-created: 2022.08.01
+created: 2022.08.01_03:02:27
+updated: 2023.07.25_06:31:05
 ---
-#note #CS#system-design  
+
+#note #CS#system-design
 
 # A framework for system design interviews
 
 ## Goals of the design interview
+
 1. Test technical abilities
 2. **Test ability to gather information**
 3. Test ability to communicate an own solution
 
 ## Red flags
+
 - Tendency to overenginering
 - narrow mindedness
 - stubbornness
 
-
 ## Important!
+
 1. Ask questions
 2. Propose a high level design and cooperate with an interviewer
 3. Provide variants and trade offs

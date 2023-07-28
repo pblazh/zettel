@@ -1,11 +1,12 @@
 ---
-created: 2022.08.25
+created: 2022.08.25_02:31:14
 progress: DONE
+updated: 2023.07.25_06:32:50
 ---
 
 #coding-task #data-structure #tree
 
-# Minimum heap tree
+# Minimum heap tree [[Data structure]]
 
 Create a minimum heap tree
 
@@ -109,5 +110,7 @@ assert heap.pop() == 5
 print('Done\n')
 ```
 
+> [!INFO] See
 > [[Cracking the coding interview]] 4.2
+> [[Coding tasks]]
 

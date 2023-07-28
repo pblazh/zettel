@@ -1,6 +1,7 @@
 ---
-created: 2022.08.13
+created: 2022.08.18_04:08:24
 progress: DONE
+updated: 2023.07.25_06:34:14
 ---
 
 #coding-task #linked-list
@@ -8,6 +9,7 @@ progress: DONE
 # Remove dups in a linked list
 
 Remove duplicates from unsorted linked list.
+
 How would you solve the problem if temporary buffer is not allowed?
 
 #### Solution:
@@ -108,4 +110,6 @@ sorted_list = sort_list(head)
 assert to_str(sorted_list) == "1->1->2->2->3->"
 ```
 
+> [!INFO] See
 > [[Cracking the coding interview]] 2.1
+> [[Coding tasks]]

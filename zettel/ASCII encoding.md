@@ -1,9 +1,12 @@
 ---
-created: 2022.07.31
+created: 2022.08.01_07:16:38
+updated: 2023.07.25_06:29:08
 ---
-#note #CS #hack
+
+#note #CS #programming
 
 # ascii-encoding
+
 Last four bits of the ASCII number symbols are representing those numbers
 
 ```C
@@ -24,6 +27,10 @@ Case sensitivity is the 6th bit
 ```
 
 Delete is punch all holes in a punch curd row
+
 ```C
 delete = 1111111
 ```
+
+> [!INFO] See
+> [[Programming]]

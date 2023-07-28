@@ -1,14 +1,19 @@
 ---
-created: 2022.08.22
 progress: DONE
+created: 2022.08.23_10:39:14
+updated: 2023.07.25_06:34:12
 ---
+
 #coding-task #string
 
 # Remove comments
+
 Remove one line and multi line comments from the file.
 
 #### Solution:
+
 Read by symbol and use a state machine.
+
 ```c
 #include "stdio.h"
 
@@ -76,3 +81,6 @@ int main(){
     } // and more */
 }
 ```
+
+> [!INFO] See
+> See [[Coding tasks]]

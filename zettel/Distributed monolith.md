@@ -1,7 +1,9 @@
 ---
-created: 2022.08.06
+created: 2022.08.06_08:06:26
+updated: 2023.07.25_06:30:32
 ---
-#note #CS #system-design 
+
+#note #CS #system-design
 
 # Distributed monolith
 

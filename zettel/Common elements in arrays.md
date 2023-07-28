@@ -1,6 +1,7 @@
 ---
-created: 2022.08.11
+created: 2022.08.12_03:23:49
 progress: DONE
+updated: 2023.07.25_06:29:53
 ---
 
 #coding-task #array
@@ -10,6 +11,7 @@ progress: DONE
 ###### Given:
 
 `[13, 35, 27, 49 55, 40, 59]`
+
 `[ 55, 17, 39, 40,58, 60, 35]`
 
 ###### Find:
@@ -72,3 +74,5 @@ assert find_common(
    ) == [35, 40, 55]
 ```
 
+> [!INFO] See
+> [[Coding tasks]]

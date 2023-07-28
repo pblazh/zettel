@@ -1,11 +1,13 @@
 ---
-created: 2022.08.17
+created: 2022.08.17_03:05:32
+updated: 2023.07.25_06:30:20
 ---
-#note #CS #system-design 
+
+#note #CS #system-design #system-design-task
 
 # Design a search autocomplete system
 
-Use [[Trie data structure]]. Have a copy in memory. Longterm it is stored in a key-value database for fast rebuild or as a serialised obj. 
+Use [[Trie data structure]]. Have a copy in memory. Longterm it is stored in a key-value database for fast rebuild or as a serialised obj.
 
 There is no need to update that structure in real life so logs could be gathered and once a week an updated version of a trie build.
 
@@ -15,6 +17,7 @@ Make sure that clients requests are cached in a browser
 
 Consider the obscenity filter
 
-### References:
-[How We Built Prefixy](https://medium.com/@prefixyteam/how-we-built-prefixy-a-scalable-prefix-search-service-for-powering-autocomplete-c20f98e2eff1)
-[[Prefix Hash Tree]]
+> [!INFO] See
+> [How We Built Prefixy](https://medium.com/@prefixyteam/how-we-built-prefixy-a-scalable-prefix-search-service-for-powering-autocomplete-c20f98e2eff1)
+> [[Prefix Hash Tree]]
+> [[System Design]]

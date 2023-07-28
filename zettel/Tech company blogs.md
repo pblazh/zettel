@@ -1,7 +1,9 @@
 ---
-created: 2022.08.24
+created: 2022.08.24_02:52:12
+updated: 2023.07.25_06:37:00
 ---
-#note #system-design  #reading 
+
+#note #reading
 
 # Tech company blogs
 
@@ -32,3 +34,6 @@ created: 2022.08.24
 - [Salesforce](https://developer.salesforce.com/blogs/engineering)
 - [Shopify](https://engineering.shopify.com)
 - [Slack](https://slack.engineering)
+
+> [!INFO] See
+> [[Reading list]]

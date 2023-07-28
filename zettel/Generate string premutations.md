@@ -1,6 +1,7 @@
 ---
-created: 2022.08.11
+created: 2022.08.11_03:07:14
 progress: DONE
+updated: 2023.07.25_06:31:13
 ---
 
 #coding-task #array #string
@@ -41,3 +42,5 @@ print(permutations("abcd"))
 print("\n")
 ```
 
+> [!INFO] See
+> [[Coding tasks]]

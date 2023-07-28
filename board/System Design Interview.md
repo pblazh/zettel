@@ -2,7 +2,10 @@
 
 kanban-plugin: basic
 
+created: 2022.08.01_11:34:31
+updated: 2023.07.17_11:46:37
 ---
+#board #CS #system-design  
 
 ## TODO
 

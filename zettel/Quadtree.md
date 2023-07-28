@@ -1,13 +1,19 @@
 ---
-created: 2022.12.12
+created: 2022.12.12_06:00:40
+updated: 2023.07.25_06:33:55
 ---
-#note #CS #system-design  
+
+#note #CS #system-design  #data-structure
 
 # Quadtree
 
-A data structure often used to store and search for a spacial locations.
+A [[Data structure]] often used to store and search for a spacial locations.
+
 It is similar to a [[Tree#Binary search tree]] but each node instead of 2 or 0 nodes have 4 or 0.
+
 The idea behind it that the root node is some rectangular area, then if that area has more points of interest than `N` you split it into 4 subareas (nodes) and so on.
+
+It's heavily used in [[Spatial database]]s to guarantee that all the data is stored in a fixed size blocks and close locations are stored together which is good for performance.
 
 ## Spacial representation
 

@@ -1,12 +1,13 @@
 ---
-created: 2022.08.01
+created: 2022.08.01_04:14:57
+updated: 2023.07.25_06:34:04
 ---
 
 #reading #CS
 
-# Rate limiter implementation
+# [[Rate limiter]] implementation
 
-**Problem:** Design rate limiter — A rate limiter is a tool that monitors the number of requests per a window time a service agrees to allow. If the request count exceeds the number agreed by the service owner and the user (in a decided window time), the rate limiter blocks all the excess calls(say by throwing exceptions). The user can be a human or any other service(ex: in a micro service based architecture)
+**Problem:** Design rate limiter — A rate limiter is a tool that prevents [[DDoS]] attacks by monitors the number of requests per a window time a service agrees to allow. If the request count exceeds the number agreed by the service owner and the user (in a decided window time), the rate limiter blocks all the excess calls(say by throwing exceptions). The user can be a human or any other service(ex: in a micro service based architecture)
 
 **Example:** A device with a specific ip address can only make 10 ticket bookings per minute to a show booking website. Or a service A can hit service B with a rate of at most 500 req/sec. All the excess requests get rejected.
 
@@ -463,5 +464,4 @@ class SlidingWindowCounterRateLimiter(object):
 
 ### Reference:
 
-https://medium.com/@saisandeepmopuri/system-design-rate-limiter-and-data-modelling-9304b0d18250
-
+<https://medium.com/@saisandeepmopuri/system-design-rate-limiter-and-data-modelling-9304b0d18250>

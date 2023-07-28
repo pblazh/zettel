@@ -1,6 +1,7 @@
 ---
-created: 2022.08.11
+created: 2022.08.12_05:06:03
 progress: DONE
+updated: 2023.07.25_06:29:42
 ---
 
 #coding-task #array
@@ -35,5 +36,7 @@ assert matrix == [[1, 0, 3], [0, 0, 0], [7, 0, 9]]
 print("\n")
 ```
 
+> [!INFO] See
 > [[Cracking the coding interview]] 1.8
+> [[Coding tasks]]
 

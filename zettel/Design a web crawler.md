@@ -1,23 +1,29 @@
 ---
-created: 2022.08.09
+created: 2022.08.09_06:56:30
+updated: 2023.07.25_06:30:24
 ---
-#note #CS #system-design 
+
+#note #CS #system-design #system-design-task
 
 # Design a web crawler
-Web frontier. Create a component which handle storing and returning the next URL to fetch. Consider according to their priority. 
+
+Web frontier. Create a component which handle storing and returning the next URL to fetch. Consider according to their priority.
+
 Consider:
+
 - relevance. How close the url to the starting point
 - politeness. To not DDOS the same domain
 
-
 #### Politness
+
 Have separate queues for domains. Each queue has a timer, when a task from this queue could be picked
 
-
 #### Prioritiser
+
 Some component which getting the url compute its priority. Might have an inner state affected by previous URLs
+
  There could be separate queues by priority. Prioritiser select tasks from the queues by domain and store them into queues by priority
- 
+
 >[!INFO] Consider
 >- robots.txt
 >- DNS cache
@@ -27,3 +33,5 @@ Some component which getting the url compute its priority. Might have an inner s
 
 
 
+> [!INFO] See
+> [[System Design]]

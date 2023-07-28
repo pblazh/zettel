@@ -1,6 +1,7 @@
 ---
-created: 2022.08.13
+created: 2022.08.18_04:08:24
 progress: FOLLOW
+updated: 2023.07.25_06:32:15
 ---
 
 #coding-task #linked-list
@@ -12,6 +13,7 @@ Check is given Is linked list a palindrome.
 ###### Example:
 
 `('a', 'b', 'c', 'b', 'a')` is a palindrome
+
 `('a', 'b', 'c')` is not
 
 ###### Solution:
@@ -68,7 +70,10 @@ print("\n")
 ```
 
 ### Follow up:
+
 You could copy only the first half of the list and then compare.
 
+> [!INFO] See
 > [[Cracking the coding interview]] 2.6
+> [[Coding tasks]]
 

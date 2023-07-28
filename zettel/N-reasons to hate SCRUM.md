@@ -1,9 +1,11 @@
 ---
-created: 2022.08.05
+created: 2022.08.05_11:42:13
+updated: 2023.07.25_06:32:57
 ---
+
 #note #management
 
-# N reasons to hate SCRUM
+# N reasons to hate [[Scrum]]
 
 1. PO is visiting daily stand-ups
 	People are not feeling safe talking true
@@ -18,3 +20,6 @@ created: 2022.08.05
 4. No clear acceptance criteria
 5. Burn-down chart is used for blaming. Comparing delivered story-point to compare team members
 	Keep burn-down chart to be an internal instrument
+
+> [!INFO] See
+> [[Agile]]

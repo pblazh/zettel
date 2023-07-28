@@ -1,10 +1,13 @@
 ---
-created: 2022.08.25
+created: 2022.08.25_02:59:25
 progress: DONE
+updated: 2023.07.25_06:37:18
 ---
-#coding-task #tree #linked-list 
+
+#coding-task #tree #linked-list
 
 # Tree depths
+
 Create a linked list of linked lists of nodes of a tree, so each linked list represents one depth
 
 ```mermaid
@@ -16,6 +19,7 @@ A --> C
 C --> F
 C --> G
 ```
+
 ```mermaid
 flowchart TB
     0 --> 1

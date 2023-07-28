@@ -1,7 +1,8 @@
 ---
-created: 2022.08.08
+created: 2022.08.08_04:29:29
+updated: 2023.07.23_10:30:16
 ---
-#note #CS  #system-design 
+#note #CS  #system-design #system-design-task 
 
 # Design a unique id generator in distributed systems
 ## Multi-master replication
@@ -46,3 +47,7 @@ Generate id on each server as:
 [Wikipedia](https://en.wikipedia.org/wiki/Snowflake_ID)
 
 [^UUID]: [[UUID]]
+
+
+> [!INFO] See
+> [[System Design]]

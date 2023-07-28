@@ -1,6 +1,7 @@
 ---
-created: 2022.08.11
+created: 2022.08.19_06:11:41
 progress: DONE
+updated: 2023.07.23_10:41:52
 ---
 
 #coding-task #string
@@ -35,4 +36,6 @@ def urlfy(arr):
 assert (''.join(urlfy(list('abc d e    ')))) == 'abc%20d%20e'
 ```
 
+> [!INFO] See
 > [[Cracking the coding interview]] 1.3
+> [[Coding tasks]]

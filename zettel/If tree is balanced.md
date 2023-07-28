@@ -1,13 +1,17 @@
 ---
-created: 2022.08.25
+created: 2022.08.25_03:37:34
 progress: DONE
+updated: 2023.07.25_06:32:02
 ---
-#coding-task #tree  
+
+#coding-task #tree
 
 # If tree is balanced
+
 Check if tree is a [[Tree#Balanced tree]] Here the tree is balanced means the depth of branches not differs in more than one
 
 #### Solution:
+
 Go recursively and calculate and if balanced
 
 ```python
@@ -78,4 +82,6 @@ assert not is_balanced(unbalanced)
 print('Done\n')
 ```
 
+> [!INFO] See
 > [[Cracking the coding interview]] 4.4
+> [[Coding tasks]]

@@ -1,20 +1,27 @@
 ---
-created: 2022.08.24
+created: 2022.09.10_09:39:21
+updated: 2023.07.25_06:29:24
 ---
+
 #note #system-design #DDD
 
 # Bounded context
-Bounded context is a semantic contextual boundary.
+
+Bounded context is a semantic contextual boundary in [[DDD]].
+
 It means every component inside a context has a meaning specific to this context and do thing specific to this context.
 
-One of the key properties of a bounding context is an [[Ubiquitous language]] 
+One of the key properties of a bounding context is an [[Ubiquitous language]]
 
 Separate [[Bounded context]]s are connected using [[Context mapper]]s
 
 A [[Bounded context]] might have an [[Open host service]] to give access to the context by using some API.
 
-> [!IMPORTANT] 
+> [!IMPORTANT]
 > - Always have a proper `domain expert` in a team.
 > - DDD is used when business model is complex. Never make it more complex when it should be by bringing technical complexity in.
 > - With one bounded context should work only one team
 
+
+> [!INFO] See
+> [[System Design]]

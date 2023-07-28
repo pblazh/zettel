@@ -1,6 +1,7 @@
 ---
-created: 2022.08.27
+created: 2022.08.27_08:36:02
 progress: DONE
+updated: 2023.07.25_06:32:17
 ---
 
 #coding-task
@@ -58,3 +59,6 @@ def input_time(path, keyboard):
 assert input_time('423692', '923857614') == 8
 print('Done\n')
 ```
+
+> [!INFO] See
+> [[Coding tasks]]

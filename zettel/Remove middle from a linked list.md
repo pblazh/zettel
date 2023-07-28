@@ -1,6 +1,7 @@
 ---
-created: 2022.08.13
+created: 2022.08.18_04:08:24
 progress: FOLLOW
+updated: 2023.07.25_06:34:17
 ---
 
 #coding-task #linked-list
@@ -73,6 +74,7 @@ print("\n")
 ```
 
 ### Follow up:
+
 Remove the value if only link to a node is given, and it is not the last and the first node
 
 > [[Cracking the coding interview]] 2.3

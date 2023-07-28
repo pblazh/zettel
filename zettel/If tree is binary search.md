@@ -1,6 +1,7 @@
 ---
-created: 2022.08.25
+created: 2022.08.25_03:39:04
 progress: DONE
+updated: 2023.07.25_06:32:04
 ---
 
 #coding-task
@@ -86,5 +87,7 @@ print('Done\n')
 
 ```
 
+> [!INFO] See
 > [[Cracking the coding interview]] 4.5
+> [[Coding tasks]]
 

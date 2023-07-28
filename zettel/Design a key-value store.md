@@ -1,23 +1,36 @@
 ---
-created: 2022.08.03
+created: 2022.08.05_10:09:43
+updated: 2023.07.25_06:28:27
 ---
-#note #CS #system-design 
+
+#note #system-design #system-design-task
 
 # Design a key-value store
 
-### Data partition 
+### Data partition
+
  Use multiple nodes and [[Consistent hashing]] or [[Rendezvous hashing]]
-### Data replication 
-### Consistency 
+
+### Data replication
+
+### Consistency
+
 Use [[Quorum consensus]]
 
-### Inconsistency resolution 
+### Inconsistency resolution
+
 #### Versioning
+
 Each pease of date contains a version which is a pair (Server, Version) if client get the value, update and write is back, version is compared with the one existing on a server if it is the same value is update and version is incremented. If version is different it means the client operates on the obsolete data and updating is rejected forcing the client refetch data and resolve a conflict by itself.
-### Handling failures 
+
+### Handling failures
+
 [[Gossip protocol]]
+
 [[hash tree]]
-### System architecture diagram 
+
+### System architecture diagram
+
 ![[key-value-architcture.png]]
 
 ```mermaid
@@ -28,19 +41,23 @@ class Node{
     Replication
     Failure detection
     Failure repair mechanism
-    Storage enginr
+    Storage engine
 }
 ```
 
-### Write path 
+### Write path
+
 1. Log
 2. Write to memory
 3. If memory is full dump on a disk
-### Read path 
+
+### Read path
+
 1. Read from  memory
 2. If it was not found in the memory read from the disk [[Bloom filter]]
 
 ## Key features
+
 | Feature                  | technique                                                    |
 | ------------------------ | -------------------------------------------------------------|
 | Store big data           | Use consistent hashing and multiple nodes                    |
@@ -48,7 +65,7 @@ class Node{
 | High availability writes | Versioning and conflict resolution with [[Versioning clock]] |
 | Tunable consistency      | [[Quorum consensus]]                                             |
 | Temporal failures        | [[Gossip protocol]], [[Sloppy quorum]]                               |
-| Permanent failures       | [[Hash tree]]                                                    | 
+| Permanent failures       | [[Hash tree]]                                                    |
 
-
-
+> [!INFO] See
+> [[System Design]]

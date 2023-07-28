@@ -1,6 +1,7 @@
 ---
-created: 2022.08.11
+created: 2022.08.12_04:59:30
 progress: DONE
+updated: 2023.07.25_06:32:32
 ---
 
 #coding-task #string
@@ -39,5 +40,7 @@ assert encode("a") == "a"
 assert encode("") == ""
 ```
 
+> [!INFO] See
 > [[Cracking the coding interview]] 1.6
+> [[Coding tasks]]
 

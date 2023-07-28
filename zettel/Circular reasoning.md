@@ -1,0 +1,19 @@
+---
+created: 2023.07.17_11:18:30
+updated: 2023.07.25_06:42:38
+---
+
+#note #thinking #logical-fallacy
+
+# Circular reasoning
+
+When you say that A is true because B proves that, and B is truth because A proves that.
+
+```mermaid
+graph LR
+A --> B
+B --> A
+```
+
+> [!INFO] See
+> [[Logical fallacy]]

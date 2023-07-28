@@ -1,5 +1,6 @@
 ---
-created: 2022.08.02
+created: 2022.08.02_05:21:06
+updated: 2023.07.25_07:45:29
 ---
 #note #CS #system-design
 
@@ -39,7 +40,7 @@ The more configurable a system is the less chance somebody knows how the system 
 
 - Slow down development, do not postpone decisions, document extensively etc...
 - Regularly rollout system from scratch to check if it still works
-- To create a  highly available service [^SLA]  make sure it is possible to have different version run on different nodes simultaneously. Plan backward compatibility in advance. 
+- To create a  highly available service [[SLA]]  make sure it is possible to have different version run on different nodes simultaneously. Plan backward compatibility in advance. 
 - Make sure it is possible take down one part of a system instead of taking down the system entirely
 - Log wisely not excessively
 
@@ -64,6 +65,7 @@ If so there is no such thing as maintenance. Software is a long living product.
 > [!QUESTION] The question why most senior developers develop the system in the beginning while it is still small and simple, and left to juniors when it becomes monstrous and convoluted? See [[Product VS Project]]
 
 > [!QUESTION] If you say that only full rewrite could save the system, do you have facts that something changed so the system built for the second time would be different from the previous one. ("I'm smarter than them" does not work)
+
 #### Business logic should be centralised
 [[Software configurability]]
 [[DRY vs WET]]

@@ -1,7 +1,9 @@
 ---
-created: 2022.12.06
+created: 2022.12.06_04:41:10
+updated: 2023.07.25_06:34:10
 ---
-#note #system-design 
+
+#note #system-design
 
 # Redundancy
 

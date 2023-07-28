@@ -1,12 +1,16 @@
 ---
-created: 2022.09.02
+created: 2022.09.13_11:02:15
+updated: 2023.07.25_06:30:41
 ---
+
 #note
 
 # Event storming
+
 A technique used in [[DDD]] for initial design of a project.
 
 It's kind of a meeting with developers and domain experts where while processing concrete busines scenarios invented in this order
+
 - Domain Events
 - Commands causing the changes which produce those events
 - Roles of Actors which can run those commands

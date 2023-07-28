@@ -1,12 +1,15 @@
 ---
-created: 2022.08.21
+created: 2022.08.21_09:30:06
 progress: DONE
+updated: 2023.07.25_06:29:09
 ---
+
 #coding-task #stack #string
 
 # Balance parens
 
 #### Solution:
+
 Use stack to put there when `(` and pop when `)`
 
 ```C
@@ -54,3 +57,6 @@ int main() {
   }
 }
 ```
+
+> [!INFO] See
+> [[Coding tasks]]

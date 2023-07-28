@@ -1,6 +1,7 @@
 ---
-created: 2022.08.11
+created: 2022.08.11_02:54:06
 progress: DONE
+updated: 2023.07.14_02:54:55
 ---
 #coding-task #array
 
@@ -49,3 +50,5 @@ print(result)
 print('\n')
 
 ```
+
+> See [[Coding tasks]]

@@ -1,13 +1,14 @@
 ---
-created: 2022.08.13
+created: 2022.08.13_08:41:38
 progress: DONE
+updated: 2023.07.23_10:23:50
 ---
 
 #coding-task
 
 # Are linked lists intersecting
 
-Two linked lists are intersecting if they contains at leas one common node. (By reference, not by value)
+Two linked lists are intersecting if they contains at least one common node. (By reference, not by value)
 
 #### Solution:
 
@@ -62,3 +63,5 @@ print('Done\n')
 
 > [[Cracking the coding interview]] 2.7
 
+> [!INFO] See
+> [[Coding tasks]]

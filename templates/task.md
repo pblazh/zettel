@@ -1,5 +1,6 @@
 ---
-created: {{date:YYYY.MM.DD}}
+created: {{date:YYYY.MM.DD_HH:mm:ss}}
+updated: {{date:YYYY.MM.DD_HH:mm:ss}}
 progress: TODO
 ---
 #coding-task 
@@ -14,3 +15,6 @@ Solution description
 assert True
 print('Done')
 ```
+
+> [!INFO] See
+> [[Coding tasks]]

@@ -1,6 +1,7 @@
 ---
-created: 2022.08.13
+created: 2022.08.13_08:47:27
 progress: DONE
+updated: 2023.07.25_06:32:33
 ---
 
 #coding-task #linked-list
@@ -144,5 +145,7 @@ assert get_loop(head).value == 'C'
 print('\n')
 ```
 
+> [!INFO] See
 > [[Cracking the coding interview]] 2.8
+> [[Coding tasks]]
 

@@ -1,6 +1,7 @@
 ---
-created: 2022.08.13
+created: 2022.08.18_04:08:24
 progress: FOLLOW
+updated: 2023.07.23_10:48:49
 ---
 
 #coding-task #linked-list
@@ -83,5 +84,7 @@ Iterate over the linked link and all the elements which are smaller than `n` pre
 
 Solve recursively
 
+> [!INFO] See
 > [[Cracking the coding interview]] 2.4
+> [[Coding tasks]]
 

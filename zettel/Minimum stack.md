@@ -1,11 +1,12 @@
 ---
-created: 2022.08.11
+created: 2022.08.15_11:41:20
 progress: DONE
+updated: 2023.07.25_06:32:52
 ---
 
 #coding-task #data-structure
 
-# Create a minimum stack
+# Create a minimum stack [[Data structure]]
 
 Create a stack which in addition to pop has `min` which returns a minimum element.
 
@@ -59,5 +60,7 @@ assert out == [
 
 ```
 
+> [!INFO] See
 > [[Cracking the coding interview]] 3.2
+> [[Coding tasks]]
 

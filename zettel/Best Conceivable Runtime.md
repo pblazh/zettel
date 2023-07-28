@@ -1,11 +1,14 @@
 ---
-created: 2022.08.12
+created: 2022.08.12_03:16:58
+updated: 2023.07.25_06:29:11
 ---
-#note #CS #algorithm 
+
+#note #CS #algorithm
 
 # Best Conceivable Runtime
 
 The time needed to conceive all the input. **Best Case runtime** could never be less than **Best Conceivable runtime** as it is always something extra.
 
 For example if you have a task calculate squares of all numbers is in array.
-**Best Conceivable runtime** is `O(n)` as you have to touch every number in an array. So the complexity of the algorithm couldn't be less than  `O(n)`
+
+**Best Conceivable runtime** is `O(n)` as you have to touch every number in an array. So the complexity of the [[Algorithm]] couldn't be less than  `O(n)`

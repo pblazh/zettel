@@ -1,17 +1,23 @@
 ---
-created: 2022.08.14
+created: 2022.08.14_08:26:38
 read: false
 rate: ++
 
 author:   Philippe Kruchten
 pub_date: 1995.11.01
+updated: 2023.07.25_06:37:02
 ---
-#article 
+
+#article
 
 # The 4+1 ViewModel of Software Architecture
+
 > Author: Philippe Kruchten
 
 [Wikipedia](https://en.wikipedia.org/wiki/4%2B1_architectural_view_model)
+
 [[4+1view-architecture.pdf]]
 
 ![[4+1view-architecture.pdf]]
+
+> See [[Reading list]]

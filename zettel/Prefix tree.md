@@ -1,10 +1,13 @@
 ---
-created: 2022.08.25
+created: 2022.08.25_02:38:05
 progress: PENDING
+updated: 2023.07.25_06:33:48
 ---
-#coding-task #tree 
+
+#coding-task #tree
 
 # Prefix tree
+
 Implement a [[Trie data structure]]
 
 #### Solution:
@@ -112,3 +115,6 @@ print(trie.find('tr'))
 assert True
 print('\n')
 ```
+
+> [!INFO] See
+> [[Coding tasks]]

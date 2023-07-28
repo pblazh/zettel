@@ -6,9 +6,9 @@ kindle-sync:
     Scalable, and Maintainable Systems
   author: Martin Kleppmann
   asin: B06XPJML5D
-  lastAnnotatedDate: '2023-05-27'
+  lastAnnotatedDate: '2023-06-28'
   bookImageUrl: 'https://m.media-amazon.com/images/I/91YfNb49PLL._SY160.jpg'
-  highlightsCount: 88
+  highlightsCount: 92
 ---
 # Designing Data-Intensive Applications
 ## Metadata
@@ -87,10 +87,19 @@ The moral of the story is that a NoSQL system may find itself accidentally reinv
 But what if many-to-many relationships are very common in your data? The relational model can handle simple cases of many-to-many relationships, but as the connections within your data become more complex, it becomes more natural to start modeling your data as a graph. — location: [1616](kindle://book?action=open&asin=B06XPJML5D&location=1616) ^ref-18792
 
 ---
+property graph model — location: [1648](kindle://book?action=open&asin=B06XPJML5D&location=1648) ^ref-26095
+
+---
+triple-store model — location: [1649](kindle://book?action=open&asin=B06XPJML5D&location=1649) ^ref-62754
+
+---
 Example 2-2. Representing a property graph using a relational schema CREATE TABLE vertices (     vertex_id   integer PRIMARY KEY,     properties  json ); CREATE TABLE edges (     edge_id     integer PRIMARY KEY,     tail_vertex integer REFERENCES vertices (vertex_id),     head_vertex integer REFERENCES vertices (vertex_id),     label       text,     properties  json ); CREATE INDEX edges_tails ON edges (tail_vertex); CREATE INDEX edges_heads ON edges (head_vertex); — location: [1672](kindle://book?action=open&asin=B06XPJML5D&location=1672) ^ref-53899
 
 ---
 In a relational database, you usually know in advance which joins you need in your query. In a graph query, you may need to traverse a variable number of edges before you find the vertex you’re looking for—that is, the number of joins is not fixed in advance. — location: [1772](kindle://book?action=open&asin=B06XPJML5D&location=1772) ^ref-26520
+
+---
+Since SQL:1999, this idea of variable-length traversal paths in a query can be expressed using something called recursive common table expressions (the WITH RECURSIVE syntax). — location: [1786](kindle://book?action=open&asin=B06XPJML5D&location=1786) ^ref-62887
 
 ---
 Triple-Stores — location: [1888](kindle://book?action=open&asin=B06XPJML5D&location=1888) ^ref-47202
@@ -109,6 +118,9 @@ Document databases target use cases where data comes in self-contained documents
 
 ---
 However, your application most likely still assumes that data has a certain structure; it’s just a question of whether the schema is explicit (enforced on write) or implicit (assumed on read). — location: [2151](kindle://book?action=open&asin=B06XPJML5D&location=2151) ^ref-45682
+
+---
+Full-text search is arguably a kind of data model that is frequently used alongside databases. — location: [2166](kindle://book?action=open&asin=B06XPJML5D&location=2166) ^ref-24528
 
 ---
 Pramod J. Sadalage and Martin Fowler: NoSQL Distilled. Addison-Wesley, August 2012. ISBN: 978-0-321-82662-6 — location: [2207](kindle://book?action=open&asin=B06XPJML5D&location=2207) ^ref-10038

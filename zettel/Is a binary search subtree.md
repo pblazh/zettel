@@ -1,6 +1,7 @@
 ---
-created: 2022.08.25
+created: 2022.08.25_04:08:06
 progress: DONE
+updated: 2023.07.25_06:32:11
 ---
 
 #coding-task
@@ -55,5 +56,7 @@ assert not is_sub_tree(tree, Node(13, None, None))
 print('Done\n')
 ```
 
+> [!INFO] See
 > [[Cracking the coding interview]] 4.10
+> [[Coding tasks]]
 
