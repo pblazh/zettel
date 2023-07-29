@@ -1,15 +1,12 @@
 ---
 created: 2023.07.22_11:01:44
-updated: 2023.07.29_12:10:49
+updated: 2023.07.29_12:35:31
 ---
 
 # Input Box
 
 ## Programming
 
-- [ ] [[Idempotence]]
-- [x] [[Async replication]]  [completion:: 2023-07-29]
-- [x] [[Chain Replication for Supporting High Throughput and Availability]]  [completion:: 2023-07-29]
 - [ ] Review [[Job requirements]]
 - [ ] [[Diffie-Hellman algorithm]]
 - [ ] [[MVC#MVVM-C]]  [[MVC#VIPER]]
