@@ -1,13 +1,16 @@
 ---
 created: 2023.07.27_06:14:53
-updated: 2023.07.27_06:43:45
+updated: 2023.07.29_11:29:43
+aliases:
+    - Structure of Arrays
+    - SoA
+    - Array of Structures
+    - AoS
 ---
 
-#note #programming 
+#note #programming
 
 # Structure of Arrays
-
-# SoA
 
 The way to store multiple records in memory which is opposed to the [[Array of Structures]]. Under some circumstances **SoA** is much faster due to memory different memory layout, cache prediction etc.
 

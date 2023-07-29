@@ -1,6 +1,6 @@
 ---
 created: 2022.08.12_03:16:58
-updated: 2023.07.25_06:29:11
+updated: 2023.07.29_11:16:38
 ---
 
 #note #CS #algorithm
@@ -12,3 +12,6 @@ The time needed to conceive all the input. **Best Case runtime** could never be 
 For example if you have a task calculate squares of all numbers is in array.
 
 **Best Conceivable runtime** is `O(n)` as you have to touch every number in an array. So the complexity of the [[Algorithm]] couldn't be less than  `O(n)`
+
+> [!INFO] See
+> [[Big O]]

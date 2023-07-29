@@ -1,6 +1,6 @@
 ---
 created: 2023.07.21_04:11:00
-updated: 2023.07.29_07:50:47
+updated: 2023.07.29_11:26:15
 ---
 
 #note #CS #system-design
@@ -13,7 +13,7 @@ A piece of software which enables applications systems and services communicate 
 
 - can **redeliver**
 - can **buffer**
-- can **fan out**
+- can [[Fanout services]]
 - **indirection**
 
 ## Disadvantages

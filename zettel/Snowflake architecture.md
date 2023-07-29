@@ -1,6 +1,6 @@
 ---
 created: 2023.07.28_09:27:49
-updated: 2023.07.29_07:03:55
+updated: 2023.07.29_12:24:42
 aliases: Star architecture
 ---
 
@@ -16,6 +16,8 @@ A[Event database] --> B[Materialised view b]
 A[Event database] --> C[Materialised view c]
 A[Event database] --> D[Materialised view d]
 ```
+
+To achieve a higher [[Latency Vs Throughput|Throughput]] a [[Chain Replication]] can be used.
 
 > [!INFO] See
 > [[Database]]
