@@ -1,6 +1,6 @@
 ---
 created: 2023.07.22_11:01:44
-updated: 2023.07.29_12:35:31
+updated: 2023.07.29_12:36:53
 ---
 
 # Input Box
@@ -8,6 +8,7 @@ updated: 2023.07.29_12:35:31
 ## Programming
 
 - [ ] Review [[Job requirements]]
+- [ ] [[Levenstain distance]]
 - [ ] [[Diffie-Hellman algorithm]]
 - [ ] [[MVC#MVVM-C]]  [[MVC#VIPER]]
 - [ ] Read [[System design by ByteByteGo.pdf]]
