@@ -1,6 +1,6 @@
 ---
 created: 2023.07.14_12:22:05
-updated: 2023.07.28_08:27:24
+updated: 2023.07.29_01:38:24
 ---
 
 # Home
@@ -10,10 +10,24 @@ name: Tasks
 filter: "today | overdue" 
 ```
 
+## xxx
+
+```todoist
+name: Inbox 
+filter: "#Inbox" 
+```
+
 ## Inbox
 
 ```tasks
 (path regex matches /Input.todo/) AND (is not recurring)
+limit 5
+```
+
+## Watching list
+
+```tasks
+(path regex matches /Watching list.todo/)
 limit 5
 ```
 
