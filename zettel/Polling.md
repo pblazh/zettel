@@ -1,9 +1,9 @@
 ---
 created: 2022.08.17_06:57:30
-updated: 2023.07.25_06:33:44
+updated: 2023.07.29_08:03:29
 ---
 
-#note #programming
+#note #programming #network
 
 # Polling
 

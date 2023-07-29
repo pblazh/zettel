@@ -1,9 +1,9 @@
 ---
 created: 2022.09.10_09:39:21
-updated: 2023.07.25_06:33:45
+updated: 2023.07.29_08:15:25
 ---
 
-#note #CS #programming  #security
+#note #CS #programming  #security #network
 
 # Pre-signed url
 

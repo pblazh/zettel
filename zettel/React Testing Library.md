@@ -1,9 +1,9 @@
 ---
 created: 2023.07.12_09:16:49
-updated: 2023.07.25_06:34:05
+updated: 2023.07.29_08:00:31
 ---
 
-#note #react #programming
+#note #react #programming #javascript
 
 # React Testing Library
 

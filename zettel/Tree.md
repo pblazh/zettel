@@ -1,11 +1,20 @@
 ---
 created: 2022.08.25_02:20:28
-updated: 2023.07.25_06:37:17
+updated: 2023.07.29_08:14:59
+aliases:
+    - Tree
+    - Binary tree
+    - Binary search tree
+    - Balanced tree
+    - Complete binary tree
+    - Full binary tree
+    - Perfect binary tree
+    - Binary min heap
 ---
 
-#note #CS #data-structure #tree
+#note #CS #programming #data-structure #tree
 
-# Tree [[Data structure]]
+# Tree
 
 Tree Is  is a `connected` `dirrected` `acyclic` [[Graph]] data structure.
 
@@ -43,10 +52,10 @@ Is a `complete` tree where parent is smaller than any of its descendants.
 
 See a [[Minimum heap tree]] coding task
 
-
-
 ##### Prefix tree (Trie)
 
-Is a tree where a parent stores a common prefix for its descendants.
+[[Prefix tree]] is a tree where a parent stores a common prefix for its descendants.
 
-See [[Trie data structure]], [[Prefix tree]]
+> [!INFO] See
+> [[Programming]]
+> [[Trie data structure]]

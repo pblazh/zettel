@@ -1,14 +1,13 @@
 ---
 created: 2022.08.05_10:09:43
-updated: 2023.07.25_06:31:52
+updated: 2023.07.29_08:07:27
 ---
 
-#note #data-structure #algorithm
+#note #programming #data-structure #algorithm
 
 # Hash tree [[Data structure]]
 
 > Another name is Merkle tree
-
 
 Hash tree is a tree where each node contains a hash of its content if it is a leaf or a hash of a sum of hashes of its children
 

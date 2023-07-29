@@ -1,12 +1,12 @@
 ---
 created: 2023.07.24_01:12:53
-updated: 2023.07.29_07:07:54
+updated: 2023.07.29_08:04:32
 aliases:
     - SSL
     - Secure Socket Layer 
 ---
 
-#note #programming
+#note #programming #network #security
 
 # SSL
 

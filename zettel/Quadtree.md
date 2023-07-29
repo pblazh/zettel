@@ -1,9 +1,9 @@
 ---
 created: 2022.12.12_06:00:40
-updated: 2023.07.25_06:33:55
+updated: 2023.07.29_08:13:27
 ---
 
-#note #CS #system-design  #data-structure
+#note #CS #system-design  #programming  #data-structure
 
 # Quadtree
 

@@ -1,9 +1,9 @@
 ---
 created: 2023.06.27_03:28:28
-updated: 2023.07.26_12:12:08
+updated: 2023.07.29_08:01:00
 ---
 
-#note #CS #programming
+#note #CS #programming #pattern
 
 # Decorator pattern
 

@@ -1,9 +1,9 @@
 ---
 created: 2022.08.17_06:57:30
-updated: 2023.07.25_06:37:41
+updated: 2023.07.29_08:01:30
 ---
 
-#programming
+#programming #javascript
 
 # WebSocket
 

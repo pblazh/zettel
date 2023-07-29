@@ -1,9 +1,9 @@
 ---
 created: 2023.07.24_05:22:43
-updated: 2023.07.25_06:31:59
+updated: 2023.07.29_08:02:57
 ---
 
-#note #programming
+#note #programming #network
 
 # HTTP Status Codes
 

@@ -1,6 +1,6 @@
 ---
 created: 2023.07.27_06:14:53
-updated: 2023.07.29_11:29:43
+updated: 2023.07.29_08:05:08
 aliases:
     - Structure of Arrays
     - SoA
@@ -8,7 +8,7 @@ aliases:
     - AoS
 ---
 
-#note #programming
+#note #programming #data-structure #perfomance
 
 # Structure of Arrays
 
