@@ -1,17 +1,20 @@
 ---
 created: 2023.07.28_02:45:18
-updated: 2023.07.28_03:32:34
+updated: 2023.07.29_07:06:04
+aliases:
+    - LSM
+    - Log Structrured Merge Tree
+    - SStable
+    - Sorted String Table
 ---
 
 #note #programming #database #data-structure #tree
 
-# LSM
-
 # Log Structured Merge Tree
 
-# SSTable
-
 # Sorted String Table
+
+# SSTable
 
 A file structure used to store database data on a disk.
 

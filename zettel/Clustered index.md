@@ -1,8 +1,9 @@
 ---
-created: 2023.07.28_15:44:07
-updated: 2023.07.28_15:44:07
+created: 2023.07.28_04:20:56
+updated: 2023.07.28_09:34:09
 ---
-#note #CS  #database 
+
+#note #CS  #database
 
 # Clustered index
 

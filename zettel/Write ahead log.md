@@ -1,6 +1,6 @@
 ---
 created: 2023.07.28_03:25:04
-updated: 2023.07.28_03:27:29
+updated: 2023.07.28_09:33:15
 ---
 
 #note #system-design #database
@@ -11,3 +11,4 @@ Used in databases. Before everything else just write data down into an unordered
 
 > [!INFO] See
 > [[System Design]]
+> [[Database]]

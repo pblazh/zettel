@@ -1,6 +1,9 @@
 ---
 created: 2023.07.25_06:57:42
-updated: 2023.07.26_08:08:23
+updated: 2023.07.29_07:07:18
+aliases:
+    - ORM
+    - Object Relational Mapper
 ---
 
 #note #programming #javascript #database

@@ -1,12 +1,14 @@
 ---
 created: 2022.11.04_12:05:54
-updated: 2023.07.24_02:41:42
+updated: 2023.07.28_09:34:20
 ---
-#note #CS #database 
+
+#note #CS #database
 
 # ACID
 
 Acid is a property of a [[Database]] and stands for
+
 - **Atomicity**
     - It means that partial failure of any transaction is not possible
 - **Consistency**
@@ -15,6 +17,6 @@ Acid is a property of a [[Database]] and stands for
     -  Pending transactions can not interfere with each other
 - **Durability**
     - Data is safe even if system crashes right after transaction is committed
-    
+
 > [!INFO] See
 > [[Database]]

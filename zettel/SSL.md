@@ -1,6 +1,9 @@
 ---
 created: 2023.07.24_01:12:53
-updated: 2023.07.25_06:34:50
+updated: 2023.07.29_07:07:54
+aliases:
+    - SSL
+    - Secure Socket Layer 
 ---
 
 #note #programming

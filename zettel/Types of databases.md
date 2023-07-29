@@ -1,9 +1,9 @@
 ---
 created: 2022.08.17_06:57:30
-updated: 2023.07.25_06:37:22
+updated: 2023.07.28_09:37:11
 ---
 
-#note #CS #system-design #database 
+#note #CS #system-design #database
 
 # Types of  Databases
 
@@ -11,7 +11,7 @@ To make an informed decision, we will examine the `data types` and `read/write p
 
 [[Database]]s could be:
 
-## By query 
+## By query
 
 ### Non-relational
 
@@ -38,15 +38,17 @@ Those usually use [[SQL]] for requests.
 When you usually need to extract data of a single row
 
 ### Analitical
-### Column based
-When you need to extract data of single column for analysis. Because column data is stored nearby on a disk it is faster to read and better compressed.
 
-See
-- [[Materialised view]] 
+### Column oriented
+
+- [[Column database]]
+- [[Materialised view]]
 - [[Warehouse]]
 
 ### Spatial
+
 [[Quadtree]]
+
 [[Spatial database]]
 
 ## References:
