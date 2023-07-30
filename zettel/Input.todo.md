@@ -1,37 +1,41 @@
 ---
 created: 2023.07.22_11:01:44
-updated: 2023.07.30_02:52:39
+updated: 2023.07.30_09:34:20
 ---
 
 # Input Box
 
+- [ ] [Заметка о Mapped Types и других полезных возможностях современного TypeScript | Хабр](https://habr.com/ru/companies/timeweb/articles/682748/)
+- [ ] [Мощь декораторов TypeScript на живых примерах. | Хабр](https://habr.com/ru/articles/707496/)
+- [ ] [Мастерство решения типовых задач на собеседованиях | Хабр](https://habr.com/ru/articles/741108/)
+- [ ] [Как задачи на LeetCode прокачали меня как разработчика | Хабр](https://habr.com/ru/articles/747970/)
+- [ ] [4 Steps to Prepare for System Design Interview | DEV Community](https://dev.to/javinpaul/4-steps-to-prepare-for-system-design-interview-in-2023with-resources-dg5)
+- [ ] [Covariance and contravariance | Wikipedia](https://en.m.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science))
+- [ ] [Built-in React Hooks – React](https://react.dev/reference/react)
+- [ ] [Как изучить SQL за ночь или шпаргалка для системного аналитика | Хабр](https://habr.com/ru/articles/664550/)
+- [ ] [Developer Roadmaps - roadmap.sh](https://roadmap.sh/)
 - [ ] [Использование функций регулярных выражений в PostgreSQL | Хабр](https://habr.com/ru/articles/747934/)
 - [ ] [12 microservices pattern i wish i knew](https://levelup.gitconnected.com/12-microservices-pattern-i-wish-i-knew-before-the-system-design-interview-5c35919f16a2)
 - [ ] [design-a-rate-limiter](https://medium.com/geekculture/system-design-design-a-rate-limiter-81d200c9d392)
 - [ ] [Architecture decision records (ADRs)](https://icepanel.medium.com/architecture-decision-records-adrs-5c66888d8723)
 - [ ] [3 Messaging Patterns — to never fail coding interview](https://web3usecase.co/3-messaging-patterns-to-never-fail-coding-interview-3ad13daef513)
 - [ ] [What is a Greedy Algorithm?](https://www.freecodecamp.org/news/greedy-algorithms/)
-- [ ] [Погружение в индексы PostgreSQL | Хабр](https://habr.com/ru/companies/otus/articles/747882/)
 - [ ] [Шпаргалка по SQL (postgres) | Хабр](https://habr.com/ru/articles/745948/)
-- [ ] [Мастерство решения типовых задач на собеседованиях | Хабр](https://habr.com/ru/articles/741108/)
 - [ ] [Introduction of B-Tree | GeeksforGeeks](https://www.geeksforgeeks.org/introduction-of-b-tree-2/)
 - [ ] [Микрофронтенды на Module Federation | Хабр](https://habr.com/ru/companies/qiwi/articles/736344/)
 - [ ] [Список тренингов](https://course.stringconcat.com/teach/control)
 - [ ] [Bigtech собесы дней минувших | Хабр](https://habr.com/ru/articles/729944/)
+- [ ] [Погружение в индексы PostgreSQL | Хабр](https://habr.com/ru/companies/otus/articles/747882/)
 - [ ] [Эволюция облачной системы авторизации | Хабр](https://habr.com/ru/companies/ruvds/articles/717004/)
 - [ ] [Backends For Frontends](https://samnewman.io/patterns/architectural/bff/)
 - [ ] [Гексагональная архитектура и DDD на опыте интернет-магазина. | Хабр](https://habr.com/ru/companies/sportmaster_lab/articles/694672/)
-- [ ] [Securing AWS API Gateway with Cognito and OAuth 2.0 | Medium](https://veygoeng.medium.com/securing-aws-api-gateway-with-cognito-authorizer-and-oauth-2-0-241326d84856)
-- [ ] [4 Steps to Prepare for System Design Interview | DEV Community](https://dev.to/javinpaul/4-steps-to-prepare-for-system-design-interview-in-2023with-resources-dg5)
-- [ ] [Built-in React Hooks – React](https://react.dev/reference/react)
 - [ ] [Событийная онтология vs объектная | Хабр](https://habr.com/ru/articles/706916/)
 - [ ] [Aspect-oriented programming | Wikipedia](https://en.m.wikipedia.org/wiki/Aspect-oriented_programming)
-- [ ] [Мощь декораторов TypeScript на живых примерах. | Хабр](https://habr.com/ru/articles/707496/)
+- [ ] [Securing AWS API Gateway with Cognito and OAuth 2.0 | Medium](https://veygoeng.medium.com/securing-aws-api-gateway-with-cognito-authorizer-and-oauth-2-0-241326d84856)
 - [ ] [Aspect-Oriented Programming in JavaScript](https://blog.bitsrc.io/aspect-oriented-programming-in-javascript-c4cb43f6bfcc)
 - [ ] [DDD, Hexagonal, Onion, Clean, CQRS, …](https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/)
 - [ ] [Hexagonal Architecture by example](https://blog.allegro.tech/2020/05/hexagonal-architecture-by-example.html)
 - [ ] [Git Magic - Preface](http://www-cs-students.stanford.edu/~blynn/gitmagic/index.html)
-- [ ] [Developer Roadmaps - roadmap.sh](https://roadmap.sh/)
 - [ ] [(Микро)фронтенды и микросервисы с помощью Webpack | Хабр](https://habr.com/ru/companies/tinkoff/articles/701152/)
 - [ ] [Попробуй пройди за 4 часа тестовое задание в канадскую компанию | Хабр](https://habr.com/ru/articles/699668/)
 - [ ] [Why would anyone need JavaScript generator functions?](https://jrsinclair.com/articles/2022/why-would-anyone-need-javascript-generator-functions/)
@@ -40,11 +44,9 @@ updated: 2023.07.30_02:52:39
 - [ ] [Grokking Modern System Design Interview for Engineers & Managers](https://www.educative.io/courses/grokking-modern-system-design-interview-for-engineers-managers)
 - [ ] [Приручаем многопоточность в Node.js | Хабр](https://habr.com/ru/companies/tensor/articles/689144/)
 - [ ] [Type-Level TypeScript](https://type-level-typescript.com/)
-- [ ] [Covariance and contravariance | Wikipedia](https://en.m.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science))
 - [ ] [Atoms | Recoil](https://recoiljs.org/docs/basic-tutorial/atoms/)
 - [ ] [Суффиксное дерево на python | Хабр](https://habr.com/ru/articles/681940/)
 - [ ] [Rope (data structure) | Wikipedia](https://en.m.wikipedia.org/wiki/Rope_(data_structure))
-- [ ] [Заметка о Mapped Types и других полезных возможностях современного TypeScript | Хабр](https://habr.com/ru/companies/timeweb/articles/682748/)
 - [ ] [Разбор тестового задания в Тиньков [SQL] | Хабр](https://habr.com/ru/articles/679406/)
 - [ ] [19 способов сделать сокет-сервер на Python. Эволюционный подход. | Хабр](https://habr.com/ru/articles/676110/)
 - [ ] [Can We All Just Admit React Hooks Were a Bad Idea? | by Amy Blankenship | Medium](https://medium.com/codex/can-we-all-just-admit-react-hooks-were-a-bad-idea-c48120c5188d)
@@ -52,7 +54,6 @@ updated: 2023.07.30_02:52:39
 - [ ] [Asynchronous iteration • JavaScript for impatient programmers](https://exploringjs.com/impatient-js/ch_async-iteration.html)
 - [ ] [Node.js: использование веб-потоков. | Хабр](https://habr.com/ru/companies/timeweb/articles/675676/)
 - [ ] [Соглашения о вызовах | Хабр](https://habr.com/ru/articles/675774/)
-- [ ] [Как изучить SQL за ночь или шпаргалка для системного аналитика | Хабр](https://habr.com/ru/articles/664550/)
 - [ ] [Models - Pydantic](https://docs.pydantic.dev/2.1/usage/models/#basic-model-usage)
 - [ ] [Старое доброе ООП: решаем тестовое задание | Хабр](https://habr.com/ru/articles/595065/)
 - [ ] [Webpack 5 Federation. A Game-changer to Javascript architecture.](https://indepth.dev/posts/1173/webpack-5-module-federation-a-game-changer-in-javascript-architecture)
@@ -65,7 +66,6 @@ updated: 2023.07.30_02:52:39
 - [ ] [Задачки со вступительных экзаменов в Оксфордский университет? | Хабр](https://habr.com/ru/articles/584420/)
 - [ ] [Picturing Git: Conceptions and Misconceptions](https://www.biteinteractive.com/picturing-git-conceptions-and-misconceptions/)
 - [ ] [Confusing (ts) Type ... is not assignable to type (2322)](https://stackoverflow.com/questions/54610445/confusing-ts-type-is-not-assignable-to-type-2322-errors-inside-constra)
-- [ ] [Как задачи на LeetCode прокачали меня как разработчика | Хабр](https://habr.com/ru/articles/747970/)
 - [ ] [Зачем нужно внедрение зависимостей в JS | Хабр](https://habr.com/ru/articles/748132/)
 - [ ] [Использование функций регулярных выражений в PostgreSQL / Greenplum | Хабр](https://habr.com/ru/articles/747934/)
 - [ ] [Why doesn't TypeScript properly type Object.keys?](https://alexharri.com/blog/typescript-structural-typing)
@@ -92,7 +92,6 @@ updated: 2023.07.30_02:52:39
     - meta class
     - decorator
     - …
-- [ ] Write own implementation of a signal. (see PReact, Jotai, Solid)
 - [ ] improve the Revolut job interview task
 - [ ] Is it possible to use arrays as keys in a map?
 - [ ] code memoize with multiple arguments, with weakMap
@@ -100,7 +99,17 @@ updated: 2023.07.30_02:52:39
     - tree?
 - [ ] code debounce
 - [ ] Read about Splay Tree
-- [ ] P versus NP problem
+- [ ] Read about P versus NP problem
+- [ ] Read about RegExp `g` flag is introducing a global state
+- [ ] Write own implementation of a signal. (see PReact, Jotai, Solid)
+- [ ] Read about Actors model
+- [ ] [What is Pre-Caching? How to Increase Website Speed and Performance](https://www.freecodecamp.org/news/a-detailed-guide-to-pre-caching/)
+- [ ] [Algorithms you should know before you take system design interviews](https://blog.bytebytego.com/p/algorithms-you-should-know-before)
+- [ ] [Over 100 algorithms and data structures implemented in JavaScript](https://github.com/trekhleb/javascript-algorithms)
+- [ ] [136 facts every web dev should know before they burn out](https://www.baldurbjarnason.com/2021/100-things-every-web-developer-should-know/)
+- [ ] [How to write better JavaScript using plumbing techniques](https://piotrjaworski.medium.com/how-to-write-better-javascript-using-plumbing-techniques-68aa78be817c)
+- [ ] [Tasks, microtasks, queues and schedules - JakeArchibald.com](https://jakearchibald.com/2015/tasks-microtasks-queues-and-schedules/)
+- [ ] [DOM diffing](https://twitter.com/FrontendMasters/status/1681337567826923520?t=TTlWfeGUMChql2mhl_ghkA&s=09)
 
 ### Repetitive
 

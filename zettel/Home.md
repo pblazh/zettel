@@ -1,6 +1,6 @@
 ---
 created: 2023.07.14_12:22:05
-updated: 2023.07.29_01:38:24
+updated: 2023.07.30_05:06:43
 ---
 
 # Home
@@ -9,8 +9,6 @@ updated: 2023.07.29_01:38:24
 name: Tasks 
 filter: "today | overdue" 
 ```
-
-## xxx
 
 ```todoist
 name: Inbox 

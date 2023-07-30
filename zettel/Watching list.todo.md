@@ -1,11 +1,12 @@
 ---
 created: 2023.07.29_01:33:57
-updated: 2023.07.30_02:49:39
+updated: 2023.07.30_09:27:22
 ---
 
 # Watching list
 
 - [ ] [Умница Уилл Хантинг](https://rezka.ag/films/drama/1092-umnica-uill-hanting-1997.html)
+- [ ] [Хочу как ты](https://rezka.ag/films/comedy/432-hochu-kak-ty-2011.html)
 - [ ] [Белый шум](https://rezka.ag/films/drama/51186-belyy-shum-2022.html)
 - [ ] [Часовой](https://rezka.ag/films/fiction/57193-chasovoy-2023.html)
 - [ ] [Невероятная история Острова роз](https://rezka.ag/films/drama/36204-neveroyatnaya-istoriya-ostrova-roz-2020.html)
