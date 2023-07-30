@@ -1,6 +1,6 @@
 ---
 created: 2023.07.14_12:22:05
-updated: 2023.07.30_05:06:43
+updated: 2023.07.30_10:04:59
 ---
 
 # Home
@@ -19,6 +19,13 @@ filter: "#Inbox"
 
 ```tasks
 (path regex matches /Input.todo/) AND (is not recurring)
+limit 5
+```
+
+## Pages to see
+
+```tasks
+(path regex matches /Pages to see.todo/) AND (is not recurring)
 limit 5
 ```
 
