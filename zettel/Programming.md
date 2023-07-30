@@ -1,6 +1,6 @@
 ---
 created: 2023.07.23_08:14:13
-updated: 2023.07.29_08:06:27
+updated: 2023.07.29_09:35:37
 ---
 
 #note
@@ -61,6 +61,15 @@ LIST FROM #programming
 SORT file.name
 ```
 
+## Quotes
+
+```dataview
+LIST FROM #programming 
+      AND #quote
+      AND "zettel" 
+SORT file.name
+```
+
 ## Rest
 
 ```dataview
@@ -71,6 +80,7 @@ LIST FROM #programming
       AND !#network
       AND !#security    
       AND !#data-structure    
+      AND !#quote
       AND "zettel" 
 SORT file.name
 ```

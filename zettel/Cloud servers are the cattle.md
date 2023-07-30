@@ -1,9 +1,9 @@
 ---
 created: 2022.08.03_04:03:43
-updated: 2023.07.25_06:29:43
+updated: 2023.07.29_09:35:59
 ---
 
-#quote #CS
+#programming #quote
 
 # Cloud servers are the cattle
 

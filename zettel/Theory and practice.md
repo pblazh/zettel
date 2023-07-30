@@ -1,9 +1,9 @@
 ---
 created: 2022.08.08_05:41:52
-updated: 2023.07.25_06:37:10
+updated: 2023.07.29_09:36:55
 ---
 
-#quote #thought
+#programming #quote
 
 # Theory and practice
 
@@ -14,4 +14,4 @@ In theory there is no difference between theory and practice but in practice it 
 ## References:
 
 > [!INFO] See
-> [[Thoughts]]
+> [[Programming]]

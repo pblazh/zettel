@@ -1,6 +1,6 @@
 ---
 created: 2022.08.25_02:20:28
-updated: 2023.07.29_08:14:59
+updated: 2023.07.29_09:40:13
 aliases:
     - Tree
     - Binary tree

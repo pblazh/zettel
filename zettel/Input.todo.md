@@ -1,6 +1,6 @@
 ---
 created: 2023.07.22_11:01:44
-updated: 2023.07.29_04:57:49
+updated: 2023.07.30_02:52:39
 ---
 
 # Input Box
@@ -84,6 +84,7 @@ updated: 2023.07.29_04:57:49
 - [ ] [[MVC#MVVM-C]]  [[MVC#VIPER]]
 - [ ] Read [[System design by ByteByteGo.pdf]]
 - [ ] [[REST vs RPC]]
+- [ ] [Bytebytego on Twitter](https://twitter.com/bytebytego/status/1685164186681413632?t=O2ZYvWZh71wbqy4jWwIF7Q&s=19)
 - [ ] Describe four pillars of OOP
 - [ ] Solve Hirsch index programming task for a stream
 - [ ] Write four python implementations of the singleton pattern
@@ -98,6 +99,8 @@ updated: 2023.07.29_04:57:49
     - weakMap?
     - tree?
 - [ ] code debounce
+- [ ] Read about Splay Tree
+- [ ] P versus NP problem
 
 ### Repetitive
 
