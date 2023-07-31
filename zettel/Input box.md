@@ -1,10 +1,11 @@
 ---
 created: 2023.07.22_11:01:44
-updated: 2023.07.30_10:02:09
+updated: 2023.07.31_12:57:55
 ---
 
 # Input Box
 
+- [ ] [[Video steaming player]]
 - [ ] [Bio auth](https://revolut.atlassian.net/wiki/spaces/FC/pages/2746721461/BioAuth+-+Video+selfie+verification+-+Mobile#API)
 - [ ] [Real time glare detector](https://revolut.atlassian.net/wiki/spaces/FC/pages/1403814102/Real-Time+Glare+Detector)
 - [ ] improve the Revolut job interview task
