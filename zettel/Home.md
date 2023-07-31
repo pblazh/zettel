@@ -1,6 +1,6 @@
 ---
 created: 2023.07.14_12:22:05
-updated: 2023.07.30_10:04:59
+updated: 2023.07.31_07:06:16
 ---
 
 # Home
@@ -65,5 +65,5 @@ SORT page / pages
 LIST FROM #coding-task 
 WHERE progress = "PENDING" 
    OR progress = "FOLLOW" 
-SORT progress, updated DESC, file.mtime DESC 
+SORT progress DESC, updated DESC, file.mtime DESC 
 ```
