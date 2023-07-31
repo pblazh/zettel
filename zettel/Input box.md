@@ -1,46 +1,15 @@
 ---
 created: 2023.07.22_11:01:44
-updated: 2023.07.31_12:57:55
+updated: 2023.07.31_06:36:13
 ---
 
 # Input Box
 
-- [ ] [[Video steaming player]]
-- [ ] [Bio auth](https://revolut.atlassian.net/wiki/spaces/FC/pages/2746721461/BioAuth+-+Video+selfie+verification+-+Mobile#API)
-- [ ] [Real time glare detector](https://revolut.atlassian.net/wiki/spaces/FC/pages/1403814102/Real-Time+Glare+Detector)
-- [ ] improve the Revolut job interview task
-- [ ] code debounce
-- [ ] [[MVC#MVVM-C]]  [[MVC#VIPER]]
-- [ ] code memoize with multiple arguments, with weakMap
-    - weakMap?
-    - tree?
-- [ ] [Confusing (ts) Type ... is not assignable to type (2322)](https://stackoverflow.com/questions/54610445/confusing-ts-type-is-not-assignable-to-type-2322-errors-inside-constra)
-- [ ] [[REST vs RPC]]
-- [ ] [design-a-rate-limiter](https://medium.com/geekculture/system-design-design-a-rate-limiter-81d200c9d392)
-- [ ] Review [[Job requirements]]
-- [ ] Describe four pillars of OOP
-- [ ] Solve Hirsch index programming task for a stream
-- [ ] Write four python implementations of the singleton pattern
-    - override new
-    - meta class
-    - decorator
-    - …
-- [ ] [Python Basics](https://github.com/learning-zone/python-basics)
-- [ ] [Why doesn't TypeScript properly type Object.keys?](https://alexharri.com/blog/typescript-structural-typing)
-- [ ] [[Levenstain distance]]
-- [ ] [[Diffie-Hellman algorithm]]
-- [ ] Read [[System design by ByteByteGo.pdf]]
-- [ ] [Bytebytego on Twitter](https://twitter.com/bytebytego/status/1685164186681413632?t=O2ZYvWZh71wbqy4jWwIF7Q&s=19)
-- [ ] Read about P versus NP problem
-- [ ] Read about Splay Tree
-- [ ] Read about RegExp `g` flag is introducing a global state
-- [ ] Write own implementation of a signal. (see PReact, Jotai, Solid)
-- [ ] Read about Actors model
-- [ ] [Категория:Структуры данных — Викиконспекты](https://neerc.ifmo.ru/wiki/index.php?title=%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
-- [ ] [Advanced Python Mastery (course by @dabeaz)](https://github.com/dabeaz-course/python-mastery)
-- [ ] [Learn JavaScript, Front-End Web Development and Node.js | Frontend Masters](https://frontendmasters.com/courses/?q=algorithm)
-
-### Repetitive
-
-- [ ] Read "Designing data-intensive applications' [repeat:: every weekday]
-- [ ] Watch system design video [repeat:: every weekday]
+- [ ] make a saving account
+- [ ] create a learning plan from the JS job requirements list
+- [ ] Move YouTube watch later list to Obsidian
+- [ ] Move Medium read it later list to Obsidian
+- [ ] do market analysis on inpzu.pl
+- [ ] Find out a good app to draw architecture and play with it
+- [ ] Investigate about the Polish citizenship
+- [ ] code home assistant to not switch off if it was just switched on

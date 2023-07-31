@@ -1,6 +1,6 @@
 ---
 created: 2023.07.14_12:22:05
-updated: 2023.07.31_11:23:37
+updated: 2023.07.31_06:33:27
 ---
 
 # Home
@@ -19,6 +19,24 @@ AND file.name = dateformat(date(today), "yyyy-MM-dd")
 TASK
 WHERE !completed
 AND file.name = "Input box"
+LIMIT 5
+```
+
+## [[Job box]]
+
+```dataview
+TASK
+WHERE !completed
+AND file.name = "Job box"
+LIMIT 5
+```
+
+## [[Programming box]]
+
+```dataview
+TASK
+WHERE !completed
+AND file.name = "Programming box"
 LIMIT 5
 ```
 
@@ -49,23 +67,7 @@ WHERE progress = "PENDING"
 SORT progress DESC, updated DESC, file.mtime DESC 
 ```
 
-```text
-TASK
-WHERE !completed
-GROUP BY file.link
-```
-
-```todoist
-name: Tasks 
-filter: "today | overdue" 
-```
-
-```todoist
-name: Inbox 
-filter: "#Inbox" 
-```
-
-## [[Reading list]]
+## [[Reading list|Books]]
 
 ### Now
 
@@ -100,4 +102,10 @@ LIMIT 3
 TABLE FROM "zettel" 
 SORT updated DESC, file.mtime DESC 
 LIMIT 10
+```
+
+```text
+TASK
+WHERE !completed
+GROUP BY file.link
 ```

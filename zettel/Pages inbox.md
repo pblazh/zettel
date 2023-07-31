@@ -1,6 +1,6 @@
 ---
 created: 2023.07.30_10:03:31
-updated: 2023.07.31_10:27:23
+updated: 2023.07.31_06:30:59
 ---
 
 #note #todo
@@ -8,8 +8,8 @@ updated: 2023.07.31_10:27:23
 # Pages to see
 
 - [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI)  [completion:: 2023-07-31]
-
 - [ ] [Паттерн Saga в микросервисной архитектуре](https://habr.com/ru/companies/otus/articles/751134/)
+- [ ] [136 facts every dev should know](https://www.baldurbjarnason.com/2021/100-things-every-web-developer-should-know/)
 - [ ] [FAANG-Coding-Interview-Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions)
 - [ ] [Заметка о Mapped Types и других полезных возможностях современного TypeScript | Хабр](https://habr.com/ru/companies/timeweb/articles/682748/)
 - [ ] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap)

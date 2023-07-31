@@ -1,0 +1,46 @@
+---
+created: 2023.07.31_06:19:45
+updated: 2023.07.31_06:35:26
+---
+
+#note #todo
+
+# Programming box
+
+- [ ] improve the Revolut job interview task
+- [ ] Find out a good app to draw architecture and play with it
+- [ ] Do Systems Design Quiz
+- [ ] add a debugger to the Dyktando
+- [ ] [PostgreSQL Exercises](https://pgexercises.com/)
+- [ ] [Learn MongoDB](https://learn.mongodb.com/)
+- [ ] improve the Revolut job interview task
+- [ ] code debounce
+- [ ] [[MVC#MVVM-C]]  [[MVC#VIPER]]
+- [ ] code memoize with multiple arguments, with weakMap
+    - weakMap?
+    - tree?
+- [ ] [Confusing (ts) Type ... is not assignable to type (2322)](https://stackoverflow.com/questions/54610445/confusing-ts-type-is-not-assignable-to-type-2322-errors-inside-constra)
+- [ ] [[REST vs RPC]]
+- [ ] [design-a-rate-limiter](https://medium.com/geekculture/system-design-design-a-rate-limiter-81d200c9d392)
+- [ ] Review [[Job requirements]]
+- [ ] Describe four pillars of OOP
+- [ ] Solve Hirsch index programming task for a stream
+- [ ] Write four python implementations of the singleton pattern
+    - override new
+    - meta class
+    - decorator
+    - …
+- [ ] [Python Basics](https://github.com/learning-zone/python-basics)
+- [ ] [Why doesn't TypeScript properly type Object.keys?](https://alexharri.com/blog/typescript-structural-typing)
+- [ ] [[Levenstain distance]]
+- [ ] [[Diffie-Hellman algorithm]]
+- [ ] Read [[System design by ByteByteGo.pdf]]
+- [ ] [Bytebytego on Twitter](https://twitter.com/bytebytego/status/1685164186681413632?t=O2ZYvWZh71wbqy4jWwIF7Q&s=19)
+- [ ] Read about P versus NP problem
+- [ ] Read about Splay Tree
+- [ ] Read about RegExp `g` flag is introducing a global state
+- [ ] Write own implementation of a signal. (see PReact, Jotai, Solid)
+- [ ] Read about Actors model
+- [ ] [Категория:Структуры данных — Викиконспекты](https://neerc.ifmo.ru/wiki/index.php?title=%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
+- [ ] [Advanced Python Mastery (course by @dabeaz)](https://github.com/dabeaz-course/python-mastery)
+- [ ] [Learn JavaScript, Front-End Web Development and Node.js | Frontend Masters](https://frontendmasters.com/courses/?q=algorithm)
