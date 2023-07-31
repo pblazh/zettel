@@ -7,7 +7,7 @@ updated: 2023.07.30_10:09:37
 
 # Pages to see
 
-- [ ] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI)
+- [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI)  [completion:: 2023-07-31]
 
 - [ ] [Паттерн Saga в микросервисной архитектуре](https://habr.com/ru/companies/otus/articles/751134/)
 - [ ] [FAANG-Coding-Interview-Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions)

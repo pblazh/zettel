@@ -1,9 +1,18 @@
 ---
 created: 2023.07.14_12:22:05
-updated: 2023.07.31_07:06:16
+updated: 2023.07.31_09:46:19
 ---
 
 # Home
+
+### `= dateformat(date(today), "cccc, dd MMMM yyyy")`
+
+```dataview
+list from "daily"
+where file.name = dateformat(date(today), "yyyy-MM-dd")
+```
+
+[`= "daily/"+dateformat(date(today), "yyyy-MM-dd")`]
 
 ```todoist
 name: Tasks 
