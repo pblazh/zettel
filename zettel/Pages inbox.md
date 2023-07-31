@@ -1,16 +1,16 @@
 ---
 created: 2023.07.30_10:03:31
-updated: 2023.07.30_10:09:37
+updated: 2023.07.31_10:27:23
 ---
 
-#note
+#note #todo
 
 # Pages to see
 
 - [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI)  [completion:: 2023-07-31]
 
 - [ ] [Паттерн Saga в микросервисной архитектуре](https://habr.com/ru/companies/otus/articles/751134/)
-- [ ] [FAANG-Coding-Interview-Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions)
+- [ ] [FAANG-Coding-Interview-Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions)
 - [ ] [Заметка о Mapped Types и других полезных возможностях современного TypeScript | Хабр](https://habr.com/ru/companies/timeweb/articles/682748/)
 - [ ] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap)
 - [ ] [Мощь декораторов TypeScript на живых примерах. | Хабр](https://habr.com/ru/articles/707496/)

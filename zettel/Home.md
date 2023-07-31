@@ -1,18 +1,59 @@
 ---
 created: 2023.07.14_12:22:05
-updated: 2023.07.31_09:46:19
+updated: 2023.07.31_11:23:37
 ---
 
 # Home
 
-### `= dateformat(date(today), "cccc, dd MMMM yyyy")`
+## Today on `= dateformat(date(today), "cccc, dd MMMM yyyy")`
 
 ```dataview
-list from "daily"
-where file.name = dateformat(date(today), "yyyy-MM-dd")
+TASK
+WHERE !completed
+AND file.name = dateformat(date(today), "yyyy-MM-dd")
 ```
 
-[`= "daily/"+dateformat(date(today), "yyyy-MM-dd")`]
+## [[Input box]]
+
+```dataview
+TASK
+WHERE !completed
+AND file.name = "Input box"
+LIMIT 5
+```
+
+## [[Pages inbox|Pages]]
+
+```dataview
+TASK
+WHERE !completed
+AND file.name = "Pages inbox"
+LIMIT 1
+```
+
+## [[Articles inbox|Articles]]
+
+```dataview
+TASK
+WHERE !completed
+AND file.name = "Articles inbox"
+LIMIT 1
+```
+
+## [[Coding tasks]]
+
+```dataview
+LIST FROM #coding-task 
+WHERE progress = "PENDING" 
+   OR progress = "FOLLOW" 
+SORT progress DESC, updated DESC, file.mtime DESC 
+```
+
+```text
+TASK
+WHERE !completed
+GROUP BY file.link
+```
 
 ```todoist
 name: Tasks 
@@ -24,25 +65,33 @@ name: Inbox
 filter: "#Inbox" 
 ```
 
-## Inbox
+## [[Reading list]]
 
-```tasks
-(path regex matches /Input.todo/) AND (is not recurring)
-limit 5
+### Now
+
+```dataview
+TABLE round(page / pages * 100) + "%"  as "Progress"
+FROM #book  AND "zettel" 
+WHERE current = true 
 ```
 
-## Pages to see
+### Next
 
-```tasks
-(path regex matches /Pages to see.todo/) AND (is not recurring)
-limit 5
+```dataview
+LIST FROM #book 
+      AND "zettel" 
+WHERE !current
+SORT rate
+LIMIT 3
 ```
 
 ## Watching list
 
-```tasks
-(path regex matches /Watching list.todo/)
-limit 5
+```dataview
+TASK
+WHERE !completed
+AND file.name = "Movies inbox"
+LIMIT 3
 ```
 
 ## Recent notes
@@ -51,28 +100,4 @@ limit 5
 TABLE FROM "zettel" 
 SORT updated DESC, file.mtime DESC 
 LIMIT 10
-```
-
-## [[Reading list#Articles]]
-
-```dataview
-list FROM #article and "zettel" WHERE read = false SORT updated desc, file.mtime DESC LIMIT 3
-```
-
-## [[Reading list]]
-
-```dataview
-LIST FROM #book 
-      AND "zettel" 
-WHERE current = true 
-SORT page / pages
-```
-
-## [[Coding tasks]]
-
-```dataview
-LIST FROM #coding-task 
-WHERE progress = "PENDING" 
-   OR progress = "FOLLOW" 
-SORT progress DESC, updated DESC, file.mtime DESC 
 ```
