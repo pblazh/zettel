@@ -74,7 +74,7 @@ SORT progress DESC, updated DESC, file.mtime DESC
 ```dataview
 TABLE round(page / pages * 100) + "%"  as "Progress"
 FROM #book  AND "zettel" 
-WHERE current = true 
+WHERE current
 ```
 
 ### Next
@@ -82,7 +82,7 @@ WHERE current = true
 ```dataview
 LIST FROM #book 
       AND "zettel" 
-WHERE !current
+WHERE !current AND !read
 SORT rate
 LIMIT 3
 ```
