@@ -1,6 +1,6 @@
 ---
 created: 2023.07.31_12:58:00
-updated: 2023.07.31_02:46:48
+updated: 2023.08.01_02:27:39
 ---
 
 #note
@@ -58,3 +58,5 @@ See [[Video streaming protocol]]
 > [MDN: Live streaming web audio and video](https://developer.mozilla.org/en-US/docs/Web/Guide/Audio_and_video_delivery/Live_streaming_web_audio_and_video)
 > [HLS Encryption](https://hlsbook.net/how-to-encrypt-hls-video-with-ffmpeg/)
 > [HLS Encoding](https://hacks.mozilla.org/2015/07/streaming-media-on-demand-with-media-source-extensions/)
+> [transcoding to dash and hls](https://mattcrook.io/41300/transcoding-to-dash-and-hls-with-ffmpeg)
+> [encoding](https://docs.accurate.video/docs/guides/encoding-multi-bitrate-content-optimal-dash-delivery/)
