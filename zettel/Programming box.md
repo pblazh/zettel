@@ -1,12 +1,13 @@
 ---
 created: 2023.07.31_06:19:45
-updated: 2023.07.31_06:35:26
+updated: 2023.08.02_05:16:34
 ---
 
 #note #todo
 
 # Programming box
 
+- [ ] [Extract in TypeScript](https://www.totaltypescript.com/uses-for-extract-type-helper)
 - [ ] improve the Revolut job interview task
 - [ ] Find out a good app to draw architecture and play with it
 - [ ] Do Systems Design Quiz

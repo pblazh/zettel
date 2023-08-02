@@ -1,6 +1,6 @@
 ---
 created: 2023.08.02_02:19:13
-updated: 2023.08.02_03:02:37
+updated: 2023.08.02_04:45:46
 ---
 
 #note #system-design #pattern
@@ -43,7 +43,7 @@ The whole saga framework could be built in to manners with an [[Orchestration VS
 
 An [[Orchestration VS Choreography|Orchestrator]] approach is easier to grasp, but harder to scale.
 
-A [[Orchestration VS Choreography|Orchestrator]] make it easier to implement [[Saga pattern#^long-runing|long running sagas]],
+A [[Orchestration VS Choreography|Choreography]] with a [[Message broker]] makes it easier to implement [[Saga pattern#^long-runing|long running sagas]],
 
 but it is hard do detect when saga stopped.
 
@@ -52,8 +52,10 @@ but it is hard do detect when saga stopped.
 - Nobody consumed a published event
 
 > [!INFO]
-> 1. Theoretically saga could run ages ^long-runing
+> 1. Theoretically saga could run for ages as it is rather a concept and at any time you can have any parts of it stored in a [[Database]] ^long-runing
 
 > [!INFO] See
+> [[Pub-Sub]]
+> [[Messaging]]
 > [[System Design]]
 > [[Software patterns]]
