@@ -1,6 +1,6 @@
 ---
 created: 2022.08.18_04:08:24
-updated: 2023.07.26_09:40:41
+updated: 2023.08.02_11:17:45
 ---
 
 # Coding tasks
@@ -60,6 +60,8 @@ TABLE FROM #coding-task  WHERE progress = "FOLLOW" SORT created DESC
 ```dataview
 TABLE FROM #coding-task and "zettel" WHERE progress = "TODO" SORT created DESC
 ```
+
+- [FAANG-Coding-Interview-Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions)
 
 ## Done
 
