@@ -1,6 +1,6 @@
 ---
 created: 2023.07.23_08:14:13
-updated: 2023.07.29_09:35:37
+updated: 2023.08.03_08:37:29
 ---
 
 #note
@@ -12,6 +12,15 @@ updated: 2023.07.29_09:35:37
 ```dataview
 LIST FROM #programming 
       AND #javascript
+      AND "zettel" 
+SORT file.name
+```
+
+## TypeScript
+
+```dataview
+LIST FROM #programming 
+      AND #typescript
       AND "zettel" 
 SORT file.name
 ```
@@ -75,6 +84,7 @@ SORT file.name
 ```dataview
 LIST FROM #programming 
       AND !#javascript
+      AND !#typescript
       AND !#python
       AND !#pattern
       AND !#network

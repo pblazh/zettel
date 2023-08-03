@@ -1,12 +1,14 @@
 ---
 created: 2023.07.31_06:19:45
-updated: 2023.08.02_05:16:34
+updated: 2023.08.03_08:57:05
 ---
 
 #note #todo
 
 # Programming box
 
+- [ ] **infer** in TypeScript
+- [ ] OOP things in TypeScript (static, override, index signature `[propName: string]: string | number`)
 - [ ] [Extract in TypeScript](https://www.totaltypescript.com/uses-for-extract-type-helper)
 - [ ] improve the Revolut job interview task
 - [ ] Find out a good app to draw architecture and play with it
