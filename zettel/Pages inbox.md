@@ -12,7 +12,7 @@ updated: 2023.07.31_06:30:59
 - [x] [136 facts every dev should know](https://www.baldurbjarnason.com/2021/100-things-every-web-developer-should-know/) [completion:: 2023-08-02]
 - [x] [FAANG-Coding-Interview-Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions) [completion:: 2023-08-02]
 - [x] [Заметка о Mapped Types и других полезных возможностях современного TypeScript | Хабр](https://habr.com/ru/companies/timeweb/articles/682748/) [completion:: 2023-08-03]
-- [ ] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap)
+- [x] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) [completion:: 2023-08-03]
 - [ ] [Мощь декораторов TypeScript на живых примерах. | Хабр](https://habr.com/ru/articles/707496/)
 - [ ] [Мастерство решения типовых задач на собеседованиях | Хабр](https://habr.com/ru/articles/741108/)
 - [ ] [Как задачи на LeetCode прокачали меня как разработчика | Хабр](https://habr.com/ru/articles/747970/)
