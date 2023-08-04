@@ -1,7 +1,7 @@
 ---
 created: 2023.06.28_05:41:55
-progress: PENDING
-updated: 2023.07.25_06:31:55
+progress: FOLLOW
+updated: 2023.08.04_09:05:00
 ---
 
 #coding-task #sorting
