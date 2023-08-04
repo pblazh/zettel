@@ -5,7 +5,7 @@ updated: 2023.08.04_04:57:17
 
 # Watching list
 
-- [ ] [Valerian](https://rezka.ag/films/fiction/23415-valerian-i-gorod-tysyachi-planet-2017.html)
+- [x] [Valerian](https://rezka.ag/films/fiction/23415-valerian-i-gorod-tysyachi-planet-2017.html) [completion:: 2023-08-04]
 - [x] [Умница Уилл Хантинг](https://rezka.ag/films/drama/1092-umnica-uill-hanting-1997.html) [completion:: 2023-08-03]
 - [ ] [Хочу как ты](https://rezka.ag/films/comedy/432-hochu-kak-ty-2011.html)
 - [ ] [Белый шум](https://rezka.ag/films/drama/51186-belyy-shum-2022.html)
