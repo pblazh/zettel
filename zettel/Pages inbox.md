@@ -1,6 +1,6 @@
 ---
 created: 2023.07.30_10:03:31
-updated: 2023.07.31_06:30:59
+updated: 2023.08.04_04:02:30
 ---
 
 #note #todo
@@ -13,9 +13,8 @@ updated: 2023.07.31_06:30:59
 - [x] [FAANG-Coding-Interview-Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions) [completion:: 2023-08-02]
 - [x] [Заметка о Mapped Types и других полезных возможностях современного TypeScript | Хабр](https://habr.com/ru/companies/timeweb/articles/682748/) [completion:: 2023-08-03]
 - [x] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) [completion:: 2023-08-03]
-- [ ] [Мощь декораторов TypeScript на живых примерах. | Хабр](https://habr.com/ru/articles/707496/)
-- [ ] [Мастерство решения типовых задач на собеседованиях | Хабр](https://habr.com/ru/articles/741108/)
-- [ ] [Как задачи на LeetCode прокачали меня как разработчика | Хабр](https://habr.com/ru/articles/747970/)
+- [x] [Как задачи на LeetCode прокачали меня как разработчика | Хабр](https://habr.com/ru/articles/747970/) [completion:: 2023-08-04]
+- [x] [Мастерство решения типовых задач на собеседованиях | Хабр](https://habr.com/ru/articles/741108/) [completion:: 2023-08-04]
 - [ ] [4 Steps to Prepare for System Design Interview | DEV Community](https://dev.to/javinpaul/4-steps-to-prepare-for-system-design-interview-in-2023with-resources-dg5)
 - [ ] [Covariance and contravariance | Wikipedia](https://en.m.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science))
 - [ ] [Built-in React Hooks – React](https://react.dev/reference/react)
@@ -88,6 +87,7 @@ updated: 2023.07.31_06:30:59
 - [ ] [What is Inversion of Control and Why Does it Matter?](https://www.cosmicpython.com/blog/2019-04-15-inversion-of-control.html)
 - [ ] [TheAlgorithms/Python · GitHub](https://github.com/TheAlgorithms/Python/blob/master/DIRECTORY.md)
 - [ ] [Разбираем задачу T9 | Хабр](https://habr.com/ru/articles/599029/)
+- [ ] [Мощь декораторов TypeScript на живых примерах. | Хабр](https://habr.com/ru/articles/707496/)
 
 
 > [!INFO] See
