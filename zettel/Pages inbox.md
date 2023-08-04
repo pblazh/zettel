@@ -1,12 +1,13 @@
 ---
 created: 2023.07.30_10:03:31
-updated: 2023.08.04_04:48:31
+updated: 2023.08.04_05:39:05
 ---
 
 #note #todo
 
 # Pages to see
 
+- [ ] [Шина между Веб-воркерами и основным потоком. Ускоряем работу JavaScript](https://habr.com/ru/articles/752526/)
 - [ ] [Базовые алгоритмы на графах](https://habr.com/ru/companies/timeweb/articles/751762/)
 - [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI)  [completion:: 2023-07-31]
 - [x] [Паттерн Saga в микросервисной архитектуре](https://habr.com/ru/companies/otus/articles/751134/) [completion:: 2023-08-02]
