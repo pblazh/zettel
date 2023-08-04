@@ -1,6 +1,6 @@
 ---
 created: 2023.07.14_12:22:05
-updated: 2023.08.04_04:21:11
+updated: 2023.08.04_04:56:41
 ---
 
 # Home
@@ -87,7 +87,7 @@ SORT rate
 LIMIT 3
 ```
 
-## Watching list
+## [[Movies inbox|Watching list]]
 
 ```dataview
 TASK
