@@ -1,7 +1,7 @@
 ---
 created: 2023.08.04_06:38:14
-updated: 2023.08.04_06:39:39
-progress: PENDING
+updated: 2023.08.05_12:40:57
+progress: DONE
 ---
 
 #coding-task
@@ -14,10 +14,27 @@ A zero-sum subarray is any subarray where all of the values add up to zero. A su
 
 #### Solution:
 
-Solution description
+Calculate sums from of subarrays `[0, i]` from the beginning to the end of a given array.
+
+- If sum equals 0 -- it means that `$ sum _(n=0) ^(n=i) n = 0 $`
+- If sum repeated twice it means the difference between the first occurrence `i1` and the second one `i2` is zero, `$ sum _(n=i1) ^(n=i2) n = 0 $`.
 
 ```python
-assert True
+def is_zero_subarrays(numbers):
+    if len(numbers) == 0:
+        return False        
+        
+    sums = [numbers[0]]
+    for n in numbers[1:]:
+        sums.append(sums[-1] + n)
+
+    for i, s in enumerate(sums):        
+        if s == 0 or sums.count(s) > 1:
+            return True
+    return False
+
+assert is_zero_subarrays([1, 2, -2, 3]) == True
+assert is_zero_subarrays([1, 2, 2, 3]) == False
 print('Done')
 ```
 
