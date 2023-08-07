@@ -1,6 +1,6 @@
 ---
 created: 2023.08.07_07:41:39
-updated: 2023.08.07_08:22:43
+updated: 2023.08.07_09:23:48
 progress: TODO
 ---
 
@@ -50,7 +50,7 @@ print('Done')
 
 ##### Smart
 
-Find a sum of missing numbers which is a sum a sum op full list - sum of given list. Then generate a list of possibly missed numbers, then iterate over an array and eliminate candidates.
+Find a sum of missing numbers which is a sum a sum of full list - sum of given list. Then you know that you have two numbers, one of them is smaller then the half of expected sum and other is bigger. Then generate a list of possibly missed numbers, from 1 to the maximum smaller number. Then iterate over an array and eliminate candidates.
 
 ```python
 def missing_numbers(nums):
@@ -58,16 +58,18 @@ def missing_numbers(nums):
     expected_sum = max_value * (max_value + 1) // 2
     
     total = sum(nums)
-
-    candidates = list(
-        range(1, min(expected_sum - total, max_value + 1))
-    )
+    
+    missed_sum = (expected_sum - total)    
+    candidates = list(range(1, missed_sum // 2 + 1))
     
     for n in nums:
+        if len(candidates) == 1:
+            return [candidates[0], missed_sum - candidates[0]]
         if n in candidates:
             candidates.remove(n)
-        
-    return candidates
+
+
+    return [candidates[0], missed_sum - candidates[0]]
     
 assert missing_numbers([1, 4, 3]) == [2, 5]
 print('Done')
