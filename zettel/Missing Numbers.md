@@ -1,6 +1,6 @@
 ---
 created: 2023.08.07_07:41:39
-updated: 2023.08.07_09:23:48
+updated: 2023.08.07_07:26:04
 progress: TODO
 ---
 
@@ -51,6 +51,10 @@ print('Done')
 ##### Smart
 
 Find a sum of missing numbers which is a sum a sum of full list - sum of given list. Then you know that you have two numbers, one of them is smaller then the half of expected sum and other is bigger. Then generate a list of possibly missed numbers, from 1 to the maximum smaller number. Then iterate over an array and eliminate candidates.
+
+##### Smarter
+
+When a middle found, calculate sums and all the stuff but filter input array in element is `$ <= $` middle or `$ > $` middle
 
 ```python
 def missing_numbers(nums):
