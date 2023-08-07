@@ -1,7 +1,7 @@
 ---
 created: 2023.08.07_07:41:39
-updated: 2023.08.07_07:26:04
-progress: TODO
+updated: 2023.08.07_08:15:42
+progress: DONE
 ---
 
 #coding-task
@@ -50,30 +50,24 @@ print('Done')
 
 ##### Smart
 
-Find a sum of missing numbers which is a sum a sum of full list - sum of given list. Then you know that you have two numbers, one of them is smaller then the half of expected sum and other is bigger. Then generate a list of possibly missed numbers, from 1 to the maximum smaller number. Then iterate over an array and eliminate candidates.
+Find a sum of missing numbers which is a sum of full list - sum of given list. Now you know that you need two numbers, one of them is smaller then the half of expected sum and other is bigger.
 
-##### Smarter
-
-When a middle found, calculate sums and all the stuff but filter input array in element is `$ <= $` middle or `$ > $` middle
+When a middle is found, repeat the first step but consider only numbers which are `$ <= $` middle.
 
 ```python
 def missing_numbers(nums):
     max_value = len(nums) + 2
+
     expected_sum = max_value * (max_value + 1) // 2
+    total_sum = sum(nums)    
+    missed_sum = (expected_sum - total_sum)
     
-    total = sum(nums)
-    
-    missed_sum = (expected_sum - total)    
-    candidates = list(range(1, missed_sum // 2 + 1))
-    
-    for n in nums:
-        if len(candidates) == 1:
-            return [candidates[0], missed_sum - candidates[0]]
-        if n in candidates:
-            candidates.remove(n)
+    middle = missed_sum // 2
+    expected_left_sum = middle * (middle + 1) // 2
+    total_left = sum((n for n in nums if n <= middle))
+    missed_left = expected_left_sum - total_left
 
-
-    return [candidates[0], missed_sum - candidates[0]]
+    return [missed_left, missed_sum - missed_left]
     
 assert missing_numbers([1, 4, 3]) == [2, 5]
 print('Done')
