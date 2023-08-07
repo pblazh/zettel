@@ -1,6 +1,6 @@
 ---
 created: 2023.08.07_07:41:39
-updated: 2023.08.07_07:46:59
+updated: 2023.08.07_08:22:43
 progress: TODO
 ---
 
@@ -19,6 +19,34 @@ If given `[1, 4, 3]` outputs `[2, 5]`, meaning the completed list should be `[1,
 ##### Brute force
 
 Sort an array then iterate and look for a missed number.
+
+```python
+def missing_numbers(nums):
+    # Write your code here.    
+    nums = sorted(nums)
+    
+    result = []
+    ptr = 0
+    
+    while ptr < len(nums):
+        expected =  ptr + 1 + len(result)
+        if nums[ptr] == expected:
+             ptr += 1
+        else:
+            result.append(expected)
+           
+
+    if len(result) == 0:
+        return [len(nums) + 1, len(nums) + 2]
+
+    if len(result) == 1:
+        return [result[0], len(nums) + 2]        
+    
+    return result
+
+assert missing_numbers([1, 4, 3]) == [2, 5]
+print('Done')
+```
 
 ##### Smart
 
