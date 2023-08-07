@@ -53,7 +53,23 @@ print('Done')
 Find a sum of missing numbers which is a sum a sum op full list - sum of given list. Then generate a list of possibly missed numbers, then iterate over an array and eliminate candidates.
 
 ```python
-assert True
+def missing_numbers(nums):
+    max_value = len(nums) + 2
+    expected_sum = max_value * (max_value + 1) // 2
+    
+    total = sum(nums)
+
+    candidates = list(
+        range(1, min(expected_sum - total, max_value + 1))
+    )
+    
+    for n in nums:
+        if n in candidates:
+            candidates.remove(n)
+        
+    return candidates
+    
+assert missing_numbers([1, 4, 3]) == [2, 5]
 print('Done')
 ```
 
