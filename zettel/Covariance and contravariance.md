@@ -1,6 +1,6 @@
 ---
 created: 2023.08.08_08:22:29
-updated: 2023.08.08_08:52:26
+updated: 2023.08.08_09:33:38
 ---
 
 #note #CS
@@ -33,7 +33,7 @@ class CatShelter extends AnimalShelter {
 ```
 
 > [!ERROR]
-> Covariance in parameters breaks a [[Liskov substitution principle]]
+> Covariance in parameters breaks the [[Liskov substitution principle]]
 >
 > ```Java
 > AnimalShelter shelter = new CatShalter()
