@@ -1,14 +1,14 @@
 ---
 created: 2023.07.30_10:03:31
-updated: 2023.08.04_05:39:05
+updated: 2023.08.08_08:19:24
 ---
 
 #note #todo
 
 # Pages to see
 
-- [ ] [Шина между Веб-воркерами и основным потоком. Ускоряем работу JavaScript](https://habr.com/ru/articles/752526/)
-- [ ] [Базовые алгоритмы на графах](https://habr.com/ru/companies/timeweb/articles/751762/)
+- [x] [Шина между Веб-воркерами и основным потоком. Ускоряем работу JavaScript](https://habr.com/ru/articles/752526/) [completion:: 2023-08-08]
+- [x] [Базовые алгоритмы на графах](https://habr.com/ru/companies/timeweb/articles/751762/) [completion:: 2023-08-08]
 - [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI)  [completion:: 2023-07-31]
 - [x] [Паттерн Saga в микросервисной архитектуре](https://habr.com/ru/companies/otus/articles/751134/) [completion:: 2023-08-02]
 - [x] [136 facts every dev should know](https://www.baldurbjarnason.com/2021/100-things-every-web-developer-should-know/) [completion:: 2023-08-02]
@@ -17,7 +17,7 @@ updated: 2023.08.04_05:39:05
 - [x] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) [completion:: 2023-08-03]
 - [x] [Как задачи на LeetCode прокачали меня как разработчика | Хабр](https://habr.com/ru/articles/747970/) [completion:: 2023-08-04]
 - [x] [Мастерство решения типовых задач на собеседованиях | Хабр](https://habr.com/ru/articles/741108/) [completion:: 2023-08-04]
-- [ ] [4 Steps to Prepare for System Design Interview | DEV Community](https://dev.to/javinpaul/4-steps-to-prepare-for-system-design-interview-in-2023with-resources-dg5)
+- [x] [4 Steps to Prepare for System Design Interview | DEV Community](https://dev.to/javinpaul/4-steps-to-prepare-for-system-design-interview-in-2023with-resources-dg5) [completion:: 2023-08-08]
 - [ ] [Covariance and contravariance | Wikipedia](https://en.m.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science))
 - [ ] [Built-in React Hooks – React](https://react.dev/reference/react)
 - [ ] [Как изучить SQL за ночь или шпаргалка для системного аналитика | Хабр](https://habr.com/ru/articles/664550/)
@@ -91,6 +91,8 @@ updated: 2023.08.04_05:39:05
 - [ ] [TheAlgorithms/Python · GitHub](https://github.com/TheAlgorithms/Python/blob/master/DIRECTORY.md)
 - [ ] [Разбираем задачу T9 | Хабр](https://habr.com/ru/articles/599029/)
 - [ ] [Мощь декораторов TypeScript на живых примерах. | Хабр](https://habr.com/ru/articles/707496/)
+- [ ] [https://www.educative.io/courses/grokking-modern-system-design-interview-for-engineers-managers](https://www.educative.io/courses/grokking-modern-system-design-interview-for-engineers-managers)
+
 
 
 > [!INFO] See
