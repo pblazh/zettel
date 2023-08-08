@@ -1,6 +1,6 @@
 ---
 created: 2023.08.08_08:22:29
-updated: 2023.08.08_08:41:20
+updated: 2023.08.08_08:52:26
 ---
 
 #note #CS
@@ -32,12 +32,13 @@ class CatShelter extends AnimalShelter {
 }
 ```
 
-Covariance in parameters breaks a [[Liskov substitution]] principle as the following is not possible
-
-```Java
-AnimalShelter shelter = new CatShalter()
-shelter.putAnimal(new Animal()) // <- only cats are allowed
-```
+> [!ERROR]
+> Covariance in parameters breaks a [[Liskov substitution principle]]
+>
+> ```Java
+> AnimalShelter shelter = new CatShalter()
+> shelter.putAnimal(new Animal()) // <- only cats are allowed
+> ```
 
 But it is possible to overcome that with [[Generics]]
 
