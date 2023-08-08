@@ -18,7 +18,7 @@ updated: 2023.08.08_08:19:24
 - [x] [Как задачи на LeetCode прокачали меня как разработчика | Хабр](https://habr.com/ru/articles/747970/) [completion:: 2023-08-04]
 - [x] [Мастерство решения типовых задач на собеседованиях | Хабр](https://habr.com/ru/articles/741108/) [completion:: 2023-08-04]
 - [x] [4 Steps to Prepare for System Design Interview | DEV Community](https://dev.to/javinpaul/4-steps-to-prepare-for-system-design-interview-in-2023with-resources-dg5) [completion:: 2023-08-08]
-- [ ] [Covariance and contravariance | Wikipedia](https://en.m.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science))
+- [x] [Covariance and contravariance | Wikipedia](https://en.m.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science)) [completion:: 2023-08-08]
 - [ ] [Built-in React Hooks – React](https://react.dev/reference/react)
 - [ ] [Как изучить SQL за ночь или шпаргалка для системного аналитика | Хабр](https://habr.com/ru/articles/664550/)
 - [ ] [Developer Roadmaps - roadmap.sh](https://roadmap.sh/)
