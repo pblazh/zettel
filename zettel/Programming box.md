@@ -7,7 +7,8 @@ updated: 2023.08.09_04:51:30
 
 # Programming box
 
-- [ ] [Open / Close principle](https://www.youtube.com/watch?v=mD9uNzM1FA4)
+- [x] [Open / Close principle](https://www.youtube.com/watch?v=mD9uNzM1FA4) [completion:: 2023-08-09]
+- [ ] Vim Quick Fix list
 - [ ] Write about [[SOLID]]
 - [ ] **infer** in TypeScript
 - [ ] OOP things in TypeScript (static, override, index signature `[propName: string]: string | number`)
