@@ -1,6 +1,6 @@
 ---
 created: 2023.07.31_06:19:45
-updated: 2023.08.08_05:29:07
+updated: 2023.08.09_04:51:30
 ---
 
 #note #todo
@@ -8,6 +8,7 @@ updated: 2023.08.08_05:29:07
 # Programming box
 
 - [ ] [Open / Close principle](https://www.youtube.com/watch?v=mD9uNzM1FA4)
+- [ ] Write about [[SOLID]]
 - [ ] **infer** in TypeScript
 - [ ] OOP things in TypeScript (static, override, index signature `[propName: string]: string | number`)
 - [ ] [Extract in TypeScript](https://www.totaltypescript.com/uses-for-extract-type-helper)
