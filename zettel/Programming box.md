@@ -7,6 +7,7 @@ updated: 2023.08.08_05:29:07
 
 # Programming box
 
+- [ ] [Open / Close principle](https://www.youtube.com/watch?v=mD9uNzM1FA4)
 - [ ] **infer** in TypeScript
 - [ ] OOP things in TypeScript (static, override, index signature `[propName: string]: string | number`)
 - [ ] [Extract in TypeScript](https://www.totaltypescript.com/uses-for-extract-type-helper)

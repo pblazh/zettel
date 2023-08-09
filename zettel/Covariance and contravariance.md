@@ -1,6 +1,6 @@
 ---
 created: 2023.08.08_08:22:29
-updated: 2023.08.09_06:49:44
+updated: 2023.08.09_04:41:57
 ---
 
 #note #CS
@@ -32,6 +32,8 @@ class CatShelter extends AnimalShelter {
 }
 ```
 
+Another options are *invariance* when it is a strict type and a *bievariance* when it is an any type
+
 > [!ERROR]
 > Covariance in parameters breaks the [[Liskov substitution principle]]
 >
@@ -53,6 +55,12 @@ class CatShelter extends Shelter<Cat> {
     void putAnimal(Cat animal) { /* … */ }
 }
 ```
+
+>[!INFO] Rule of thumb
+> - If you only read from a parameter you need a covariance
+> - If you only write into a parameter you need a contravariance
+> - If you do both you need a invariance
+
 
 >[!INFO]
 > [[Typescript]] only allowes covariance of returns in methods, but doesn't care if input parameters are covariant or contravariant
