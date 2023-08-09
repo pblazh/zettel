@@ -1,6 +1,6 @@
 ---
 created: 2023.08.08_08:22:29
-updated: 2023.08.08_09:33:38
+updated: 2023.08.09_06:49:44
 ---
 
 #note #CS
@@ -53,6 +53,10 @@ class CatShelter extends Shelter<Cat> {
     void putAnimal(Cat animal) { /* … */ }
 }
 ```
+
+>[!INFO]
+> [[Typescript]] only allowes covariance of returns in methods, but doesn't care if input parameters are covariant or contravariant
+
 
 > [!INFO] See
 > [[Programming]]
