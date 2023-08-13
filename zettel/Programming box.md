@@ -7,6 +7,7 @@ updated: 2023.08.09_04:59:23
 
 # Programming box
 
+- [ ] learn heap
 - [x] [Open / Close principle](https://www.youtube.com/watch?v=mD9uNzM1FA4) [completion:: 2023-08-09]
 - [ ] Vim Quick Fix list
 - [ ] Write about [[SOLID]]
