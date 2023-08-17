@@ -1,6 +1,6 @@
 ---
 created: 2023.08.17_06:52:46
-updated: 2023.08.17_06:55:24
+updated: 2023.08.17_07:06:00
 ---
 
 #note #CS #watching
@@ -20,5 +20,7 @@ updated: 2023.08.17_06:55:24
 - [ ] [Five Module Federation/Micro-Frontend Mistakes](https://www.youtube.com/watch?v=0WIFW3s2fDM)
 - [ ] [Professional Micro-Frontend Shared State Setup](https://www.youtube.com/watch?v=432thqUKs-Y)
 - [ ] [The spelled-out intro to neural networks and backpropagation](https://www.youtube.com/watch?v=VMj-3S1tku0)
+- [ ] [Fluent 2013: Paul Irish, "JavaScript Authoring Tooling"](https://www.youtube.com/watch?v=Y0lT9Fck7qI)
+- [ ] [C9 Lectures: Dr. Erik Meijer - Functional Programming Fundamentals](https://www.youtube.com/watch?v=Y0lT9Fck7qI)
 
 > [!INFO] See
