@@ -1,6 +1,6 @@
 ---
 created: 2023.07.14_12:22:05
-updated: 2023.08.04_04:56:41
+updated: 2023.08.17_07:03:16
 ---
 
 # Home
@@ -65,6 +65,24 @@ LIST FROM #coding-task
 WHERE progress = "PENDING" 
    OR progress = "FOLLOW" 
 SORT progress DESC, updated DESC, file.mtime DESC 
+```
+
+## [[Watching coding interview]]
+
+```dataview
+TASK
+WHERE !completed
+AND file.name = "Watching coding interview"
+LIMIT 1
+```
+
+## [[Watching lectures]]
+
+```dataview
+TASK
+WHERE !completed
+AND file.name = "Watching lectures"
+LIMIT 1
 ```
 
 ## [[Reading list|Books]]
