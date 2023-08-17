@@ -12,7 +12,34 @@ Cancel a running promise
 Solution description
 
 ```javaScript
-const x = new Promise()
+const runPromise = (job) => {
+  let canceler
+
+  return [
+    () =>
+      Promise.race([
+        job(),
+        new Promise((_, reject) => {
+          canceler = reject
+        }),
+      ]),
+    (message) => canceler(message),
+  ]
+}
+
+const job = () =>
+  new Promise((resolve) => {
+    setTimeout(resolve, 1000, 'eventually')
+  })
+
+const [run, cancel] = runPromise(job)
+
+run()
+  .then((m) => console.log('completed', m))
+  .catch((m) => console.error('cancelled', m))
+
+cancel('manually')
+
 ```
 
 > [!INFO] See
