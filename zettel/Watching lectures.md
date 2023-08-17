@@ -1,6 +1,6 @@
 ---
 created: 2023.08.17_06:52:46
-updated: 2023.08.17_08:51:39
+updated: 2023.08.17_10:45:07
 ---
 
 #note #CS #watching
@@ -20,6 +20,13 @@ updated: 2023.08.17_08:51:39
 - [ ] [Обзор Nestjs - лучший framework на Node.js и TypeScript](https://www.youtube.com/watch?v=AtCxtu8Suvc)
 - [ ] [Как RxJS разделил мой мир на до и после](https://www.youtube.com/watch?v=Ibq3EPi2cH4)
 - [ ] [React Roundtable: Server Components, Suspense, and Actions](https://www.youtube.com/watch?v=g5BGoLyGjY0)
+- [ ] [LiveViewJS is the anti-SPA library for reactive app development in NodeJS and Deno](https://www.youtube.com/watch?v=7khBftbpHLs&t=1478s)
+- [ ] [Time Travel Debugging JavaScript Applications](https://www.youtube.com/watch?v=8QaRKXJYxpI)
+- [ ] [Of JavaScript Ahead-Of-Time Compilation Performance](https://www.youtube.com/watch?v=iY1EXHQ6IeQ)
+- [ ] [A Tale of Two Asyncs: Language Design in Rust and Node](https://www.youtube.com/watch?v=aGJTXdXQN2o)
+- [ ] [Don't Use Websockets (Until You Try This…)](https://www.youtube.com/watch?v=6QnTNKOJk5A)
+- [ ] [Comparative study of reactivity across frameworks and implications for Resumability](https://www.youtube.com/watch?v=vf1v7n2ApHI)
+- [ ] [SolidJS: Why all the Suspense?](https://www.youtube.com/watch?v=oQ1zn7cdtyU)
 
 ### System design
 
@@ -30,6 +37,8 @@ updated: 2023.08.17_08:51:39
 - [ ] [Top 6 Load Balancing Algorithms](https://www.youtube.com/watch?v=dBmxNsS3BGE)
 - [ ] [Proxy vs Reverse Proxy](https://www.youtube.com/watch?v=4NB0NDtOwIQ)
 - [ ] [Design a Basic Search Engine](https://www.youtube.com/watch?v=0LTXCcVRQi0)
+- [ ] [Performance Matters](https://www.youtube.com/watch?v=r-TLSBdHe1A&t=1946s)
+- [ ] [It's Not You, It's the API: Automatically Avoiding API Misuses](https://www.youtube.com/watch?v=KqhvZ4xTnhQ)
 
 ### Architecture
 
@@ -45,6 +54,7 @@ updated: 2023.08.17_08:51:39
 - [ ] [Microservices • Martin Fowler • GOTO 2014](https://www.youtube.com/watch?v=wgdBVIX9ifA)
 - [ ] [Event Sourcing • Greg Young • GOTO 2014](https://www.youtube.com/watch?v=8JKjvY4etTY)
 - [ ] [MVC, MVVM Архитектура. Наглядная теория и примеры](https://www.youtube.com/watch?v=X85soC5evw0)
+- [ ] [Workflows, a new abstraction for distributed systems](https://www.youtube.com/watch?v=V_5WeVmyhzg)
 
 ### Interviews
 
@@ -71,10 +81,22 @@ updated: 2023.08.17_08:51:39
 - [ ] [threading vs multiprocessing in python](https://www.youtube.com/watch?v=AZnGRKFUU0c)
 - [ ] [Як стати бекенд програмістом? План від нуля до професіонала](https://www.youtube.com/watch?v=iKC2Q52NQX0)
 - [ ] [The spelled-out intro to neural networks](https://www.youtube.com/watch?v=VMj-3S1tku0)
+- [ ] [How do hardware timers work?](https://www.youtube.com/watch?v=g_koa00MBLg)
+- [ ] [The Problem with Time & Timezones](https://www.youtube.com/watch?v=-5wpm-gesOY)
+- [ ] [Markov Decision Processes - Computerphile](https://www.youtube.com/watch?v=2iF9PRriA7w)
+- [ ] [Algorytm genetyczny from scratch](https://www.youtube.com/watch?v=ilq7A0ZXsGY&t=15s)
+- [ ] [Blueprints for a Universal Reasoning Machine](https://www.youtube.com/watch?v=eGunohFHbK0)
+- [ ] [Game Development in Eight Bits](https://www.youtube.com/watch?v=TPbroUDHG0s)
+- [ ] [One Thousand and One Stories: a Large-scale Survey of Software Refactoring](https://www.youtube.com/watch?v=rUa_hELXvHs)
+- [ ] [It's Like Coding in the Dark: the Need for Learning Culture in Engineering Teams](https://www.youtube.com/watch?v=mVec1TzQIMM)
+- [ ] [How to Recommend Tools for Finding and Fixing Software Errors](https://www.youtube.com/watch?v=P_x3M57paZ8)
+- [ ] [Stop Writing Dead Programs](https://www.youtube.com/watch?v=8Ab3ArE8W3s)
 
 ### Functional  programming
 
 - [ ] [Monad I Love You Now Get Out Of My Type System](https://www.youtube.com/watch?v=2PxsyWqZ5dI)
+- [ ] [Categories for the Working Hacker](https://www.youtube.com/watch?v=gui_SE8rJUM)
+- [ ] [We Really Don't Know How to Compute!](https://www.youtube.com/watch?v=HB5TrK7A4pI)
 - [ ] [C9 Lectures: Dr. Erik Meijer - Functional Programming Fundamentals](https://www.youtube.com/watch?v=UIUlFQH4Cvo)
 
 ### Courses
