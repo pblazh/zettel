@@ -1,6 +1,6 @@
 ---
 created: 2023.07.31_06:19:45
-updated: 2023.08.09_04:59:23
+updated: 2023.08.17_04:12:47
 ---
 
 #note #todo
@@ -44,6 +44,8 @@ updated: 2023.08.09_04:59:23
 - [ ] [[Diffie-Hellman algorithm]]
 - [ ] Read [[System design by ByteByteGo.pdf]]
 - [ ] [Bytebytego on Twitter](https://twitter.com/bytebytego/status/1685164186681413632?t=O2ZYvWZh71wbqy4jWwIF7Q&s=19)
+- [ ] [Blind 75 LeetCode Questions - LeetCode Discuss](https://leetcode.com/discuss/general-discussion/460599/blind-75-leetcode-questions)
+- [ ] [NeetCode.io](https://neetcode.io/)
 - [ ] Read about P versus NP problem
 - [ ] Read about Splay Tree
 - [ ] Read about RegExp `g` flag is introducing a global state
