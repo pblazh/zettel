@@ -1,6 +1,6 @@
 ---
 created: 2023.08.17_06:49:34
-updated: 2023.08.17_06:55:33
+updated: 2023.08.17_07:28:09
 ---
 
 #note #CS #watching
@@ -39,6 +39,10 @@ updated: 2023.08.17_06:55:33
 - [ ] [Coding Interview @ Bloomberg #2](https://www.youtube.com/watch?v=5xuvqBjRkok)
 - [ ] [Google Frontend Interview](https://www.youtube.com/watch?v=ai1zmNO5Z3E)
 - [ ] [Climbing Stairs - Dynamic Programming](https://www.youtube.com/watch?v=Y0lT9Fck7qI)
+- [ ] [Google Coding Interview With A Normal Software Engineer](https://www.youtube.com/watch?v=rw4s4M3hFfs)
+- [ ] [Easy Google Coding Interview With Ben Awad](https://www.youtube.com/watch?v=vHKzIPwWQkg&t=1s)
+- [ ] [Medium Google Coding Interview With Ben Awad](https://www.youtube.com/watch?v=4tYoVx0QoN0)
+- [ ] [A Jane Street Software Engineering Mock Interview](https://www.youtube.com/watch?v=V8DGdPkBBxg)
 
 
 > [!INFO] See
