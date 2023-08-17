@@ -55,4 +55,6 @@ const getConnection = async () => {
 // Automatically closed!
 ```
 
-> See [[Programming]]
+> [!INFO] See
+> [[Programming]]
+> [[JavaScript]]

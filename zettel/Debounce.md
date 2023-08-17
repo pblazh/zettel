@@ -1,6 +1,6 @@
 ---
 created: 2023.07.23_07:24:57
-updated: 2023.07.25_06:30:16
+updated: 2023.08.17_05:05:57
 progress: TODO
 ---
 
@@ -21,3 +21,4 @@ print('Done')
 
 > [!INFO] See
 > [[Coding tasks]]
+> [[JavaScript]]

@@ -22,4 +22,4 @@ aliases:
 
 
 > [!INFO] See
-> [[javascript]]
+> [[JavaScript]]

@@ -1,7 +1,7 @@
 ---
 created: 2022.11.06_11:00:10
 progress: DONE
-updated: 2023.07.25_06:33:52
+updated: 2023.08.17_05:04:40
 ---
 
 #coding-task #javascript
@@ -85,3 +85,4 @@ tripleFetch().then(console.log).catch(console.error);
 
 > [!INFO] See
 > [[Coding tasks]]
+> [[JavaScript]]

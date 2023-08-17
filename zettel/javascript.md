@@ -1,6 +1,6 @@
 ---
 created: 2023.07.26_08:06:55
-updated: 2023.07.26_08:07:16
+updated: 2023.08.17_05:09:09
 ---
 
 #note #programming #javascript
@@ -8,8 +8,7 @@ updated: 2023.07.26_08:07:16
 # javascript
 
 ```dataview
-LIST FROM #programming 
-      AND #javascript 
+LIST FROM #javascript 
 WHERE file.path != this.file.path
 ```
 

@@ -11,3 +11,4 @@ WebSocket connections generally work even if a firewall is in place. This is bec
 
 > [!INFO] See
 > [[Programming]]
+> [[JavaScript]]

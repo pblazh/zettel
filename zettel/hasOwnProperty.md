@@ -1,6 +1,6 @@
 ---
 created: 2023.07.26_07:49:46
-updated: 2023.07.26_08:07:45
+updated: 2023.08.17_05:06:19
 ---
 
 #note #programming #javascript
@@ -37,4 +37,6 @@ try{
 ```
 
 > [!INFO] See
-> [[javascript]]
+> [[JavaScript]]
+
+

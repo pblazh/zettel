@@ -1,46 +1,53 @@
 ---
-created: 2023.08.17_16:13:42
-updated: 2023.08.17_16:13:42
-progress: TODO
+created: 2023.08.17_04:13:39
+updated: 2023.08.17_05:12:24
+progress: DONE
 ---
-#coding-task 
+
+#coding-task #javascript
 
 # Promise cancel
+
 Cancel a running promise
 
 #### Solution:
-Solution description
+
+Use abort controller
 
 ```javaScript
-const runPromise = (job) => {
-  let canceler
-
+const runner = (job) => {
+  const controller = new AbortController()
   return [
-    () =>
-      Promise.race([
-        job(),
-        new Promise((_, reject) => {
-          canceler = reject
-        }),
-      ]),
-    (message) => canceler(message),
+      () => job(controller.signal), 
+      controller.abort.bind(controller),
   ]
 }
 
-const job = () =>
-  new Promise((resolve) => {
-    setTimeout(resolve, 1000, 'eventually')
+const job = (signal) =>
+  new Promise((resolve, reject) => {
+
+    if (signal.aborted) {
+      reject(signal.reason);
+    }
+
+    // Do real job
+    const interval = setTimeout(resolve, 1000000, 'eventually')
+
+    signal.addEventListener('abort', (event) => {
+      clearTimeout(interval)
+      reject(event)
+    })
   })
 
-const [run, cancel] = runPromise(job)
+const [run, cancel] = runner(job)
 
 run()
   .then((m) => console.log('completed', m))
   .catch((m) => console.error('cancelled', m))
 
-cancel('manually')
-
+cancel()
 ```
 
 > [!INFO] See
 > [[Coding tasks]]
+> [[JavaScript]]

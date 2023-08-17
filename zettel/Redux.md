@@ -12,5 +12,5 @@ Redux is a [[State machine]] in disguise as it has a number of possible states a
 The problem is this state machine is indeterministic and it is not that easy to figure out the states transitions diagram from the list of reducers.
 
 > [!INFO] See
-> [[javascript]]
+> [[JavaScript]]
 
