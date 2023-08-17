@@ -1,6 +1,6 @@
 ---
 created: 2023.07.30_10:03:31
-updated: 2023.08.17_07:01:36
+updated: 2023.08.17_08:52:43
 ---
 
 #note #todo
@@ -25,7 +25,7 @@ updated: 2023.08.17_07:01:36
 - [ ] [Использование функций регулярных выражений в PostgreSQL | Хабр](https://habr.com/ru/articles/747934/)
 - [ ] [12 microservices pattern i wish i knew](https://levelup.gitconnected.com/12-microservices-pattern-i-wish-i-knew-before-the-system-design-interview-5c35919f16a2)
 - [ ] [Задачки со вступительных экзаменов в Оксфордский университет? | Хабр](https://habr.com/ru/articles/584420/)
-- [ ] [Modularizing React Applications with Established UI Patterns](https://martinfowler.com/articles/modularizing-react-apps.html)
+- [ ] [Modularizing React Applications with UI Patterns](https://martinfowler.com/articles/modularizing-react-apps.html)
 - [ ] [Serverless Patterns - DEV Community](https://dev.to/aws-builders/serverless-patterns-4439)
 - [ ] [Picturing Git: Conceptions and Misconceptions](https://www.biteinteractive.com/picturing-git-conceptions-and-misconceptions/)
 - [ ] [React useImperativeHandler](https://reactjs.org/docs/hooks-reference.html#usedeferredvalue)
