@@ -1,6 +1,6 @@
 ---
 created: 2023.08.17_04:13:39
-updated: 2023.08.17_05:12:24
+updated: 2023.08.17_07:33:56
 progress: DONE
 ---
 
@@ -12,7 +12,7 @@ Cancel a running promise
 
 #### Solution:
 
-Use abort controller
+Use abort controller. That is also possible to use `Promise.race`, but that way cancelled promise stays in ram.
 
 ```javaScript
 const runner = (job) => {
