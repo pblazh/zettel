@@ -8,7 +8,6 @@ updated: 2023.08.17_04:12:47
 # Programming box
 
 - [ ] learn heap
-- [x] [Open / Close principle](https://www.youtube.com/watch?v=mD9uNzM1FA4) [completion:: 2023-08-09]
 - [ ] Vim Quick Fix list
 - [ ] Write about [[SOLID]]
 - [ ] **infer** in TypeScript
@@ -22,7 +21,6 @@ updated: 2023.08.17_04:12:47
 - [ ] [PostgreSQL Exercises](https://pgexercises.com/)
 - [ ] [Learn MongoDB](https://learn.mongodb.com/)
 - [ ] improve the Revolut job interview task
-- [ ] code debounce
 - [ ] [[MVC#MVVM-C]]  [[MVC#VIPER]]
 - [ ] code memoize with multiple arguments, with weakMap
     - weakMap?
@@ -54,3 +52,5 @@ updated: 2023.08.17_04:12:47
 - [ ] [Категория:Структуры данных — Викиконспекты](https://neerc.ifmo.ru/wiki/index.php?title=%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
 - [ ] [Advanced Python Mastery (course by @dabeaz)](https://github.com/dabeaz-course/python-mastery)
 - [ ] [Learn JavaScript, Front-End Web Development and Node.js | Frontend Masters](https://frontendmasters.com/courses/?q=algorithm)
+- [x] [Open / Close principle](https://www.youtube.com/watch?v=mD9uNzM1FA4) [completion:: 2023-08-09]
+- [x] code debounce
