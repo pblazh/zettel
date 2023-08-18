@@ -1,6 +1,6 @@
 ---
 created: 2023.07.31_06:19:45
-updated: 2023.08.18_06:00:23
+updated: 2023.08.18_10:24:08
 ---
 
 #note #todo
@@ -8,10 +8,10 @@ updated: 2023.08.18_06:00:23
 # Programming box
 
 - [ ] Branding types in TypeScript
+- [ ] **infer** in TypeScript
 - [ ] learn heap
 - [ ] Vim Quick Fix list
 - [ ] Write about [[SOLID]]
-- [ ] **infer** in TypeScript
 - [ ] OOP things in TypeScript (static, override, index signature `[propName: string]: string | number`)
 - [ ] [Extract in TypeScript](https://www.totaltypescript.com/uses-for-extract-type-helper)
 - [ ] Process VS Thread VS Worker
