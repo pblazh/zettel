@@ -5,7 +5,7 @@ updated: 2023.08.17_10:49:57
 
 # Input Box
 
-- [ ] Add a snippet plugin to Vim
+- [x] Add a snippet plugin to Vim [completion:: 2023-08-18]
 - [ ] make a saving account
 - [ ] create a learning plan from the JS job requirements list
     - [ ] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap)
