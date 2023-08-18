@@ -1,6 +1,6 @@
 ---
 created: 2023.08.18_03:44:17
-updated: 2023.08.18_03:48:05
+updated: 2023.08.18_05:59:45
 ---
 
 #note #CS #programming
@@ -9,13 +9,46 @@ updated: 2023.08.18_03:48:05
 
 ## Single Responsibility Principle
 
+The better option would **one reason to change**.
+
+For example here *Urls* has one responsibility, but in case of one service url changed, you have to recompile all the classes:
+
+```mermaid
+classDiagram
+
+class Urls
+Urls : + string url_1
+Urls : + string url_2
+
+class Service_1
+Service_1 : + call(Urls.url_1)
+Urls <|-- Service_1
+
+class UI_1
+UI_1 : - Service_1.call()
+Service_1 <|-- UI_1
+
+class Service_2
+Service_2 : + call(Urls.url_2)
+Urls <|-- Service_2
+
+class UI_2
+UI_2 : - Service_2.call()
+Service_2 <|-- UI_2
+
+```
+
 ## Open / Close Principle
 
 ## Liskov Substitution Principle
 
-[[Covariance and contravariance]]
+You have to be able to use sub-type whenever a super-type is used. But actually it is much complicated. See method parameters and return types in [[Covariance and contravariance]]
 
 ## Interface Segregation Principle
+
+Interface has to be concise and follow a [[#Single Responsibility Principle]]
+
+Another thing that [[Structural typing]] give a better results here then a nominative typing.
 
 ## Dependency Inversion
 

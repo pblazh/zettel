@@ -1,12 +1,13 @@
 ---
 created: 2023.07.31_06:19:45
-updated: 2023.08.17_06:54:44
+updated: 2023.08.18_06:00:23
 ---
 
 #note #todo
 
 # Programming box
 
+- [ ] Branding types in TypeScript
 - [ ] learn heap
 - [ ] Vim Quick Fix list
 - [ ] Write about [[SOLID]]
