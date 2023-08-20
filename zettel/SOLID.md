@@ -1,6 +1,6 @@
 ---
 created: 2023.08.18_03:44:17
-updated: 2023.08.18_05:59:45
+updated: 2023.08.20_12:27:39
 ---
 
 #note #CS #programming
@@ -51,6 +51,8 @@ Interface has to be concise and follow a [[#Single Responsibility Principle]]
 Another thing that [[Structural typing]] give a better results here then a nominative typing.
 
 ## Dependency Inversion
+
+Classical advice is to use *interfaces* instead of *Classes*. Think about [[Structural typing]]!
 
 > [!INFO] See
 > [[Programming]]

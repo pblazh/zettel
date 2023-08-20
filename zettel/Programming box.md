@@ -11,7 +11,7 @@ updated: 2023.08.18_10:24:08
 - [ ] **infer** in TypeScript
 - [ ] learn heap
 - [ ] Vim Quick Fix list
-- [ ] Write about [[SOLID]]
+- [x] Write about [[SOLID]]
 - [ ] OOP things in TypeScript (static, override, index signature `[propName: string]: string | number`)
 - [ ] [Extract in TypeScript](https://www.totaltypescript.com/uses-for-extract-type-helper)
 - [ ] Process VS Thread VS Worker
