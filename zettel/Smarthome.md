@@ -18,13 +18,37 @@ Home made smart home backend
 
 - HomeAssistant is unreliable and the rest is even worse
 
-## More
+## Entities
 
 ```mermaid
 classDiagram
 
 class Device
 Device : + string id
+Device : + string friendly_name
+
+class Flow
+Flow : + string id
+Flow : + string friendly_name
+Flow : + string machine
+Flow : + string step
+
+```
+
+## Arch
+
+```mermaid
+classDiagram
+
+class Main
+Main : + string id
+Main : + string friendly_name
+
+class Flow
+Flow : + string id
+Flow : + string friendly_name
+Flow : + string machine
+Flow : + string step
 
 ```
 
