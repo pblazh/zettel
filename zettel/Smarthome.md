@@ -1,6 +1,6 @@
 ---
 created: 2023.08.21_11:29:18
-updated: 2023.08.21_01:04:02
+updated: 2023.08.21_06:30:16
 ---
 
 ---
@@ -32,7 +32,6 @@ Flow : + string id
 Flow : + string friendly_name
 Flow : + string machine
 Flow : + string step
-
 ```
 
 > [!INFO] See
