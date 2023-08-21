@@ -1,10 +1,12 @@
 ---
+
 kanban-plugin: basic
 created: 2023.08.21_01:04:34
 updated: 2023.08.21_01:23:16
+
 ---
 
-# AWS Certified Developer Associate
+## AWS Certified Developer Associate
 
 - [ ] 1: Course Introduction - AWS Certified Developer Associate
 - [ ] 2: Code & Slides Download
@@ -40,25 +42,21 @@ updated: 2023.08.21_01:23:16
 - [ ] 32: AWS Final Cleanup
 - [ ] 33: Preparing for the Exam - AWS Certified Developer Associate
 - [ ] 34: Congratulations - AWS Certified Developer Associate
-
-
-
 - [ ] AWS architect
-    - [ ] Ultimate AWS Certified Developer Associate 2023 NEW DVA-C02
-    - [ ] Ultimate AWS Certified Developer Associate 2023 NEW DVA-C02
+
 
 ## In progress
 
-- [ ] One
+
 
 ## Done
 
-- [ ] One
+
+
+
 
 %% kanban:settings
-
 ```
 {"kanban-plugin":"basic"}
 ```
-
 %%
