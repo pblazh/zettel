@@ -1,6 +1,6 @@
 ---
 created: 2023.07.31_06:19:45
-updated: 2023.08.18_10:24:08
+updated: 2023.08.24_03:02:00
 ---
 
 #note #todo
@@ -9,7 +9,7 @@ updated: 2023.08.18_10:24:08
 
 - [ ] Branding types in TypeScript
 - [ ] **infer** in TypeScript
-- [ ] learn heap
+- [ ] learn a heap data structure
 - [ ] Vim Quick Fix list
 - [x] Write about [[SOLID]]
 - [ ] OOP things in TypeScript (static, override, index signature `[propName: string]: string | number`)
