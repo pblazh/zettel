@@ -1,12 +1,13 @@
 ---
 created: 2023.07.31_11:17:59
-updated: 2023.07.31_11:20:18
+updated: 2023.08.24_02:49:39
 ---
 
 #note #todo
 
 # Articles to see
 
+- [ ] [[The Vietnam of Computer Science]]
 - [ ] [Map Reduce](app://obsidian.md/zettel/Map%20Reduce.md)
 - [ ] [Chain Replication for Supporting High Throughput and Availability](app://obsidian.md/zettel/Chain%20Replication%20for%20Supporting%20High%20Throughput%20and%20Availability.md)
 - [ ] [The Effect of Education on Religion](app://obsidian.md/zettel/The%20Effect%20of%20Education%20on%20Religion.md)
