@@ -1,10 +1,9 @@
 ---
-
-kanban-plugin: basic
 created: 2023.08.21_01:04:34
-updated: 2023.08.21_01:23:16
-
+updated: 2023.08.25_04:24:22
 ---
+
+# 01 AWS Certified Developer Associate
 
 ## AWS Certified Developer Associate
 
@@ -43,20 +42,3 @@ updated: 2023.08.21_01:23:16
 - [ ] 33: Preparing for the Exam - AWS Certified Developer Associate
 - [ ] 34: Congratulations - AWS Certified Developer Associate
 - [ ] AWS architect
-
-
-## In progress
-
-
-
-## Done
-
-
-
-
-
-%% kanban:settings
-```
-{"kanban-plugin":"basic"}
-```
-%%
