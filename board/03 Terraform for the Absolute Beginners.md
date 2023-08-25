@@ -1,0 +1,127 @@
+---
+
+kanban-plugin: basic
+created: 2023.08.21_01:04:34
+updated: 2023.08.25_03:51:07
+
+---
+
+## 03 Terraform for the Absolute Beginners
+
+- [ ] Section 3: Getting Started with Terraform
+- [ ] 7. Installing Terraform
+- [ ] 8. HashiCorp Configuraton Language (HCL) Basics
+- [ ] 9. Update and Destroy Infrastructure
+- [ ] 10. Lab Intro
+- [ ] 11. Demo: Accessing Labs
+- [ ] 12. Accessing the Labs
+- [ ] 13. Lab: HCL Basics
+- [ ] Section 4: Terraform Basics
+- [ ] 14. Using Terraform Providers
+- [ ] 15. Configuration Directory
+- [ ] 16. Lab: Terraform Providers
+- [ ] 17. Multiple Providers
+- [ ] 18. Lab: Multiple Providers
+- [ ] 19. Using Input Variables
+- [ ] 20. Understanding the Variable Block
+- [ ] 21. Lab: Variables
+- [ ] 22. Using Variables in Terraform
+- [ ] 23. Lab: Using Variables in terraform
+- [ ] 24. Resource Attributes
+- [ ] 25. Lab: Resource Attributes
+- [ ] 26. Resource Dependencies
+- [ ] 27. Lab: Resource Dependencies
+- [ ] 28. Output Variables
+- [ ] 29. Lab: Output Variables
+- [ ] Section 5: Terraform State
+- [ ] 30. Introduction to Terraform State
+- [ ] 31. Purpose of State
+- [ ] 32. Lab: Terraform State
+- [ ] 33. Terraform State Considerations
+- [ ] Section 6: Working with Terraform
+- [ ] 34. Terraform Commands
+- [ ] 35. Lab: Terraform Commands
+- [ ] 36. Mutable vs Immutable Infrastructure
+- [ ] 37. LifeCycle Rules
+- [ ] 38. Lab: Lifecycle Rules
+- [ ] 39. Datasources
+- [ ] 40. Lab: Datasources
+- [ ] 41. Meta-Arguments
+- [ ] 42. Count
+- [ ] 43. for-each
+- [ ] 44. Lab: Count and for each
+- [ ] 45. Version Constraints
+- [ ] 46. Lab: Version Constraints
+- [ ] Section 7: Terraform with AWS
+- [ ] 47. Getting Started with AWS
+- [ ] 48. Demo Setup an AWS Account
+- [ ] 49. Introduction to IAM
+- [ ] 50. Demo IAM
+- [ ] 51. Programmatic Access
+- [ ] 52. Lab: AWS CLI and IAM
+- [ ] 53. AWS IAM with Terraform
+- [ ] 54. IAM Policies with Terraform
+- [ ] 55. Lab: IAM with Terraform
+- [ ] 56. Introduction to AWS S3
+- [ ] 57. S3 with Terraform
+- [ ] 58. Lab: S3
+- [ ] 59. Introduction to DynamoDB
+- [ ] 60. Demo Dynamodb
+- [ ] 61. DynamoDB with Terraform
+- [ ] 62. Lab: DynamoDB
+- [ ] Section 8: Remote State
+- [ ] 63. What is Remote State and State Locking?
+- [ ] 64. Remote Backends with S3
+- [ ] 65. Lab: Remote State
+- [ ] 66. Terraform State Commands
+- [ ] 67. Lab: Terraform State Commands
+- [ ] Section 9: Terraform Provisioners
+- [ ] 68. Introduction to AWS EC2 (optional)
+- [ ] 69. Demo: Deploying an EC2 Instance (optional)
+- [ ] 70. AWS EC2 with Terraform
+- [ ] 71. Terraform Provisioners
+- [ ] 72. Provisioner Behaviour
+- [ ] 73. Lab: AWS EC2 and Provisioners
+- [ ] 74. Considerations with Provisioners
+- [ ] Section 10: Terraform Import, Tainting Resources and Deubugging
+- [ ] 75. Terraform Taint
+- [ ] 76. Debugging
+- [ ] 77. Lab: Taint and Debugging
+- [ ] 78. Terraform Import
+- [ ] 79. Lab: Terraform Import
+- [ ] Section 11: Terraform Modules
+- [ ] 80. What are modules?
+- [ ] 81. Creating and Using a Module
+- [ ] 82. Using Modules from the Registry
+- [ ] 83. Lab: Terraform Modules
+- [ ] Section 12: Terraform Functions and Conditional Expressions
+- [ ] 84. More Terraform Functions
+- [ ] 85. Conditional Expressions
+- [ ] 86. Lab: Functions and Conditional Expressions
+- [ ] 87. Terraform Workspaces (OSS)
+- [ ] 88. Lab: terraform Workspaces
+
+
+## In progress
+
+- [x] Section 1: Introduction
+- [x] 1. Course Introduction
+- [x] 2. Download Presentation Deck
+- [x] 3. Join Our Community
+- [x] Section 2: Introduction to Infrastructure as Code
+- [x] 4. Challenges with Traditional IT Infrastructure
+- [x] 5. Types of IAC Tools
+- [x] 6. Why Terraform?
+
+
+## Done
+
+
+
+
+
+%% kanban:settings
+```
+{"kanban-plugin":"basic"}
+```
+%%
