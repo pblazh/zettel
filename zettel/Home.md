@@ -1,6 +1,6 @@
 ---
 created: 2023.07.14_12:22:05
-updated: 2023.08.25_04:55:01
+updated: 2023.08.25_05:45:38
 ---
 
 # Home
@@ -41,24 +41,6 @@ LIMIT 5
 ```
 
 ## Udemy
-
-### [[01 AWS Certified Developer Associate]]
-
-```dataview
-TASK
-WHERE !completed
-AND file.name = "01 AWS Certified Developer Associate"
-LIMIT 1
-```
-
-### [[02 SQL and PostgreSQL]]
-
-```dataview
-TASK
-WHERE !completed
-AND file.name = "02 SQL and PostgreSQL"
-LIMIT 1
-```
 
 ### [[03 Terraform for the Absolute Beginners]]
 
