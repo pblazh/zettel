@@ -20,11 +20,11 @@ updated: 2023.08.25_04:58:09
 ## Section 3: Getting Started with Terraform
 
 - [x] 7: Installing Terraform [completion:: 2023-08-25]
-- [ ] 8: HashiCorp Configuraton Language (HCL) Basics
-- [ ] 9: Update and Destroy Infrastructure
-- [ ] 10: Lab Intro
-- [ ] 11: Demo: Accessing Labs
-- [ ] 12: Accessing the Labs
+- [x] 8: HashiCorp Configuraton Language (HCL) Basics [completion:: 2023-08-25]
+- [x] 9: Update and Destroy Infrastructure [completion:: 2023-08-25]
+- [x] 10: Lab Intro [completion:: 2023-08-25]
+- [x] 11: Demo: Accessing Labs [completion:: 2023-08-25]
+- [x] 12: Accessing the Labs [completion:: 2023-08-25]
 - [ ] 13: Lab: HCL Basics
 
 ## Section 4: Terraform Basics
