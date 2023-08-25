@@ -25,7 +25,7 @@ updated: 2023.08.25_04:58:09
 - [x] 10: Lab Intro [completion:: 2023-08-25]
 - [x] 11: Demo: Accessing Labs [completion:: 2023-08-25]
 - [x] 12: Accessing the Labs [completion:: 2023-08-25]
-- [ ] 13: Lab: HCL Basics
+- [x] 13: Lab: HCL Basics [completion:: 2023-08-25]
 
 ## Section 4: Terraform Basics
 
