@@ -51,8 +51,8 @@ updated: 2023.08.26_04:24:56
     - [x] 33: Terraform State Considerations [completion:: 2023-08-26]
 
 - [ ] Section 6: Working with Terraform
-    - [ ] 34: Terraform Commands
-    - [ ] 35: Lab: Terraform Commands
+    - [x] 34: Terraform Commands [completion:: 2023-08-26]
+    - [x] 35: Lab: Terraform Commands [completion:: 2023-08-26]
     - [ ] 36: Mutable vs Immutable Infrastructure
     - [ ] 37: LifeCycle Rules
     - [ ] 38: Lab: Lifecycle Rules
