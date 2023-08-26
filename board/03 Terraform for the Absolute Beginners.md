@@ -29,7 +29,7 @@ updated: 2023.08.25_04:58:09
 
 ## Section 4: Terraform Basics
 
-- [ ] 14: Using Terraform Providers
+- [x] 14: Using Terraform Providers [completion:: 2023-08-26]
 - [ ] 15: Configuration Directory
 - [ ] 16: Lab: Terraform Providers
 - [ ] 17: Multiple Providers
