@@ -45,7 +45,7 @@ updated: 2023.08.26_04:24:56
     - [x] 29: Lab: Output Variables [completion:: 2023-08-26]
 
 - [ ] Section 5: Terraform State
-    - [ ] 30: Introduction to Terraform State
+    - [x] 30: Introduction to Terraform State [completion:: 2023-08-26]
     - [ ] 31: Purpose of State
     - [ ] 32: Lab: Terraform State
     - [ ] 33: Terraform State Considerations
