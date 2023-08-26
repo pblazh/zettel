@@ -1,130 +1,120 @@
 ---
 created: 2023.08.21_01:04:34
-updated: 2023.08.25_04:58:09
+updated: 2023.08.26_04:24:56
 ---
 
 # 03 Terraform for the Absolute Beginners
 
-## Section 1: Introduction
+- [x] Section 1: Introduction [completion:: 2023-08-26]
+    - [x] 1: Course Introduction [completion:: 2023-08-26]
+    - [x] 2: Download Presentation Deck [completion:: 2023-08-26]
+    - [x] 3: Join Our Community [completion:: 2023-08-26]
 
-- [x] 1: Course Introduction [completion:: 2023-08-25]
-- [x] 2: Download Presentation Deck [completion:: 2023-08-25]
-- [x] 3: Join Our Community [completion:: 2023-08-25]
+- [x] Section 2: Introduction to Infrastructure as Code [completion:: 2023-08-26]
+    - [x] 4: Challenges with Traditional IT Infrastructure [completion:: 2023-08-26]
+    - [x] 5: Types of IAC Tools [completion:: 2023-08-26]
+    - [x] 6: Why Terraform? [completion:: 2023-08-26]
 
-## Section 2: Introduction to Infrastructure as Code
 
-- [x] 4: Challenges with Traditional IT Infrastructure [completion:: 2023-08-25]
-- [x] 5: Types of IAC Tools [completion:: 2023-08-25]
-- [x] 6: Why Terraform? [completion:: 2023-08-25]
+- [x] Section 3: Getting Started with Terraform [completion:: 2023-08-26]
+    - [x] 7: Installing Terraform [completion:: 2023-08-26]
+    - [x] 8: HashiCorp Configuraton Language (HCL) Basics [completion:: 2023-08-26]
+    - [x] 9: Update and Destroy Infrastructure [completion:: 2023-08-26]
+    - [x] 10: Lab Intro [completion:: 2023-08-26]
+    - [x] 11: Demo: Accessing Labs [completion:: 2023-08-26]
+    - [x] 12: Accessing the Labs [completion:: 2023-08-26]
+    - [x] 13: Lab: HCL Basics [completion:: 2023-08-26]
 
-## Section 3: Getting Started with Terraform
 
-- [x] 7: Installing Terraform [completion:: 2023-08-25]
-- [x] 8: HashiCorp Configuraton Language (HCL) Basics [completion:: 2023-08-25]
-- [x] 9: Update and Destroy Infrastructure [completion:: 2023-08-25]
-- [x] 10: Lab Intro [completion:: 2023-08-25]
-- [x] 11: Demo: Accessing Labs [completion:: 2023-08-25]
-- [x] 12: Accessing the Labs [completion:: 2023-08-25]
-- [x] 13: Lab: HCL Basics [completion:: 2023-08-25]
+- [x] Section 4: Terraform Basics [completion:: 2023-08-26]
+    - [x] 14: Using Terraform Providers [completion:: 2023-08-26]
+    - [x] 15: Configuration Directory [completion:: 2023-08-26]
+    - [x] 16: Lab: Terraform Providers [completion:: 2023-08-26]
+    - [x] 17: Multiple Providers [completion:: 2023-08-26]
+    - [x] 18: Lab: Multiple Providers [completion:: 2023-08-26]
+    - [x] 19: Using Input Variables [completion:: 2023-08-26]
+    - [x] 20: Understanding the Variable Block [completion:: 2023-08-26]
+    - [x] 21: Lab: Variables [completion:: 2023-08-26]
+    - [x] 22: Using Variables in Terraform [completion:: 2023-08-26]
+    - [x] 23: Lab: Using Variables in terraform [completion:: 2023-08-26]
+    - [x] 24: Resource Attributes [completion:: 2023-08-26]
+    - [x] 25: Lab: Resource Attributes [completion:: 2023-08-26]
+    - [x] 26: Resource Dependencies [completion:: 2023-08-26]
+    - [x] 27: Lab: Resource Dependencies [completion:: 2023-08-26]
+    - [x] 28: Output Variables [completion:: 2023-08-26]
+    - [x] 29: Lab: Output Variables [completion:: 2023-08-26]
 
-## Section 4: Terraform Basics
+- [ ] Section 5: Terraform State
+    - [ ] 30: Introduction to Terraform State
+    - [ ] 31: Purpose of State
+    - [ ] 32: Lab: Terraform State
+    - [ ] 33: Terraform State Considerations
 
-- [x] 14: Using Terraform Providers [completion:: 2023-08-26]
-- [ ] 15: Configuration Directory
-- [ ] 16: Lab: Terraform Providers
-- [ ] 17: Multiple Providers
-- [ ] 18: Lab: Multiple Providers
-- [ ] 19: Using Input Variables
-- [ ] 20: Understanding the Variable Block
-- [ ] 21: Lab: Variables
-- [ ] 22: Using Variables in Terraform
-- [ ] 23: Lab: Using Variables in terraform
-- [ ] 24: Resource Attributes
-- [ ] 25: Lab: Resource Attributes
-- [ ] 26: Resource Dependencies
-- [ ] 27: Lab: Resource Dependencies
-- [ ] 28: Output Variables
-- [ ] 29: Lab: Output Variables
+- [ ] Section 6: Working with Terraform
+    - [ ] 34: Terraform Commands
+    - [ ] 35: Lab: Terraform Commands
+    - [ ] 36: Mutable vs Immutable Infrastructure
+    - [ ] 37: LifeCycle Rules
+    - [ ] 38: Lab: Lifecycle Rules
+    - [ ] 39: Datasources
+    - [ ] 40: Lab: Datasources
+    - [ ] 41: Meta-Arguments
+    - [ ] 42: Count
+    - [ ] 43: for-each
+    - [ ] 44: Lab: Count and for each
+    - [ ] 45: Version Constraints
+    - [ ] 46: Lab: Version Constraints
 
-## Section 5: Terraform State
+- [ ] Section 7: Terraform with AWS
+    - [ ] 47: Getting Started with AWS
+    - [ ] 48: Demo Setup an AWS Account
+    - [ ] 49: Introduction to IAM
+    - [ ] 50: Demo IAM
+    - [ ] 51: Programmatic Access
+    - [ ] 52: Lab: AWS CLI and IAM
+    - [ ] 53: AWS IAM with Terraform
+    - [ ] 54: IAM Policies with Terraform
+    - [ ] 55: Lab: IAM with Terraform
+    - [ ] 56: Introduction to AWS S3
+    - [ ] 57: S3 with Terraform
+    - [ ] 58: Lab: S3
+    - [ ] 59: Introduction to DynamoDB
+    - [ ] 60: Demo Dynamodb
+    - [ ] 61: DynamoDB with Terraform
+    - [ ] 62: Lab: DynamoDB
 
-- [ ] 30: Introduction to Terraform State
-- [ ] 31: Purpose of State
-- [ ] 32: Lab: Terraform State
-- [ ] 33: Terraform State Considerations
+- [ ] Section 8: Remote State
+    - [ ] 63: What is Remote State and State Locking?
+    - [ ] 64: Remote Backends with S3
+    - [ ] 65: Lab: Remote State
+    - [ ] 66: Terraform State Commands
+    - [ ] 67: Lab: Terraform State Commands
 
-## Section 6: Working with Terraform
+- [ ] Section 9: Terraform Provisioners
+    - [ ] 68: Introduction to AWS EC2 (optional)
+    - [ ] 69: Demo: Deploying an EC2 Instance (optional)
+    - [ ] 70: AWS EC2 with Terraform
+    - [ ] 71: Terraform Provisioners
+    - [ ] 72: Provisioner Behaviour
+    - [ ] 73: Lab: AWS EC2 and Provisioners
+    - [ ] 74: Considerations with Provisioners
 
-- [ ] 34: Terraform Commands
-- [ ] 35: Lab: Terraform Commands
-- [ ] 36: Mutable vs Immutable Infrastructure
-- [ ] 37: LifeCycle Rules
-- [ ] 38: Lab: Lifecycle Rules
-- [ ] 39: Datasources
-- [ ] 40: Lab: Datasources
-- [ ] 41: Meta-Arguments
-- [ ] 42: Count
-- [ ] 43: for-each
-- [ ] 44: Lab: Count and for each
-- [ ] 45: Version Constraints
-- [ ] 46: Lab: Version Constraints
+- [ ] Section 10: Terraform Import, Tainting Resources and Deubugging
+    - [ ] 75: Terraform Taint
+    - [ ] 76: Debugging
+    - [ ] 77: Lab: Taint and Debugging
+    - [ ] 78: Terraform Import
+    - [ ] 79: Lab: Terraform Import
 
-## Section 7: Terraform with AWS
+- [ ] Section 11: Terraform Modules
+    - [ ] 80: What are modules?
+    - [ ] 81: Creating and Using a Module
+    - [ ] 82: Using Modules from the Registry
+    - [ ] 83: Lab: Terraform Modules
 
-- [ ] 47: Getting Started with AWS
-- [ ] 48: Demo Setup an AWS Account
-- [ ] 49: Introduction to IAM
-- [ ] 50: Demo IAM
-- [ ] 51: Programmatic Access
-- [ ] 52: Lab: AWS CLI and IAM
-- [ ] 53: AWS IAM with Terraform
-- [ ] 54: IAM Policies with Terraform
-- [ ] 55: Lab: IAM with Terraform
-- [ ] 56: Introduction to AWS S3
-- [ ] 57: S3 with Terraform
-- [ ] 58: Lab: S3
-- [ ] 59: Introduction to DynamoDB
-- [ ] 60: Demo Dynamodb
-- [ ] 61: DynamoDB with Terraform
-- [ ] 62: Lab: DynamoDB
-
-## Section 8: Remote State
-
-- [ ] 63: What is Remote State and State Locking?
-- [ ] 64: Remote Backends with S3
-- [ ] 65: Lab: Remote State
-- [ ] 66: Terraform State Commands
-- [ ] 67: Lab: Terraform State Commands
-
-## Section 9: Terraform Provisioners
-
-- [ ] 68: Introduction to AWS EC2 (optional)
-- [ ] 69: Demo: Deploying an EC2 Instance (optional)
-- [ ] 70: AWS EC2 with Terraform
-- [ ] 71: Terraform Provisioners
-- [ ] 72: Provisioner Behaviour
-- [ ] 73: Lab: AWS EC2 and Provisioners
-- [ ] 74: Considerations with Provisioners
-
-## Section 10: Terraform Import, Tainting Resources and Deubugging
-
-- [ ] 75: Terraform Taint
-- [ ] 76: Debugging
-- [ ] 77: Lab: Taint and Debugging
-- [ ] 78: Terraform Import
-- [ ] 79: Lab: Terraform Import
-
-## Section 11: Terraform Modules
-
-- [ ] 80: What are modules?
-- [ ] 81: Creating and Using a Module
-- [ ] 82: Using Modules from the Registry
-- [ ] 83: Lab: Terraform Modules
-
-## Section 12: Terraform Functions and Conditional Expressions
-
-- [ ] 84: More Terraform Functions
-- [ ] 85: Conditional Expressions
-- [ ] 86: Lab: Functions and Conditional Expressions
-- [ ] 87: Terraform Workspaces (OSS)
-- [ ] 88: Lab: terraform Workspaces
+- [ ] Section 12: Terraform Functions and Conditional Expressions
+    - [ ] 84: More Terraform Functions
+    - [ ] 85: Conditional Expressions
+    - [ ] 86: Lab: Functions and Conditional Expressions
+    - [ ] 87: Terraform Workspaces (OSS)
+    - [ ] 88: Lab: terraform Workspaces
