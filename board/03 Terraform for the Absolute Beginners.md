@@ -54,10 +54,10 @@ updated: 2023.08.26_04:24:56
     - [x] 34: Terraform Commands [completion:: 2023-08-26]
     - [x] 35: Lab: Terraform Commands [completion:: 2023-08-26]
     - [x] 36: Mutable vs Immutable Infrastructure [completion:: 2023-08-27]
-    - [ ] 37: LifeCycle Rules
-    - [ ] 38: Lab: Lifecycle Rules
-    - [ ] 39: Datasources
-    - [ ] 40: Lab: Datasources
+    - [x] 37: LifeCycle Rules [completion:: 2023-08-27]
+    - [x] 38: Lab: Lifecycle Rules [completion:: 2023-08-27]
+    - [x] 39: Datasources [completion:: 2023-08-27]
+    - [x] 40: Lab: Datasources [completion:: 2023-08-27]
     - [ ] 41: Meta-Arguments
     - [ ] 42: Count
     - [ ] 43: for-each
