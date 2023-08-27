@@ -67,8 +67,8 @@ updated: 2023.08.26_04:24:56
 
 - [ ] Section 7: Terraform with AWS
     - [x] 47: Getting Started with AWS [completion:: 2023-08-27]
-    - [ ] 48: Demo Setup an AWS Account
-    - [ ] 49: Introduction to IAM
+    - [x] 48: Demo Setup an AWS Account [completion:: 2023-08-27]
+    - [x] 49: Introduction to IAM [completion:: 2023-08-27]
     - [ ] 50: Demo IAM
     - [ ] 51: Programmatic Access
     - [ ] 52: Lab: AWS CLI and IAM
