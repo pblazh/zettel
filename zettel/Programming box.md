@@ -7,7 +7,7 @@ updated: 2023.08.24_03:02:00
 
 # Programming box
 
-- [ ] Branding types in TypeScript
+- [x] Branding types in TypeScript [completion:: 2023-08-27]
 - [ ] **infer** in TypeScript
 - [ ] learn a heap data structure
 - [ ] Vim Quick Fix list
