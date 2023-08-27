@@ -50,20 +50,20 @@ updated: 2023.08.26_04:24:56
     - [x] 32: Lab: Terraform State [completion:: 2023-08-26]
     - [x] 33: Terraform State Considerations [completion:: 2023-08-26]
 
-- [ ] Section 6: Working with Terraform
-    - [x] 34: Terraform Commands [completion:: 2023-08-26]
-    - [x] 35: Lab: Terraform Commands [completion:: 2023-08-26]
+- [x] Section 6: Working with Terraform [completion:: 2023-08-27]
+    - [x] 34: Terraform Commands [completion:: 2023-08-27]
+    - [x] 35: Lab: Terraform Commands [completion:: 2023-08-27]
     - [x] 36: Mutable vs Immutable Infrastructure [completion:: 2023-08-27]
     - [x] 37: LifeCycle Rules [completion:: 2023-08-27]
     - [x] 38: Lab: Lifecycle Rules [completion:: 2023-08-27]
     - [x] 39: Datasources [completion:: 2023-08-27]
     - [x] 40: Lab: Datasources [completion:: 2023-08-27]
-    - [ ] 41: Meta-Arguments
-    - [ ] 42: Count
-    - [ ] 43: for-each
-    - [ ] 44: Lab: Count and for each
-    - [ ] 45: Version Constraints
-    - [ ] 46: Lab: Version Constraints
+    - [x] 41: Meta-Arguments [completion:: 2023-08-27]
+    - [x] 42: Count [completion:: 2023-08-27]
+    - [x] 43: for-each [completion:: 2023-08-27]
+    - [x] 44: Lab: Count and for each [completion:: 2023-08-27]
+    - [x] 45: Version Constraints [completion:: 2023-08-27]
+    - [x] 46: Lab: Version Constraints [completion:: 2023-08-27]
 
 - [ ] Section 7: Terraform with AWS
     - [ ] 47: Getting Started with AWS
