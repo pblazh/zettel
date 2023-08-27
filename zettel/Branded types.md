@@ -1,13 +1,13 @@
 ---
 created: 2023.08.27_10:11:39
-updated: 2023.08.27_10:27:43
+updated: 2023.08.27_01:53:58
 ---
 
 #note #programming #typescript
 
 # Branded types
 
-Gives a possibility to distinguish the origin of a value. And overcome some permissiveness of a structural typing.
+Gives a possibility to distinguish the origin of a value. And overcome some permissiveness of a [[Structural typing]].
 
 ```typeScript
 const brand = Symbol('brand')
