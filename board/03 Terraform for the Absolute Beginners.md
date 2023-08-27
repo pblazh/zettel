@@ -53,7 +53,7 @@ updated: 2023.08.26_04:24:56
 - [ ] Section 6: Working with Terraform
     - [x] 34: Terraform Commands [completion:: 2023-08-26]
     - [x] 35: Lab: Terraform Commands [completion:: 2023-08-26]
-    - [ ] 36: Mutable vs Immutable Infrastructure
+    - [x] 36: Mutable vs Immutable Infrastructure [completion:: 2023-08-27]
     - [ ] 37: LifeCycle Rules
     - [ ] 38: Lab: Lifecycle Rules
     - [ ] 39: Datasources
