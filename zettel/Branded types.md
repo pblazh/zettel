@@ -1,6 +1,6 @@
 ---
 created: 2023.08.27_10:11:39
-updated: 2023.08.27_10:22:36
+updated: 2023.08.27_10:27:43
 ---
 
 #note #programming #typescript
@@ -31,6 +31,26 @@ printAge(weight)
 
 // @ts-expect-error
 printAge(8)
+```
+
+The main idea is preventing misuse of value of same base type.
+
+```typeScript
+function printAgeAndWeight(age:number, weight: number){
+    console.log(`Age is ${age} and weight is ${weight}`)
+}
+
+function printAgeAndWeightImproved(age:Age, weight: Weight){
+    console.log(`Age is ${age} and weight is ${weight}`)
+}
+
+const age: Age = 8 as Age
+const weight: Weight = 8 as Weight
+
+printAgeAndWeight(weight, age)
+// @ts-expect-error
+printAgeAndWeightImproved(weight, age)
+
 ```
 
 > [!INFO] See
