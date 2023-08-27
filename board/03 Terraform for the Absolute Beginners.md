@@ -66,7 +66,7 @@ updated: 2023.08.26_04:24:56
     - [x] 46: Lab: Version Constraints [completion:: 2023-08-27]
 
 - [ ] Section 7: Terraform with AWS
-    - [ ] 47: Getting Started with AWS
+    - [x] 47: Getting Started with AWS [completion:: 2023-08-27]
     - [ ] 48: Demo Setup an AWS Account
     - [ ] 49: Introduction to IAM
     - [ ] 50: Demo IAM
