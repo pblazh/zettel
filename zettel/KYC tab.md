@@ -1,6 +1,6 @@
 ---
 created: 2023.08.28_07:12:09
-updated: 2023.08.28_08:36:44
+updated: 2023.08.28_10:14:33
 ---
 
 #note #project
@@ -36,13 +36,19 @@ The goal of this Epic is to following issues:
 
 ## Product Requirements
 
-- Agent should be able to easily switch from the KYC transaction in the Portal to the KYC tab
+- A KYC agent should be able to easily switch from the KYC transaction in the Portal to the KYC tab and see the most appropriate element / transaction
+- A KYC agent should be able to create a new transaction of a desired type manually.
+- When and only when KYC transaction could be seen on a portal it has to have a direct link on it.
 
 ## Design Requirements
 
+- [[KYC tab]] uses a most recent version of UI-kit
+- Element entities has to display data in most informative way depending on [[Element]] and data available
+- Every transaction has to be displayed only once. If no, it is to be clear where are different transactions, and there is a duplicate.
+- There has to be a bird eye view on a full history of KYC of a user.
+
 ## Engineering Requirements
 
-- [[KYC tab]] uses a most recent version of UI-kit
 - [[KYC tab]] is a micro-frontend  and could be deployed independently of the back-office monolith
 - It is possible to have an old and a new version simultaneously to do A/B testing
 
@@ -54,13 +60,17 @@ The goal of this Epic is to following issues:
 
 ## Glossary
 
+#### KYC portal
+
+KYC portal is a part in the back-office to process incoming KYC transactions.: <https://backoffice.revolut.codes/kyc/portal>
+
 #### KYC tab
 
 The KYC tab is a part of a user profile in the back-office, for example: <https://backoffice.revolut.codes/users/05ac45b0-9f8e-45ed-8e42-8642c8f03be8/kyc.>
 
-#### KYC portal
+#### Element
 
-KYC portal is a part in the back-office to process incoming KYC transactions.: <https://backoffice.revolut.codes/kyc/portal>
+An element is a type of a check KYC transaction is used for ie. Identity, Right to remain, Address, Age etc
 
 > [!INFO] See
 > [[Projects]]
