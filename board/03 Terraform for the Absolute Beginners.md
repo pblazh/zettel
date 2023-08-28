@@ -65,23 +65,23 @@ updated: 2023.08.26_04:24:56
     - [x] 45: Version Constraints [completion:: 2023-08-27]
     - [x] 46: Lab: Version Constraints [completion:: 2023-08-27]
 
-- [ ] Section 7: Terraform with AWS
-    - [x] 47: Getting Started with AWS [completion:: 2023-08-27]
-    - [x] 48: Demo Setup an AWS Account [completion:: 2023-08-27]
-    - [x] 49: Introduction to IAM [completion:: 2023-08-27]
+- [x] Section 7: Terraform with AWS [completion:: 2023-08-28]
+    - [x] 47: Getting Started with AWS [completion:: 2023-08-28]
+    - [x] 48: Demo Setup an AWS Account [completion:: 2023-08-28]
+    - [x] 49: Introduction to IAM [completion:: 2023-08-28]
     - [x] 50: Demo IAM [completion:: 2023-08-28]
     - [x] 51: Programmatic Access [completion:: 2023-08-28]
     - [x] 52: Lab: AWS CLI and IAM [completion:: 2023-08-28]
     - [x] 53: AWS IAM with Terraform [completion:: 2023-08-28]
     - [x] 54: IAM Policies with Terraform [completion:: 2023-08-28]
     - [x] 55: Lab: IAM with Terraform [completion:: 2023-08-28]
-    - [ ] 56: Introduction to AWS S3
-    - [ ] 57: S3 with Terraform
-    - [ ] 58: Lab: S3
-    - [ ] 59: Introduction to DynamoDB
-    - [ ] 60: Demo Dynamodb
-    - [ ] 61: DynamoDB with Terraform
-    - [ ] 62: Lab: DynamoDB
+    - [x] 56: Introduction to AWS S3 [completion:: 2023-08-28]
+    - [x] 57: S3 with Terraform [completion:: 2023-08-28]
+    - [x] 58: Lab: S3 [completion:: 2023-08-28]
+    - [x] 59: Introduction to DynamoDB [completion:: 2023-08-28]
+    - [x] 60: Demo Dynamodb [completion:: 2023-08-28]
+    - [x] 61: DynamoDB with Terraform [completion:: 2023-08-28]
+    - [x] 62: Lab: DynamoDB [completion:: 2023-08-28]
 
 - [ ] Section 8: Remote State
     - [ ] 63: What is Remote State and State Locking?
