@@ -1,6 +1,6 @@
 ---
 created: 2023.07.14_12:22:05
-updated: 2023.08.27_03:12:37
+updated: 2023.08.28_07:15:53
 ---
 
 # Home
@@ -38,6 +38,14 @@ TASK
 WHERE !completed
 AND file.name = "Programming box"
 LIMIT 5
+```
+
+## Projects
+
+```dataview
+LIST FROM "zettel" AND #project 
+SORT updated DESC, file.mtime DESC 
+GROUP BY file.link
 ```
 
 ## Udemy
@@ -131,10 +139,4 @@ LIMIT 3
 TABLE FROM "zettel" 
 SORT updated DESC, file.mtime DESC 
 LIMIT 10
-```
-
-```text
-TASK
-WHERE !completed
-GROUP BY file.link
 ```

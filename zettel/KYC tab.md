@@ -1,0 +1,66 @@
+---
+created: 2023.08.28_07:12:09
+updated: 2023.08.28_08:36:44
+---
+
+#note #project
+
+# KYC tab
+
+## Introduction
+
+The goal of this epic is to improve the existing [[KYC tab#KYC tab#KYC tab|KYC tab]], which is an important part of a back-office and heavily used by KYC and QC agents, but in a quite bad shape.
+
+### Background
+
+[[KYC tab#KYC tab#KYC tab|KYC tab]] is used by KYC an QC agents to analyse the full KYC background of a customer, however they have different goals.
+
+For the KYC agent it is important to be able to get a piece of information missed in the KYC portal, to make a decision is a transaction being processed correct.
+
+For the QC agents it has to be full source of information related to the KYC process of a given user.
+
+### Problem Statement
+
+The goal of this Epic is to following issues:
+
+- Information on the KYC tab is misleading
+- Some pieces of information are difficult to find
+- KYC tab is inconvenient to use
+>
+
+### Desired Outcome
+
+> All users will achieve benefit ‘Z’ by a (unit of measure — %, ratio etc.) when using the new functionality that was introduce by ‘Y’ feature or fixed by solving ‘X’ issue.
+
+### Value to Customer, Business or Other
+
+## Product Requirements
+
+- Agent should be able to easily switch from the KYC transaction in the Portal to the KYC tab
+
+## Design Requirements
+
+## Engineering Requirements
+
+- [[KYC tab]] uses a most recent version of UI-kit
+- [[KYC tab]] is a micro-frontend  and could be deployed independently of the back-office monolith
+- It is possible to have an old and a new version simultaneously to do A/B testing
+
+## Feature Impact Table
+
+> Which existing features it is going to impact
+
+## Key Questions & Decisions
+
+## Glossary
+
+#### KYC tab
+
+The KYC tab is a part of a user profile in the back-office, for example: <https://backoffice.revolut.codes/users/05ac45b0-9f8e-45ed-8e42-8642c8f03be8/kyc.>
+
+#### KYC portal
+
+KYC portal is a part in the back-office to process incoming KYC transactions.: <https://backoffice.revolut.codes/kyc/portal>
+
+> [!INFO] See
+> [[Projects]]
