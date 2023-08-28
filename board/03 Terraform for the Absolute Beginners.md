@@ -69,12 +69,12 @@ updated: 2023.08.26_04:24:56
     - [x] 47: Getting Started with AWS [completion:: 2023-08-27]
     - [x] 48: Demo Setup an AWS Account [completion:: 2023-08-27]
     - [x] 49: Introduction to IAM [completion:: 2023-08-27]
-    - [ ] 50: Demo IAM
-    - [ ] 51: Programmatic Access
-    - [ ] 52: Lab: AWS CLI and IAM
-    - [ ] 53: AWS IAM with Terraform
-    - [ ] 54: IAM Policies with Terraform
-    - [ ] 55: Lab: IAM with Terraform
+    - [x] 50: Demo IAM [completion:: 2023-08-28]
+    - [x] 51: Programmatic Access [completion:: 2023-08-28]
+    - [x] 52: Lab: AWS CLI and IAM [completion:: 2023-08-28]
+    - [x] 53: AWS IAM with Terraform [completion:: 2023-08-28]
+    - [x] 54: IAM Policies with Terraform [completion:: 2023-08-28]
+    - [x] 55: Lab: IAM with Terraform [completion:: 2023-08-28]
     - [ ] 56: Introduction to AWS S3
     - [ ] 57: S3 with Terraform
     - [ ] 58: Lab: S3
