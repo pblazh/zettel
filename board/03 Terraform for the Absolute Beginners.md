@@ -83,12 +83,12 @@ updated: 2023.08.26_04:24:56
     - [x] 61: DynamoDB with Terraform [completion:: 2023-08-28]
     - [x] 62: Lab: DynamoDB [completion:: 2023-08-28]
 
-- [ ] Section 8: Remote State
-    - [ ] 63: What is Remote State and State Locking?
-    - [ ] 64: Remote Backends with S3
-    - [ ] 65: Lab: Remote State
-    - [ ] 66: Terraform State Commands
-    - [ ] 67: Lab: Terraform State Commands
+- [x] Section 8: Remote State [completion:: 2023-08-28]
+    - [x] 63: What is Remote State and State Locking? [completion:: 2023-08-28]
+    - [x] 64: Remote Backends with S3 [completion:: 2023-08-28]
+    - [x] 65: Lab: Remote State [completion:: 2023-08-28]
+    - [x] 66: Terraform State Commands [completion:: 2023-08-28]
+    - [x] 67: Lab: Terraform State Commands [completion:: 2023-08-28]
 
 - [ ] Section 9: Terraform Provisioners
     - [ ] 68: Introduction to AWS EC2 (optional)
