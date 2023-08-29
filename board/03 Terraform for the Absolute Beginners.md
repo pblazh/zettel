@@ -106,11 +106,11 @@ updated: 2023.08.26_04:24:56
     - [x] 78: Terraform Import [completion:: 2023-08-29]
     - [x] 79: Lab: Terraform Import [completion:: 2023-08-29]
 
-- [ ] Section 11: Terraform Modules
-    - [ ] 80: What are modules?
-    - [ ] 81: Creating and Using a Module
-    - [ ] 82: Using Modules from the Registry
-    - [ ] 83: Lab: Terraform Modules
+- [x] Section 11: Terraform Modules [completion:: 2023-08-29]
+    - [x] 80: What are modules? [completion:: 2023-08-29]
+    - [x] 81: Creating and Using a Module [completion:: 2023-08-29]
+    - [x] 82: Using Modules from the Registry [completion:: 2023-08-29]
+    - [x] 83: Lab: Terraform Modules [completion:: 2023-08-29]
 
 - [ ] Section 12: Terraform Functions and Conditional Expressions
     - [ ] 84: More Terraform Functions
