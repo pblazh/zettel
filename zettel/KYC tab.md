@@ -72,9 +72,7 @@ The KYC tab is a part of a user profile in the back-office, for example: <https:
 
 An element is a type of a check KYC transaction is used for ie. Identity, Right to remain, Address, Age etc
 
-
-
-- status expiration date and restrictions in case of some expired element bo
+- status expiration date and restrictions in case of some expired element
 - remove limit on potential lookalikes 10 cases
 - predefined list of reasons when change status of element manually
 - display date and **TIME** for the main case
