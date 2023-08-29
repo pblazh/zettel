@@ -90,14 +90,14 @@ updated: 2023.08.26_04:24:56
     - [x] 66: Terraform State Commands [completion:: 2023-08-28]
     - [x] 67: Lab: Terraform State Commands [completion:: 2023-08-28]
 
-- [ ] Section 9: Terraform Provisioners
-    - [ ] 68: Introduction to AWS EC2 (optional)
-    - [ ] 69: Demo: Deploying an EC2 Instance (optional)
-    - [ ] 70: AWS EC2 with Terraform
-    - [ ] 71: Terraform Provisioners
-    - [ ] 72: Provisioner Behaviour
-    - [ ] 73: Lab: AWS EC2 and Provisioners
-    - [ ] 74: Considerations with Provisioners
+- [x] Section 9: Terraform Provisioners [completion:: 2023-08-29]
+    - [x] 68: Introduction to AWS EC2 (optional) [completion:: 2023-08-29]
+    - [x] 69: Demo: Deploying an EC2 Instance (optional) [completion:: 2023-08-29]
+    - [x] 70: AWS EC2 with Terraform [completion:: 2023-08-29]
+    - [x] 71: Terraform Provisioners [completion:: 2023-08-29]
+    - [x] 72: Provisioner Behaviour [completion:: 2023-08-29]
+    - [x] 73: Lab: AWS EC2 and Provisioners [completion:: 2023-08-29]
+    - [x] 74: Considerations with Provisioners [completion:: 2023-08-29]
 
 - [ ] Section 10: Terraform Import, Tainting Resources and Deubugging
     - [ ] 75: Terraform Taint
