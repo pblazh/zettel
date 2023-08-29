@@ -99,12 +99,12 @@ updated: 2023.08.26_04:24:56
     - [x] 73: Lab: AWS EC2 and Provisioners [completion:: 2023-08-29]
     - [x] 74: Considerations with Provisioners [completion:: 2023-08-29]
 
-- [ ] Section 10: Terraform Import, Tainting Resources and Deubugging
-    - [ ] 75: Terraform Taint
-    - [ ] 76: Debugging
-    - [ ] 77: Lab: Taint and Debugging
-    - [ ] 78: Terraform Import
-    - [ ] 79: Lab: Terraform Import
+- [x] Section 10: Terraform Import, Tainting Resources and Deubugging [completion:: 2023-08-29]
+    - [x] 75: Terraform Taint [completion:: 2023-08-29]
+    - [x] 76: Debugging [completion:: 2023-08-29]
+    - [x] 77: Lab: Taint and Debugging [completion:: 2023-08-29]
+    - [x] 78: Terraform Import [completion:: 2023-08-29]
+    - [x] 79: Lab: Terraform Import [completion:: 2023-08-29]
 
 - [ ] Section 11: Terraform Modules
     - [ ] 80: What are modules?
