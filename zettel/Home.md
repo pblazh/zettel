@@ -1,6 +1,6 @@
 ---
 created: 2023.07.14_12:22:05
-updated: 2023.08.28_07:15:53
+updated: 2023.08.29_04:06:29
 ---
 
 # Home
@@ -50,12 +50,12 @@ GROUP BY file.link
 
 ## Udemy
 
-### [[03 Terraform for the Absolute Beginners]]
+### [[01 AWS Certified Developer Associate]]
 
 ```dataview
 TASK
 WHERE !completed
-AND file.name = "03 Terraform for the Absolute Beginners"
+AND file.name = "01 AWS Certified Developer Associate"
 LIMIT 1
 ```
 

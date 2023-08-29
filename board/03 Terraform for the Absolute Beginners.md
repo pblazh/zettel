@@ -112,9 +112,9 @@ updated: 2023.08.26_04:24:56
     - [x] 82: Using Modules from the Registry [completion:: 2023-08-29]
     - [x] 83: Lab: Terraform Modules [completion:: 2023-08-29]
 
-- [ ] Section 12: Terraform Functions and Conditional Expressions
-    - [ ] 84: More Terraform Functions
-    - [ ] 85: Conditional Expressions
-    - [ ] 86: Lab: Functions and Conditional Expressions
-    - [ ] 87: Terraform Workspaces (OSS)
-    - [ ] 88: Lab: terraform Workspaces
+- [x] Section 12: Terraform Functions and Conditional Expressions [completion:: 2023-08-29]
+    - [x] 84: More Terraform Functions [completion:: 2023-08-29]
+    - [x] 85: Conditional Expressions [completion:: 2023-08-29]
+    - [x] 86: Lab: Functions and Conditional Expressions [completion:: 2023-08-29]
+    - [x] 87: Terraform Workspaces (OSS) [completion:: 2023-08-29]
+    - [x] 88: Lab: terraform Workspaces [completion:: 2023-08-29]
