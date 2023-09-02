@@ -1,6 +1,6 @@
 ---
 created: 2023.08.17_06:52:46
-updated: 2023.08.17_10:45:07
+updated: 2023.09.02_08:34:18
 ---
 
 #note #CS #watching
@@ -10,6 +10,7 @@ updated: 2023.08.17_10:45:07
 ### JavaScript
 
 - [ ] [TypeScript Wizardry: Recursive Template Literals](https://www.youtube.com/watch?v=Y0lT9Fck7qI)
+- [ ] [Typescript Performance: Going Beyond The Surface](https://www.youtube.com/watch?v=lJ63-j0OHG0)
 - [ ] [The Next Exciting JavaScript Feature](https://www.youtube.com/watch?v=DQTmEhBI41o)
 - [ ] [PROOF JavaScript is a Multi-Threaded language](https://www.youtube.com/watch?v=-JE8P2TiJEg&list=WL&index=67)
 - [ ] [JavaScript Authoring Tooling](https://www.youtube.com/watch?v=Y0lT9Fck7qI)
