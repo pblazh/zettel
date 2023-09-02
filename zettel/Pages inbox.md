@@ -1,6 +1,6 @@
 ---
 created: 2023.07.30_10:03:31
-updated: 2023.08.17_08:52:43
+updated: 2023.09.02_10:19:47
 ---
 
 #note #todo
@@ -19,7 +19,7 @@ updated: 2023.08.17_08:52:43
 - [x] [Мастерство решения типовых задач на собеседованиях | Хабр](https://habr.com/ru/articles/741108/) [completion:: 2023-08-04]
 - [x] [4 Steps to Prepare for System Design Interview | DEV Community](https://dev.to/javinpaul/4-steps-to-prepare-for-system-design-interview-in-2023with-resources-dg5) [completion:: 2023-08-08]
 - [x] [Covariance and contravariance | Wikipedia](https://en.m.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science)) [completion:: 2023-08-08]
-- [ ] [Patterns for Reactivity with Modern Vanilla JavaScript](
+- [ ] [Patterns for Reactivity with Modern Vanilla JavaScript](https://frontendmasters.com/blog/vanilla-javascript-reactivity/)
 - [ ] [Built-in React Hooks – React](https://react.dev/reference/react)
 - [ ] [Как изучить SQL за ночь или шпаргалка для системного аналитика | Хабр](https://habr.com/ru/articles/664550/)
 - [ ] [Developer Roadmaps - roadmap.sh](https://roadmap.sh/)

@@ -1,6 +1,6 @@
 ---
 created: 2023.09.02_08:40:59
-updated: 2023.09.02_08:51:36
+updated: 2023.09.02_10:31:04
 ---
 
 #note
@@ -21,3 +21,4 @@ updated: 2023.09.02_08:51:36
 - [ ] [AI for Everyone | IBM](https://www.edx.org/learn/artificial-intelligence/ibm-ai-for-everyone-master-the-basics)
 
 > [!INFO] See
+> [List of free courses](https://www.freecodecamp.org/news/370-online-courses-with-real-college-credit-that-you-can-access-for-free-4fec5a28646/)
