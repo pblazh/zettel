@@ -1,6 +1,6 @@
 ---
 created: 2023.07.14_12:22:05
-updated: 2023.08.29_04:06:29
+updated: 2023.09.02_08:47:04
 ---
 
 # Home
@@ -130,6 +130,15 @@ LIMIT 3
 TASK
 WHERE !completed
 AND file.name = "Movies inbox"
+LIMIT 3
+```
+
+## [[Courses]]
+
+```dataview
+TASK 
+WHERE !completed
+AND file.name = "Courses"
 LIMIT 3
 ```
 

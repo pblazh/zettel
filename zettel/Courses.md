@@ -1,0 +1,23 @@
+---
+created: 2023.09.02_08:40:59
+updated: 2023.09.02_08:51:36
+---
+
+#note
+
+# Courses
+
+- [ ] [Algorithms: Design and Analysis | by Stanford](https://online.stanford.edu/courses/soe-ycsalgorithms1-algorithms-design-and-analysis-part-1)
+- [ ] [Artificial Intelligence for Robotics | by Stanford](https://www.udacity.com/course/artificial-intelligence-for-robotics--cs373)
+- [ ] [Machine Learning Specialization | by Stanford](https://www.coursera.org/specializations/machine-learning-introduction)
+- [ ] [Machine Learning Specialization | by Stanford](https://online.stanford.edu/courses/soe-ymls-machine-learning-specialization)
+- [ ] [Relational Databases and SQL | by Stanford](https://online.stanford.edu/courses/soe-ydatabases0005-databases-relational-databases-and-sql)
+- [ ] [Introduction to Internet of Things | Stanford](https://online.stanford.edu/courses/xee100-introduction-internet-things)
+- [ ] [Game Theory | by Stanford](https://online.stanford.edu/courses/soe-ycs0002-game-theory)
+- [ ] [Designing Your Career | by Stanford](https://online.stanford.edu/courses/tds-y0003-designing-your-career)
+- [ ] [Microservices Architecture | IBM](https://cognitiveclass.ai/courses/reactive-architecture-microservices)
+- [ ] [Reactive Architecture | IBM](https://cognitiveclass.ai/courses/reactive-architecture-dmp)
+- [ ] [Cybersecurity Basics | IBM](https://www.edx.org/learn/cybersecurity/ibm-cybersecurity-basics)
+- [ ] [AI for Everyone | IBM](https://www.edx.org/learn/artificial-intelligence/ibm-ai-for-everyone-master-the-basics)
+
+> [!INFO] See
