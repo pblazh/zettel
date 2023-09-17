@@ -1,8 +1,8 @@
 ---
 created: 2022.09.10_09:39:21
-read: false
-current: true
-page: 380
+read: true
+current: current
+page: 1366
 pages: 1366
 rate: ++++
 

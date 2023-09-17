@@ -22,6 +22,12 @@ AND file.name = "Input box"
 LIMIT 5
 ```
 
+```dataview
+LIST
+FROM "inbox"
+LIMIT 5
+```
+
 ## [[Job box]]
 
 ```dataview
@@ -120,7 +126,7 @@ WHERE current
 LIST FROM #book 
       AND "zettel" 
 WHERE !current AND !read
-SORT rate
+SORT rate DESC
 LIMIT 3
 ```
 
