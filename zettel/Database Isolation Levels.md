@@ -1,6 +1,6 @@
 ---
 created: 2023.07.18_06:47:12
-updated: 2023.09.20_11:47:54
+updated: 2023.09.20_12:45:39
 ---
 
 #note #CS #database
@@ -36,6 +36,8 @@ See [[Repeatable read isolation]]
 ### Serialisable
 
 Guaranties the second select will see exactly same data as a first one. Nothing can be inserted, deleted or updated so it blocks all concurrent operations. [[Data Anomalies#Non-Repeatable read]]
+
+See [[Serialisability]]
 
 ### Snapshot
 
