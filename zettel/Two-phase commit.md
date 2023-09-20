@@ -1,6 +1,6 @@
 ---
 created: 2023.09.20_12:46:54
-updated: 2023.09.20_01:09:08
+updated: 2023.09.20_01:12:34
 ---
 
 #note #system-design
@@ -22,8 +22,8 @@ If the coordinator received an agreement message from all participants during th
 
 ```mermaid
 sequenceDiagram
-actor Coordinator
 participant DB_1
+actor Coordinator
 participant DB_2
 
 Coordinator ->> DB_1 : Query
@@ -33,12 +33,14 @@ Coordinator ->> DB_2 : Query
 DB_2 --> Coordinator : YES
 
 loop Untill succeed
-    Coordinator ->> DB_2 : Write
-    DB_2 -->> Coordinator : DONE
+    Coordinator ->> DB_1 : Write
+    DB_1 -->> Coordinator : DONE
     
     Coordinator ->> DB_2 : Write
     DB_2 -->> Coordinator : DONE
 end
+
+Note over Coordinator: Commited
 
 
 ```
@@ -54,21 +56,23 @@ If any participant votes No during the commit-request phase (or the coordinator'
 
 ```mermaid
 sequenceDiagram
-actor Coordinator
 participant DB_1
+actor Coordinator
 participant DB_2
 
 Coordinator ->> DB_1 : Query
-DB_1 ->> Coordinator : OK
+DB_1 -->> Coordinator : OK
 
 Coordinator ->> DB_2 : Query
-DB_2 ->> Coordinator : NO
+DB_2 -->> Coordinator : NO
+
+Note over Coordinator: Rolled back
 
 Coordinator ->> DB_1 : Rollback
-DB_1 ->> Coordinator : DONE
+DB_1 -->> Coordinator : DONE
 
 Coordinator ->> DB_2 : Rollback
-DB_2 ->> Coordinator : DONE
+DB_2 -->> Coordinator : DONE
 
 ```
 
