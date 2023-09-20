@@ -1,13 +1,31 @@
 ---
 created: 2023.09.20_09:32:59
-updated: 2023.09.20_09:35:44
+updated: 2023.09.20_09:51:12
 ---
 
-#note
+#note #system-design #database
 
 # Multileader replication
 
-There are different approaches of more then one leader replication to achieve high throughput over regions. But it makes much more difficult to resolve conflicts.
+There are different approaches of more then one leader replication to achieve high throughput over regions. But it makes much more difficult to resolve conflicts. So it is good for availability but bad for consistency. See [[CAP theorem]]
+
+## Leaderless read repair
+
+- Client sends writes to multiple leaders
+- Read performed from multiple replicas and then used data with most recent timestamp. Then write it back on out of date leaders
+
+Time stamp doesn't really works because of [[Concurrent write]] issues
+
+## Leaderless background repair
+
+There is a background process which [[Eventual consistency|eventually]] repairs data skew
+
+## R/W quorum
+
+- Read   -> any odd N
+- Write -> (N + 1) / 2
 
 > [!INFO] See
 > [[Replication]]
+> [[Sloppy quorum]]
+
