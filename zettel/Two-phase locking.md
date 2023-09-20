@@ -1,0 +1,25 @@
+---
+created: 2023.09.20_01:18:44
+updated: 2023.09.20_01:26:31
+---
+
+#note #system-design #database
+
+# Two-phase locking
+
+Is the way to achieve [[Serialisability]]. If the same data is read and written and exclusive lock is used.
+
+If **A** have read the data and **B** wants to update it. It must wait for **A**'s transaction to finish.
+
+If **A** have updated data and **B** wants to read. It must wait for **A**'s transaction to finish.
+
+> [!INFO]
+> - A difference with [[Snapshot isolation]] that it blocks only writes
+> - Have nothing in common with [[Two-phase commit]]
+
+
+> [!ATTENTION]
+> It might easily introduce [[Dead lock]]s
+
+> [!INFO] See
+> [[System Design]]
