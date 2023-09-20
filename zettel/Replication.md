@@ -18,6 +18,7 @@ To create a replica you:
 ## Approach
 
 - [[Leader based replication]]
+- [[Multileader replication]]
 - [[Chain Replication for Supporting High Throughput and Availability]]
 
 ### Consistency

@@ -20,7 +20,9 @@ A[Leader] --> C[Replica c]
 A[Leader] --> D[Replica d]
 ```
 
+
 > [!INFO] See
 > [[Replication]]
+> [[Multileader replication]]
 > [[System Design]]
 > [[Database]]
