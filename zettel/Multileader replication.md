@@ -1,6 +1,6 @@
 ---
 created: 2023.09.20_09:32:59
-updated: 2023.09.20_09:51:12
+updated: 2023.09.20_10:32:10
 ---
 
 #note #system-design #database
@@ -14,7 +14,7 @@ There are different approaches of more then one leader replication to achieve hi
 - Client sends writes to multiple leaders
 - Read performed from multiple replicas and then used data with most recent timestamp. Then write it back on out of date leaders
 
-Time stamp doesn't really works because of [[Concurrent write]] issues
+Time stamp doesn't really work because of [[Concurrent write]] issues. [[Versioning clock]] should be used instead
 
 ## Leaderless background repair
 

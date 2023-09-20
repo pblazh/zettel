@@ -1,6 +1,6 @@
 ---
 created: 2022.11.04_12:05:54
-updated: 2023.07.25_06:28:09
+updated: 2023.09.20_10:40:44
 ---
 
 #note #system-design  #system-design-bit
@@ -18,6 +18,7 @@ Each pease of data contains a version label which is a pair (Server, Version)
 	- If label on the server and update are equal the version number is incremented and new label attached to the data.
 	- If version is different it means the client operates on the obsolete data and updating is rejected forcing the client refetch data and resolve a conflict by itself.
 
+The real question is what to do if you have a [[Replication]] and client read from the out of date replica and write it to a leader.
 
 > [!INFO] See
 > [[System Design]]
