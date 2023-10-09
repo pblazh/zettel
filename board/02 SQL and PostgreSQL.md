@@ -240,12 +240,12 @@ updated: 2023.08.26_04:35:11
     - [x] 161: Considerations on Photo Tags vs Caption Tags [completion:: 2023-10-09]
     - [x] 162: Update For Tags [completion:: 2023-10-09]
 
-- [ ] Section 18: How to Build a 'Hashtag' System
-    - [ ] 163: Designing a Hashtag System
-    - [ ] 164: Tables for Hashtags
-    - [ ] 165: Including the Hashtag Table
-    - [ ] 166: A Few More User Columns
-    - [ ] 167: Why No Number of Followers or Posts?
+- [x] Section 18: How to Build a 'Hashtag' System [completion:: 2023-10-09]
+    - [x] 163: Designing a Hashtag System [completion:: 2023-10-09]
+    - [x] 164: Tables for Hashtags [completion:: 2023-10-09]
+    - [x] 165: Including the Hashtag Table [completion:: 2023-10-09]
+    - [x] 166: A Few More User Columns [completion:: 2023-10-09]
+    - [x] 167: Why No Number of Followers or Posts? [completion:: 2023-10-09]
 
 - [ ] Section 19: How to Design a 'Follower' System
     - [ ] 168: Designing a Follower System
