@@ -1,6 +1,6 @@
 ---
 created: 2023.07.31_06:19:45
-updated: 2023.10.09_11:44:51
+updated: 2023.10.09_12:55:02
 ---
 
 #note #todo
@@ -10,7 +10,7 @@ updated: 2023.10.09_11:44:51
 - [x] Branding types in TypeScript [completion:: 2023-08-27]
 - [ ] compare [[SQL Schema Designers]]
 - [ ] **infer** in TypeScript
-- [ ] Multi-version concurrency control aka MVCC
+- [x] [[Multi-version concurrency control]] aka MVCC [completion:: 2023-10-09]
 - [ ] learn a heap data structure
 - [ ] Vim Quick Fix list
 - [x] Write about [[SOLID]]
