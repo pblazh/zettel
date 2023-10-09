@@ -1,6 +1,6 @@
 ---
 created: 2023.10.09_11:05:28
-updated: 2023.10.09_11:17:19
+updated: 2023.10.09_11:58:08
 ---
 
 #note #database #programming
@@ -58,6 +58,31 @@ CHECK (
     COALESCE(post_id::BOOLEAN::INTEGER) +
     COALESCE(comment_id::BOOLEAN::INTEGER)
 ) = 1 
+```
+
+## Multiple tables
+
+```mermaid
+classDiagram
+
+class Posts {
+    id: PK
+}
+class Comments{
+    id: PK
+}
+
+class Posts_likes {
+    post_id: foreign key
+}
+
+class Comments_likes {
+    comment_id: foreign key
+}
+
+Posts <.. Posts_likes
+Comments <.. Comments_likes
+
 ```
 
 > [!INFO] See

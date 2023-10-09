@@ -5,229 +5,229 @@ updated: 2023.08.26_04:35:11
 
 # 02 SQL and PostgreSQL
 
-- [ ] Section 1: Simple - But Powerful - SQL Statements
-    - [ ] 1: Join Our Community!
-    - [ ] 2: Course Resources
-    - [ ] 3: What is PostgreSQL All About?
-    - [ ] 4: Database Design
-    - [ ] Quiz 1: Database Terminology
-    - [ ] 5: Creating Tables
-    - [ ] 6: Analyzing CREATE TABLE
-    - [ ] 7: Inserting Data Into a Table
-    - [ ] 8: Retrieving Data with Select
-    - [ ] Coding Exercise 1: Create, Insert, and Select!
-    - [ ] 9: Calculated Columns
-    - [ ] 10: Calculating Phone Revenue
-    - [ ] Coding Exercise 2: Using Calculated Columns
-    - [ ] 11: Exercise Solution
-    - [ ] 12: String Operators and Functions
+- [x] Section 1: Simple - But Powerful - SQL Statements [completion:: 2023-10-09]
+    - [x] 1: Join Our Community! [completion:: 2023-10-09]
+    - [x] 2: Course Resources [completion:: 2023-10-09]
+    - [x] 3: What is PostgreSQL All About? [completion:: 2023-10-09]
+    - [x] 4: Database Design [completion:: 2023-10-09]
+    - [x] Quiz 1: Database Terminology [completion:: 2023-10-09]
+    - [x] 5: Creating Tables [completion:: 2023-10-09]
+    - [x] 6: Analyzing CREATE TABLE [completion:: 2023-10-09]
+    - [x] 7: Inserting Data Into a Table [completion:: 2023-10-09]
+    - [x] 8: Retrieving Data with Select [completion:: 2023-10-09]
+    - [x] Coding Exercise 1: Create, Insert, and Select! [completion:: 2023-10-09]
+    - [x] 9: Calculated Columns [completion:: 2023-10-09]
+    - [x] 10: Calculating Phone Revenue [completion:: 2023-10-09]
+    - [x] Coding Exercise 2: Using Calculated Columns [completion:: 2023-10-09]
+    - [x] 11: Exercise Solution [completion:: 2023-10-09]
+    - [x] 12: String Operators and Functions [completion:: 2023-10-09]
 
-- [ ] Section 2: Filtering Records
-    - [ ] 13: Filtering Rows with "Where"
-    - [ ] 14: More on the "Where" Keyword
-    - [ ] 15: Compound "Where" Clauses
-    - [ ] 16: A "Where" Exercise Overview
-    - [ ] Coding Exercise 3: Practicing Where Statements
-    - [ ] 17: A "Where" Solution
-    - [ ] 18: "Where" With Lists
-    - [ ] Coding Exercise 4: A More Challenging 'Where'
-    - [ ] 19: A "Where" With Lists Solution
-    - [ ] 20: Calculations in "Where" Clauses
-    - [ ] Coding Exercise 5: Trying Calculations in Where Clauses
-    - [ ] 21: Solving Calculations
-    - [ ] 22: Updating Rows
-    - [ ] 23: Deleting Rows
-    - [ ] Coding Exercise 6: Try Updating Records In a Table!
-    - [ ] 24: A Solution for Updating Rows
-    - [ ] Coding Exercise 7: Practice Deleting Records
-    - [ ] 25: Solution for Deleting Rows
+- [x] Section 2: Filtering Records [completion:: 2023-10-09]
+    - [x] 13: Filtering Rows with "Where" [completion:: 2023-10-09]
+    - [x] 14: More on the "Where" Keyword [completion:: 2023-10-09]
+    - [x] 15: Compound "Where" Clauses [completion:: 2023-10-09]
+    - [x] 16: A "Where" Exercise Overview [completion:: 2023-10-09]
+    - [x] Coding Exercise 3: Practicing Where Statements [completion:: 2023-10-09]
+    - [x] 17: A "Where" Solution [completion:: 2023-10-09]
+    - [x] 18: "Where" With Lists [completion:: 2023-10-09]
+    - [x] Coding Exercise 4: A More Challenging 'Where' [completion:: 2023-10-09]
+    - [x] 19: A "Where" With Lists Solution [completion:: 2023-10-09]
+    - [x] 20: Calculations in "Where" Clauses [completion:: 2023-10-09]
+    - [x] Coding Exercise 5: Trying Calculations in Where Clauses [completion:: 2023-10-09]
+    - [x] 21: Solving Calculations [completion:: 2023-10-09]
+    - [x] 22: Updating Rows [completion:: 2023-10-09]
+    - [x] 23: Deleting Rows [completion:: 2023-10-09]
+    - [x] Coding Exercise 6: Try Updating Records In a Table! [completion:: 2023-10-09]
+    - [x] 24: A Solution for Updating Rows [completion:: 2023-10-09]
+    - [x] Coding Exercise 7: Practice Deleting Records [completion:: 2023-10-09]
+    - [x] 25: Solution for Deleting Rows [completion:: 2023-10-09]
 
-- [ ] Section 3: Working with Tables
-    - [ ] 26: The Plan Moving Forward
-    - [ ] 27: Approaching Database Design
-    - [ ] Quiz 2: Let's Design Some Schema
-    - [ ] 28: One-to-Many and Many-to-One Relationships
-    - [ ] Quiz 3: A 'Has One' or 'Has Many'?
-    - [ ] 29: One-to-One and Many-to-Many Relationships
-    - [ ] Quiz 4: Identifying One-to-One and Many-to-Many Relationships
-    - [ ] 30: Primary Keys and Foreign Keys
-    - [ ] 31: Understanding Foreign Keys
-    - [ ] Quiz 5: Foreign Keys; How Do They Work?
-    - [ ] 32: Auto-Generated ID's
-    - [ ] 33: Creating Foreign Key Columns
-    - [ ] 34: Running Queries on Associated Data
-    - [ ] 35: Exercise Overview
-    - [ ] Coding Exercise 8: Creating and Using Foreign Keys
-    - [ ] 36: Foreign Key Creation Solution
-    - [ ] 37: Foreign Key Constraints Around Insertion
-    - [ ] 38: Constraints Around Deletion
-    - [ ] 39: Commands You’ll Need for the Next Video
-    - [ ] 40: Testing Deletion Constraints
-    - [ ] 41: Setting Foreign Keys to Null on Delete
-    - [ ] Quiz 6: What Happens On Delete?
-    - [ ] 42: Adding Some Complexity
+- [x] Section 3: Working with Tables [completion:: 2023-10-09]
+    - [x] 26: The Plan Moving Forward [completion:: 2023-10-09]
+    - [x] 27: Approaching Database Design [completion:: 2023-10-09]
+    - [x] Quiz 2: Let's Design Some Schema [completion:: 2023-10-09]
+    - [x] 28: One-to-Many and Many-to-One Relationships [completion:: 2023-10-09]
+    - [x] Quiz 3: A 'Has One' or 'Has Many'? [completion:: 2023-10-09]
+    - [x] 29: One-to-One and Many-to-Many Relationships [completion:: 2023-10-09]
+    - [x] Quiz 4: Identifying One-to-One and Many-to-Many Relationships [completion:: 2023-10-09]
+    - [x] 30: Primary Keys and Foreign Keys [completion:: 2023-10-09]
+    - [x] 31: Understanding Foreign Keys [completion:: 2023-10-09]
+    - [x] Quiz 5: Foreign Keys; How Do They Work? [completion:: 2023-10-09]
+    - [x] 32: Auto-Generated ID's [completion:: 2023-10-09]
+    - [x] 33: Creating Foreign Key Columns [completion:: 2023-10-09]
+    - [x] 34: Running Queries on Associated Data [completion:: 2023-10-09]
+    - [x] 35: Exercise Overview [completion:: 2023-10-09]
+    - [x] Coding Exercise 8: Creating and Using Foreign Keys [completion:: 2023-10-09]
+    - [x] 36: Foreign Key Creation Solution [completion:: 2023-10-09]
+    - [x] 37: Foreign Key Constraints Around Insertion [completion:: 2023-10-09]
+    - [x] 38: Constraints Around Deletion [completion:: 2023-10-09]
+    - [x] 39: Commands You’ll Need for the Next Video [completion:: 2023-10-09]
+    - [x] 40: Testing Deletion Constraints [completion:: 2023-10-09]
+    - [x] 41: Setting Foreign Keys to Null on Delete [completion:: 2023-10-09]
+    - [x] Quiz 6: What Happens On Delete? [completion:: 2023-10-09]
+    - [x] 42: Adding Some Complexity [completion:: 2023-10-09]
 
-- [ ] Section 4: Relating Records with Joins
-    - [ ] 43: Adding Some Data
-    - [ ] 44: Queries with Joins and Aggregations
-    - [ ] 45: Joining Data from Different Tables
-    - [ ] 46: Another Quick Join
-    - [ ] 47: Exercise Overview
-    - [ ] Coding Exercise 9: Practice Joining Data
-    - [ ] 48: A Joinful Solution
-    - [ ] 49: Alternate Forms of Syntax
-    - [ ] 50: Missing Data in Joins
-    - [ ] 51: Why Wasn't It Included
-    - [ ] 52: Four Kinds of Joins
-    - [ ] 53: Each Join in Practice
-    - [ ] 54: Does Order Matter?
-    - [ ] Quiz 7: Test Your Joining Knowledge
-    - [ ] 55: Exercise Overview
-    - [ ] Coding Exercise 10: Joins, Joins, Join!
-    - [ ] 56: Two Possible Solutions
-    - [ ] 57: Where with Join
-    - [ ] 58: Three Way Joins
-    - [ ] 59: A Bit of Practice
-    - [ ] Coding Exercise 11: Three Way Exercise
-    - [ ] 60: Exercise Solution
+- [x] Section 4: Relating Records with Joins [completion:: 2023-10-09]
+    - [x] 43: Adding Some Data [completion:: 2023-10-09]
+    - [x] 44: Queries with Joins and Aggregations [completion:: 2023-10-09]
+    - [x] 45: Joining Data from Different Tables [completion:: 2023-10-09]
+    - [x] 46: Another Quick Join [completion:: 2023-10-09]
+    - [x] 47: Exercise Overview [completion:: 2023-10-09]
+    - [x] Coding Exercise 9: Practice Joining Data [completion:: 2023-10-09]
+    - [x] 48: A Joinful Solution [completion:: 2023-10-09]
+    - [x] 49: Alternate Forms of Syntax [completion:: 2023-10-09]
+    - [x] 50: Missing Data in Joins [completion:: 2023-10-09]
+    - [x] 51: Why Wasn't It Included [completion:: 2023-10-09]
+    - [x] 52: Four Kinds of Joins [completion:: 2023-10-09]
+    - [x] 53: Each Join in Practice [completion:: 2023-10-09]
+    - [x] 54: Does Order Matter? [completion:: 2023-10-09]
+    - [x] Quiz 7: Test Your Joining Knowledge [completion:: 2023-10-09]
+    - [x] 55: Exercise Overview [completion:: 2023-10-09]
+    - [x] Coding Exercise 10: Joins, Joins, Join! [completion:: 2023-10-09]
+    - [x] 56: Two Possible Solutions [completion:: 2023-10-09]
+    - [x] 57: Where with Join [completion:: 2023-10-09]
+    - [x] 58: Three Way Joins [completion:: 2023-10-09]
+    - [x] 59: A Bit of Practice [completion:: 2023-10-09]
+    - [x] Coding Exercise 11: Three Way Exercise [completion:: 2023-10-09]
+    - [x] 60: Exercise Solution [completion:: 2023-10-09]
 
-- [ ] Section 5: Aggregation of Records
-    - [ ] 61: Aggregating and Grouping
-    - [ ] 62: Picturing Group By
-    - [ ] Quiz 8: Selecting Columns After Grouping
-    - [ ] 63: Aggregate Functions
-    - [ ] 64: Combining Group By and Aggregates
-    - [ ] 65: A Gotcha with Count
-    - [ ] 66: Visualizing More Grouping
-    - [ ] 67: Exercise Overview
-    - [ ] Coding Exercise 12: Practice For Grouping and Aggregating
-    - [ ] 68: Grouping Solution
-    - [ ] 69: Adding a Layer of Difficulty
-    - [ ] Coding Exercise 13: Grouping With a Join!
-    - [ ] 70: Solution
-    - [ ] 71: Filtering Groups with Having
-    - [ ] 72: Having In Action
-    - [ ] 73: More on Having!
-    - [ ] 74: A Having Exercise Overview
-    - [ ] Coding Exercise 14: Practice Yourself Some Having
-    - [ ] 75: A Quick Solution
+- [x] Section 5: Aggregation of Records [completion:: 2023-10-09]
+    - [x] 61: Aggregating and Grouping [completion:: 2023-10-09]
+    - [x] 62: Picturing Group By [completion:: 2023-10-09]
+    - [x] Quiz 8: Selecting Columns After Grouping [completion:: 2023-10-09]
+    - [x] 63: Aggregate Functions [completion:: 2023-10-09]
+    - [x] 64: Combining Group By and Aggregates [completion:: 2023-10-09]
+    - [x] 65: A Gotcha with Count [completion:: 2023-10-09]
+    - [x] 66: Visualizing More Grouping [completion:: 2023-10-09]
+    - [x] 67: Exercise Overview [completion:: 2023-10-09]
+    - [x] Coding Exercise 12: Practice For Grouping and Aggregating [completion:: 2023-10-09]
+    - [x] 68: Grouping Solution [completion:: 2023-10-09]
+    - [x] 69: Adding a Layer of Difficulty [completion:: 2023-10-09]
+    - [x] Coding Exercise 13: Grouping With a Join! [completion:: 2023-10-09]
+    - [x] 70: Solution [completion:: 2023-10-09]
+    - [x] 71: Filtering Groups with Having [completion:: 2023-10-09]
+    - [x] 72: Having In Action [completion:: 2023-10-09]
+    - [x] 73: More on Having! [completion:: 2023-10-09]
+    - [x] 74: A Having Exercise Overview [completion:: 2023-10-09]
+    - [x] Coding Exercise 14: Practice Yourself Some Having [completion:: 2023-10-09]
+    - [x] 75: A Quick Solution [completion:: 2023-10-09]
 
-- [ ] Section 6: Working with Large Datasets
-    - [ ] 76: A New Dataset
-    - [ ] 77: Investigating This Dataset
-    - [ ] 78: Some Group By Practice
-    - [ ] Coding Exercise 15: Group By Review
-    - [ ] 79: Group By Review Solution
-    - [ ] 80: Remember Joins?
-    - [ ] Coding Exercise 16: Inner Join Review
-    - [ ] 81: Of Course You Remember!
+- [x] Section 6: Working with Large Datasets [completion:: 2023-10-09]
+    - [x] 76: A New Dataset [completion:: 2023-10-09]
+    - [x] 77: Investigating This Dataset [completion:: 2023-10-09]
+    - [x] 78: Some Group By Practice [completion:: 2023-10-09]
+    - [x] Coding Exercise 15: Group By Review [completion:: 2023-10-09]
+    - [x] 79: Group By Review Solution [completion:: 2023-10-09]
+    - [x] 80: Remember Joins? [completion:: 2023-10-09]
+    - [x] Coding Exercise 16: Inner Join Review [completion:: 2023-10-09]
+    - [x] 81: Of Course You Remember! [completion:: 2023-10-09]
 
-- [ ] Section 7: Sorting Records
-    - [ ] 82: The Basics of Sorting
-    - [ ] 83: Two Variations on Sorting
-    - [ ] 84: Offset and Limit
-    - [ ] 85: Exercise Overview
-    - [ ] Coding Exercise 17: Sorting, Offsetting, and Limiting
-    - [ ] 86: Exercise Solution
+- [x] Section 7: Sorting Records [completion:: 2023-10-09]
+    - [x] 82: The Basics of Sorting [completion:: 2023-10-09]
+    - [x] 83: Two Variations on Sorting [completion:: 2023-10-09]
+    - [x] 84: Offset and Limit [completion:: 2023-10-09]
+    - [x] 85: Exercise Overview [completion:: 2023-10-09]
+    - [x] Coding Exercise 17: Sorting, Offsetting, and Limiting [completion:: 2023-10-09]
+    - [x] 86: Exercise Solution [completion:: 2023-10-09]
 
-- [ ] Section 8: Unions and Intersections with Sets
-    - [ ] 87: Handling Sets with Union
-    - [ ] 88: A Few Notes on Union
-    - [ ] 89: Commonalities with Intersect
-    - [ ] 90: Removing Commonalities with Except
-    - [ ] 91: Union Exercise Overview
-    - [ ] Coding Exercise 18: Merging Results with Union
-    - [ ] 92: Exercise Solution
+- [x] Section 8: Unions and Intersections with Sets [completion:: 2023-10-09]
+    - [x] 87: Handling Sets with Union [completion:: 2023-10-09]
+    - [x] 88: A Few Notes on Union [completion:: 2023-10-09]
+    - [x] 89: Commonalities with Intersect [completion:: 2023-10-09]
+    - [x] 90: Removing Commonalities with Except [completion:: 2023-10-09]
+    - [x] 91: Union Exercise Overview [completion:: 2023-10-09]
+    - [x] Coding Exercise 18: Merging Results with Union [completion:: 2023-10-09]
+    - [x] 92: Exercise Solution [completion:: 2023-10-09]
 
-- [ ] Section 9: Assembling Queries with SubQueries
-    - [ ] 93: What's a Subquery?
-    - [ ] 94: Thinking About the Structure of Data
-    - [ ] Quiz 9: What's the Data Look Like?
-    - [ ] 95: Subqueries in a Select
-    - [ ] 96: Exercise Overview
-    - [ ] Coding Exercise 19: Embedding in Select
-    - [ ] 97: Select Solution
-    - [ ] 98: Subqueries in a From
-    - [ ] 99: From Subqueries that Return a Value
-    - [ ] 100: Example of a Subquery in a From
-    - [ ] 101: Exercise Overview
-    - [ ] Coding Exercise 20: Subquery From's
-    - [ ] 102: Exercise Solution
-    - [ ] 103: Subqueries in a Join Clause
-    - [ ] 104: More Useful - Subqueries with Where
-    - [ ] 105: Data Structure with Where Subqueries
-    - [ ] 106: Exercise Overview
-    - [ ] Coding Exercise 21: Subquery Where's
-    - [ ] 107: Exercise Solution
-    - [ ] 108: The Not In Operator with a List
-    - [ ] 109: A New Where Operator
-    - [ ] 110: Finally Some!
-    - [ ] Quiz 10: Is It A Valid Subquery?
-    - [ ] 111: Exercise Overview
-    - [ ] Coding Exercise 22: Practice Your Subqueries!
-    - [ ] 112: A Quick Solution
-    - [ ] 113: Probably Too Much About Correlated Subqueries
-    - [ ] 114: More on Correlated Subqueries
-    - [ ] 115: A Select Without a From?
-    - [ ] 116: Exercise Overview
-    - [ ] Coding Exercise 23: From-less Selects
-    - [ ] 117: Exercise Solution
+- [x] Section 9: Assembling Queries with SubQueries [completion:: 2023-10-09]
+    - [x] 93: What's a Subquery? [completion:: 2023-10-09]
+    - [x] 94: Thinking About the Structure of Data [completion:: 2023-10-09]
+    - [x] Quiz 9: What's the Data Look Like? [completion:: 2023-10-09]
+    - [x] 95: Subqueries in a Select [completion:: 2023-10-09]
+    - [x] 96: Exercise Overview [completion:: 2023-10-09]
+    - [x] Coding Exercise 19: Embedding in Select [completion:: 2023-10-09]
+    - [x] 97: Select Solution [completion:: 2023-10-09]
+    - [x] 98: Subqueries in a From [completion:: 2023-10-09]
+    - [x] 99: From Subqueries that Return a Value [completion:: 2023-10-09]
+    - [x] 100: Example of a Subquery in a From [completion:: 2023-10-09]
+    - [x] 101: Exercise Overview [completion:: 2023-10-09]
+    - [x] Coding Exercise 20: Subquery From's [completion:: 2023-10-09]
+    - [x] 102: Exercise Solution [completion:: 2023-10-09]
+    - [x] 103: Subqueries in a Join Clause [completion:: 2023-10-09]
+    - [x] 104: More Useful - Subqueries with Where [completion:: 2023-10-09]
+    - [x] 105: Data Structure with Where Subqueries [completion:: 2023-10-09]
+    - [x] 106: Exercise Overview [completion:: 2023-10-09]
+    - [x] Coding Exercise 21: Subquery Where's [completion:: 2023-10-09]
+    - [x] 107: Exercise Solution [completion:: 2023-10-09]
+    - [x] 108: The Not In Operator with a List [completion:: 2023-10-09]
+    - [x] 109: A New Where Operator [completion:: 2023-10-09]
+    - [x] 110: Finally Some! [completion:: 2023-10-09]
+    - [x] Quiz 10: Is It A Valid Subquery? [completion:: 2023-10-09]
+    - [x] 111: Exercise Overview [completion:: 2023-10-09]
+    - [x] Coding Exercise 22: Practice Your Subqueries! [completion:: 2023-10-09]
+    - [x] 112: A Quick Solution [completion:: 2023-10-09]
+    - [x] 113: Probably Too Much About Correlated Subqueries [completion:: 2023-10-09]
+    - [x] 114: More on Correlated Subqueries [completion:: 2023-10-09]
+    - [x] 115: A Select Without a From? [completion:: 2023-10-09]
+    - [x] 116: Exercise Overview [completion:: 2023-10-09]
+    - [x] Coding Exercise 23: From-less Selects [completion:: 2023-10-09]
+    - [x] 117: Exercise Solution [completion:: 2023-10-09]
 
-- [ ] Section 10: Selecting Distinct Records
-    - [ ] 118: Selecting Distinct Values
-    - [ ] 119: Exercise Overview
-    - [ ] Coding Exercise 24: Some Practice with Distinct
-    - [ ] 120: A Distinct Solution
+- [x] Section 10: Selecting Distinct Records [completion:: 2023-10-09]
+    - [x] 118: Selecting Distinct Values [completion:: 2023-10-09]
+    - [x] 119: Exercise Overview [completion:: 2023-10-09]
+    - [x] Coding Exercise 24: Some Practice with Distinct [completion:: 2023-10-09]
+    - [x] 120: A Distinct Solution [completion:: 2023-10-09]
 
-- [ ] Section 11: Utility Operators, Keywords, and Functions
-    - [ ] 121: The Greatest Value in a List
-    - [ ] 122: And the Least Value in a List!
-    - [ ] 123: The Case Keyword
+- [x] Section 11: Utility Operators, Keywords, and Functions [completion:: 2023-10-09]
+    - [x] 121: The Greatest Value in a List [completion:: 2023-10-09]
+    - [x] 122: And the Least Value in a List! [completion:: 2023-10-09]
+    - [x] 123: The Case Keyword [completion:: 2023-10-09]
 
-- [ ] Section 12: Local PostgreSQL Installation
-    - [ ] 124: PostgreSQL Installation on macOS
-    - [ ] 125: PGAdmin Setup on macOS
-    - [ ] 126: Postgres installation on Windows
+- [x] Section 12: Local PostgreSQL Installation [completion:: 2023-10-09]
+    - [x] 124: PostgreSQL Installation on macOS [completion:: 2023-10-09]
+    - [x] 125: PGAdmin Setup on macOS [completion:: 2023-10-09]
+    - [x] 126: Postgres installation on Windows [completion:: 2023-10-09]
 
-- [ ] Section 13: PostgreSQL Complex Datatypes
-    - [ ] 127: What'd We Just Do?
-    - [ ] 128: Data Types
-    - [ ] 129: Fast Rules on Numeric Data Types
-    - [ ] 130: More on Number Data Types
-    - [ ] 131: Reminder on Character Types
-    - [ ] 132: Boolean Data Types
-    - [ ] 133: Times, Dates, and Timestamps
-    - [ ] 134: Really Awesome Intervals
+- [x] Section 13: PostgreSQL Complex Datatypes [completion:: 2023-10-09]
+    - [x] 127: What'd We Just Do? [completion:: 2023-10-09]
+    - [x] 128: Data Types [completion:: 2023-10-09]
+    - [x] 129: Fast Rules on Numeric Data Types [completion:: 2023-10-09]
+    - [x] 130: More on Number Data Types [completion:: 2023-10-09]
+    - [x] 131: Reminder on Character Types [completion:: 2023-10-09]
+    - [x] 132: Boolean Data Types [completion:: 2023-10-09]
+    - [x] 133: Times, Dates, and Timestamps [completion:: 2023-10-09]
+    - [x] 134: Really Awesome Intervals [completion:: 2023-10-09]
 
-- [ ] Section 14: Database-Side Validation and Constraints
-    - [ ] 135: Thinking About Validation
-    - [ ] 136: Creating and Viewing Tables in PGAdmin
-    - [ ] 137: Applying a Null Constraint
-    - [ ] 138: Solving a Gotcha with Null Constraints
-    - [ ] Quiz 11: Creating NULL Constraints
-    - [ ] 139: Default Column Values
-    - [ ] 140: Applying a Unique Constraint to One column
-    - [ ] 141: Multi-Column Uniqueness
-    - [ ] Quiz 12: Is It Unique?
-    - [ ] 142: Adding a Validation Check
-    - [ ] 143: Checks Over Multiple Columns
-    - [ ] Quiz 13: Does It Pass a Check?
-    - [ ] 144: So Where Are We Applying Validation?
+- [x] Section 14: Database-Side Validation and Constraints [completion:: 2023-10-09]
+    - [x] 135: Thinking About Validation [completion:: 2023-10-09]
+    - [x] 136: Creating and Viewing Tables in PGAdmin [completion:: 2023-10-09]
+    - [x] 137: Applying a Null Constraint [completion:: 2023-10-09]
+    - [x] 138: Solving a Gotcha with Null Constraints [completion:: 2023-10-09]
+    - [x] Quiz 11: Creating NULL Constraints [completion:: 2023-10-09]
+    - [x] 139: Default Column Values [completion:: 2023-10-09]
+    - [x] 140: Applying a Unique Constraint to One column [completion:: 2023-10-09]
+    - [x] 141: Multi-Column Uniqueness [completion:: 2023-10-09]
+    - [x] Quiz 12: Is It Unique? [completion:: 2023-10-09]
+    - [x] 142: Adding a Validation Check [completion:: 2023-10-09]
+    - [x] 143: Checks Over Multiple Columns [completion:: 2023-10-09]
+    - [x] Quiz 13: Does It Pass a Check? [completion:: 2023-10-09]
+    - [x] 144: So Where Are We Applying Validation? [completion:: 2023-10-09]
 
-- [ ] Section 15: Database Structure Design Patterns
-    - [ ] 145: Approaching More Complicated Designs
-    - [ ] 146: Using a SQL Design Tool
-    - [ ] 147: A Config-based Schema Designer
-    - [ ] 148: Here's the Plan
-    - [ ] 149: Rebuilding Some Schema
+- [x] Section 15: Database Structure Design Patterns [completion:: 2023-10-09]
+    - [x] 145: Approaching More Complicated Designs [completion:: 2023-10-09]
+    - [x] 146: Using a SQL Design Tool [completion:: 2023-10-09]
+    - [x] 147: A Config-based Schema Designer [completion:: 2023-10-09]
+    - [x] 148: Here's the Plan [completion:: 2023-10-09]
+    - [x] 149: Rebuilding Some Schema [completion:: 2023-10-09]
 
 - [ ] Section 16: How to Build a 'Like' System
-    - [ ] 150: Requirements of a Like System
-    - [ ] 151: How Not to Design a Like System
-    - [ ] 152: Designing a Like System
-    - [ ] Quiz 14: Building a Similar System
-    - [ ] 153: Making a Reaction System Instead
-    - [ ] 154: Polymorphic Associations
+    - [x] 150: Requirements of a Like System [completion:: 2023-10-09]
+    - [x] 151: How Not to Design a Like System [completion:: 2023-10-09]
+    - [x] 152: Designing a Like System [completion:: 2023-10-09]
+    - [x] Quiz 14: Building a Similar System [completion:: 2023-10-09]
+    - [x] 153: Making a Reaction System Instead [completion:: 2023-10-09]
+    - [x] 154: Polymorphic Associations [completion:: 2023-10-09]
     - [ ] 155: Polymorphic Association Alternative Implementation
     - [ ] 156: The Simplest Alternative
     - [ ] Quiz 15: Polymorphic Associations

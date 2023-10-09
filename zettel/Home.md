@@ -61,7 +61,7 @@ GROUP BY file.link
 ```dataview
 TASK
 WHERE !completed
-AND file.name = "01 AWS Certified Developer Associate"
+AND file.name = "02 SQL and PostgreSQL"
 LIMIT 1
 ```
 
