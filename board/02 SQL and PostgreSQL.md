@@ -247,11 +247,11 @@ updated: 2023.08.26_04:35:11
     - [x] 166: A Few More User Columns [completion:: 2023-10-09]
     - [x] 167: Why No Number of Followers or Posts? [completion:: 2023-10-09]
 
-- [ ] Section 19: How to Design a 'Follower' System
-    - [ ] 168: Designing a Follower System
+- [x] Section 19: How to Design a 'Follower' System [completion:: 2023-10-09]
+    - [x] 168: Designing a Follower System [completion:: 2023-10-09]
 
 - [ ] Section 20: Implementing Database Design Patterns
-    - [ ] 169: Back to Postgres
+    - [x] 169: Back to Postgres [completion:: 2023-10-09]
     - [ ] 170: Creating Tables with Checks
     - [ ] 171: Posts Creation
     - [ ] 172: Comments Creation
