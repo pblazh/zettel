@@ -34,6 +34,15 @@ LIST FROM #programming
 SORT file.name
 ```
 
+## Data bases
+
+```dataview
+LIST FROM #programming 
+      AND #database 
+      AND "zettel" 
+SORT file.name
+```
+
 ## Patterns
 
 ```dataview
@@ -86,6 +95,7 @@ LIST FROM #programming
       AND !#javascript
       AND !#typescript
       AND !#python
+      AND !#database
       AND !#pattern
       AND !#network
       AND !#security    
