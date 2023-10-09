@@ -233,12 +233,12 @@ updated: 2023.08.26_04:35:11
     - [x] Quiz 15: Polymorphic Associations [completion:: 2023-10-09]
     - [x] 157: So Which Approach? [completion:: 2023-10-09]
 
-- [ ] Section 17: How to Build a 'Mention' System
+- [x] Section 17: How to Build a 'Mention' System [completion:: 2023-10-09]
     - [x] 158: Additional Features Around Posts [completion:: 2023-10-09]
     - [x] 159: Adding Captions and Locations [completion:: 2023-10-09]
-    - [ ] 160: Photo Mentions vs Caption Mentions
-    - [ ] 161: Considerations on Photo Tags vs Caption Tags
-    - [ ] 162: Update For Tags
+    - [x] 160: Photo Mentions vs Caption Mentions [completion:: 2023-10-09]
+    - [x] 161: Considerations on Photo Tags vs Caption Tags [completion:: 2023-10-09]
+    - [x] 162: Update For Tags [completion:: 2023-10-09]
 
 - [ ] Section 18: How to Build a 'Hashtag' System
     - [ ] 163: Designing a Hashtag System
