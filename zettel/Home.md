@@ -1,6 +1,6 @@
 ---
 created: 2023.07.14_12:22:05
-updated: 2023.09.02_08:47:04
+updated: 2023.10.09_12:35:14
 ---
 
 # Home
@@ -56,7 +56,7 @@ GROUP BY file.link
 
 ## Udemy
 
-### [[01 AWS Certified Developer Associate]]
+### [[02 SQL and PostgreSQL]]
 
 ```dataview
 TASK
