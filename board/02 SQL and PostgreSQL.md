@@ -221,21 +221,21 @@ updated: 2023.08.26_04:35:11
     - [x] 148: Here's the Plan [completion:: 2023-10-09]
     - [x] 149: Rebuilding Some Schema [completion:: 2023-10-09]
 
-- [ ] Section 16: How to Build a 'Like' System
+- [x] Section 16: How to Build a 'Like' System [completion:: 2023-10-09]
     - [x] 150: Requirements of a Like System [completion:: 2023-10-09]
     - [x] 151: How Not to Design a Like System [completion:: 2023-10-09]
     - [x] 152: Designing a Like System [completion:: 2023-10-09]
     - [x] Quiz 14: Building a Similar System [completion:: 2023-10-09]
     - [x] 153: Making a Reaction System Instead [completion:: 2023-10-09]
     - [x] 154: Polymorphic Associations [completion:: 2023-10-09]
-    - [ ] 155: Polymorphic Association Alternative Implementation
-    - [ ] 156: The Simplest Alternative
-    - [ ] Quiz 15: Polymorphic Associations
-    - [ ] 157: So Which Approach?
+    - [x] 155: Polymorphic Association Alternative Implementation [completion:: 2023-10-09]
+    - [x] 156: The Simplest Alternative [completion:: 2023-10-09]
+    - [x] Quiz 15: Polymorphic Associations [completion:: 2023-10-09]
+    - [x] 157: So Which Approach? [completion:: 2023-10-09]
 
 - [ ] Section 17: How to Build a 'Mention' System
-    - [ ] 158: Additional Features Around Posts
-    - [ ] 159: Adding Captions and Locations
+    - [x] 158: Additional Features Around Posts [completion:: 2023-10-09]
+    - [x] 159: Adding Captions and Locations [completion:: 2023-10-09]
     - [ ] 160: Photo Mentions vs Caption Mentions
     - [ ] 161: Considerations on Photo Tags vs Caption Tags
     - [ ] 162: Update For Tags
