@@ -250,14 +250,14 @@ updated: 2023.08.26_04:35:11
 - [x] Section 19: How to Design a 'Follower' System [completion:: 2023-10-09]
     - [x] 168: Designing a Follower System [completion:: 2023-10-09]
 
-- [ ] Section 20: Implementing Database Design Patterns
-    - [x] 169: Back to Postgres [completion:: 2023-10-09]
-    - [ ] 170: Creating Tables with Checks
-    - [ ] 171: Posts Creation
-    - [ ] 172: Comments Creation
-    - [ ] 173: Likes Creation
-    - [ ] 174: Photo Tags and Caption Tags
-    - [ ] 175: Creating Hashtags, Hashtag Posts, and Followers
+- [x] Section 20: Implementing Database Design Patterns [completion:: 2023-10-10]
+    - [x] 169: Back to Postgres [completion:: 2023-10-10]
+    - [x] 170: Creating Tables with Checks [completion:: 2023-10-10]
+    - [x] 171: Posts Creation [completion:: 2023-10-10]
+    - [x] 172: Comments Creation [completion:: 2023-10-10]
+    - [x] 173: Likes Creation [completion:: 2023-10-10]
+    - [x] 174: Photo Tags and Caption Tags [completion:: 2023-10-10]
+    - [x] 175: Creating Hashtags, Hashtag Posts, and Followers [completion:: 2023-10-10]
 
 - [ ] Section 21: Approaching and Writing Complex Queries
     - [ ] 176: Quick Note About Adding Some Data
