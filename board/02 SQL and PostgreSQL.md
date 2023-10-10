@@ -259,16 +259,16 @@ updated: 2023.08.26_04:35:11
     - [x] 174: Photo Tags and Caption Tags [completion:: 2023-10-10]
     - [x] 175: Creating Hashtags, Hashtag Posts, and Followers [completion:: 2023-10-10]
 
-- [ ] Section 21: Approaching and Writing Complex Queries
-    - [ ] 176: Quick Note About Adding Some Data
-    - [ ] 177: Adding Some Data
-    - [ ] 178: Restoring from Scratch
-    - [ ] 179: Highest User ID's Exercise
-    - [ ] 180: Solution for User ID's
-    - [ ] 181: Posts by a Particular User
-    - [ ] 182: Solving for Posts by User
-    - [ ] 183: Likes Per User
-    - [ ] 184: Solution for Likes Per User
+- [x] Section 21: Approaching and Writing Complex Queries [completion:: 2023-10-10]
+    - [x] 176: Quick Note About Adding Some Data [completion:: 2023-10-10]
+    - [x] 177: Adding Some Data [completion:: 2023-10-10]
+    - [x] 178: Restoring from Scratch [completion:: 2023-10-10]
+    - [x] 179: Highest User ID's Exercise [completion:: 2023-10-10]
+    - [x] 180: Solution for User ID's [completion:: 2023-10-10]
+    - [x] 181: Posts by a Particular User [completion:: 2023-10-10]
+    - [x] 182: Solving for Posts by User [completion:: 2023-10-10]
+    - [x] 183: Likes Per User [completion:: 2023-10-10]
+    - [x] 184: Solution for Likes Per User [completion:: 2023-10-10]
 
 - [ ] Section 22: Understanding the Internals of PostgreSQL
     - [ ] 185: Thinking About Performance
