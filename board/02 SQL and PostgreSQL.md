@@ -270,13 +270,13 @@ updated: 2023.08.26_04:35:11
     - [x] 183: Likes Per User [completion:: 2023-10-10]
     - [x] 184: Solution for Likes Per User [completion:: 2023-10-10]
 
-- [ ] Section 22: Understanding the Internals of PostgreSQL
-    - [ ] 185: Thinking About Performance
-    - [ ] 186: Where Does Postgres Store Data?
-    - [ ] 187: Heaps, Blocks, and Tuples
-    - [ ] Quiz 16: Terminology Check
-    - [ ] 188: Block Data Layout
-    - [ ] 189: Heap File Layout
+- [x] Section 22: Understanding the Internals of PostgreSQL [completion:: 2023-10-11]
+    - [x] 185: Thinking About Performance [completion:: 2023-10-11]
+    - [x] 186: Where Does Postgres Store Data? [completion:: 2023-10-11]
+    - [x] 187: Heaps, Blocks, and Tuples [completion:: 2023-10-11]
+    - [x] Quiz 16: Terminology Check [completion:: 2023-10-11]
+    - [x] 188: Block Data Layout [completion:: 2023-10-11]
+    - [x] 189: Heap File Layout [completion:: 2023-10-11]
 
 - [ ] Section 23: A Look at Indexes for Performance
     - [ ] 190: Full Table Scans
