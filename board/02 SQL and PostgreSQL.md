@@ -279,7 +279,7 @@ updated: 2023.08.26_04:35:11
     - [x] 189: Heap File Layout [completion:: 2023-10-11]
 
 - [ ] Section 23: A Look at Indexes for Performance
-    - [ ] 190: Full Table Scans
+    - [x] 190: Full Table Scans [completion:: 2023-10-11]
     - [ ] 191: What's an Index
     - [ ] 192: How an Index Works
     - [ ] 193: Creating an Index
