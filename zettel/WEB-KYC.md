@@ -1,6 +1,6 @@
 ---
 created: 2023.10.12_09:56:59
-updated: 2023.10.12_10:06:20
+updated: 2023.10.12_11:18:54
 ---
 
 #note #project
@@ -20,17 +20,8 @@ The goal is to find a way to detect a fraudster and prevent them from modifying 
 ## Detect a sandbox environment
 
 ### Dev tools
-- If iPhone is emulated on chrome there is inconsistency `navigator.vendor`
 
-| MacOS Chrome | MacOS Firefox |
-| ------------ | ------------- |
-| Google Inc.  | Google Inc.   |
-```
-  log("navigator.vendor:", navigator.vendor);
-  log("maxTouchPoints:", navigator.maxTouchPoints);
-  log("VENDOR_WEBGL:", vendor);
-  log("RENDERER_WEBGL:", renderer);
-```
+[dev tools incosistencies](https://docs.google.com/spreadsheets/d/1oAOTSs84-Xsb5V74OGMOhpiAiOXsIdt9EAZQZu0P3AY/edit#gid=0)
 
 ## Android emulator
 
