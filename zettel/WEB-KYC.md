@@ -20,12 +20,17 @@ The goal is to find a way to detect a fraudster and prevent them from modifying 
 ## Detect a sandbox environment
 
 ### Dev tools
-
-[dev tools incosistencies](https://docs.google.com/spreadsheets/d/1oAOTSs84-Xsb5V74OGMOhpiAiOXsIdt9EAZQZu0P3AY/edit#gid=0)
+- [detect dev tools](https://david-fong.github.io/detect-devtools-via-debugger-heartstop/)
+- [dev tools incosistencies](https://docs.google.com/spreadsheets/d/1oAOTSs84-Xsb5V74OGMOhpiAiOXsIdt9EAZQZu0P3AY/edit#gid=0)
 
 ## Android emulator
 
 ## IPhone emulator
+
+## Fingerprinting
+- https://www.ipqualityscore.com/device-fingerprinting
+- https://deviceatlas.com/why-deviceatlas
+- https://docs.seon.io/getting-started/device-fingerprinting
 
 > [!INFO] See
 > [[Projects]]
