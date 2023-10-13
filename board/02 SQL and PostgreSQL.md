@@ -278,17 +278,17 @@ updated: 2023.08.26_04:35:11
     - [x] 188: Block Data Layout [completion:: 2023-10-11]
     - [x] 189: Heap File Layout [completion:: 2023-10-11]
 
-- [ ] Section 23: A Look at Indexes for Performance
-    - [x] 190: Full Table Scans [completion:: 2023-10-11]
-    - [ ] 191: What's an Index
-    - [ ] 192: How an Index Works
-    - [ ] 193: Creating an Index
-    - [ ] 194: Benchmarking Queries
-    - [ ] 195: Downsides of Indexes
-    - [ ] 196: Index Types
-    - [ ] 197: Automatically Generated Indexes
-    - [ ] Quiz 17: Using Automatically Created Indexes
-    - [ ] 198: Behind the Scenes of Indexes
+- [x] Section 23: A Look at Indexes for Performance [completion:: 2023-10-13]
+    - [x] 190: Full Table Scans [completion:: 2023-10-13]
+    - [x] 191: What's an Index [completion:: 2023-10-13]
+    - [x] 192: How an Index Works [completion:: 2023-10-13]
+    - [x] 193: Creating an Index [completion:: 2023-10-13]
+    - [x] 194: Benchmarking Queries [completion:: 2023-10-13]
+    - [x] 195: Downsides of Indexes [completion:: 2023-10-13]
+    - [x] 196: Index Types [completion:: 2023-10-13]
+    - [x] 197: Automatically Generated Indexes [completion:: 2023-10-13]
+    - [x] Quiz 17: Using Automatically Created Indexes [completion:: 2023-10-13]
+    - [x] 198: Behind the Scenes of Indexes [completion:: 2023-10-13]
 
 - [ ] Section 24: Basic Query Tuning
     - [ ] 199: The Query Processing Pipeline
