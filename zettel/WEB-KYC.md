@@ -1,6 +1,6 @@
 ---
 created: 2023.10.12_09:56:59
-updated: 2023.10.13_01:32:43
+updated: 2023.10.13_01:55:01
 ---
 
 #note #project
@@ -11,7 +11,7 @@ updated: 2023.10.13_01:32:43
 
 ### Background
 
-> Fraudsters use made in advance videos to steal an identity and pass the KYC
+> Fraudsters might use a made in advance video to steal an identity and pass the KYC
 
 ### Problem Statement
 
@@ -27,8 +27,9 @@ Run a separate worker with a breakpoint and listen for its hear beat. In case of
 
 ### Android emulator
 
-- MEmu
 - Android Studio
+    - WEBGL vendors are different
+- MEmu
 - ARChon
 - Bliss OS
 - Bluestacks
@@ -40,6 +41,7 @@ Run a separate worker with a breakpoint and listen for its hear beat. In case of
 ### iPhone emulator
 
 - x-code emulator
+    - it seems to be very accurate :(
 
 ## Detecting emulators inconsistency
 
@@ -50,6 +52,10 @@ Try to detect if device is being emulated by platform inconsistencies
 ## Content Security Policy
 
 Prevent injecting or modify code by applying **CSP**
+
+## Using gestures UI?
+
+- touch the screen at the higlighten three points
 
 ## Fingerprinting services
 
