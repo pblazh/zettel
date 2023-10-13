@@ -1,6 +1,6 @@
 ---
 created: 2023.10.12_09:56:59
-updated: 2023.10.13_05:28:35
+updated: 2023.10.13_07:39:44
 ---
 
 #note #project
@@ -53,9 +53,10 @@ Try to detect if device is being emulated by platform inconsistencies
 
 Prevent injecting or modify code by applying **CSP**
 
-## Using gestures UI?
+## Other ideas
 
-- touch the screen at the higlighten three points
+- Using gestures. Ask to touch the screen at the highlighted three points
+- compare video and gyroscope movement
 
 ## Fingerprinting services
 
