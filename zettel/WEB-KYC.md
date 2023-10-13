@@ -1,6 +1,6 @@
 ---
 created: 2023.10.12_09:56:59
-updated: 2023.10.13_01:55:01
+updated: 2023.10.13_05:28:35
 ---
 
 #note #project
@@ -63,6 +63,26 @@ Prevent injecting or modify code by applying **CSP**
 - <https://deviceatlas.com/why-deviceatlas>
 - <https://docs.seon.io/getting-started/device-fingerprinting>
     - failed to detect even the chrome dev tools
+
+## Detect a virtual camera
+
+```javascript
+  navigator.mediaDevices
+    .enumerateDevices()
+    .then((devices) => {
+      devices.forEach((device) => {
+        console.log(
+            device.kind, ': ', 
+            `${device.label} id = ${device.deviceId}`
+        );
+      });
+    })
+    .catch((err) => {
+      console.error(`${err.name}: ${err.message}`);
+    });
+```
+
+- [how to change a name of OBS virtual camera](https://blinksandbuttons.net/how-to-change-obs-virtual-camera-name/)
 
 > [!INFO] See
 > [[Projects]]
