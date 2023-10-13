@@ -24,6 +24,7 @@ The goal is to find a way to detect a fraudster and prevent them from modifying 
 - [dev tools incosistencies](https://docs.google.com/spreadsheets/d/1oAOTSs84-Xsb5V74OGMOhpiAiOXsIdt9EAZQZu0P3AY/edit#gid=0)
 
 ## Android emulator
+MEmu, Android Studio, ARChon, Bliss OS, Bluestacks, Gameloop, Genymotion, LDPlayer, Phoenix OS
 
 ## IPhone emulator
 
