@@ -305,10 +305,10 @@ updated: 2023.08.26_04:35:11
     - [x] 206: Costs Flow Up [completion:: 2023-10-16]
     - [x] 207: Use My Index! [completion:: 2023-10-16]
 
-- [ ] Section 26: Simple Common Table Expressions
-    - [ ] 208: Common Table Expressions
-    - [ ] 209: A Quick Solution
-    - [ ] 210: So What's a CTE?
+- [x] Section 26: Simple Common Table Expressions [completion:: 2023-10-16]
+    - [x] 208: Common Table Expressions [completion:: 2023-10-16]
+    - [x] 209: A Quick Solution [completion:: 2023-10-16]
+    - [x] 210: So What's a CTE? [completion:: 2023-10-16]
 
 - [ ] Section 27: Recursive Common Table Expressions
     - [ ] 211: Recursive CTE's
