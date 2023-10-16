@@ -290,20 +290,20 @@ updated: 2023.08.26_04:35:11
     - [x] Quiz 17: Using Automatically Created Indexes [completion:: 2023-10-13]
     - [x] 198: Behind the Scenes of Indexes [completion:: 2023-10-13]
 
-- [ ] Section 24: Basic Query Tuning
-    - [ ] 199: The Query Processing Pipeline
-    - [ ] 200: Explain and Explain Analyze
-    - [ ] Quiz 18: Explain Vs Explain Analyze
-    - [ ] 201: Solving an Explain Mystery
+- [x] Section 24: Basic Query Tuning [completion:: 2023-10-16]
+    - [x] 199: The Query Processing Pipeline [completion:: 2023-10-16]
+    - [x] 200: Explain and Explain Analyze [completion:: 2023-10-16]
+    - [x] Quiz 18: Explain Vs Explain Analyze [completion:: 2023-10-16]
+    - [x] 201: Solving an Explain Mystery [completion:: 2023-10-16]
 
-- [ ] Section 25: Advanced Query Tuning
-    - [ ] 202: Developing an Intuitive Understanding of Cost
-    - [ ] 203: Calculating Cost by Hand
-    - [ ] 204: A Touch More on Costs
-    - [ ] Quiz 19: Calculating Costs
-    - [ ] 205: Startup vs Total Costs
-    - [ ] 206: Costs Flow Up
-    - [ ] 207: Use My Index!
+- [x] Section 25: Advanced Query Tuning [completion:: 2023-10-16]
+    - [x] 202: Developing an Intuitive Understanding of Cost [completion:: 2023-10-16]
+    - [x] 203: Calculating Cost by Hand [completion:: 2023-10-16]
+    - [x] 204: A Touch More on Costs [completion:: 2023-10-16]
+    - [x] Quiz 19: Calculating Costs [completion:: 2023-10-16]
+    - [x] 205: Startup vs Total Costs [completion:: 2023-10-16]
+    - [x] 206: Costs Flow Up [completion:: 2023-10-16]
+    - [x] 207: Use My Index! [completion:: 2023-10-16]
 
 - [ ] Section 26: Simple Common Table Expressions
     - [ ] 208: Common Table Expressions
