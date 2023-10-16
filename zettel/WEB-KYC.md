@@ -21,7 +21,7 @@ The goal is to find a way to detect a fraudster and prevent them from modifying 
 
 ### Dev tools
 
-Run a separate worker with a breakpoint and listen for its hear beat. In case of hiccup send some message to back that this user trying to do something suspicious and use a fingerprinting to scrutinise them.
+Run a separate worker with a breakpoint and listen for its heart beat. In case of hiccup send some message to back that this user trying to do something suspicious and use a fingerprinting to scrutinise them. (take into account a rapid window width shrink)
 
 [See an example](https://david-fong.github.io/detect-devtools-via-debugger-heartstop/)
 
@@ -57,6 +57,7 @@ Prevent injecting or modify code by applying **CSP**
 
 - Using gestures. Ask to touch the screen at the highlighted three points
 - compare video and gyroscope movement
+- analyse user behaviour (if them moved the head when got an instruction fit the frame)
 
 ## Fingerprinting services
 
