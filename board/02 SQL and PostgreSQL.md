@@ -310,12 +310,12 @@ updated: 2023.08.26_04:35:11
     - [x] 209: A Quick Solution [completion:: 2023-10-16]
     - [x] 210: So What's a CTE? [completion:: 2023-10-16]
 
-- [ ] Section 27: Recursive Common Table Expressions
-    - [ ] 211: Recursive CTE's
-    - [ ] 212: Recursive CTE's Step by Step
-    - [ ] 213: Why Use Recursive CTE's?
-    - [ ] 214: Writing the Query
-    - [ ] 215: Walking Through Recursion
+- [x] Section 27: Recursive Common Table Expressions [completion:: 2023-10-17]
+    - [x] 211: Recursive CTE's [completion:: 2023-10-17]
+    - [x] 212: Recursive CTE's Step by Step [completion:: 2023-10-17]
+    - [x] 213: Why Use Recursive CTE's? [completion:: 2023-10-17]
+    - [x] 214: Writing the Query [completion:: 2023-10-17]
+    - [x] 215: Walking Through Recursion [completion:: 2023-10-17]
 
 - [ ] Section 28: Simplifying Queries with Views
     - [ ] 216: Most Popular Users
