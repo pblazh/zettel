@@ -317,98 +317,98 @@ updated: 2023.08.26_04:35:11
     - [x] 214: Writing the Query [completion:: 2023-10-17]
     - [x] 215: Walking Through Recursion [completion:: 2023-10-17]
 
-- [ ] Section 28: Simplifying Queries with Views
-    - [ ] 216: Most Popular Users
-    - [ ] 217: A Possible Solution for Merging Tables
-    - [ ] 218: Creating a View
-    - [ ] 219: When to Use a View?
-    - [ ] 220: Deleting and Changing Views
+- [x] Section 28: Simplifying Queries with Views
+    - [x] 216: Most Popular Users
+    - [x] 217: A Possible Solution for Merging Tables
+    - [x] 218: Creating a View
+    - [x] 219: When to Use a View?
+    - [x] 220: Deleting and Changing Views
 
-- [ ] Section 29: Optimizing Queries with Materialized Views
-    - [ ] 221: Materialized Views
-    - [ ] 222: Grouping by Week
-    - [ ] 223: Reminder on Left Joins
-    - [ ] 224: Writing a Slow Query
-    - [ ] 225: Creating and Refreshing Materialized Views
+- [x] Section 29: Optimizing Queries with Materialized Views
+    - [x] 221: Materialized Views
+    - [x] 222: Grouping by Week
+    - [x] 223: Reminder on Left Joins
+    - [x] 224: Writing a Slow Query
+    - [x] 225: Creating and Refreshing Materialized Views
         Quiz 20: Views vs Materialized Views
 
-- [ ] Section 30: Handling Concurrency and Reversibility with Transactions
-    - [ ] 226: What are Transactions Used For?
-    - [ ] 227: Some Sample Data
-    - [ ] 228: Opening and Closing Transactions
-    - [ ] 229: Transaction Cleanup on Crash
-    - [ ] 230: Closing Aborted Transactions
+- [x] Section 30: Handling Concurrency and Reversibility with Transactions [completion:: 2023-10-19]
+    - [x] 226: What are Transactions Used For? [completion:: 2023-10-19]
+    - [x] 227: Some Sample Data [completion:: 2023-10-19]
+    - [x] 228: Opening and Closing Transactions [completion:: 2023-10-19]
+    - [x] 229: Transaction Cleanup on Crash [completion:: 2023-10-19]
+    - [x] 230: Closing Aborted Transactions [completion:: 2023-10-19]
 
-- [ ] Section 31: Managing Database Design with Schema Migrations
-    - [ ] 231: A Story on Migrations
-    - [ ] 232: Migration Files
-    - [ ] 233: Issues Solved by Migrations
-    - [ ] 234: A Few Notes on Migrations Libraries
-    - [ ] 235: A Note About Node Installation
-    - [ ] 236: Project Creation
-    - [ ] 237: Generating and Writing Migrations
-    - [ ] 238: Applying and Reverting Migrations
-    - [ ] 239: Generating and Applying a Second Migration
+- [x] Section 31: Managing Database Design with Schema Migrations [completion:: 2023-10-20]
+    - [x] 231: A Story on Migrations [completion:: 2023-10-20]
+    - [x] 232: Migration Files [completion:: 2023-10-20]
+    - [x] 233: Issues Solved by Migrations [completion:: 2023-10-20]
+    - [x] 234: A Few Notes on Migrations Libraries [completion:: 2023-10-20]
+    - [x] 235: A Note About Node Installation [completion:: 2023-10-20]
+    - [x] 236: Project Creation [completion:: 2023-10-20]
+    - [x] 237: Generating and Writing Migrations [completion:: 2023-10-20]
+    - [x] 238: Applying and Reverting Migrations [completion:: 2023-10-20]
+    - [x] 239: Generating and Applying a Second Migration [completion:: 2023-10-20]
 
-- [ ] Section 32: Schema vs Data Migrations
-    - [ ] 240: Schema vs Data Migrations
-    - [ ] 241: Dangers Around Data Migrations
-    - [ ] 242: Properly Running Data and Schema Migrations
-    - [ ] 2243: Creating a Posts Table
-    - [ ] 244: A Small Web Server
-    - [ ] 245: Web Server Setup Instructions
-    - [ ] 246: Adding the Loc Column
-    - [ ] 247: Writing Values to Both Columns
-    - [ ] 248: Transaction Locks
-    - [ ] 249: Updating Values
-    - [ ] 250: Migrations Setup Instructions
-    - [ ] 251: Updating the App Server
-    - [ ] 252: Dropping the Last Columns
+- [x] Section 32: Schema vs Data Migrations [completion:: 2023-10-20]
+    - [x] 240: Schema vs Data Migrations [completion:: 2023-10-20]
+    - [x] 241: Dangers Around Data Migrations [completion:: 2023-10-20]
+    - [x] 242: Properly Running Data and Schema Migrations [completion:: 2023-10-20]
+    - [x] 2243: Creating a Posts Table [completion:: 2023-10-20]
+    - [x] 244: A Small Web Server [completion:: 2023-10-20]
+    - [x] 245: Web Server Setup Instructions [completion:: 2023-10-20]
+    - [x] 246: Adding the Loc Column [completion:: 2023-10-20]
+    - [x] 247: Writing Values to Both Columns [completion:: 2023-10-20]
+    - [x] 248: Transaction Locks [completion:: 2023-10-20]
+    - [x] 249: Updating Values [completion:: 2023-10-20]
+    - [x] 250: Migrations Setup Instructions [completion:: 2023-10-20]
+    - [x] 251: Updating the App Server [completion:: 2023-10-20]
+    - [x] 252: Dropping the Last Columns [completion:: 2023-10-20]
 
-- [ ] Section 33: Accessing PostgreSQL From API's
-    - [ ] 253: Section Goal
-    - [ ] 254: Initial Setup
-    - [ ] 255: One Fast Migration
-    - [ ] 256: Building the Users Router
-    - [ ] 257: Understanding Connection Pools
-    - [ ] 258: Validating Connection Credentials
-    - [ ] 259: Query and Close
+- [x] Section 33: Accessing PostgreSQL From API's [completion:: 2023-10-23]
+    - [x] 253: Section Goal [completion:: 2023-10-23]
+    - [x] 254: Initial Setup [completion:: 2023-10-23]
+    - [x] 255: One Fast Migration [completion:: 2023-10-23]
+    - [x] 256: Building the Users Router [completion:: 2023-10-23]
+    - [x] 257: Understanding Connection Pools [completion:: 2023-10-23]
+    - [x] 258: Validating Connection Credentials [completion:: 2023-10-23]
+    - [x] 259: Query and Close [completion:: 2023-10-23]
 
-- [ ] Section 34: Data Access Pattern - Repositories
-    - [ ] 260: The Repository Pattern
-    - [ ] 261: Creating a Repository
-    - [ ] 262: Accessing the API
-    - [ ] 263: Casing Issues
-    - [ ] 264: Fixing Casing
-    - [ ] 265: Finding Particular Users
+- [x] Section 34: Data Access Pattern - Repositories [completion:: 2023-10-23]
+    - [x] 260: The Repository Pattern [completion:: 2023-10-23]
+    - [x] 261: Creating a Repository [completion:: 2023-10-23]
+    - [x] 262: Accessing the API [completion:: 2023-10-23]
+    - [x] 263: Casing Issues [completion:: 2023-10-23]
+    - [x] 264: Fixing Casing [completion:: 2023-10-23]
+    - [x] 265: Finding Particular Users [completion:: 2023-10-23]
 
-- [ ] Section 35: Security Around PostgreSQL
-    - [ ] 266: SQL Injection Exploits
-    - [ ] 267: Handling SQL Injection with Prepared Statements
-    - [ ] 268: Preventing SQL Injection
-    - [ ] 269: Reminder on Post Requests
-    - [ ] 270: Inserting Users
-    - [ ] 271: Handling Updates
-    - [ ] 272: And, Finally, Delete
+- [x] Section 35: Security Around PostgreSQL [completion:: 2023-10-23]
+    - [x] 266: SQL Injection Exploits [completion:: 2023-10-23]
+    - [x] 267: Handling SQL Injection with Prepared Statements [completion:: 2023-10-23]
+    - [x] 268: Preventing SQL Injection [completion:: 2023-10-23]
+    - [x] 269: Reminder on Post Requests [completion:: 2023-10-23]
+    - [x] 270: Inserting Users [completion:: 2023-10-23]
+    - [x] 271: Handling Updates [completion:: 2023-10-23]
+    - [x] 272: And, Finally, Delete [completion:: 2023-10-23]
 
-- [ ] Section 36: Fast Parallel Testing
-    - [ ] 273: A Note on Testing
-    - [ ] 274: Assertions Around User Count
-    - [ ] 275: Connecting to a DB For Tests
-    - [ ] 276: Disconnecting After Tests
-    - [ ] 277: Multi-DB Setup
-    - [ ] 278: Assumptions Around Content
-    - [ ] 279: Issues with Parallel Tests
-    - [ ] 280: Isolation with Schemas
-    - [ ] 281: Creating and Accessing Schemas
-    - [ ] 282: Controlling Schema Access with Search Paths
-    - [ ] 283: Routing Schema Access
-    - [ ] 284: Strategy for Isolation
-    - [ ] 285: Programmatic Schema Creation
-    - [ ] 286: Escaping Identifiers
-    - [ ] 287: Test Helpers
-    - [ ] 288: Cleaning up Schemas and Roles
-    - [ ] 289: Finally… Parallel Tests! (Final Lecture)
+- [x] Section 36: Fast Parallel Testing [completion:: 2023-10-24]
+    - [x] 273: A Note on Testing [completion:: 2023-10-24]
+    - [x] 274: Assertions Around User Count [completion:: 2023-10-24]
+    - [x] 275: Connecting to a DB For Tests [completion:: 2023-10-24]
+    - [x] 276: Disconnecting After Tests [completion:: 2023-10-24]
+    - [x] 277: Multi-DB Setup [completion:: 2023-10-24]
+    - [x] 278: Assumptions Around Content [completion:: 2023-10-24]
+    - [x] 279: Issues with Parallel Tests [completion:: 2023-10-24]
+    - [x] 280: Isolation with Schemas [completion:: 2023-10-24]
+    - [x] 281: Creating and Accessing Schemas [completion:: 2023-10-24]
+    - [x] 282: Controlling Schema Access with Search Paths [completion:: 2023-10-24]
+    - [x] 283: Routing Schema Access [completion:: 2023-10-24]
+    - [x] 284: Strategy for Isolation [completion:: 2023-10-24]
+    - [x] 285: Programmatic Schema Creation [completion:: 2023-10-24]
+    - [x] 286: Escaping Identifiers [completion:: 2023-10-24]
+    - [x] 287: Test Helpers [completion:: 2023-10-24]
+    - [x] 288: Cleaning up Schemas and Roles [completion:: 2023-10-24]
+    - [x] 289: Finally… Parallel Tests! (Final Lecture) [completion:: 2023-10-24]
 
-- [ ] Section 37: Bonus!
-    - [ ] 290: Bonus!
+- [x] Section 37: Bonus! [completion:: 2023-10-25]
+    - [x] 290: Bonus! [completion:: 2023-10-25]

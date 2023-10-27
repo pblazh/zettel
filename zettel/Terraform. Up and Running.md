@@ -1,9 +1,9 @@
 ---
 created: 2023.09.14_02:55:31
 updated: 2023.09.20_01:52:04
-read: false
-current: true
-page: 374
+read: true
+current: false
+page: 680
 pages: 680
 rate: +++++
 author: Yevgeniy Brikman

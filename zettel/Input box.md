@@ -6,7 +6,8 @@ updated: 2023.09.02_08:48:18
 # Input Box
 
 - [x] Add a snippet plugin to Vim [completion:: 2023-08-18]
-- [ ] Make a resume [Builders](https://twitter.com/madzadev/status/1694326123788935278?t=-FYmleLYaPAw20Lxuz7bOw&s=09)
+- [x] Make a resume [Builders](https://twitter.com/madzadev/status/1694326123788935278?t=-FYmleLYaPAw20Lxuz7bOw&s=09) [completion:: 2023-10-25]
+- [ ] [Docker at Stepic](https://stepik.org/course/1612/promo)
 - [ ] make a saving account
 - [ ] create a learning plan from the JS job requirements list
     - [ ] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap)

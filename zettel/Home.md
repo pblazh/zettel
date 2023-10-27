@@ -56,13 +56,13 @@ GROUP BY file.link
 
 ## Udemy
 
-### [[02 SQL and PostgreSQL]]
+### [[04 Microservices with Node JS and React]]
 
 ```dataview
 TASK
 WHERE !completed
-AND file.name = "02 SQL and PostgreSQL"
-LIMIT 1
+AND file.name = "04 Microservices with Node JS and React"
+LIMIT 3
 ```
 
 ## [[Pages inbox|Pages]]
