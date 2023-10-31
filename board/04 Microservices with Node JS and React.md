@@ -7,11 +7,11 @@ updated: 2023.10.25_13:22:47
 - [x] Section 1: Fundamental Ideas Around Microservices [completion:: 2023-10-25]
 - [x] Section 2: A Mini-Microservices App [completion:: 2023-10-27]
 - [x] Section 3: Running Services with Docker [completion:: 2023-10-27]
-- [ ] Section 4: Orchestrating Collections of Services with Kubernetes
-- [ ] Section 5: Architecture of Multi-Service Apps
-- [ ] Section 6: Leveraging a Cloud Environment for Development
-- [ ] Section 7: Response Normalization Strategies
-- [ ] Section 8: Database Management and Modeling
+- [x] Section 4: Orchestrating Collections of Services with Kubernetes [completion:: 2023-10-28]
+- [x] Section 5: Architecture of Multi-Service Apps [completion:: 2023-10-31]
+- [x] Section 6: Leveraging a Cloud Environment for Development [completion:: 2023-10-31]
+- [x] Section 7: Response Normalization Strategies [completion:: 2023-10-31]
+- [x] Section 8: Database Management and Modeling [completion:: 2023-10-31]
 - [ ] Section 9: Authentication Strategies and Options
 - [ ] Section 10: Testing Isolated Microservices
 - [ ] Section 11: Integrating a Server-Side-Rendered React App
