@@ -23,4 +23,5 @@ const jwt = `${header}.${body}.${signature}`
 
 
 > [!INFO] See
+> [RFC 7519](https://datatracker.ietf.org/doc/html/rfc7519)
 > [[Programming]]
