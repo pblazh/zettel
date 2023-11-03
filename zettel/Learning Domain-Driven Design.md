@@ -1,0 +1,21 @@
+---
+created: 2023.11.03_06:23:27
+updated: 2023.11.03_06:23:27
+read: false
+current: false
+page: 0
+pages: 337
+rate: ++++
+author: Vlad Khononov
+published: 2021.11.16
+ISBN: "1098100131"
+---
+#book
+
+# Learning Domain-Driven Design
+> Author: Vlad Khononov 
+
+Building software is harder than ever. As a developer, you not only have to chase ever-changing technological trends but also need to understand the business domains behind the software. This practical book provides you with a set of core patterns, principles, and practices for analyzing business domains, understanding business strategy, and, most importantly, aligning software design with its business needs.
+
+> [!INFO] See
+> [[Reading list]]

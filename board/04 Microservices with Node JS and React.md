@@ -15,8 +15,8 @@ updated: 2023.10.25_13:22:47
 - [x] Section 9: Authentication Strategies and Options [completion:: 2023-11-01]
 - [x] Section 10: Testing Isolated Microservices [completion:: 2023-11-01]
 - [x] Section 11: Integrating a Server-Side-Rendered React App [completion:: 2023-11-01]
-- [ ] Section 12: Code Sharing and Reuse Between Services
-- [ ] Section 13: Create-Read-Update-Destroy Server Setup
+- [x] Section 12: Code Sharing and Reuse Between Services [completion:: 2023-11-03]
+- [x] Section 13: Create-Read-Update-Destroy Server Setup [completion:: 2023-11-03]
 - [ ] Section 14: NATS Streaming Server - An Event Bus Implementation
 - [ ] Section 15: Connecting to NATS in a Node JS World
 - [ ] Section 16: Managing a NATS Client
