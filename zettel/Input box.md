@@ -19,3 +19,27 @@ updated: 2023.09.02_08:48:18
 - [ ] Figure out hotkeys in Obsidian
 - [ ] Figure out auto templates in Obsidian (Templater plugin?)
 - [ ] Investigate about the Polish citizenship
+- [ ] Read 6 properties of RESTful
+- [ ] Describe main pillars of OOP
+- [ ] [Integrals](https://youtu.be/2lFUgZjhOH8)
+- [ ] [Algorithms You Should Know](https://twitter.com/alexxubyte/status/1694735702007955862?t=u2BIPm0ZGSQMkJCawNwDIg&s=09)
+- [ ] [Session, cookie, JWT, token, SSO, and OAuth 2.0](https://twitter.com/bytebytego/status/1697835230202376197?t=Z9dAaoa6boWKOBfizTNNAQ&s=09)
+- [ ] [How does 𝐆𝐨𝐨𝐠𝐥𝐞 𝐀𝐮𝐭𝐡𝐞𝐧𝐭𝐢𝐜𝐚𝐭𝐨𝐫 work?](https://twitter.com/bytebytego/status/1693505178266472823?t=pOlIPGGZRSBwWYtGebFR_g&s=09)
+- [ ] Compare **tig** and **lazygit**
+- [ ] [What it takes to be a full stack engineer](https://x.com/freeCodeCamp/status/1703816965062549985?t=eAPZPRCAWSc9JE8aYPXh5Q&s=09)
+- [ ] [fetch "Understanding Deep Learning" book](https://udlbook.github.io/udlbook/)
+- [ ] ["System is not a Tree" talk](https://x.com/tburette/status/1702583722732569079?t=VQV5Mwu1j0QKlQ5Iqd-j4g&s=09)
+- [ ] [The DNS course](https://x.com/Ruurtjan/status/1701224763488641186?t=8zqj9IAu2GHHnJ-S8bJAIQ&s=09)
+- [ ] [Evolving Isomorphic Data-Fetching](https://youtube.com/live/8ObxzMSIqKA?si=tz1ilsSFUkpCqqlN)
+- [ ] [Onboarding floating-point](https://www.altdevarts.com/p/onboarding-floating-point?r=yknp0&utm_campaign=post&utm_medium=web)
+- [ ] [How does Amazon handle if there are many orders at the same time?](https://www.reddit.com/r/node/comments/16gee4l/there_is_only_1_left_item_how_does_amazon_handle/?share_id=tdIZlxC9CqQQBMmCHsxFl&utm_content=1&utm_medium=android_app&utm_name=androidcss&utm_source=share&utm_term=2)
+- [ ] [The Evolution of Signals in JavaScript](https://dev.to/this-is-learning/the-evolution-of-signals-in-javascript-8ob)
+- [ ] [Understanding Garbage Collection in JavaScriptCore From Scratch](https://webkit.org/blog/12967/understanding-gc-in-jsc-from-scratch/)
+- [ ] [Apple’s interview questions database](https://levelup.gitconnected.com/apples-interview-questions-database-784d72f8d061)
+- [ ] [A (Mostly) Complete Guide to React Rendering Behavior ](https://blog.isquaredsoftware.com/2020/05/blogged-answers-a-mostly-complete-guide-to-react-rendering-behavior/)
+- [ ] [Alex Xu recommended materials for cracking your next technical interview](https://x.com/alexxubyte/status/1701253078874235164?t=mgaeCKhfZ81-a2SqtNjEHA&s=09)
+- [ ] [read Semaphore vs spinlock](https://write.geeksforgeeks.org/improve-post/5249778)
+- [ ] Read about new objects in python3 -> diamond problem -> MRO change
+- [ ] What is python slots
+- [ ] read about the push / pull model in event architecture
+- [ ] 
