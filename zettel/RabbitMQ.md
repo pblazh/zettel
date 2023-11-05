@@ -50,20 +50,23 @@ channel.consume('something', (msg) => console.log(msg.conteng.toString()))
 import amqplib from 'amqplib'
 
 // both
+const exchage = 'logs'
 const connection = await amqp.connect('amqp://localhost')
 const channel = await connection.createChannel()
 
 // producer
-channel.assertExchnage('something', 'fanout')
-channel.sendToQueue('something', Buffer.from('Hey there'))
+channel.assertExchnage(exchage, 'fanout')
+channel.publish(exchage, '', Buffer.from('Hey there'))
 
 // consumer
-channel.assertExchnage('something', 'fanout')
+channel.assertExchnage(exchage, 'fanout')
+
+// create a temporal own queue and bind it to the exchange
 const { queue } = await channel.assertQueue('', {exclusive: true})
+channel.bindQueue(queue, exchage, '');
+
 channel.consume(queue, (msg) => console.log(msg.conteng.toString()))
 
-// producer
-channel.sendToQueue('something', Buffer.from('Hey there'))
 ```
 
 > [!INFO] See
