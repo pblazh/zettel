@@ -9,7 +9,7 @@ updated: 2023.07.25_06:34:02
 
 Both are popular [[Message broker]]s
 
-## RabbitMQ
+## [[RabbitMQ]]
 
 - lightweight
 - easier
