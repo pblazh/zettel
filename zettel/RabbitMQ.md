@@ -149,6 +149,8 @@ channel.consume(queue, (msg) => console.log(msg.conteng.toString()))
 
 A way to handle [[RPC]] flow. The idea is to have two queues send a request to one and get a response from another.
 
+![[RabbitMQ_RPC.excalidraw]]
+
 ```JavaScript
 import amqplib from 'amqplib'
 
