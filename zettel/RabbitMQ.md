@@ -113,7 +113,7 @@ channel.consume(
 )
 ```
 
-If used with `topic` instead of `direct` the more sophisticated comparison of routes is applied. A route is a string which contains tokens separated by a dot. `*` substitute any token, `#` substitutes any number of tokens
+If used with `topic` instead of `direct` the more sophisticated comparison of routes is applied. A route is a string which contains words separated by a dot. `*` substitute any word, `#` substitutes zero or more words
 
 - `a.*.c` - matches `a.b.c` and `a.z.c` , but not `a.b.z.c` etc
 - `a.#.c` matches `a.b.c` and `a.b.z.c` etc
@@ -145,5 +145,52 @@ channel.consume(queue, (msg) => console.log(msg.conteng.toString()))
 
 ```
 
+## Request-Replay
+
+A way to handle [[RPC]] flow. The idea is to have two queues send a request to one and get a response from another.
+
+```JavaScript
+import amqplib from 'amqplib'
+
+// both
+const connection = await amqp.connect('amqp://localhost')
+const channel = await connection.createChannel()
+channel.assertQueue('rpc_queue')
+
+// server
+channel.prefetch(1);
+channel.consume(queue, (msg) => {
+    const result = doJob(msg)
+    channel.sendToQueue(
+        msg.properties.replayTo, 
+        result, 
+        { correlationId: msg.properties.correlationId}
+    )
+    channel.ack(msg);
+})
+
+// client
+// create a temporal own queue to receive results
+const { queue } = await channel.assertQueue('', {exclusive: true})
+const correlationId = uuid()
+const arg = 666
+
+// listen for it (detect if it is our own message)
+channel.consume(queue, (msg) => {
+        if (msg.properties.correlationId == correlationId){
+            console.log(msg)
+        }    
+    }, 
+    { noAck: true }
+)
+
+// request a server queuee
+channel.sendToQueue(
+    'rpc_queue', 
+    arg,
+    { correlationId, replyTo: queue }
+);
+
+```
 
 > [!INFO] See
