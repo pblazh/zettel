@@ -16,6 +16,15 @@ LIST FROM #hint
 SORT file.name
 ```
 
+### Vim
+
+```dataview
+LIST FROM #hint 
+      AND #vim
+      AND "zettel" 
+SORT file.name
+```
+
 ### Other
 
 ```dataview

@@ -1,0 +1,75 @@
+---
+created: 2023.11.11_09:55:27
+updated: 2023.11.11_09:55:27
+---
+#note #hint #git
+
+# Git
+
+## Config
+
+- **git config --global user.name "John Doe"**
+- **git config --global user.email johndoe@example.com**
+- **git config --global core.editor vim**
+- **.git/info/exclude** - local version of a .gitignore
+- **git config --global alias.co checkout** - create alias
+- **git config --global alias.visual !gitk** - run shell command
+
+## Remote
+
+- **git clone git://...** - cloning
+- **git remote -v** - show remotes
+- **git remote show *REMOTE-NAME*** - fetch and show info about remote-name
+- **git remote add remote-name git://...** - add remote with a name remote-name
+- **git fetch *REMOTE-NAME*** - fetch from a remote-name
+- **git push *REMOTE-NAME BRANCH-NAME***
+- **git remote rename OLD NEW**
+- **git remote rm REMOTE-NAME**
+
+## Status
+
+- **git log \[-p --graph -2 --since=2.weeks --since=2015-05-30 --grep 'in message' \]** - show diffs, show ASCII graph, with a depth 2
+- **git log -Sfunction_name** - search commit where function_name was introduced
+- **git status -s** = --short
+- **git diff** - To see what you’ve changed but not yet staged
+- **git diff --staged** - This command compares your staged changes to your last commit
+- **git difftool** - see diff in vimdiff
+- **git blame FILENAME** - show the author of an each line
+
+## Tagging
+
+- **git tag** - list all tags
+- **git tag *TAG* *REVISION*** - lightweight tag
+- **git tag -a TAG -m MESSAGE** - annotated tag
+- **git push origin *TAGNAME*** - push tag
+
+## Pull
+
+- **git pull --rebase** - pull and reabase in case of conflict with remote
+
+## Commiting
+
+- **git add FILE**
+- **git commit [-v -a -m]** - verbose, add all, message
+
+## Undo
+
+- **git reset HEAD FILENAME...** - unstage file
+- **git checkout -- FILENAME...** - revert file to a commited state = **git checkout HEAD FILEPATH...**
+
+## Branches
+
+- **git branch -vv** - show list of branches
+- **git branch branch-name** - create branch
+- **git checkout branch-name** - switch to a branch
+- **git checkout -b branch-name** - Create and switched to a new branch
+- **git merge branch-name** - merge current branch with a branch-name
+- **git branch -d branch-name** - delete a branch
+- **git mergetool**
+- **git checkout -b FIX origin/FIX** - create branch FIX and fetch data for ir from an origin
+- **git push origin FIX** - push branch into a server
+- **git push origin --delete FIX** - delete remote branch
+- **git rebase master** - rebase
+
+> [!INFO] See
+> [[Hints]]

@@ -40,7 +40,7 @@ await channel.assertQueue(queue)
 channel.sendToQueue(queue, Buffer.from('Hey there'))
 
 // consumer
-channel.consume(queue, (msg) => console.log(msg.conteng.toString()))
+channel.consume(queue, (msg) => console.log(msg.content.toString()))
 ```
 
 ### Workers
@@ -105,7 +105,7 @@ channel.bindQueue(queue, exchange, severity); // <-- provide route
 channel.consume(
     queue, 
     (msg) => {
-        console.log(msg.conteng.toString())
+        console.log(msg.content.toString())
         // do work
         channel.ack(msg)
     }, 
