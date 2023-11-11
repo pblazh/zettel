@@ -10,6 +10,7 @@ updated: 2023.08.08_10:14:31
 - [x] [Хочу как ты](https://rezka.ag/films/comedy/432-hochu-kak-ty-2011.html) [completion:: 2023-08-08]
 - [ ] Дом у озера
 - [ ] Адвокат дьявола
+- [ ] [Oppenheimer](https://rezka.ag/films/drama/54016-oppengeymer-2023.html)
 - [ ] [My Cousin Vinny](https://rezka.ag/films/comedy/2677-moy-kuzen-vinni-1992.html)
 - [ ] [Белый шум](https://rezka.ag/films/drama/51186-belyy-shum-2022.html)
 - [ ] [Часовой](https://rezka.ag/films/fiction/57193-chasovoy-2023.html)
