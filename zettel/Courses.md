@@ -7,6 +7,8 @@ updated: 2023.09.02_10:31:04
 
 # Courses
 
+- [ ] [Learning How to Learn](https://www.coursera.org/learn/learning-how-to-learn)
+- [ ] [## Creative Thinking
 - [ ] [Algorithms: Design and Analysis | by Stanford](https://online.stanford.edu/courses/soe-ycsalgorithms1-algorithms-design-and-analysis-part-1)
 - [ ] [Artificial Intelligence for Robotics | by Stanford](https://www.udacity.com/course/artificial-intelligence-for-robotics--cs373)
 - [ ] [Machine Learning Specialization | by Stanford](https://www.coursera.org/specializations/machine-learning-introduction)
