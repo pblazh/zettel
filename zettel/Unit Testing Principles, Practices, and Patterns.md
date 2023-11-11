@@ -1,0 +1,26 @@
+---
+created: 2023.11.11_13:18:21
+updated: 2023.11.11_13:18:21
+read: false
+current: false
+page: 0
+pages: 304
+rate: +
+author: Vladimir Khorikov
+published: 2020.01.14
+ISBN: "1617296279"
+---
+#book
+
+# Unit Testing Principles, Practices, and Patterns: Effective testing styles, patterns, and reliable automation for unit testing, mocking, and integration testing with examples in C#
+
+> Author: Vladimir Khorikov
+
+A practical and results-driven approach to unit testing
+Refine your existing unit tests by implementing modern best practices
+Learn the four pillars of a good unit test
+Safely automate your testing process to save time and money
+Spot which tests need refactoring, and which need to be deleted entirely
+
+> [!INFO] See
+> [[Reading list]]

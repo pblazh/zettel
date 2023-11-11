@@ -10,6 +10,7 @@ updated: 2023.09.02_10:31:04
 - [ ] [Learning How to Learn](https://www.coursera.org/learn/learning-how-to-learn)
 - [ ] [Creative Problem Solving](https://www.coursera.org/learn/creative-problem-solving)
 - [ ] [Creative Thinking](https://www.coursera.org/learn/creative-thinking-techniques-and-tools-for-success)
+- [ ] [The System Design Interview Prep Handbook](https://www.educative.io/courses/system-design-interview-handbook]
 - [ ] [Algorithms: Design and Analysis | by Stanford](https://online.stanford.edu/courses/soe-ycsalgorithms1-algorithms-design-and-analysis-part-1)
 - [ ] [Artificial Intelligence for Robotics | by Stanford](https://www.udacity.com/course/artificial-intelligence-for-robotics--cs373)
 - [ ] [Machine Learning Introduction | by Stanford](https://www.coursera.org/specializations/machine-learning-introduction)

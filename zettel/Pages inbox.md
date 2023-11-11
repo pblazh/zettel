@@ -9,7 +9,7 @@ updated: 2023.09.02_10:19:47
 
 - [x] [Шина между Веб-воркерами и основным потоком. Ускоряем работу JavaScript](https://habr.com/ru/articles/752526/) [completion:: 2023-08-08]
 - [x] [Базовые алгоритмы на графах](https://habr.com/ru/companies/timeweb/articles/751762/) [completion:: 2023-08-08]
-- [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI)  [completion:: 2023-07-31]
+- [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI) [completion:: 2023-07-31]
 - [x] [Паттерн Saga в микросервисной архитектуре](https://habr.com/ru/companies/otus/articles/751134/) [completion:: 2023-08-02]
 - [x] [136 facts every dev should know](https://www.baldurbjarnason.com/2021/100-things-every-web-developer-should-know/) [completion:: 2023-08-02]
 - [x] [FAANG-Coding-Interview-Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions) [completion:: 2023-08-02]
@@ -19,6 +19,8 @@ updated: 2023.09.02_10:19:47
 - [x] [Мастерство решения типовых задач на собеседованиях | Хабр](https://habr.com/ru/articles/741108/) [completion:: 2023-08-04]
 - [x] [4 Steps to Prepare for System Design Interview | DEV Community](https://dev.to/javinpaul/4-steps-to-prepare-for-system-design-interview-in-2023with-resources-dg5) [completion:: 2023-08-08]
 - [x] [Covariance and contravariance | Wikipedia](https://en.m.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science)) [completion:: 2023-08-08]
+- [ ] [A Complete Visual Guide to Understanding the Node.js Event Loop](https://www.builder.io/blog/visual-guide-to-nodejs-event-loop)
+- [ ] [Hooks You Probably Don't Need](https://reacttraining.com/blog/hooks-you-probably-dont-need)
 - [ ] [Patterns for Reactivity with Modern Vanilla JavaScript](https://frontendmasters.com/blog/vanilla-javascript-reactivity/)
 - [ ] [Built-in React Hooks – React](https://react.dev/reference/react)
 - [ ] [Как изучить SQL за ночь или шпаргалка для системного аналитика | Хабр](https://habr.com/ru/articles/664550/)
@@ -173,6 +175,7 @@ updated: 2023.09.02_10:19:47
 - [ ] [What is Inversion of Control and Why Does it Matter?](https://www.cosmicpython.com/blog/2019-04-15-inversion-of-control.html)
 - [ ] [TheAlgorithms/Python · GitHub](https://github.com/TheAlgorithms/Python/blob/master/DIRECTORY.md)
 - [ ] [Разбираем задачу T9 | Хабр](https://habr.com/ru/articles/599029/)
+- [ ] [Ещё раз про алгоритм сжатия Хаффмана](https://habr.com/ru/companies/samsung/articles/771572/)
 
 
 

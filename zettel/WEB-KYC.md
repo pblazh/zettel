@@ -86,5 +86,11 @@ Prevent injecting or modify code by applying **CSP**
 
 - [how to change a name of OBS virtual camera](https://blinksandbuttons.net/how-to-change-obs-virtual-camera-name/)
 
+### Certificate pinning
+
+- [OWASP Certificate and Public Key Pinning](https://owasp.org/www-community/controls/Certificate_and_Public_Key_Pinning)
+- [Four Ways to Bypass Android SSL Verification and Certificate Pinning](https://www.netspi.com/blog/technical/mobile-application-penetration-testing/four-ways-bypass-android-ssl-verification-certificate-pinning/)
+- [Defeating Android Certificate Pinning with Frida](https://httptoolkit.com/blog/frida-certificate-pinning/)
+
 > [!INFO] See
 > [[Projects]]
