@@ -3,7 +3,7 @@ created: 2023.08.27_10:11:39
 updated: 2023.08.27_01:53:58
 ---
 
-#note #programming #typescript
+#note #programming #typescript #snippet
 
 # Branded types
 

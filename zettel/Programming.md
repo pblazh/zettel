@@ -12,18 +12,26 @@ updated: 2023.08.03_08:37:29
 ```dataview
 LIST FROM #programming 
       AND #javascript
+      AND !#snippet
       AND "zettel" 
 SORT file.name
 ```
+
+> [!SEE] See:
+> [[Snippets#JavaScript]]
 
 ## TypeScript
 
 ```dataview
 LIST FROM #programming 
       AND #typescript
+      AND !#snippet
       AND "zettel" 
 SORT file.name
 ```
+
+> [!SEE] See:
+> [[Snippets#TypeScript]]
 
 ## Python
 

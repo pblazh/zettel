@@ -3,7 +3,7 @@ created: 2023.08.03_08:37:46
 updated: 2023.08.03_08:39:06
 ---
 
-#note #programming #typescript
+#note #programming #typescript #snippet
 
 # Assertion function
 

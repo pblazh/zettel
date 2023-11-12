@@ -3,7 +3,7 @@ created: 2023.08.03_08:39:30
 updated: 2023.08.03_08:41:22
 ---
 
-#note #programming #typescript
+#note #programming #typescript #snippet
 
 # Type guard
 
