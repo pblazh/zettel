@@ -1,10 +1,7 @@
 ---
-created: 2022.08.02_03:54:19
-updated: 2023.07.25_06:29:34
-date created: 2023.07.28 08:32
-date modified: 2023.11.12 10:10
+created: 2023.07.28 08:32
+updated: 2023.11.12 11:01
 ---
-
 #note #CS #system-design
 
 # CAP theorem

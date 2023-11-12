@@ -1,6 +1,6 @@
 ---
-date created: 2023.11.12 05:01
-date modified: 2023.11.12 08:45
+created: 2023.11.12 05:01
+updated: 2023.11.12 11:01
 ---
 
 #CS #programming #javascript
