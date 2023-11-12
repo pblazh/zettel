@@ -1,8 +1,9 @@
 ---
-tags:
-  - javascript
-  - programming
+date created: 2023.11.12 05:01
+date modified: 2023.11.12 06:40
 ---
+
+#CS #programming #javascript
 
 # Event loop
 
@@ -22,8 +23,8 @@ It is implemented using a few queues for **task**s and **micro-task**s:
 1. nextTick (`process.nextTick`)
 2. promise queue
 
-
 The timer, I/O, setImmediate, and close queues are all part of **libuv**.
+
 The two micro-task queues, however, are not part of **libuv**.
 
 ## Order of execution
