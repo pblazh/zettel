@@ -1,6 +1,6 @@
 ---
-created: 2023.07.29_09:16:43
-updated: 2023.07.29_12:08:26
+created: 2023.10.09 11:50
+updated: 2023.11.12 10:13
 ---
 
 #note #system-design #database
@@ -22,7 +22,7 @@ To create a replica you:
 - [[Leader Follower replication]]
 - [[Chain Replication for Supporting High Throughput and Availability]]
 
-### Consistency
+### [[Consistency]]
 
 - [[Eventual consistency]]
 - [[Read after write consistency]]

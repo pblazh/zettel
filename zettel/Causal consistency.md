@@ -1,11 +1,11 @@
 ---
-created: 2022.09.13_11:02:15
-updated: 2023.07.25_06:29:39
+created: 2023.07.28 08:32
+updated: 2023.11.12 10:16
 ---
 
 #note #system-design
 
-# Causal consistency
+# Causal [[consistency]]
 
 It's a quality of a system that at any time you could determine order of events and what was the cause of any specific changes
 

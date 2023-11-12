@@ -1,6 +1,6 @@
 ---
-created: 2023.07.29_12:11:42
-updated: 2023.07.29_12:16:28
+created: 2023.08.25 08:54
+updated: 2023.11.12 10:16
 aliases:
     - Async replication
     - Sync replication
@@ -10,11 +10,11 @@ aliases:
 
 # Async replication
 
-Approach when [[Leader based replication]] a leader [[Database]] replicated on replicas not immediately after write but later in a batch. Widely used to replicate [[Materialised view]]s onto [[Warehouse]]s
+Approach when [[Leader based replication]] a leader [[Database|database]] replicated on replicas not immediately after write but later in a batch. Widely used to replicate [[Materialised view]]s onto [[Warehouse]]s
 
-In contrast [[Async replication|Sync replication]] means that updated data is sent immediately to replicas.
+In contrast the [[Async replication|Sync replication]] means that updated data is sent immediately to replicas.
 
-What to chose what type of consistency required [[Eventual consistency]] or [[Strict consistency]]. See [[CAP theorem]].
+What to chose what type of consistency required [[Eventual consistency|eventual]] or [[Strict consistency]]. See [[CAP theorem]].
 
 > [!INFO] See
 > [[Database]]

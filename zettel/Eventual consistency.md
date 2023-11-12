@@ -1,11 +1,11 @@
 ---
-created: 2023.07.23_08:06:02
-updated: 2023.07.25_06:30:44
+created: 2023.07.28 08:32
+updated: 2023.11.12 10:13
 ---
 
 #note #system-design
 
-# Eventual consistency
+# Eventual [[consistency]]
 
 If consistency is **eventual** it means that the system become consistent but **eventually**, not right now.
 

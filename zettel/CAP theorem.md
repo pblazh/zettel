@@ -1,6 +1,8 @@
 ---
 created: 2022.08.02_03:54:19
 updated: 2023.07.25_06:29:34
+date created: 2023.07.28 08:32
+date modified: 2023.11.12 10:10
 ---
 
 #note #CS #system-design
@@ -9,15 +11,15 @@ updated: 2023.07.25_06:29:34
 
 > Only maximum two of those properties could be provided by distributed system
 
-### Consistency
+### [[Consistency]]
 
 All clients see the same data at the same time no matter which node they are connected to
 
-### Availability
+### [[Availability]]
 
 All clients will be responded no matter if some nodes are down
 
-### Partition tolerance
+### [[Partition tolerance]]
 
 System continues to operate even if connection between some nodes is down
 

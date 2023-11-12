@@ -1,11 +1,11 @@
 ---
-created: 2023.07.28_03:29:31
-updated: 2023.07.28_09:33:42
+created: 2023.08.25 08:54
+updated: 2023.11.12 10:16
 ---
 
 #note #system-design #database #data-structure #tree
 
-# LSM vs B-Tree
+# [[LSM]] vs [[B-Tree]]
 
 [[LSM]] is faster on write but slower on read
 
