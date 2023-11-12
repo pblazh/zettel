@@ -8,7 +8,7 @@ progress: DONE
 
 # Promise cancel
 
-Cancel a running promise
+Cancel a running [[promise]]
 
 #### Solution:
 

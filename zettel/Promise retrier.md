@@ -8,7 +8,7 @@ updated: 2023.08.17_05:04:40
 
 # Promise retrier
 
-Create a function witch tries to run an executer a number of times or until is successful
+Create a function witch tries to run an executer a number of times or until is successful using [[Promise]]
 
 #### Await solution:
 

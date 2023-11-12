@@ -4,7 +4,7 @@ updated: 2023.08.17_05:43:52
 progress: DONE
 ---
 
-#coding-task #javascript
+#coding-task #programming #javascript #snippet
 
 # Debounce
 
