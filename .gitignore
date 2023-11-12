@@ -1,1 +1,5 @@
 .obsidian
+.syncthing.*
+.stignore
+.stfolder.*
+.ttxfolder
