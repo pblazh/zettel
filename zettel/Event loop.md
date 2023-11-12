@@ -1,0 +1,42 @@
+---
+tags:
+  - javascript
+  - programming
+---
+
+# Event loop
+
+## Queues
+
+It is implemented using a few queues for **task**s and **micro-task**s:
+
+### Tasks
+
+1. Timer [[Minimum heap tree|min-heap]] (`setTimeout, setInterval`)
+2. I/O queue (`fs, http, etc`)
+3. setImmediate
+4. close events for async tasks
+
+### Micro-tasks
+
+1. nextTick (`process.nextTick`)
+2. promise queue
+
+
+The timer, I/O, setImmediate, and close queues are all part of **libuv**.
+The two micro-task queues, however, are not part of **libuv**.
+
+## Order of execution
+
+First executed a call stack, then if it is empty event queues are executed in order. After each queue **task** is executed **micro-task**s are executed
+
+1. Any callbacks in the micro-task queue are executed. First, tasks in the nextTick queue and only then tasks in the promise queue.
+2. All callbacks within the timer queue are executed.
+3. Callbacks in the micro-task queue (if present) are executed after every callback in the timer queue. First, tasks in the nextTick queue, and then tasks in the promise queue.
+4. All callbacks within the I/O queue are executed.
+5. Callbacks in the micro-task queues (if present) are executed, starting with nextTickQueue and then Promise queue.
+6. All callbacks in the setImmediate queue are executed.
+7. Callbacks in the micro-task queues (if present) are executed after every callback in the check queue. First, tasks in the nextTick queue, and then tasks in the promise queue.
+8. All callbacks in the close queue are executed.
+9. For one final time in the same loop, the micro-task queues are executed. First, tasks in the nextTick queue, and then tasks in the promise queue.
+10. If events are empty exit the process
