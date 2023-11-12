@@ -12,18 +12,18 @@ updated: 2023.07.23_09:17:13
 
 ## Highlights
 
-> In a nutshell, Scrum requires a Scrum Master to foster an environment where:
+> In a nutshell, [[Scrum]] requires a [[Scrum]] Master to foster an environment where:
 > 
 > 1. A Product Owner orders the work for a complex problem into a Product Backlog.
-> 2. The Scrum Team turns a selection of the work into an Increment of value during a Sprint.
-> 3. The Scrum Team and its stakeholders inspect the results and adjust for the next Sprint. [⤴️](https://omnivore.app/me/https-scrumguides-org-scrum-guide-html-188b10e8e68#943b2406-cdc2-4e12-b946-949b4600bec1) 
+> 2. The [[Scrum]] Team turns a selection of the work into an Increment of value during a Sprint.
+> 3. The [[Scrum]] Team and its stakeholders inspect the results and adjust for the next Sprint. [⤴️](https://omnivore.app/me/https-scrumguides-org-scrum-guide-html-188b10e8e68#943b2406-cdc2-4e12-b946-949b4600bec1) 
 > ### Transparency
 > 
 > The emergent process and work must be visible to those performing the work as well as those receiving the work. [⤴️](https://omnivore.app/me/https-scrumguides-org-scrum-guide-html-188b10e8e68#6a0619b2-9158-46bc-b6f9-db1345e9e710) 
 
 > ### Inspection
 > 
-> The Scrum artifacts and the progress toward agreed goals must be inspected frequently [⤴️](https://omnivore.app/me/https-scrumguides-org-scrum-guide-html-188b10e8e68#ded812f8-2205-483d-a11c-922b5037008f) 
+> The [[Scrum]] artifacts and the progress toward agreed goals must be inspected frequently [⤴️](https://omnivore.app/me/https-scrumguides-org-scrum-guide-html-188b10e8e68#ded812f8-2205-483d-a11c-922b5037008f) 
 
 > Adaptation [⤴️](https://omnivore.app/me/https-scrumguides-org-scrum-guide-html-188b10e8e68#5139ef2d-d1df-4cca-8641-0fdb45a2ea91) 
 

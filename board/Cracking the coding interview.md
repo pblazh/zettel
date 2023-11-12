@@ -23,7 +23,7 @@ updated: 2023.07.17_11:47:03
 
 ## IN PROGRESS
 
-- [ ] Technical questions<br>- [x] Linked list<br>- [x] Trie<br>- [ ] Heap<br>- [ ] Vector<br>- [ ] Merge sort<br>- [ ] Quick sort
+- [ ] Technical questions<br>- [x] Linked list<br>- [x] Trie<br>- [ ] Heap<br>- [ ] Vector<br>- [ ] Merge sort<br>- [ ] [[Quick sort]]
 
 
 ## DONE

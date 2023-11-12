@@ -7,7 +7,7 @@ updated: 2023.07.25_06:29:14
 
 # Big Ball of Mud
 
-A type of unintended architecture where a big number of [[Aggregate]]s have too much unwanted and not curated number of connections and dependencies. Making changes in on Aggregate causes ripples of changes in a lot of others.
+A type of unintended architecture where a big number of [[Aggregate]]s have too much unwanted and not curated number of connections and dependencies. Making changes in on [[Aggregate]] causes ripples of changes in a lot of others.
 
 > [!INFO] See
 > [[System Design]]

@@ -15,10 +15,10 @@ For these use cases, using persistent memory stores like mysql is a bad idea bec
 
 **Various Levels:** There are different levels at which one can design rate limiters. Listing a few…
 
-- Rate limiter in a single machine, single threaded scenario
-- Rate limiter in a single machine, multi threaded scenario — Handling race conditions
-- Rate limiter in a distributed scenario —Distributed Cache Usage like redis
-- Rate limiter from client side —Prevent network calls from client to server for all the excess requests.
+- [[Rate limiter]] in a single machine, single threaded scenario
+- [[Rate limiter]] in a single machine, multi threaded scenario — Handling race conditions
+- [[Rate limiter]] in a distributed scenario —Distributed [[Cache]] Usage like redis
+- [[Rate limiter]] from client side —Prevent network calls from client to server for all the excess requests.
 
 There are different designs to implement rate limiters, some of which are described below…
 

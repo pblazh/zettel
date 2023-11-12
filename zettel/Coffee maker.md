@@ -11,7 +11,7 @@ The software design problem from [[Coffee]] article which in case is borrowed fr
 
 The proposed solution contains of
 
-`Aggregate`, `Device`s, `Controller`s, `Monitor`s and `Scheduller`s.
+`[[Aggregate]]`, `Device`s, `Controller`s, `Monitor`s and `Scheduller`s.
 
 ## Aggregate
 

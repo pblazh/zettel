@@ -7,7 +7,7 @@ updated: 2023.07.28_09:23:07
 
 # Spatial [[Database]]
 
-The database intended to store spatial coordinates like the Google map. It could be imitated by SQL
+The database intended to store spatial coordinates like the Google map. It could be imitated by [[SQL]]
 
 ```SQL
 SELECT * FROM db 

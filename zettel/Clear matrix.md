@@ -8,7 +8,7 @@ updated: 2023.07.25_06:29:42
 
 # Clear matrix
 
-Rotate matrix in place.
+[[Rotate matrix]] in place.
 
 #### Example:
 

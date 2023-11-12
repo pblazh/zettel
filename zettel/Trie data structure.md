@@ -7,7 +7,7 @@ updated: 2023.07.25_06:37:19
 
 # Trie [[Data structure]]
 
-Prefix tree. Optimal for re`TRIE`val words matching prefix.
+[[Prefix tree]]. Optimal for re`TRIE`val words matching prefix.
 
 ```mermaid
 flowchart TB

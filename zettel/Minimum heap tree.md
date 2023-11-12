@@ -30,7 +30,7 @@ flowchart TB
 6 --> 14
 ```
 
-Tree is stored in an array. Parent node is `child node index // 2`. Children is `parent index * 2 + 1 + 2`
+[[Tree]] is stored in an array. Parent node is `child node index // 2`. Children is `parent index * 2 + 1 + 2`
 
 When inserting append to the end and then swap with parent node as long as parent value is bigger than a child value.
 

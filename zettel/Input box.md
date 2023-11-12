@@ -6,7 +6,7 @@ updated: 2023.09.02_08:48:18
 # Input Box
 
 - [ ] Figure out connecting JS debugger to NeoVim
-- [x] Add a snippet plugin to Vim [completion:: 2023-08-18]
+- [x] Add a snippet plugin to [[Vim]] [completion:: 2023-08-18]
 - [x] Make a resume [Builders](https://twitter.com/madzadev/status/1694326123788935278?t=-FYmleLYaPAw20Lxuz7bOw&s=09) [completion:: 2023-10-25]
 - [ ] [[Web security topics]]
 - [ ] [Fast async](https://v8.dev/blog/fast-async)

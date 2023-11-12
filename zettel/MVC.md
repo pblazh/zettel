@@ -69,7 +69,7 @@ Coordinator --control--> ViewModel
 
 ## VIPER
 
-> View, Interactor, Presenter, Entity, Router
+> View, Interactor, Presenter, [[Entity]], Router
 
 ```mermaid
 flowchart LR

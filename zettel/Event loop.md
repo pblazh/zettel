@@ -1,6 +1,6 @@
 ---
 date created: 2023.11.12 05:01
-date modified: 2023.11.12 06:40
+date modified: 2023.11.12 08:45
 ---
 
 #CS #programming #javascript
@@ -21,7 +21,7 @@ It is implemented using a few queues for **task**s and **micro-task**s:
 ### Micro-tasks
 
 1. nextTick (`process.nextTick`)
-2. promise queue
+2. [[Promise]] queue
 
 The timer, I/O, setImmediate, and close queues are all part of **libuv**.
 

@@ -6,12 +6,12 @@ updated: 2023.10.25_13:22:47
 
 - [x] Section 1: Fundamental Ideas Around Microservices [completion:: 2023-10-25]
 - [x] Section 2: A Mini-Microservices App [completion:: 2023-10-27]
-- [x] Section 3: Running Services with Docker [completion:: 2023-10-27]
-- [x] Section 4: Orchestrating Collections of Services with Kubernetes [completion:: 2023-10-28]
+- [x] Section 3: Running Services with [[Docker]] [completion:: 2023-10-27]
+- [x] Section 4: Orchestrating Collections of Services with [[Kubernetes]] [completion:: 2023-10-28]
 - [x] Section 5: Architecture of Multi-Service Apps [completion:: 2023-10-31]
 - [x] Section 6: Leveraging a Cloud Environment for Development [completion:: 2023-10-31]
 - [x] Section 7: Response Normalization Strategies [completion:: 2023-10-31]
-- [x] Section 8: Database Management and Modeling [completion:: 2023-10-31]
+- [x] Section 8: [[Database]] Management and Modeling [completion:: 2023-10-31]
 - [x] Section 9: Authentication Strategies and Options [completion:: 2023-11-01]
 - [x] Section 10: Testing Isolated Microservices [completion:: 2023-11-01]
 - [x] Section 11: Integrating a Server-Side-Rendered React App [completion:: 2023-11-01]
@@ -20,13 +20,13 @@ updated: 2023.10.25_13:22:47
 - [ ] Section 14: NATS Streaming Server - An Event Bus Implementation
 - [ ] Section 15: Connecting to NATS in a Node JS World
 - [ ] Section 16: Managing a NATS Client
-- [ ] Section 17: Cross-Service Data Replication In Action
+- [ ] Section 17: Cross-Service Data [[Replication]] In Action
 - [ ] Section 18: Understanding Event Flow
-- [ ] Section 19: Listening for Events and Handling Concurrency Issues
+- [ ] Section 19: Listening for Events and Handling [[Concurrency]] Issues
 - [ ] Section 20: Worker Services
 - [ ] Section 21: Handling Payments
 - [ ] Section 22: Back to the Client
 - [ ] Section 23: CI/CD
-- [x] Section 24: [Appendix A] - Basics of Docker
-- [ ] Section 25: [Appendix B] - Basics of Typescript
+- [x] Section 24: [Appendix A] - Basics of [[Docker]]
+- [ ] Section 25: [Appendix B] - Basics of [[Typescript]]
 - [ ] Section 26: Bonus!
