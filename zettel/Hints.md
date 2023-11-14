@@ -1,6 +1,6 @@
 ---
-created: 2023.08.14_09:57:46
-updated: 2023.08.14_09:58:44
+created: 2023.11.11 11:01
+updated: 2023.11.14 10:36
 ---
 
 #note
@@ -25,11 +25,22 @@ LIST FROM #hint
 SORT file.name
 ```
 
+### Docker
+
+```dataview
+LIST FROM #hint 
+      AND #docker
+      AND "zettel" 
+SORT file.name
+```
+
 ### Other
 
 ```dataview
 LIST FROM #hint 
       AND !#git
+      AND !#vim
+      AND !#docker
       AND "zettel" 
 SORT file.name
 ```
