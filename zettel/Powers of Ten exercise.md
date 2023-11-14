@@ -1,9 +1,9 @@
 ---
 created: 2023.11.14 08:04
-updated: 2023.11.14 08:24
+updated: 2023.11.14 08:27
 ---
 
-#note #selfimprovement
+#note #self-improvement #problem-solving
 
 # Powers of Ten exercise
 
