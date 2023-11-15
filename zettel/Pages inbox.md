@@ -1,6 +1,6 @@
 ---
 created: 2023.11.12 07:22
-updated: 2023.11.15 08:2418
+updated: 2023.11.15 08:32
 ---
 
 #note #todo
@@ -52,7 +52,7 @@ updated: 2023.11.15 08:2418
 - [ ] [Гексагональная архитектура и DDD на опыте интернет-магазина. | Хабр](https://habr.com/ru/companies/sportmaster_lab/articles/694672/)
 - [ ] [Событийная онтология vs объектная | Хабр](https://habr.com/ru/articles/706916/)
 - [ ] [Aspect-oriented programming | Wikipedia](https://en.m.wikipedia.org/wiki/Aspect-oriented_programming)
-	- [ ] [aspect.js](https://github.com/mgechev/aspect.js)
+    - [ ] [aspect.js](https://github.com/mgechev/aspect.js)
 - [ ] [Securing AWS API Gateway with Cognito and OAuth 2.0 | Medium](https://veygoeng.medium.com/securing-aws-api-gateway-with-cognito-authorizer-and-oauth-2-0-241326d84856)
 - [ ] [Aspect-Oriented Programming in JavaScript](https://blog.bitsrc.io/aspect-oriented-programming-in-javascript-c4cb43f6bfcc)
 - [ ] [DDD, Hexagonal, Onion, Clean, CQRS, …](https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/)
@@ -173,7 +173,6 @@ updated: 2023.11.15 08:2418
 
 # Archived
 
-- [x] [Шина между Веб-воркерами и основным потоком. Ускоряем работу JavaScript](https://habr.com/ru/articles/752526/) [completion:: 2023-08-08] 🔒 [[2023-11-15]] 🕸️ Pages to see
 - [x] [Базовые алгоритмы на графах](https://habr.com/ru/companies/timeweb/articles/751762/) [completion:: 2023-08-08] 🔒 [[2023-11-15]] 🕸️ Pages to see
 - [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI) [completion:: 2023-07-31] 🔒 [[2023-11-15]] 🕸️ Pages to see
 - [x] [Паттерн Saga в микросервисной архитектуре](https://habr.com/ru/companies/otus/articles/751134/) [completion:: 2023-08-02] 🔒 [[2023-11-15]] 🕸️ Pages to see
@@ -186,3 +185,4 @@ updated: 2023.11.15 08:2418
 - [x] [4 Steps to Prepare for System Design Interview | DEV Community](https://dev.to/javinpaul/4-steps-to-prepare-for-system-design-interview-in-2023with-resources-dg5) [completion:: 2023-08-08] 🔒 [[2023-11-15]] 🕸️ Pages to see
 - [x] [Covariance and contravariance | Wikipedia](https://en.m.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science)) [completion:: 2023.11.15] 🔒 [[2023-11-15]] 🕸️ Pages to see
 - [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI) 🔒 [[2023-11-15]] 🕸️ Pages to see
+- [x] [Шина между Веб-воркерами и основным потоком. Ускоряем работу JavaScript](https://habr.com/ru/articles/752526/) [completion:: 2023.11.15] 🔒 [[2023-11-15]] 🕸️ Pages to see
