@@ -1,20 +1,15 @@
 ---
-created: 2023.07.22_11:01:44
-updated: 2023.09.02_08:48:18
+created: 2023.11017 .22_711:01:44
+updated: 2023.11015 9.022_08:48:18
 ---
 
 # Input Box
 
-- [x] Figure out connecting JS debugger to NeoVim [completion:: 2023-11-12]
-- [x] Add a snippet plugin to [[Vim]] [completion:: 2023-08-18]
-- [x] Make a resume [Builders](https://twitter.com/madzadev/status/1694326123788935278?t=-FYmleLYaPAw20Lxuz7bOw&s=09) [completion:: 2023-10-25]
 - [ ] [[Web security topics]]
 - [ ] [Fast async](https://v8.dev/blog/fast-async)
 - [ ] [Docker at Stepic](https://stepik.org/course/1612/promo)
-- [x] make a saving account [completion:: 2023-11-11]
 - [ ] create a learning plan from the JS job requirements list
-    - [ ] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap)
-- [x] Move YouTube watch later list to Obsidian [completion:: 2023-08-17]
+	- [ ] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap)
 - [ ] Move Medium read it later list to Obsidian
 - [ ] do market analysis on inpzu.pl
 - [ ] Find out a good app to draw architecture and play with it
@@ -46,3 +41,11 @@ updated: 2023.09.02_08:48:18
 - [ ] What is python slots
 - [ ] read about the push / pull model in event architecture
 - [ ]
+
+# Archived
+
+- [x] Figure out connecting JS debugger to NeoVim [completion:: 2023-11-12] 🔒 [[2023-11-15]] 🕸️ Input Box
+- [x] Add a snippet plugin to [[Vim]] [completion:: 2023-08-18] 🔒 [[2023-11-15]] 🕸️ Input Box
+- [x] Make a resume [Builders](https://twitter.com/madzadev/status/1694326123788935278?t=-FYmleLYaPAw20Lxuz7bOw&s=09) [completion:: 2023-10-25] 🔒 [[2023-11-15]] 🕸️ Input Box
+- [x] make a saving account [completion:: 2023-11-11] 🔒 [[2023-11-15]] 🕸️ Input Box
+- [x] Move YouTube watch later list to Obsidian [completion:: 2023-08-17] 🔒 [[2023-11-15]] 🕸️ Input Box

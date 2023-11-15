@@ -1,25 +1,14 @@
 ---
-created: 2023.07.30_10:03:31
-updated: 2023.09.02_10:19:47
+created: 2023.11.12 07:22
+updated: 2023.11.15 08:2418
 ---
 
 #note #todo
 
 # Pages to see
 
-- [x] [Шина между Веб-воркерами и основным потоком. Ускоряем работу JavaScript](https://habr.com/ru/articles/752526/) [completion:: 2023-08-08]
-- [x] [Базовые алгоритмы на графах](https://habr.com/ru/companies/timeweb/articles/751762/) [completion:: 2023-08-08]
-- [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI) [completion:: 2023-07-31]
-- [x] [Паттерн Saga в микросервисной архитектуре](https://habr.com/ru/companies/otus/articles/751134/) [completion:: 2023-08-02]
-- [x] [136 facts every dev should know](https://www.baldurbjarnason.com/2021/100-things-every-web-developer-should-know/) [completion:: 2023-08-02]
-- [x] [FAANG-Coding-Interview-Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions) [completion:: 2023-08-02]
-- [x] [Заметка о Mapped Types и других полезных возможностях современного TypeScript | Хабр](https://habr.com/ru/companies/timeweb/articles/682748/) [completion:: 2023-08-03]
-- [x] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) [completion:: 2023-08-03]
-- [x] [Как задачи на LeetCode прокачали меня как разработчика | Хабр](https://habr.com/ru/articles/747970/) [completion:: 2023-08-04]
-- [x] [Мастерство решения типовых задач на собеседованиях | Хабр](https://habr.com/ru/articles/741108/) [completion:: 2023-08-04]
-- [x] [4 Steps to Prepare for System Design Interview | DEV Community](https://dev.to/javinpaul/4-steps-to-prepare-for-system-design-interview-in-2023with-resources-dg5) [completion:: 2023-08-08]
-- [x] [Covariance and contravariance | Wikipedia](https://en.m.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science)) [completion:: 2023-08-08]
 - [ ] [A Complete Visual Guide to Understanding the Node.js Event Loop](https://www.builder.io/blog/visual-guide-to-nodejs-event-loop)
+- [ ] [You don't need a library for state machines](https://dev.to/davidkpiano/you-don-t-need-a-library-for-state-machines-k7h)
 - [ ] [Hooks You Probably Don't Need](https://reacttraining.com/blog/hooks-you-probably-dont-need)
 - [ ] [Patterns for Reactivity with Modern Vanilla JavaScript](https://frontendmasters.com/blog/vanilla-javascript-reactivity/)
 - [ ] [Built-in React Hooks – React](https://react.dev/reference/react)
@@ -63,7 +52,7 @@ updated: 2023.09.02_10:19:47
 - [ ] [Гексагональная архитектура и DDD на опыте интернет-магазина. | Хабр](https://habr.com/ru/companies/sportmaster_lab/articles/694672/)
 - [ ] [Событийная онтология vs объектная | Хабр](https://habr.com/ru/articles/706916/)
 - [ ] [Aspect-oriented programming | Wikipedia](https://en.m.wikipedia.org/wiki/Aspect-oriented_programming)
-    - [ ] [aspect.js](https://github.com/mgechev/aspect.js)
+	- [ ] [aspect.js](https://github.com/mgechev/aspect.js)
 - [ ] [Securing AWS API Gateway with Cognito and OAuth 2.0 | Medium](https://veygoeng.medium.com/securing-aws-api-gateway-with-cognito-authorizer-and-oauth-2-0-241326d84856)
 - [ ] [Aspect-Oriented Programming in JavaScript](https://blog.bitsrc.io/aspect-oriented-programming-in-javascript-c4cb43f6bfcc)
 - [ ] [DDD, Hexagonal, Onion, Clean, CQRS, …](https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/)
@@ -95,7 +84,6 @@ updated: 2023.09.02_10:19:47
 - [ ] [Разбираем задачу T9 | Хабр](https://habr.com/ru/articles/599029/)
 - [ ] [Мощь декораторов TypeScript на живых примерах. | Хабр](https://habr.com/ru/articles/707496/)
 - [ ] [https://www.educative.io/courses/grokking-modern-system-design-interview-for-engineers-managers](https://www.educative.io/courses/grokking-modern-system-design-interview-for-engineers-managers)
-- [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI)
 - [ ] [Паттерн Saga в микросервисной архитектуре](https://habr.com/ru/companies/otus/articles/751134/)
 - [ ] [FAANG-Coding-Interview-Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions)
 - [ ] [Заметка о Mapped Types и других полезных возможностях современного TypeScript | Хабр](https://habr.com/ru/companies/timeweb/articles/682748/)
@@ -182,3 +170,19 @@ updated: 2023.09.02_10:19:47
 
 > [!INFO] See
 > [[Reading list]]
+
+# Archived
+
+- [x] [Шина между Веб-воркерами и основным потоком. Ускоряем работу JavaScript](https://habr.com/ru/articles/752526/) [completion:: 2023-08-08] 🔒 [[2023-11-15]] 🕸️ Pages to see
+- [x] [Базовые алгоритмы на графах](https://habr.com/ru/companies/timeweb/articles/751762/) [completion:: 2023-08-08] 🔒 [[2023-11-15]] 🕸️ Pages to see
+- [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI) [completion:: 2023-07-31] 🔒 [[2023-11-15]] 🕸️ Pages to see
+- [x] [Паттерн Saga в микросервисной архитектуре](https://habr.com/ru/companies/otus/articles/751134/) [completion:: 2023-08-02] 🔒 [[2023-11-15]] 🕸️ Pages to see
+- [x] [136 facts every dev should know](https://www.baldurbjarnason.com/2021/100-things-every-web-developer-should-know/) [completion:: 2023-08-02] 🔒 [[2023-11-15]] 🕸️ Pages to see
+- [x] [FAANG-Coding-Interview-Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions) [completion:: 2023-08-02] 🔒 [[2023-11-15]] 🕸️ Pages to see
+- [x] [Заметка о Mapped Types и других полезных возможностях современного TypeScript | Хабр](https://habr.com/ru/companies/timeweb/articles/682748/) [completion:: 2023-08-03] 🔒 [[2023-11-15]] 🕸️ Pages to see
+- [x] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) [completion:: 2023-08-03] 🔒 [[2023-11-15]] 🕸️ Pages to see
+- [x] [Как задачи на LeetCode прокачали меня как разработчика | Хабр](https://habr.com/ru/articles/747970/) [completion:: 2023-08-04] 🔒 [[2023-11-15]] 🕸️ Pages to see
+- [x] [Мастерство решения типовых задач на собеседованиях | Хабр](https://habr.com/ru/articles/741108/) [completion:: 2023-08-04] 🔒 [[2023-11-15]] 🕸️ Pages to see
+- [x] [4 Steps to Prepare for System Design Interview | DEV Community](https://dev.to/javinpaul/4-steps-to-prepare-for-system-design-interview-in-2023with-resources-dg5) [completion:: 2023-08-08] 🔒 [[2023-11-15]] 🕸️ Pages to see
+- [x] [Covariance and contravariance | Wikipedia](https://en.m.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science)) [completion:: 2023.11.15] 🔒 [[2023-11-15]] 🕸️ Pages to see
+- [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI) 🔒 [[2023-11-15]] 🕸️ Pages to see

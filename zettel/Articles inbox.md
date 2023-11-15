@@ -1,6 +1,6 @@
 ---
-created: 2023.07.31_11:17:59
-updated: 2023.08.24_02:49:39
+created: 2023.08.25 08:54
+updated: 2023.11.15 08:720:54
 ---
 
 #note #todo
@@ -8,6 +8,7 @@ updated: 2023.08.24_02:49:39
 # Articles to see
 
 - [ ] [[The Vietnam of Computer Science]]
+- [ ] [[Statecharts. A visual formalism for complex systems]]
 - [ ] [Map Reduce](app://obsidian.md/zettel/Map%20Reduce.md)
 - [ ] [Chain Replication for Supporting High Throughput and Availability](app://obsidian.md/zettel/Chain%20Replication%20for%20Supporting%20High%20Throughput%20and%20Availability.md)
 - [ ] [The Effect of Education on Religion](app://obsidian.md/zettel/The%20Effect%20of%20Education%20on%20Religion.md)
@@ -18,4 +19,7 @@ updated: 2023.08.24_02:49:39
 - [ ] [Differential Synchronization](app://obsidian.md/zettel/Differential%20Synchronization.md)
 - [ ] [Bigtable. A Distributed Storage System for Structured Data](app://obsidian.md/zettel/Bigtable.%20A%20Distributed%20Storage%20System%20for%20Structured%20Data.md)
 - [ ] [Architectural Styles and the Design of Network-based Software Architectures](app://obsidian.md/zettel/Architectural%20Styles%20and%20the%20Design%20of%20Network-based%20Software%20Architectures.md)
-- [X] [Coffee](app://obsidian.md/zettel/Coffee.md)
+
+# Archived
+
+- [x] [Coffee](app://obsidian.md/zettel/Coffee.md) 🔒 [[2023-11-15]] 🕸️ Articles to see

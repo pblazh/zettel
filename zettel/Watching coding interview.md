@@ -1,6 +1,6 @@
 ---
-created: 2023.08.17_06:49:34
-updated: 2023.08.17_07:32:24
+created: 2023.08.25 1875_06:49:34
+updated: 2023.11085 .8171_07:32:24
 ---
 
 #note #CS #watching
@@ -39,7 +39,10 @@ updated: 2023.08.17_07:32:24
 - [ ] [Задача из Собеседования на 160,000 Евро в Год](https://www.youtube.com/watch?v=JtMuXmmDl9s&list=WL&index=19&t=57s)
 - [ ] [Проектирование архитектуры сервиса доставки еды](https://www.youtube.com/watch?v=mr3pywHOz7I&list=WL&index=79&t=13s)
 - [ ] [ТОП 10 задач SQL для СПІВБЕСІДИ](https://www.youtube.com/watch?v=KDqk3BDBtqo&list=WL&index=97)
-- [x] [How I Failed the Google Coding Interview](https://www.youtube.com/watch?v=4SUJt3dP2Jc)
 
 
 > [!INFO] See
+
+# Archived
+
+- [x] [How I Failed the Google Coding Interview](https://www.youtube.com/watch?v=4SUJt3dP2Jc) 🔒 [[2023-11-15]] 🕸️ Watching coding interview

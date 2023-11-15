@@ -1,19 +1,16 @@
 ---
-created: 2023.07.31_06:19:45
-updated: 2023.10.09_12:55:02
+created: 2023.11072 .311_06:19:45
+updated: 2023.110.0 98:_812:55:02
 ---
 
 #note #todo
 
 # Programming box
 
-- [x] Branding types in TypeScript [completion:: 2023-08-27]
 - [ ] compare [[SQL Schema Designers]]
 - [ ] **infer** in TypeScript
-- [x] [[Multi-version concurrency control]] aka MVCC [completion:: 2023-10-09]
 - [ ] learn a heap data structure
 - [ ] Vim Quick Fix list
-- [x] Write about [[SOLID]]
 - [ ] OOP things in TypeScript (static, override, index signature `[propName: string]: string | number`)
 - [ ] [Extract in TypeScript](https://www.totaltypescript.com/uses-for-extract-type-helper)
 - [ ] Process VS Thread VS Worker
@@ -24,10 +21,10 @@ updated: 2023.10.09_12:55:02
 - [ ] [PostgreSQL Exercises](https://pgexercises.com/)
 - [ ] [Learn MongoDB](https://learn.mongodb.com/)
 - [ ] improve the Revolut job interview task
-- [ ] [[MVC#MVVM-C]]  [[MVC#VIPER]]
+- [ ] [[MVC#MVVM-C]] [[MVC#VIPER]]
 - [ ] code memoize with multiple arguments, with weakMap
-    - weakMap?
-    - tree?
+	- weakMap?
+	- tree?
 - [ ] [Confusing (ts) Type ... is not assignable to type (2322)](https://stackoverflow.com/questions/54610445/confusing-ts-type-is-not-assignable-to-type-2322-errors-inside-constra)
 - [ ] [[REST vs RPC]]
 - [ ] [design-a-rate-limiter](https://medium.com/geekculture/system-design-design-a-rate-limiter-81d200c9d392)
@@ -35,10 +32,10 @@ updated: 2023.10.09_12:55:02
 - [ ] Describe four pillars of OOP
 - [ ] Solve Hirsch index programming task for a stream
 - [ ] Write four python implementations of the singleton pattern
-    - override new
-    - meta class
-    - decorator
-    - …
+	- override new
+	- meta class
+	- decorator
+	- …
 - [ ] [Python Basics](https://github.com/learning-zone/python-basics)
 - [ ] [Why doesn't TypeScript properly type Object.keys?](https://alexharri.com/blog/typescript-structural-typing)
 - [ ] [[Levenstain distance]]
@@ -56,5 +53,11 @@ updated: 2023.10.09_12:55:02
 - [ ] [Advanced Python Mastery (course by @dabeaz)](https://github.com/dabeaz-course/python-mastery)
 - [ ] [Learn JavaScript, Front-End Web Development and Node.js | Frontend Masters](https://frontendmasters.com/courses/?q=algorithm)
 - [ ] <https://neetcode.io/>
-- [x] [Open / Close principle](https://www.youtube.com/watch?v=mD9uNzM1FA4) [completion:: 2023-08-09]
-- [x] code debounce
+
+# Archived
+
+- [x] Branding types in TypeScript [completion:: 2023-08-27] 🔒 [[2023-11-15]] 🕸️ Programming box
+- [x] [[Multi-version concurrency control]] aka MVCC [completion:: 2023-10-09] 🔒 [[2023-11-15]] 🕸️ Programming box
+- [x] Write about [[SOLID]] 🔒 [[2023-11-15]] 🕸️ Programming box
+- [x] [Open / Close principle](https://www.youtube.com/watch?v=mD9uNzM1FA4) [completion:: 2023-08-09] 🔒 [[2023-11-15]] 🕸️ Programming box
+- [x] code debounce 🔒 [[2023-11-15]] 🕸️ Programming box

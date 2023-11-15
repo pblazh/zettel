@@ -1,6 +1,6 @@
 ---
-created: 2023.08.17_06:52:46
-updated: 2023.09.02_08:34:18
+created: 2023.10809 .1170_06:52:46
+updated: 2023.11015 9.022_08:34:18
 ---
 
 #note #CS #watching
@@ -93,7 +93,7 @@ updated: 2023.09.02_08:34:18
 - [ ] [How to Recommend Tools for Finding and Fixing Software Errors](https://www.youtube.com/watch?v=P_x3M57paZ8)
 - [ ] [Stop Writing Dead Programs](https://www.youtube.com/watch?v=8Ab3ArE8W3s)
 
-### Functional  programming
+### Functional programming
 
 - [ ] [Monad I Love You Now Get Out Of My Type System](https://www.youtube.com/watch?v=2PxsyWqZ5dI)
 - [ ] [Categories for the Working Hacker](https://www.youtube.com/watch?v=gui_SE8rJUM)
