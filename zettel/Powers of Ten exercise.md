@@ -1,6 +1,8 @@
 ---
 created: 2023.11.14 08:04
-updated: 2023.11.14 08:27
+updated: 2023.11.16 01:19
+aliases:
+  - Zoom in / out excercise
 ---
 
 #note #self-improvement #problem-solving
