@@ -1,13 +1,13 @@
 ---
-created: 2023.07.17_11:08:09
-updated: 2023.07.25_06:41:41
+created: 2023.07.28 08:32
+updated: 2023.11.17 10:15
 ---
 
-#note #thinking #logical-fallacy
+#note #thinking #logical-fallacy #flashcards
 
 # Bandwagon
 
-The believe that if a lot of people believe in something then it has to be truth.
+Bandwagon::The believe that if a lot of people believe in something then it has to be truth.
 
 > [!INFO] See
 > [[Logical fallacy]]

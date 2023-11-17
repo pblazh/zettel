@@ -17,8 +17,8 @@ updated: 2023.10.25_13:22:47
 - [x] Section 11: Integrating a Server-Side-Rendered React App [completion:: 2023-11-01]
 - [x] Section 12: Code Sharing and Reuse Between Services [completion:: 2023-11-03]
 - [x] Section 13: Create-Read-Update-Destroy Server Setup [completion:: 2023-11-03]
-- [ ] Section 14: NATS Streaming Server - An Event Bus Implementation
-- [ ] Section 15: Connecting to NATS in a Node JS World
+- [x] Section 14: NATS Streaming Server - An Event Bus Implementation [completion:: 2023.11.16]
+- [x] Section 15: Connecting to NATS in a Node JS World [completion:: 2023.11.16]
 - [ ] Section 16: Managing a NATS Client
 - [ ] Section 17: Cross-Service Data [[Replication]] In Action
 - [ ] Section 18: Understanding Event Flow

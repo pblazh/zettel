@@ -1,6 +1,6 @@
 ---
 created: 2023.11.16 01:12
-updated: 2023.11.16 01:19
+updated: 2023.11.17 10:11
 ---
 
 #note #self-improvement #problem-solving
@@ -10,6 +10,8 @@ updated: 2023.11.16 01:19
 The approach in learning to overcome the overall complexity of the material.
 
 You divide material in a small pieces then master one piece by a time until it becomes an easy to grasp idea, and you don't need to go into details to understand it. This way in the end instead of millions of small problems you'll have a thousands chunks.
+
+Chunking helps to overcome a limited amount of working memory by replacing multiple entries of information pieces with fewer bigger chunks
 
 Then you repeat the process to join smaller chunks into bigger chunks, so basically it is bottom up approach in learning.
 
