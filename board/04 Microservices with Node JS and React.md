@@ -19,7 +19,7 @@ updated: 2023.10.25_13:22:47
 - [x] Section 13: Create-Read-Update-Destroy Server Setup [completion:: 2023-11-03]
 - [x] Section 14: NATS Streaming Server - An Event Bus Implementation [completion:: 2023.11.16]
 - [x] Section 15: Connecting to NATS in a Node JS World [completion:: 2023.11.16]
-- [ ] Section 16: Managing a NATS Client
+- [x] Section 16: Managing a NATS Client [completion:: 2023.11.17]
 - [ ] Section 17: Cross-Service Data [[Replication]] In Action
 - [ ] Section 18: Understanding Event Flow
 - [ ] Section 19: Listening for Events and Handling [[Concurrency]] Issues
