@@ -8,6 +8,7 @@ updated: 2023.11.17 10:15
 # Bandwagon
 
 Bandwagon::The believe that if a lot of people believe in something then it has to be truth.
+<!--SR:!2023-11-22,4,270-->
 
 > [!INFO] See
 > [[Logical fallacy]]
