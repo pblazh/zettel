@@ -1,6 +1,6 @@
 ---
 created: 2023.11.21 03:55
-updated: 2023.11.21 04:28
+updated: 2023.11.21 04:37
 ---
     #note #self-improvement 
 
@@ -15,8 +15,10 @@ To form a habit there are **three** things needed
 - Reward
 	==There are funny stories there==
 
+
 > [!ATTENTION]
-> Routine has to be well established and easy to perform mindlesly
+> - Tigger could be a time, a place anything, but it has to be easy to detect without any mental efforts
+> - Routine has to be well established and easy to perform mindlesly
 >
 
 > [!INFO] See
