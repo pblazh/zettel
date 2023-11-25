@@ -21,9 +21,9 @@ updated: 2023.10.25_13:22:47
 - [x] Section 15: Connecting to NATS in a Node JS World [completion:: 2023.11.16]
 - [x] Section 16: Managing a NATS Client [completion:: 2023.11.17]
 - [x] Section 17: Cross-Service Data [[Replication]] In Action [completion:: 2023.11.20]
-- [ ] Section 18: Understanding Event Flow
-- [ ] Section 19: Listening for Events and Handling [[Concurrency]] Issues
-- [ ] Section 20: Worker Services
+- [x] Section 18: Understanding Event Flow [completion:: 2023.11.25]
+- [x] Section 19: Listening for Events and Handling [[Concurrency]] Issues [completion:: 2023.11.25]
+- [x] Section 20: Worker Services [completion:: 2023.11.25]
 - [ ] Section 21: Handling Payments
 - [ ] Section 22: Back to the Client
 - [ ] Section 23: CI/CD

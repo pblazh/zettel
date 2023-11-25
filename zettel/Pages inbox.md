@@ -8,7 +8,7 @@ updated: 2023.11.15 08:34
 # Pages to see
 
 - [ ] [A Complete Visual Guide to Understanding the Node.js Event Loop](https://www.builder.io/blog/visual-guide-to-nodejs-event-loop)
-- [ ] [Statecharts](https://statecharts.dev/)
+- [x] [Statecharts](https://statecharts.dev/)
 - [ ] [You don't need a library for state machines](https://dev.to/davidkpiano/you-don-t-need-a-library-for-state-machines-k7h)
 - [ ] [Hooks You Probably Don't Need](https://reacttraining.com/blog/hooks-you-probably-dont-need)
 - [ ] [Patterns for Reactivity with Modern Vanilla JavaScript](https://frontendmasters.com/blog/vanilla-javascript-reactivity/)
