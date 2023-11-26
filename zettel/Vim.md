@@ -1,7 +1,8 @@
 ---
-created: 2023.11.11_10:05:50
-updated: 2023.11.11_10:05:50
+created: 2023.11.11 11:01
+updated: 2023.11.26 09:28
 ---
+
 #note #hint #vim
 
 # Vim
@@ -67,16 +68,16 @@ updated: 2023.11.11_10:05:50
 
 - **Ctrl+w s** - Split windows
 - **Ctrl+w v** - Split windows vertically
-- **Ctrl-w _** - maximize split vertically
-- **Ctrl-w |** - maximize split vertically
+- **Ctrl-w \_** - maximize split vertically
+- **Ctrl-w |** - maximize split horizontally
 - **Ctrl+w =** - resizes splits so they are all roughly the same size
 - **Ctrl+w o** - only. closes the other splits
 - **Ctrl+w c** - close window
 - **Ctrl+w q** - Quit a window
 - **Ctrl+w w** - switch between windows
-- - **Ctrl+w p** - previous window
-- **Ctrl+w {L,F,J,K}** - move window
-- **Ctrl+w {l,f,j,k}** - go to window
+- **Ctrl+w p** - previous window
+- **Ctrl+w {H,J,K,L}** - move window
+- **Ctrl+w {h,j,k,l}** - go to window
 
 ## Registers
 
@@ -158,17 +159,18 @@ augroup filetype_vim autocmd! autocmd FileType vim setlocal foldmethod=marker au
 " }}}
 ```
 
-
 digraph
+
 Ctrl+K {char1} {char2}. Например для того, чтобы набрать © нужно нажатьCtrl+KCo
 
 Список диграфов можно посмотреть, введя :digraphs
 
-
 gi - Go to last edited location (very useful if you performed some searching and than want go back to edit)
 
 { / } jump to next paragraph.
+
 '. jump back to last edited line.
+
 g; jump back to last edited position.
 
 ## explorer
