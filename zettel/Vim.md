@@ -1,6 +1,6 @@
 ---
 created: 2023.11.11 11:01
-updated: 2023.11.26 09:49
+updated: 2023.11.26 10:21
 ---
 
 #note #hint #vim
@@ -35,7 +35,7 @@ updated: 2023.11.26 09:49
 
 - **ma** - create mark "a"
 - **'a** - jump to line with mark "a"
-- **`a** - jumn to a mark "a"
+- **\`a** - jump to a mark "a"
 - **''** - jump to a last visited place
 - **:marks** - shows all the existing marks
 
@@ -100,30 +100,25 @@ updated: 2023.11.26 09:49
 
 ## Buffers
 
-- **:ls** - отображает список буферов.
-- **:b file_name** - переключается на буфер файла file_name
+- **:ls** - shows list of buffers.
+- **:b file_name** - switch to buffer *file_name*
 - **:bd** - delete buffer
 - **:b#** - switch to a previous buffer
 - **:bn** - next buffer
 - **:wall** - write all
 
-## Tabs
-
-- **gt** - переключается между вкладками.
-- **Ngt** - Переходит на вкладку с номером N.
-
 ## Folds
 
-- **zf** - создает новую складку
-- **zd** - удаляет складку, на которой в данный момент находится курсор.
-- **zD** - рекурсивно удаляет все складки под курсором.
+- **zf** - create a new fold
+- **zd** - remove a fold under the cursor
+- **zD** - remove a folds recursively under the cursor.
 
 ## Macros
 
-- **qa** - начать запись в регистр a.
-- **q** - окончить запись.
-- **@a** - воспроизвести запись из регистра a
-- **@@** - воспроизвести запись повторно
+- **qa** - start recording a macro into register *a*
+- **q** - end recording
+- **@a** - play macros from register *a*
+- **@@** - play again
 
 ## Commands
 
@@ -133,10 +128,10 @@ updated: 2023.11.26 09:49
 
 ## Diff
 
-- :vsplit diff FILE = compare current file with FILE
-- :diffget = do in the normal mode
-- :diffput = dp in the normal mode
-- :diffupdate
+- **:vsplit diff FILE** = compare current file with FILE
+- **:diffget** = do in the normal mode
+- **:diffput** = dp in the normal mode
+- **:diffupdate**
 
 # Vim TODO
 
@@ -149,8 +144,8 @@ updated: 2023.11.26 09:49
 - **:cla[st]** - отображает последнюю строку вывода make.
 - **:cl[ist] [from][,[to]]** - отображает список ошибок.
 - **:cl[ist]! [from][,[to]]** - отображает список всех ошибок, а не только тех, которые подходят под шаблон.
-- **:cw[indow] [height]** или **:cope[n] [height]** - открывает окно с выводом make'a.
-- **:ccl[ose]** - закрывает окно, открытое командой **:copen**.
+- **:cwindow \[height\]** или **:copen \[height\]** - открывает окно с выводом make'a.
+- **:cclose** - закрывает окно, открытое командой **:copen**.
 - **:make** - запускает процесс
 
 ```
