@@ -1,6 +1,6 @@
 ---
 created: 2023.11.11 11:01
-updated: 2023.11.26 09:28
+updated: 2023.11.26 09:49
 ---
 
 #note #hint #vim
@@ -11,7 +11,7 @@ updated: 2023.11.26 09:28
 
 - **gj** - down a visual line
 - **0** - begin of line
-- **^** - first nonblank charakter
+- **^** - first nonblank character
 - **$** - end of line
 - **w** - next word
 - **W** - next BIG word
@@ -28,7 +28,7 @@ updated: 2023.11.26 09:28
 - **l**
 - **%** - jump to a closing bracket (plugin "matchit.vim" to use it with html, etc)
 - **{** - previous paragraph
-- **50%** - перемещает курсор в середину текста.
+- **50%** - move to the middle of the text.
 - **50G** - move the cursor on 50th line.
 
 ## Marks
@@ -37,7 +37,7 @@ updated: 2023.11.26 09:28
 - **'a** - jump to line with mark "a"
 - **`a** - jumn to a mark "a"
 - **''** - jump to a last visited place
-- **:marks** - показывает все существующие в данный момент метки.
+- **:marks** - shows all the existing marks
 
 ## Editing
 
