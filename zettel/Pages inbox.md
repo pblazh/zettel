@@ -1,6 +1,6 @@
 ---
 created: 2023.11.12 07:22
-updated: 2023.11.15 08:34
+updated: 2023.11.27 09:13
 ---
 
 #note #todo
@@ -8,7 +8,7 @@ updated: 2023.11.15 08:34
 # Pages to see
 
 - [ ] [A Complete Visual Guide to Understanding the Node.js Event Loop](https://www.builder.io/blog/visual-guide-to-nodejs-event-loop)
-- [x] [Statecharts](https://statecharts.dev/)
+- [ ] [Everything you should know about certificates and PKI](https://smallstep.com/blog/everything-pki/)
 - [ ] [You don't need a library for state machines](https://dev.to/davidkpiano/you-don-t-need-a-library-for-state-machines-k7h)
 - [ ] [Hooks You Probably Don't Need](https://reacttraining.com/blog/hooks-you-probably-dont-need)
 - [ ] [Patterns for Reactivity with Modern Vanilla JavaScript](https://frontendmasters.com/blog/vanilla-javascript-reactivity/)
@@ -187,3 +187,4 @@ updated: 2023.11.15 08:34
 - [x] [Covariance and contravariance | Wikipedia](https://en.m.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science)) [completion:: 2023.11.15] 🔒 [[2023-11-15]] 🕸️ Pages to see
 - [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI) 🔒 [[2023-11-15]] 🕸️ Pages to see
 - [x] [Шина между Веб-воркерами и основным потоком. Ускоряем работу JavaScript](https://habr.com/ru/articles/752526/) [completion:: 2023.11.15] 🔒 [[2023-11-15]] 🕸️ Pages to see
+- [x] [Statecharts](https://statecharts.dev/) 🔒 [[2023-11-27]] 🕸️ Pages to see
