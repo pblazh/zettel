@@ -1,13 +1,13 @@
 ---
-created: 2023.09.02_08:40:59
-updated: 2023.09.02_10:31:04
+created: 2023.11.12 07:22
+updated: 2023.11.30 04:51
 ---
 
 #note
 
 # Courses
 
-- [ ] [Learning How to Learn](https://www.coursera.org/learn/learning-how-to-learn)
+- [ ] [Creative Thinking: Techniques and Tools for Success](https://www.coursera.org/learn/creative-thinking-techniques-and-tools-for-success/home/welcome)
 - [ ] [Creative Problem Solving](https://www.coursera.org/learn/creative-problem-solving)
 - [ ] [Creative Thinking](https://www.coursera.org/learn/creative-thinking-techniques-and-tools-for-success)
 - [ ] [The [[System Design]] Interview Prep Handbook](https://www.educative.io/courses/system-design-interview-handbook]
@@ -26,3 +26,7 @@ updated: 2023.09.02_10:31:04
 
 > [!INFO] See
 > [List of free courses](https://www.freecodecamp.org/news/370-online-courses-with-real-college-credit-that-you-can-access-for-free-4fec5a28646/)
+
+# Archived
+
+- [x] [Learning How to Learn](https://www.coursera.org/learn/learning-how-to-learn) 🔒 [[2023-11-30]] 🕸️ Courses
