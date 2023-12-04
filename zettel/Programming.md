@@ -1,6 +1,6 @@
 ---
-created: 2023.07.23_08:14:13
-updated: 2023.08.03_08:37:29
+created: 2023.11.12 08:15
+updated: 2023.12.04 10:59
 ---
 
 #note
@@ -31,7 +31,16 @@ SORT file.name
 ```
 
 > [!SEE] See:
-> [[Snippets#TypeScript]]
+> [[Snippets#TypeScript]
+
+## C
+
+```dataview
+LIST FROM #programming 
+      AND #C
+      AND "zettel" 
+SORT file.name
+```
 
 ## Python
 
@@ -102,6 +111,7 @@ SORT file.name
 LIST FROM #programming 
       AND !#javascript
       AND !#typescript
+      AND !#C
       AND !#python
       AND !#database
       AND !#pattern
