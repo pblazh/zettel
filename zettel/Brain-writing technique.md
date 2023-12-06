@@ -1,13 +1,13 @@
 ---
 created: 2023.12.06 08:42
-updated: 2023.12.06 08:53
+updated: 2023.12.06 08:56
 ---
 
 #note #problem-solving
 
 # Brain-writing technique
 
-The Brain-writing technique is a collaborative ideation method that involves generating and sharing ideas within a group. It encourages participants to build upon each other's thoughts, fostering creativity and innovation.
+The Brain-writing a [[Brain-storm]] technique is a collaborative ideation method that involves generating and sharing ideas within a group. It encourages participants to build upon each other's thoughts, fostering creativity and innovation.
 
 So each person takes a card and writing an idea, but instead of [[Post-it technique| posting it]] them pass it to the neighbour. The neighbour read it and can just pass it further or create an own additional card inspired by the idea from that received card.
 
