@@ -5,7 +5,7 @@ aliases:
   - Zoom in / out excercise
 ---
 
-#note #self-improvement #problem-solving
+#note #problem-solving
 
 # Powers of Ten exercise
 

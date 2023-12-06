@@ -1,9 +1,9 @@
 ---
 created: 2023.11.28 08:11
-updated: 2023.11.28 08:14
+updated: 2023.11.06.28 508:14
 ---
 
-#note #self-improvement #problem-solving
+#note #problem-solving
 
 # Tasks order
 
