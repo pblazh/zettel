@@ -1,6 +1,6 @@
 ---
 created: 2023.11.11 11:01
-updated: 2023.12.11 08:29
+updated: 2023.12.11 10:34
 ---
 
 #note
@@ -34,7 +34,7 @@ LIST FROM #hint
 SORT file.name
 ```
 
-### C
+### JavaScript
 
 ```dataview
 LIST FROM #hint 
