@@ -14,6 +14,7 @@ updated: 2023.11.11_09:55:27
 - **.git/info/exclude** - local version of a .gitignore
 - **git config --global alias.co checkout** - create alias
 - **git config --global alias.visual !gitk** - run shell command
+- **git config --global core.excludesfile ~/.gitignore** - add a global ignore file
 
 ## Remote
 
