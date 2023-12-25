@@ -1,13 +1,48 @@
 ---
 created: 2023.12.25 01:09
-updated: 2023.12.25 01:131
+updated: 2023.12.25 04:31
 ---
 
 #note #hint #shell
 
 # Shell
 
-- **prog |& another** - redirect stdout and stderr from *prog* into *another*
+- ***prog* 2>&1 | *another*** - redirect stderr into stdout and then pipe it into *another*
+- ***prog* |& *another*** - redirect stdout and stderr from *prog* into *another*
+- **type *prog*** - gives an information if prog is an alias or a function or ELF
+- **wait** - wait for background processes to complete
+```sh
+# run three sub shells and wait for completion
+(cd ./first ; ./one) &
+two  &
+three &
+wait
+```
+- **<<EOF** - here document
+```sh
+cat > output.txt <<END
+one
+two
+three
+END
+```
+
+### Signals
+
+Clear on exit
+
+```sh
+exit_handler(){
+      trap - EXIT
+      echo Exit
+}
+
+trap exit_handler EXIT HUP INT TERM QUIT PIPE
+
+TMP_FILE=$(tmpfile)
+echo date >> $TMP_FILE
+cat $TMP_FILE
+```
 
 > [!INFO] See
 > [[Hints]]
