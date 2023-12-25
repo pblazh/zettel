@@ -1,6 +1,6 @@
 ---
 created: 2023.12.25 01:09
-updated: 2023.12.25 04:41
+updated: 2023.12.25 05:04
 ---
 
 #note #hint #shell
@@ -10,6 +10,10 @@ updated: 2023.12.25 04:41
 - ***prog* 2>&1 | *another*** - redirect stderr into stdout and then pipe it into *another*
 - ***prog* |& *another*** - redirect stdout and stderr from *prog* into *another*
 - **type *prog*** - gives an information if prog is an alias or a function or ELF
+- **join *a* *b* *c*** - join file using one of a columns
+- **hexdump** - convert string to hex, binary or decimal
+- **od** - --//--
+- **xxd** - --//--
 - **wait** - wait for background processes to complete
 ```sh
 # run three sub shells and wait for completion
