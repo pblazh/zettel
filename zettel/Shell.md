@@ -1,6 +1,6 @@
 ---
 created: 2023.12.25 01:09
-updated: 2023.12.25 04:31
+updated: 2023.12.25 04:41
 ---
 
 #note #hint #shell
@@ -33,8 +33,9 @@ Clear on exit
 
 ```sh
 exit_handler(){
-      trap - EXIT
-      echo Exit
+      trap - EXIT # unregister EXIT to not have an infinite loop
+      echo "Exit"
+      test -r "$TMP_FILE" && rm -f "$TMP_FILE"
 }
 
 trap exit_handler EXIT HUP INT TERM QUIT PIPE
