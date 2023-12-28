@@ -20,9 +20,9 @@ Introduce a read and write quorum. Only after successful write on **N** replicas
 
 | Configuration | suitable for                          |
 |---------------|---------------------------------------|
-| Rq=1, Wq>=1   | system is optimised for a fast read  |
-| Rq>=1, Wq=1   | system is optimised for a fast write |
-| Rq>1, Wq>1    | system is optimised for consistency  |
+| Rq=1, Wq>=1   | system is optimised for a fast read   |
+| Rq>=1, Wq=1   | system is optimised for a fast write  |
+| Rq>1, Wq>1    | system is optimised for consistency   |
 | Rq+Wq > N     | system has a strong consistency       |
 
 > [!INFO] See
