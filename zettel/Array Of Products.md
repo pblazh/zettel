@@ -1,6 +1,6 @@
 ---
-created: 2023.08.02_09:22:24
-updated: 2023.08.02_09:27:41
+created: 2023.08.25 08:54
+updated: 2024.01.08 09:24
 progress: DONE
 ---
 
@@ -14,7 +14,7 @@ In other words, the value at output[i] is equal to the product of every number i
 
 > [!IMPORTANT] Note that you're expected to solve this problem without using division.
 
-#### Solution:
+#### Solution
 
 Solution description
 

@@ -1,7 +1,7 @@
 ---
 progress: DONE
-created: 2022.08.23_10:39:14
-updated: 2023.07.25_06:34:12
+created: 2023.07.28 08:32
+updated: 2024.01.08 09:24
 ---
 
 #coding-task #string
@@ -10,7 +10,11 @@ updated: 2023.07.25_06:34:12
 
 Remove one line and multi line comments from the file.
 
-#### Solution:
+## Solution
+
+### Solution
+
+#### Solution
 
 Read by symbol and use a state machine.
 

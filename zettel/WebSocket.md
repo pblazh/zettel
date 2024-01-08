@@ -1,6 +1,6 @@
 ---
-created: 2022.08.17_06:57:30
-updated: 2023.07.29_08:01:30
+created: 2023.08.25 08:54
+updated: 2024.01.08 09:25
 ---
 
 #programming #javascript
