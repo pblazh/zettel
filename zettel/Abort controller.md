@@ -1,6 +1,6 @@
 ---
 created: 2024.01.09 08:57
-updated: 2024.01.09 09:55
+updated: 2024.01.09 10:06
 ---
 
 #note #programming #javascript
@@ -9,15 +9,18 @@ updated: 2024.01.09 09:55
 
 **new AbortController();** creates an object with two fields: *signal* and *abort*. Signal is passed to fetch options and by calling the *abort* you cant abort the fetch.
 
+>[!WARNING]
+>`abort` is a method and has to be bound!
+
 ```typeScript
 const fetchUser = (): { user: Promise<Unknown>; abort: VoidFunction } => {
-  const { abort, signal } = new AbortController();
+  const controller = new AbortController();
 
   const user = fetch("https://awesome-bank.xyz/api/user", {
-    signal,
+    signal: controller.signal,
   }).then((res) => res.json());
 
-  return { user, abort };
+  return { user, abort: controller.abort.bind(controller) };
 };
 
 export default function App() {
@@ -27,9 +30,7 @@ export default function App() {
     const { user, abort } = fetchUser();
     user.then(setUser);
 
-    return () => {
-       abort();
-    };
+    return abort;
   }, []);
 
   return (
