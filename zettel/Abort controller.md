@@ -1,6 +1,6 @@
 ---
 created: 2024.01.09 08:57
-updated: 2024.01.09 10:06
+updated: 2024.01.09 10:31
 ---
 
 #note #programming #javascript
@@ -40,6 +40,39 @@ export default function App() {
     </div>
   );
 }
+```
+
+## Other usages
+
+Signal is an event listener with one event `abort`.
+
+The following example output only once, the rest is skipped.
+
+```javaScript
+const second = () => new Promise(res => setTimeout(res, 1000))
+
+const thread = async signal => {
+  let cancelled = false
+  signal.addEventListener('abort', () => {
+    cancelled = true
+  })
+
+  for (let i = 0; i < 9; i++) {
+    await second()
+    if (cancelled) return
+    console.log(i)
+  }
+}
+
+async function main() {
+  const controller = new AbortController()
+  thread(controller.signal)
+
+  await second()
+  controller.abort()
+}
+
+main()
 ```
 
 > [!INFO] See
