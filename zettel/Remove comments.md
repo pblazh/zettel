@@ -1,7 +1,7 @@
 ---
 progress: DONE
 created: 2023.07.28 08:32
-updated: 2024.01.08 09:24
+updated: 2024.01.08 10:57
 ---
 
 #coding-task #string
@@ -11,10 +11,6 @@ updated: 2024.01.08 09:24
 Remove one line and multi line comments from the file.
 
 ## Solution
-
-### Solution
-
-#### Solution
 
 Read by symbol and use a state machine.
 
