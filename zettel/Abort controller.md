@@ -1,6 +1,6 @@
 ---
 created: 2024.01.09 08:57
-updated: 2024.01.09 09:25
+updated: 2024.01.09 09:55
 ---
 
 #note #programming #javascript
@@ -27,7 +27,9 @@ export default function App() {
     const { user, abort } = fetchUser();
     user.then(setUser);
 
-    return abort;
+    return () => {
+       abort();
+    };
   }, []);
 
   return (
