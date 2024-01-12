@@ -1,6 +1,6 @@
 ---
 created: 2024.01.12 12:11
-updated: 2024.01.12 12:17
+updated: 2024.01.12 12:31
 progress: DONE
 ---
 
@@ -46,7 +46,7 @@ const all = (promises) => {
 
 const res1 = new Promise((res) => setTimeout(() => res(1), 1000));
 const res2 = new Promise((res) => setTimeout(() => res(2), 2000));
-const res3 = new Promise((res) => setTimeout(() => res(3), 2000));
+const res3 = new Promise((res) => setTimeout(() => res(3), 3000));
 
 all([res1, res3, res2]).then(console.log).catch(console.error);
 
