@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"b3f34a56aec1c0e9","type":"file","file":"zettel/OAUTH.md","x":110,"y":-380,"width":400,"height":200},
+		{"id":"dae0408578d6c1d1","type":"text","text":"# Authentication Strategies","x":-260,"y":-240,"width":250,"height":60,"color":"4"},
+		{"id":"511f9a70d8bd39bb","type":"text","text":"OpenID\n","x":110,"y":-140,"width":250,"height":60},
+		{"id":"6760d87d03b93bb8","type":"file","file":"zettel/Basic authentication.md","x":110,"y":-600,"width":400,"height":170},
+		{"id":"358dbb980f122bdb","type":"text","text":"WEB-API","x":-585,"y":-235,"width":250,"height":50,"color":"4"},
+		{"id":"02cf92f0f9fd6dc4","type":"file","file":"zettel/Server-sent events.md","x":-335,"y":-60,"width":400,"height":180},
+		{"id":"f9c0aee832619e5d","type":"file","file":"zettel/Notifications API.md","x":-335,"y":160,"width":400,"height":120},
+		{"id":"0223419229a050fe","x":-335,"y":360,"width":400,"height":160,"type":"file","file":"zettel/Payment Request API.md"}
+	],
+	"edges":[
+		{"id":"c041c4abb6cb8252","fromNode":"dae0408578d6c1d1","fromSide":"right","toNode":"b3f34a56aec1c0e9","toSide":"left"},
+		{"id":"c043e0bcbb57c150","fromNode":"dae0408578d6c1d1","fromSide":"right","toNode":"511f9a70d8bd39bb","toSide":"left"},
+		{"id":"1d17654ec0efbe20","fromNode":"dae0408578d6c1d1","fromSide":"right","toNode":"6760d87d03b93bb8","toSide":"left"},
+		{"id":"ce0d2a8fce163151","fromNode":"dae0408578d6c1d1","fromSide":"left","toNode":"358dbb980f122bdb","toSide":"right"},
+		{"id":"4f9c4ce965aea7db","fromNode":"358dbb980f122bdb","fromSide":"bottom","toNode":"02cf92f0f9fd6dc4","toSide":"left"},
+		{"id":"4beb172a8fde9826","fromNode":"358dbb980f122bdb","fromSide":"bottom","toNode":"f9c0aee832619e5d","toSide":"left"},
+		{"id":"36b35af1911a44ec","fromNode":"358dbb980f122bdb","fromSide":"bottom","toNode":"0223419229a050fe","toSide":"left"}
+	]
+}
