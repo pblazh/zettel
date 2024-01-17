@@ -1,6 +1,6 @@
 ---
 created: 2024.01.13 09:23
-updated: 2024.01.16 10:46
+updated: 2024.01.16 12:25
 aliases:
   - SSE
 ---
@@ -78,6 +78,20 @@ app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`);
 });
 ```
+
+ Advantages and Disadvantages of Server-sent events (SSE) if compare with [[WebSocket]]
+
+### Advantages
+
+- Easier to implement
+- [[https]] by default
+- Reconnect and retry are implemented out of the box
+
+### Disadvantages
+
+- One direction only
+- Text payload only
+- Supports a limited number of connections per browser (**six**)
 
 > [!INFO] See
 > [[Web-development]]
