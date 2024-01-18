@@ -1,9 +1,9 @@
 ---
-created: 2023.07.23_07:59:17
-updated: 2023.07.25_06:27:46
+created: 2023.08.25 08:54
+updated: 2024.01.18 09:04
 ---
 
-#note #system-design
+#collection #system-design
 
 # System Design
 
@@ -35,6 +35,7 @@ SORT file.name
 ```
 
 ## Database
+
 ```dataview
 LIST FROM #system-design
       AND #database 

@@ -1,9 +1,9 @@
 ---
 created: 2023.11.12 08:15
-updated: 2023.12.04 10:59
+updated: 2024.01.18 09:03
 ---
 
-#note
+#collection #programming
 
 # Programming
 

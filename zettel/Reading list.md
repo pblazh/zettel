@@ -1,7 +1,9 @@
 ---
-created: 2022.08.01_09:32:54
-updated: 2023.08.17_07:02:38
+created: 2023.08.25 08:54
+updated: 2024.01.18 09:03
 ---
+
+#collection
 
 # Reading list
 
@@ -50,7 +52,7 @@ WHERE current = true
 SORT rate DESC
 ```
 
-##  Books to Read
+## Books to Read
 
 ```dataview
 TABLE author as Author, rate
@@ -60,19 +62,19 @@ WHERE read = false
 SORT rate DESC, name
 ```
 
-##  Read Books
+## Read Books
 
 ```dataview
 TABLE author as "Author", length(rate) as "R" FROM #book WHERE read = true SORT rate DESC
 ```
 
-##  Articles
+## Articles
 
 ```dataview
 TABLE author as "Author" FROM #article and "zettel" WHERE read = false SORT updated DESC
 ```
 
-##  Read Articles
+## Read Articles
 
 ```dataview
 TABLE author as "Author", length(rate) as "R" FROM #article WHERE read = true SORT rate DESC

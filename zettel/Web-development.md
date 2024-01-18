@@ -1,9 +1,9 @@
 ---
 created: 2024.01.16 10:45
-updated: 2024.01.16 10:45
+updated: 2024.01.18 09:00
 ---
 
-#note
+#collection
 
 # Web-development
 
