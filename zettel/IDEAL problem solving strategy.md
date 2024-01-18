@@ -1,6 +1,6 @@
 ---
 created: 2024.01.18 08:54
-updated: 2024.01.18 08:58
+updated: 2024.01.18 09:09
 ---
 
 #note #problem-solving
@@ -14,6 +14,8 @@ IDEAL is a [[Problem solving]] strategy
 - **E** - Explore all the possible ways to solve the problem
 - **A** - Act on a best found approach
 - **L** - Look back and learn
+
+While doing this you have to go back and force from [[Diverging VS Converging thinking|diverging to converging thinking]]
 
 > [!INFO] See
 > [[Problem solving]]
