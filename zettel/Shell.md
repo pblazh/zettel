@@ -1,6 +1,6 @@
 ---
 created: 2023.12.25 01:09
-updated: 2023.12.25 05:04
+updated: 2024.01.19 11:03
 ---
 
 #note #hint #shell
@@ -47,6 +47,12 @@ trap exit_handler EXIT HUP INT TERM QUIT PIPE
 TMP_FILE=$(tmpfile)
 echo date >> $TMP_FILE
 cat $TMP_FILE
+```
+
+Another way is to tell shell to exit immediately when child processes exited with
+
+```sh
+set -e
 ```
 
 > [!INFO] See
