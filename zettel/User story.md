@@ -1,6 +1,6 @@
 ---
-created: 2023.08.28_07:16:55
-updated: 2023.08.28_07:19:30
+created: 2023.10.09 11:50
+updated: 2024.01.20 10:45
 ---
 
 #note #management
@@ -14,3 +14,5 @@ User story should follow the [[User story#INVEST|INVEST]] approach.
 **I**ndependent, **N**egotiable, **V**aluable, **E**stimable, **S**mall, **T**estable
 
 > [!INFO] See
+> [[Management]]
+> [[Scrum]]

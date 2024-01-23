@@ -1,6 +1,6 @@
 ---
-created: 2022.08.24_04:00:20
-updated: 2023.07.25_06:37:26
+created: 2023.11.12 09:16
+updated: 2024.01.20 10:45
 ---
 
 #note #system-design #DDD #management
@@ -22,3 +22,6 @@ Language has to be `strict`, `exact`, `tight` and spoken by **`every member`** o
 ### DON'Ts
 
 Do not encode context by prefixing terms. They should be `name`, `address` not `userName` and `userAddress` that prevents those terms from leaking out from the domain. See [[Leaking abstraction]]
+
+> [!INFO] See
+> [[Management]]

@@ -1,13 +1,13 @@
 ---
 created: 2023.11.17 03:36
-updated: 2023.11.17 03:49
+updated: 2024.01.23 11:14
 ---
 
 #note #programming #hint #javascript #testing
 
 # Mock es modules with Jest
 
-When use `__mocks__` with Jest to to override the beahavior.
+When use `__mocks__` with Jest to to override the behaviour.
 
 ```javaScript
 jest.mock('../common/messagging/MessageBus', () => {
@@ -15,8 +15,8 @@ jest.mock('../common/messagging/MessageBus', () => {
   const originalModule = jest.requireActual('../common/messagging/__mocks__/MessageBus')
 
   return {
-    someNewValue: true, // Use it when dealing with esModules
     ...originalModule,
+    someNewValue: true, // Use it when dealing with esModules
   }
 })
 ```

@@ -1,6 +1,6 @@
 ---
-created: 2022.08.05_11:42:13
-updated: 2023.07.25_06:32:57
+created: 2023.07.28 08:32
+updated: 2024.01.20 10:43
 ---
 
 #note #management
@@ -12,14 +12,15 @@ updated: 2023.07.25_06:32:57
 	The main idea of SCRUM is keeping PO away
 2. To much power SCRUM master
 	SCRUM master should never manage how to organise the developing process
-1. Obsession with features
-	- Not everything could be treated as a feature. ie refactoring, refactor, testing etc
-2. Treating story-points as hours
-3. Refusing to cancel a sprint
-	- If something unexpected happened and sprint goal is not relevant anymore the sprint should be cancelled and start over
-4. No clear acceptance criteria
-5. Burn-down chart is used for blaming. Comparing delivered story-point to compare team members
+3. Obsession with features
+    - Not everything could be treated as a feature. ie refactoring, refactor, testing etc
+4. Treating story-points as hours
+5. Refusing to cancel a sprint
+    - If something unexpected happened and sprint goal is not relevant anymore the sprint should be cancelled and start over
+6. No clear acceptance criteria
+7. Burn-down chart is used for blaming. Comparing delivered story-point to compare team members
 	Keep burn-down chart to be an internal instrument
 
 > [!INFO] See
+> [[Management]]
 > [[Agile]]

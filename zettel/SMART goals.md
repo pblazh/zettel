@@ -1,6 +1,6 @@
 ---
-created: 2022.08.01_07:14:12
-updated: 2023.07.25_06:34:40
+created: 2023.07.28 08:32
+updated: 2024.01.20 10:44
 ---
 
 # SMART goals
@@ -16,4 +16,5 @@ updated: 2023.07.25_06:34:40
 - **T**ime-bound
 
 > [!INFO] See
+> [[Management]]
 > [[Thoughts]]

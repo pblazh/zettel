@@ -1,6 +1,6 @@
 ---
-created: 2022.11.04_10:30:05
-updated: 2023.07.25_06:30:03
+created: 2023.07.28 08:32
+updated: 2024.01.20 10:43
 ---
 
 #note #CS #management
@@ -13,4 +13,5 @@ According to Convey's law the architecture of software project mimics the struct
 > Instead structure the organisation according to the desired architecture
 
 > [!INFO] See
+> [[Management]]
 > [[Agile]]

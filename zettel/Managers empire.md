@@ -1,6 +1,6 @@
 ---
-created: 2023.07.19_08:59:31
-updated: 2023.07.25_06:32:41
+created: 2023.07.28 08:32
+updated: 2024.01.20 10:43
 ---
 
 #note #thought #management
@@ -12,4 +12,5 @@ The bigger your team the more important you are in a company. Every manager's go
 Compare with [[Scrum]] where you have no managers at all.
 
 > [!INFO] See
+> [[Management]]
 > [[Thoughts]]
