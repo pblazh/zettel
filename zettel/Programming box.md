@@ -20,7 +20,7 @@ updated: 2023.110.0 98:_812:55:02
 - [ ] add a debugger to the Dyktando
 - [ ] [PostgreSQL Exercises](https://pgexercises.com/)
 - [ ] [Learn MongoDB](https://learn.mongodb.com/)
-- [ ] improve the Revolut job interview task
+- [x] improve the Revolut job interview task
 - [ ] [[MVC#MVVM-C]] [[MVC#VIPER]]
 - [ ] code memoize with multiple arguments, with weakMap
 	- weakMap?
