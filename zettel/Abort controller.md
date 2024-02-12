@@ -1,6 +1,6 @@
 ---
 created: 2024.01.09 08:57
-updated: 2024.01.09 10:31
+updated: 2024.02.01 02:04
 ---
 
 #note #programming #javascript
@@ -13,12 +13,20 @@ updated: 2024.01.09 10:31
 >`abort` is a method and has to be bound!
 
 ```typeScript
+
+const ensureUser = (data: unknown): User => data as User;
+
 const fetchUser = (): { user: Promise<Unknown>; abort: VoidFunction } => {
   const controller = new AbortController();
 
   const user = fetch("https://awesome-bank.xyz/api/user", {
     signal: controller.signal,
-  }).then((res) => res.json());
+  }).then((response) => {
+      if (!response.ok) throw new Error("Network error");
+      return response;
+    })
+    .then((response) => response.json())
+    .then(ensureUser);
 
   return { user, abort: controller.abort.bind(controller) };
 };

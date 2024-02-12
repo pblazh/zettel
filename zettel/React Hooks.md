@@ -1,6 +1,6 @@
 ---
 created: 2024.01.26 08:39
-updated: 2024.01.26 02:21
+updated: 2024.02.01 12:55
 created_: 2024-01-26_{{time24}}
 updated_: 2024-01-26_{{time24}}
 ---
@@ -18,7 +18,7 @@ updated_: 2024-01-26_{{time24}}
 - **useInsertionEffect** - used to insert something into DOM before the render
 - **useLayoutEffect** - is a version of useEffect that fires before the browser repaints the screen. Called after the render and before updating DOM
 - **useReducer** - lets you add a reducer to your component.
-- **useTransition** - acts as *useState* but could be interrupted so lets you update the state without blocking the UI
+- **useTransition** - acts as *useState* but interrupted , skip other slow renders caused but this one so lets you update the state without blocking the UI (Helps if *render* function is slow)
 - **useSyncExternalStore** - lets you subscribe to an external data store.
 
 > [!INFO] See
