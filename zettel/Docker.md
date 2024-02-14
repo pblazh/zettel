@@ -1,18 +1,31 @@
 ---
-created: 2023.10.27_10:27:46
-updated: 2023.10.27_10:27:46
+created: 2023.10.27 02:01
+updated: 2024.02.14 02:51
 ---
+
 #note #hint #docker
 
 # Docker
 
+[[docker]] hints
+
 - **docker system prune** - clear everything
-- **docker start -a *CONTAINER_ID*** - start a container and attach a terminal to it
-- **docker log *CONTAINER_ID*** - output logs from the running container
 - **docker stop *CONTAINER_ID*** - sends a SIGTERM signal to a primary process and if not stopped sends SIGKILL
 - **docker kill *CONTAINER_ID*** - sends a SIGKILL signal to a primary process
-- **docker exec -it *CONTAINER_ID* sh** - runs the shell inside a container
 - **docker commit *CONTAINER_ID*** - create an image from the container
+- **docker container --help**
+    - **docker container ls** - list containers
+    - **docker container stop *ID*** - stop a container with *id*
+    - **docker container logs *ID*** - see logs in a container with *id*
+    - **docker container top *ID*** - see top output in a container with *id*
+    - **docker container run -e *KEY=value*…** - pass an env variable*
+    - **docker container start -ai *CONTAINER_ID*** - start a container and attach a terminal to it
+    - **docker container exec -it *CONTAINER_ID* sh** - runs the shell inside a container
+- **docker network --help**
+    - **docker network ls** - list networks
+    - **docker network inspect *NAME*** - inspect a network
+    - **docker network create *NAME*** - create a new network
+    - **docker network connect *NETWORK* *CONTAINER*** - connect a container to a new network
 
 > [!INFO] See
 > [[Hints]]
