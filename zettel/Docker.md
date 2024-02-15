@@ -1,13 +1,11 @@
 ---
 created: 2023.10.27 02:01
-updated: 2024.02.14 02:51
+updated: 2024.02.15 04:53
 ---
 
 #note #hint #docker
 
 # Docker
-
-[[docker]] hints
 
 - **docker system prune** - clear everything
 - **docker stop *CONTAINER_ID*** - sends a SIGTERM signal to a primary process and if not stopped sends SIGKILL
@@ -25,7 +23,15 @@ updated: 2024.02.14 02:51
     - **docker network ls** - list networks
     - **docker network inspect *NAME*** - inspect a network
     - **docker network create *NAME*** - create a new network
+    - **docker network rm *NAME*** - remove the *NAME* network
     - **docker network connect *NETWORK* *CONTAINER*** - connect a container to a new network
+- **docker image --help**
+    - **docker image ls** - list image
+    - **docker image push *NAME*** - push docker image into the dockerhub
+- **docker tag --help**
+    - **docker tag *IMAGE* *TAG*** - tag image
+- **docker history --help**
+    - **docker history *NAME*** - show layers of the image
 
 > [!INFO] See
 > [[Hints]]

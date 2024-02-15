@@ -1,13 +1,13 @@
 ---
 created: 2024.02.14 02:44
-updated: 2024.02.14 03:35
+updated: 2024.02.15 09:17
 ---
 
 #note #network #docker #hint
 
 # Docker network
 
-If [[docker]] containers are run on a separate network (not default "bridge") they have a [[DNS]] resolution by container name
+If [[Docker]] containers are run on a separate network (not default "bridge") they have a [[DNS]] resolution by container name
 
 ```sh
 docker network create my-net
@@ -28,4 +28,4 @@ docker run --network my-net -it --rm alpine  nslookup both
 docker run --network my-net -it --rm alpine  ping both
 ```
 > [!INFO] See
-> [[Hints]]
+> [[Docker]]
