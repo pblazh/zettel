@@ -1,6 +1,6 @@
 ---
 created: 2023.10.27 02:01
-updated: 2024.02.15 04:53
+updated: 2024.02.16 03:17
 ---
 
 #note #hint #docker
@@ -32,6 +32,9 @@ updated: 2024.02.15 04:53
     - **docker tag *IMAGE* *TAG*** - tag image
 - **docker history --help**
     - **docker history *NAME*** - show layers of the image
+- **docker volume --help**
+    - **docker volume create *NAME*** - create a named volue volume
+    - **docker volume ls** - list volumes
 
 > [!INFO] See
 > [[Hints]]
