@@ -1,6 +1,6 @@
 ---
 created: 2023.10.27 02:01
-updated: 2024.02.16 03:17
+updated: 2024.02.17 09:23
 ---
 
 #note #hint #docker
@@ -14,7 +14,7 @@ updated: 2024.02.16 03:17
 - **docker container --help**
     - **docker container ls** - list containers
     - **docker container stop *ID*** - stop a container with *id*
-    - **docker container logs *ID*** - see logs in a container with *id*
+    - **docker container logs -f *ID*** - follow and see logs in a container with *id*
     - **docker container top *ID*** - see top output in a container with *id*
     - **docker container run -e *KEY=value*…** - pass an env variable*
     - **docker container start -ai *CONTAINER_ID*** - start a container and attach a terminal to it
@@ -35,6 +35,10 @@ updated: 2024.02.16 03:17
 - **docker volume --help**
     - **docker volume create *NAME*** - create a named volue volume
     - **docker volume ls** - list volumes
+- **docker compose --help**
+    - **docker compose up**
+    - **docker compose down --rmi local** - down and remove images
+    - **docker compose logs**
 
 > [!INFO] See
 > [[Hints]]

@@ -7,6 +7,7 @@ updated: 2024.01.26 02:43
 
 # Pages to see
 
+- [ ] [Guide to setup Node for prod](https://invozone.com/blog/guide-to-setup-node-js-production-environment/)
 - [ ] [aspect.js](https://github.com/mgechev/aspect.js)
 - [ ] [(Микро)фронтенды и микросервисы с помощью Webpack | Хабр](https://habr.com/ru/companies/tinkoff/articles/701152/)
 - [ ] [12 microservices pattern i wish i knew](https://levelup.gitconnected.com/12-microservices-pattern-i-wish-i-knew-before-the-system-design-interview-5c35919f16a2)
