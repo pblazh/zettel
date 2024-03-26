@@ -1,6 +1,6 @@
 ---
 created: 2024.03.22 11:09
-updated: 2024.03.22 11:18
+updated: 2024.03.22 11:19
 ---
 
 #note #hint #javascript
@@ -22,7 +22,7 @@ The **overrides** key in a package.json let you override dependencies of depende
 }
 ```
 
-PS. In `yarn` it called `resolutions`
+PS. In `yarn` its called `resolutions`
 
 > [!INFO] See
 > [[Hints]]

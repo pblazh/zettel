@@ -1,7 +1,8 @@
 ---
-created: 2023.11.11_09:55:27
-updated: 2023.11.11_09:55:27
+created: 2023.12.20 06:47
+updated: 2024.03.26 04:59
 ---
+
 #note #hint #git
 
 # Git
@@ -18,10 +19,10 @@ updated: 2023.11.11_09:55:27
 
 ## Remote
 
-- **git clone git://...** - cloning
+- **git clone git://…** - cloning
 - **git remote -v** - show remotes
 - **git remote show *REMOTE-NAME*** - fetch and show info about remote-name
-- **git remote add remote-name git://...** - add remote with a name remote-name
+- **git remote add remote-name git://…** - add remote with a name remote-name
 - **git fetch *REMOTE-NAME*** - fetch from a remote-name
 - **git push *REMOTE-NAME BRANCH-NAME***
 - **git remote rename OLD NEW**
@@ -55,8 +56,8 @@ updated: 2023.11.11_09:55:27
 
 ## Undo
 
-- **git reset HEAD FILENAME...** - unstage file
-- **git checkout -- FILENAME...** - revert file to a commited state = **git checkout HEAD FILEPATH...**
+- **git reset HEAD FILENAME…** - unstage file
+- **git checkout -- FILENAME…** - revert file to a commited state = **git checkout HEAD FILEPATH…**
 
 ## Branches
 
@@ -71,6 +72,13 @@ updated: 2023.11.11_09:55:27
 - **git push origin FIX** - push branch into a server
 - **git push origin --delete FIX** - delete remote branch
 - **git rebase master** - rebase
+
+## Bisect
+
+- **git bisect start**
+- **git bisect good**
+- **git bisect bad**
+- **git bisect reset**
 
 > [!INFO] See
 > [[Hints]]
