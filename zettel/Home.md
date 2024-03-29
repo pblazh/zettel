@@ -1,6 +1,6 @@
 ---
 created: 2023.10.27 02:01
-updated: 2023.11.26149 59048:25
+updated: 2024.03.29 12:59
 ---
 
 # Home
@@ -12,6 +12,8 @@ TASK
 WHERE !completed
 AND file.name = dateformat(date(today), "yyyy-MM-dd")
 ```
+
+## [[Personal diet]]
 
 ## [[Input box]]
 
