@@ -1,38 +1,60 @@
 ---
-created: 2023.11.11_09:21:33
-updated: 2023.11.11_09:21:33
+created: 2023.11.11 11:01
+updated: 2024.04.02 09:02
 ---
+
 #note #culinary
 
 # Bread with onions and rosemary
 
-## Ingredients:
+## Ingredients
 
-- муки  4  стакана по 200 мл.
-- 250 мл воды;
-- 7 г сухих или 20-25 г свежих дрожжей
-- 1 чайная ложка соли
-- 1 столовая ложка сахара
-- 30 мл оливкового масла
-- 1 столовая ложка сливочного масла
-- 1 луковица
-- 2-3 зубка чеснока
-- свежий розмарин - около 2 столовых ложек;
-- одно яйцо для смазывания;
-- столовая ложка семян кунжута.
+- 4 glasses(200 ml) of flour
+- 250 ml of water;
+- 7 g of dry or 20-25 g of fresh yeast
+- 1 teaspoon of salt
+- 1 tablespoon of sugar
+- 2 tablespoons of olive oil
+- 1 tablespoon of butter
+- 1 onion
+- 2-3 cloves of garlic
+- fresh rosemary - about 2 tablespoons;
+- one egg for greasing;
+- a tablespoon of sesame seeds.
 
-## Directions:
+## Directions
 
- В стакане (250 мл) теплой воды распустить дрожжи соль, сахар, просеять стакан муки. Размешать.Накрыть и на пол часа в теплое место.
- Добавить оливковое масло, 2 стакана муки, размешать ложкой. На стол высыпать еще стакан муки и вымешивать руками. Чтоб не липло руки смазывать маслом.
- Скатать шарик и положить в миску. Миску затянуть пищевой пленкой с маленькой дырочкой. Посавиь на час в теплое место.
- Обмять вниз промаслянными руками и еще на час укутать в теплое место.
- Выложить на стол, слегка вымесить и раскатать до толщины 0.5 см. Порезать на квадраты намазать их начинкой и скатаь в рулетики. Рулетики выложить в форму.
-Смазать взбитым яйцом, посыпать кунжутом.
-Форму на час в теплое место.
-Выпекать при температуре 200 °C 40 минут. На дно духовки в противень вылить стакан воды.
+7:00 a.m
 
-**Начинка:** ложка сливочного масла, ложка оливкового. Зажарить лук до золотистого цвета потом добавить чеснок и розмарин.
+In a glass (250 ml) of warm water, dissolve yeast, salt, sugar, sift a glass of flour. Stir. Cover and leave in a warm place for half an hour.
+
+7:30 a.m
+
+Add olive oil, 2 cups of flour, stir with a spoon. Pour another glass of flour on the table and knead with your hands. Oil your hands so that it does not stick.
+
+Roll into a ball and place in a bowl. Cover the bowl with cling film with a small hole. Put in a warm place for an hour.
+
+8:30 a.m
+
+Roll down with oiled hands, wrap, and put for an hour to a warm place.
+
+9:30 a.m
+
+Put it on the table, knead it slightly and roll it out to a thickness of 0.5 cm.
+
+Cut it into squares, spread it with the filling and roll it into rolls.
+
+Put the rolls in the form.
+
+Brush with beaten egg, sprinkle with sesame seeds.
+
+Put the form for an hour to a warm place.
+
+Bake at a temperature of 200 °C for 40 minutes. Pour a glass of water into the baking tray at the bottom of the oven.
+
+## Filling
+
+A spoonful of butter, a spoonful of olive oil. Fry the onion until golden, then add garlic and rosemary.
 
 > [!INFO] See
 > [[Culinary]]
