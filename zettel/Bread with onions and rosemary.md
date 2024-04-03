@@ -1,6 +1,6 @@
 ---
 created: 2023.11.11 11:01
-updated: 2024.04.02 09:02
+updated: 2024.04.02 10:04
 ---
 
 #note #culinary
@@ -12,7 +12,7 @@ updated: 2024.04.02 09:02
 - 4 glasses(200 ml) of flour
 - 250 ml of water;
 - 7 g of dry or 20-25 g of fresh yeast
-- 1 teaspoon of salt
+- 1/2 teaspoon of salt
 - 1 tablespoon of sugar
 - 2 tablespoons of olive oil
 - 1 tablespoon of butter
@@ -55,6 +55,13 @@ Bake at a temperature of 200 °C for 40 minutes. Pour a glass of water into the 
 ## Filling
 
 A spoonful of butter, a spoonful of olive oil. Fry the onion until golden, then add garlic and rosemary.
+
+### Log
+
+- A bit gummy.
+    - +30g of water
+    - -10deg + 10min when bake
+    - knead better
 
 > [!INFO] See
 > [[Culinary]]
