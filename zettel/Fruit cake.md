@@ -1,8 +1,9 @@
 ---
-created: 2023.11.11_09:26:22
-updated: 2023.11.11_09:26:22
+created: 2023.11.11 11:01
+updated: 2024.04.04 08:38
 ---
-#note #culinary
+
+#note #culinary #bakery
 
 # Fruit cake
 
@@ -34,10 +35,15 @@ updated: 2023.11.11_09:26:22
 ### Preparation method
 
 Put the currants, sultanas, raisins, rinsed, dried and quartered cherries, snipped apricots and chopped mixed peel in a large bowl. Stir in the brandy, cover the bowl and leave in a cool place overnight.
+
 Lightly grease a 23cm/9 in deep round cake tin. Cut a strip of non-stick baking parchment to fit twice around the sides of the tin, fold the bottom edge of the strip up by about 2.5cm/1 in creasing it firmly, then open out the fold and cut slanting lines into this narrow strip at intervals. Put a circle of non-stick baking parchment into the base of the tin, lightly grease the outer edge and then fit the prepared strip of parchment with the snipped edge in the base of the tin to line the sides of the tin. Place a second circle of non-stick baking parchment in to cover the cut part of the paper.
+
 Preheat the oven to 140C/275F/Gas 1.
+
 Put the flour, grated nutmeg, mixed spice, butter, sugar, eggs, chopped almonds, black treacle and the citrus zest into a large bowl and beat well to mix thoroughly. Fold in the soaked fruits.
+
 Spoon the mixture into the prepared cake tin and spread out evenly with the back of a spoon. Decorate the top with the whole blanched almonds and glacé cherries, pushing them lightly into the top of the cake mixture. Cover the top of the cake loosely with a double layer of greaseproof paper. Bake in the pre-heated oven for about 4¼-4 ¾ hours, or until the cake feels firm to the touch and a skewer inserted into the centre comes out clean. Allow the cake to cool in the tin.
+
 When cool, pierce the cake at intervals with a fine skewer and 'feed' with a little splash of brandy. Once the cake is completely cold, leave the lining paper on the cake, wrap in a double layer of greaseproof paper and again in foil. Store in a cool, dry place for up to three months, feeding at intervals with more brandy.
 
 http://allrecipes.com/Recipe/Christmas-Fruitcake/Detail.aspx?evt19=1
@@ -54,19 +60,27 @@ http://allrecipes.com/Recipe/Christmas-Fruitcake/Detail.aspx?evt19=1
 
 ## Фруктовый кекс (по рецепту Чадейки)
 
-### Ингредиенты:
+### Ингредиенты
 
 — 500 г сухофруктов и цукатов,
+
 — 100 г хереса (коньяка, рома, ликёра),
+
 — 250 г муки,
+
 — 200 г масла,
+
 — 4 яйца,
+
 — 200 г коричневого сахара,
+
 — 150 г миндаля,
+
 — 1 ч.л. разрыхлителя,
+
 — корица, мускатный орех, гвоздика – по вкусу.
 
-### Приготовление:
+### Приготовление
 
 Замоченные в алкоголе сухофрукты обваляйте в муке (из отмерянного на кекс количества) до полного высыхания. 50 г миндаля измельчите в мелкую крошку. В миксере взбейте масло и 150 г сахара, пока масса не посветлеет. Не прекращая взбивания, добавьте по одному яйца и взбивайте, пока тесто не загустеет. Добавьте в тесто половину просеянной муки, разрыхлитель, оставшиеся 50 г сахара и молотый миндаль, тщательно перемешайте. Всыпьте оставшуюся муку и растёртые пряности, снова вымешайте тесто и вмешайте сухофрукты. Выложите тесто в форму, застеленную пекарской бумагой. Если форма круглая, сделайте ложкой в середине ямку, чтобы при подъёме тесто было ровным. Верх кекса украсьте целым миндалём и поставьте в разогретую до 160ºС духовку примерно на 1,5 часа (в зависимости от толщины кекса). Остудите кекс в форме, выньте на решетку и оставьте на ночь при комнатной температуре. Затем заверните кекс в фольгу, бумагу или плёнку и поставьте в холодильник.
 
@@ -74,24 +88,40 @@ http://allrecipes.com/Recipe/Christmas-Fruitcake/Detail.aspx?evt19=1
 
 ## Рождественский кекс с ликёром
 
-### Ингредиенты:
+### Ингредиенты
 
 — 550 г сушеной смородины,
+
 — 225 г светлого изюма,
+
 — 225 тёмного изюма,
+
 — 150 г кураги,
+
 — 75 г сушеной вишни,
+
 — 250 г засахаренной цедры цитрусовых,
+
 — 150 мл ликёра Drambuie и столько же для последующей пропитки,
+
 — цедра 2 лимонов и 2 апельсинов,
+
 — сок 1 лимона и 1 апельсина,
+
 — 300 г сливочного масла,
+
 — 300 г муки,
+
 — 0,5 ч.л. соли,
+
 — 1 ч.л. разрыхлителя,
+
 — 300 г тёмного сахара,
+
 — 5 яиц,
+
 — 200 г грецких орехов,
+
 — по 0,5 ч.л. молотого мускатного ореха, гвоздики, корицы.
 
 Приготовление:
@@ -104,19 +134,28 @@ http://allrecipes.com/Recipe/Christmas-Fruitcake/Detail.aspx?evt19=1
 
 Если концентрация сахара и алкоголя в кексе достаточна, он может храниться много лет. Самый старый рождественский кекс, испеченный в 1878 году, до сих пор передаётся по наследству в одной семье в Мичигане. В США, где английские рождественские традиции всегда оставались оченьсильными, от праздничного кекса не могли отказаться даже во время Великой депрессии. Американские домохозяйки разработали рецепт достаточно вкусного кекса без яиц и алкоголя. Сегодня этот рецепт используется вегетарианцами и теми, кто пытается следить за фигурой.
 
-3. Кекс времён Великой депрессии
+1. Кекс времён Великой депрессии
 
 Ингредиенты:
 
 — 2 стакана сахара,
+
 — 2 стакана крепкого кофе, яблочного сока или воды,
+
 — 0,5 стакана маргарина (твёрдого животного жира),
+
 — 1 яблоко,
+
 — 2 стакана изюма или чернослива,
+
 — 1 стакан орехов,
+
 — 2 стакана муки,
+
 — 1 ч.л. соды,
+
 — 1 ч.л. пекарского порошка,
+
 — Корица, гвоздика, мускатный орех – по вкусу.
 
 Приготовление:
@@ -130,7 +169,9 @@ http://allrecipes.com/Recipe/Christmas-Fruitcake/Detail.aspx?evt19=1
 Ингредиенты:
 
 — 50 г абрикосового джема,
+
 — 250 г сухофруктов,
+
 — 50 г орехов.
 
 Приготовление:
@@ -151,36 +192,37 @@ dessert recipes | serves 16
 3. If you’d like your cake to be particularly moist, blitz half the soaked fruit in a food processor to make a paste, and stir back into the rest of the fruit. In a large bowl, cream the butter and sugar until light and fluffy. Grate in the zest of your lemon and beat in the eggs, one at a time. Mix in the treacle. Sift the flour and combine with the spices and ground almonds. Mix into the butter mixture, alternating with the soaked fruit. Finally, fold in the walnuts. Spoon the mixture into the lined tin and bake in the oven for about 3 hours. Check after 2½ hours and then every 20 minutes, or until a skewer comes out clean.
 4. As soon as the cake comes out of the oven, brush with a little more booze. Leave to cool in the tin for 5 minutes and then remove, placing it directly onto a large sheet of tin foil. Wrap it up twice to retain the heat for as long as possible. After a few hours, remove the foil and wrap the cake up again in a double sheet of greaseproof paper and a double sheet of tin foil, making sure you can access the cake from the top. Store in an airtight container for 2–12 weeks. During this time, feed the cake the alcohol of your choice by gently pouring it over the top and rewrapping.
 
-
-
 Recipe Georgie Socratous
+
 Photo Laura Edwards
 
-
 from Issue 13
+
 INGREDIENTS
 
-•	600g raisins
-•	200g currants
-•	100g dried sour or glacé cherries
-•	250g mixed dried fruits – try prunes, apricots, apples, pears – finely chopped
-•	400ml booze, plus extra to ‘feed’ the cake (brandy, sherry, Tia Maria and rum all work well)
-•	300g butter, at room temperature
-•	200g dark brown sugar
-•	1 lemon
-•	4 eggs, at room temperature
-•	2 tbsp treacle
-•	300g plain flour
-•	½ tsp ground ginger
-•	1 tsp ground cinnamon
-•	A pinch of ground cloves
-•	150g ground almonds
-•	150g walnuts, chopped
+-	600g raisins
+-	200g currants
+-	100g dried sour or glacé cherries
+-	250g mixed dried fruits – try prunes, apricots, apples, pears – finely chopped
+-	400ml booze, plus extra to ‘feed’ the cake (brandy, sherry, Tia Maria and rum all work well)
+-	300g butter, at room temperature
+-	200g dark brown sugar
+-	1 lemon
+-	4 eggs, at room temperature
+-	2 tbsp treacle
+-	300g plain flour
+-	½ tsp ground ginger
+-	1 tsp ground cinnamon
+-	A pinch of ground cloves
+-	150g ground almonds
+-	150g walnuts, chopped
 
 
 Canada V checked
 =========
+
 Portion size
+
 6 cakes, 14 slices each
 
 Ingredients
@@ -222,7 +264,6 @@ In separate bowl, beat together butter, sugar, jam and molasses until fluffy; be
 Set shallow pan on bottom rack of 300°F (150°C) oven; pour in enough water to come halfway up sides of pan. Bake cake on centre rack for 1 hour. Lay foil loosely over cake; bake until cake tester inserted in centre comes out clean but a little sticky, 45 to 60 minutes. Let cool in pan on rack.
 
 Remove cake from pan; peel off paper. Soak double-thickness 16-inch (40 cm) square of cheesecloth in remaining brandy; wrap around cake. Wrap in plastic wrap then foil. Refrigerate for 1 month. (Make-ahead: Refrigerate for up to 3 months.) Cut crosswise into 6 bars.
-
 
 Rich Brandied Fruitcake
 =========================
@@ -270,16 +311,16 @@ Remove paper. Wrap in plastic wrap and foil; store in cool place for up to 2 mon
 Additional information :
 
 The Spirited Ritual
+
 Because of the high content of fruit and liquor, cakes stay fresh and mellow for months, and in a cool spot, can successfully last for a year. To prevent cakes from drying out over the long span of time, brush with brandy before wrapping. Every few weeks, unwrap cakes and brush again with brandy.
 
 Tips: To keep these dense cakes moist and evenly coloured during cooking:
+
 Choose shiny pans; line with white parchment paper;
 
 Before heating oven, place shallow roasting pan on lowest rack; fill half-full with hot water;
 
 Place foil loosely over cakes after about 1 hour of baking.
-
-
 
 > [!INFO] See
 > [[Culinary]]

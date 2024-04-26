@@ -1,6 +1,6 @@
 ---
 created: 2024.04.03 08:52
-updated: 2024.04.03 09:12
+updated: 2024.04.03 09:27
 created_: 2024-04-03_{{time24}}
 aliases:
   - syrnyki
@@ -13,10 +13,10 @@ aliases:
 # Cheesecakes
 
 - 500g of soft cheese
+- 100g (~3 tablespoon) of flour
 - 1 egg
 - 1-2 tablespoons of sugar
 - pinch of salt
-- 2-3 tablespoon of flour
 - raisins, cinnamon, etc
 
 ## Directions

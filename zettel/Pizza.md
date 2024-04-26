@@ -1,12 +1,13 @@
 ---
-created: 2023.11.11_09:43:41
-updated: 2023.11.11_09:43:41
+created: 2023.11.11 11:01
+updated: 2024.04.04 08:37
 ---
-#note #culinary
+
+#note #culinary #bakery
 
 # Pizza
 
-## Ingredients:
+## Ingredients
 
 - 600 г муки (4 250-мл стакана)
 - 1 стакан теплой воды

@@ -1,8 +1,9 @@
 ---
-created: 2023.11.11_09:23:55
-updated: 2023.11.11_09:23:55
+created: 2023.11.11 11:01
+updated: 2024.04.04 08:38
 ---
-#note #culinary
+
+#note #culinary #bakery
 
 # Corn bread
 
@@ -41,11 +42,10 @@ _____________________
 ### Directions
 
 Preheat oven to 375 degrees F (190 degrees C). Grease an 8-inch square pan.
+
 Beat butter and sugar together in a bowl until creamy. Add eggs; beat until combined. Stir in cornmeal.
+
 Sift flour, baking powder, and salt together in a separate bowl. Stir flour mixture, alternating with milk, into butter mixture until well combined. Pour batter into prepared pan.Bake in the preheated oven until a toothpick inserted in the center of the bread comes out clean, 30 to 35 minutes.
-
-
-
 
 > [!INFO] See
 > [[Culinary]]
