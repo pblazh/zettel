@@ -1,6 +1,6 @@
 ---
 created: 2024.05.16 11:28
-updated: 2024.05.16 11:58
+updated: 2024.05.16 02:02
 aliases:
   - Every Day Carry
 ---
@@ -31,6 +31,8 @@ aliases:
 - Air tag
 - Phone charger
 - Foldable water bottle
+- Zip ties
+- Zip bags
 
 ### Evacuation Kit
 
@@ -43,6 +45,11 @@ aliases:
 - Tent
 - Water
 - Food
+- Knife
+- Tools
+- Disposable termo blanket
+- Fire starter
+- Duct tape
 
 
 
