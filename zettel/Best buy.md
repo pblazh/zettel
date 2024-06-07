@@ -1,6 +1,6 @@
 ---
 created: 2024.06.05 09:00
-updated: 2024.06.05 09:03
+updated: 2024.06.06 06:01
 progress: DONE
 ---
 
@@ -43,6 +43,24 @@ int maxProfit(int *prices, int pricesSize) {
     }
   }
   return best;
+}
+```
+
+If you can by and sell multiple times it's much easier.
+
+```C
+int maxProfit(int* prices, int pricesSize) {
+    int money = 0;
+
+    if (pricesSize < 2)
+        return 0;
+
+    for (int i = 1; i < pricesSize; i++) {
+        int diff = prices[i] - prices[i - 1];
+        if (diff > 0)
+            money += diff;
+    }
+    return money;
 }
 ```
 
