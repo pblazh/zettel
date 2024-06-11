@@ -1,9 +1,11 @@
 ---
-created: 2022.09.10_09:39:21
-updated: 2023.07.26_11:30:38
+created: 2023.07.28 08:32
+updated: 2024.06.11 06:14
+aliases:
+  - Observer pattern
 ---
 
-#note #CS #system-design #messaging
+#note #CS #system-design #messaging #pattern
 
 # Pub/Sub
 
@@ -18,7 +20,7 @@ One source of truth is applicable to the pub/sub pattern as well. There has to b
 ### DO's
 
 - Publish event what something already happened in the `past`.
-- Think about the period of validity of published data. If event is `<PriceUpdated price=10>`  would this price be valid for ever?
+- Think about the period of validity of published data. If event is `<PriceUpdated price=10>` would this price be valid for ever?
 
 
 > [!INFO] See
