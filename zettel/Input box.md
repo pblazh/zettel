@@ -1,6 +1,6 @@
 ---
-created: 2023.11017 .22_711:01:44
-updated: 2023.11015 9.022_08:48:18
+created: 2023.11.12 11:07
+updated: 2024.06.12 06:22
 ---
 
 # Input Box
@@ -14,16 +14,12 @@ updated: 2023.11015 9.022_08:48:18
 - [ ] do market analysis on inpzu.pl
 - [ ] Find out a good app to draw architecture and play with it
 - [ ] code home assistant to not switch off if it was just switched on
-- [ ] Figure out hotkeys in Obsidian
-- [ ] Figure out auto templates in Obsidian (Templater plugin?)
-- [ ] Investigate about the Polish citizenship
 - [ ] Read 6 properties of RESTful
 - [ ] Describe main pillars of OOP
 - [ ] [Integrals](https://youtu.be/2lFUgZjhOH8)
 - [ ] [Algorithms You Should Know](https://twitter.com/alexxubyte/status/1694735702007955862?t=u2BIPm0ZGSQMkJCawNwDIg&s=09)
 - [ ] [Session, cookie, JWT, token, SSO, and OAuth 2.0](https://twitter.com/bytebytego/status/1697835230202376197?t=Z9dAaoa6boWKOBfizTNNAQ&s=09)
 - [ ] [How does 𝐆𝐨𝐨𝐠𝐥𝐞 𝐀𝐮𝐭𝐡𝐞𝐧𝐭𝐢𝐜𝐚𝐭𝐨𝐫 work?](https://twitter.com/bytebytego/status/1693505178266472823?t=pOlIPGGZRSBwWYtGebFR_g&s=09)
-- [ ] Compare **tig** and **lazygit**
 - [ ] [What it takes to be a full stack engineer](https://x.com/freeCodeCamp/status/1703816965062549985?t=eAPZPRCAWSc9JE8aYPXh5Q&s=09)
 - [ ] [fetch "Understanding Deep Learning" book](https://udlbook.github.io/udlbook/)
 - [ ] ["System is not a Tree" talk](https://x.com/tburette/status/1702583722732569079?t=VQV5Mwu1j0QKlQ5Iqd-j4g&s=09)
@@ -49,3 +45,7 @@ updated: 2023.11015 9.022_08:48:18
 - [x] Make a resume [Builders](https://twitter.com/madzadev/status/1694326123788935278?t=-FYmleLYaPAw20Lxuz7bOw&s=09) [completion:: 2023-10-25] 🔒 [[2023-11-15]] 🕸️ Input Box
 - [x] make a saving account [completion:: 2023-11-11] 🔒 [[2023-11-15]] 🕸️ Input Box
 - [x] Move YouTube watch later list to Obsidian [completion:: 2023-08-17] 🔒 [[2023-11-15]] 🕸️ Input Box
+- [x] Figure out hotkeys in Obsidian 🔒 [[2024-06-12]] 🕸️ Input Box
+- [x] Figure out auto templates in Obsidian (Templater plugin?) 🔒 [[2024-06-12]] 🕸️ Input Box
+- [x] Investigate about the Polish citizenship 🔒 [[2024-06-12]] 🕸️ Input Box
+- [x] Compare **tig** and **lazygit** 🔒 [[2024-06-12]] 🕸️ Input Box

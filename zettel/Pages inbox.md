@@ -1,6 +1,6 @@
 ---
 created: 2023.11.12 07:22
-updated: 2024.01.26 02:43
+updated: 2024.06.12 06:37
 ---
 
 #note #todo
@@ -94,7 +94,6 @@ updated: 2024.01.26 02:43
 - [ ] [What is Inversion of Control and Why Does it Matter?](https://www.cosmicpython.com/blog/2019-04-15-inversion-of-control.html)
 - [ ] [Зачем нужно внедрение зависимостей в JS | Хабр](https://habr.com/ru/articles/748132/)
 - [ ] [Использование функций регулярных выражений в PostgreSQL | Хабр](https://habr.com/ru/articles/747934/)
-- [ ] [Старое доброе ООП: решаем тестовое задание | Хабр](https://habr.com/ru/articles/595065/)
 
 
 > [!INFO] See
