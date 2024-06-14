@@ -1,6 +1,6 @@
 ---
 created: 2024.06.14 08:45
-updated: 2024.06.14 08:54
+updated: 2024.06.14 11:28
 ---
 
 #note
@@ -9,10 +9,24 @@ updated: 2024.06.14 08:54
 
 ## Revolut
 
-- Lead a project developing a Web KYC framework based on TensorFlow.js, and OpenCV which utilises a web camera to verify user liveness and identity
-- Developed a web application based on Google Maps for booking and managing booked accommodations for travel purposes
-- Led architectural decisions and supervised UI/UX design of a new WEB application to let fin-crime agents analyse cross-country/jurisdiction documents, collaborated with other teams on designing API and client/ service architecture
-- Act as a product owner for the KYC project, ensuring its further optimisation. Collected requirements organised and led meetings and live sessions
+- Lead a project of securing web client app
+    - One of the kind app world wide where you have to protect a server from an untrustworthy client. The project contained a client TS library and an Express server which applied with cryptography, steganography and fingerprinting to protect sever from communicating with the altered client
+    - The application proved to save six figures euros per month for Revolut
+- Lead a project developing a Web KYC framework to be used across the organisation.
+    - The framework allowed web application record user video and photos by utilising a camer ensuring a quality and liveness of an output by utilising TensorFlow models, OpenCV and own know how algorithms.
+- Developed a multi purpose travel booking web application.
+    - Web application based on Google Maps allowed to browse hotels over the globe provided by Expedia and other providers, book and manage hotels and accompanying services as car rental, flights etc. It also allowed browsing, booking and share a cost with a group of people.
+- Acted as a Product Owner for the KYC project, ensuring its further optimisation.
+    - Collected requirements.
+    - Organised and led meetings and live sessions with stakeholders
+    - Ensured project alignment with business goals and stakeholders' needs.
+    - Wrote a final requirements document
+    - Ensured timely delivery and quality of the project.
+- Developed a KYC web application, which allowed fin-crime agents analyse cross-country/jurisdiction documents.
+    - Led and collaborated with other teams on designing API and client/ service architecture
+    - Supervised UI/UX design
+    - Developed a client app
+- Developed a standalone web application which allowed basic image editing and labeling different areas as document specific elements to train machine learning algorithms.
 - Act as a Functional Manager and mentor for less experienced developers
 - Conduct technical job interviews
 
