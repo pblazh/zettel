@@ -29,7 +29,7 @@ LIST
 FROM "inbox"
 LIMIT 5
 ```
-
+# [[Brag file]]
 ## [[Job box]]
 
 ```dataview
