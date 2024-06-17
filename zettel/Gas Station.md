@@ -1,6 +1,6 @@
 ---
 created: 2024.06.14 05:03
-updated: 2024.06.14 06:17
+updated: 2024.06.14 06:58
 progress: TODO
 ---
 
@@ -36,33 +36,23 @@ Start from a random station and move forward recalculating the tank at each step
 When we started at `n` with `+N` liter of gas and run out of gas on a station `m` it means that if we started at `n+1` we'll have `N` liter of gas less so there is no way this attempt is successful. The same is true about `n + 2` and so on until `m` . So we should continue checking form station `m + 1`
 
 ```C
-int travel(int *gas, int gasSize, int *cost, int start) {
-  int tank = gas[start];
-  int next = start;
+int canCompleteCircuit(int* gas, int gasSize, int* cost, int costSize) {
+    for (int i = 0; i < gasSize; i++) {
+        if (gas[i] < cost[i]) continue;
 
-  if (cost[next] == 0 || tank < cost[next])
+        int tank = gas[i];
+        int next = i;
+        while (tank >= cost[next]) {
+            tank -= cost[next];
+            next = (next + 1) % gasSize;
+            tank += gas[next];
+            if (next == i) return i;
+        };
+
+        if (next < i) return -1;
+        if (next >= 0) i = next;
+    }
     return -1;
-
-  while (tank >= cost[next]) {
-    tank -= cost[next];
-    next = (next + 1) % gasSize;
-    tank += gas[next];
-    if (next == start)
-      break;
-  };
-
-  return next;
-}
-
-int canCompleteCircuit(int *gas, int gasSize, int *cost, int costSize) {
-  for (int i = 0; i < gasSize; i++) {
-    int result = travel(gas, gasSize, cost, i);
-    if (result == i)
-      return i;
-    if (result >= 0)
-      i = result;
-  }
-  return -1;
 }
 ```
 

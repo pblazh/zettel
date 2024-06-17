@@ -1,6 +1,6 @@
 ---
-created: 2023.10.12_09:56:59
-updated: 2023.10.13_07:39:44
+created: 2023.11.12 07:22
+updated: 2024.06.17 09:03
 ---
 
 #note #project
@@ -28,7 +28,7 @@ Run a separate worker with a breakpoint and listen for its heart beat. In case o
 ### Android emulator
 
 - Android Studio
-    - WEBGL vendors are different
+	- WEBGL vendors are different
 - MEmu
 - ARChon
 - Bliss OS
@@ -41,7 +41,7 @@ Run a separate worker with a breakpoint and listen for its heart beat. In case o
 ### iPhone emulator
 
 - x-code emulator
-    - it seems to be very accurate :(
+	- it seems to be very accurate :(
 
 ## Detecting emulators inconsistency
 
@@ -64,7 +64,7 @@ Prevent injecting or modify code by applying **CSP**
 - <https://www.ipqualityscore.com/device-fingerprinting>
 - <https://deviceatlas.com/why-deviceatlas>
 - <https://docs.seon.io/getting-started/device-fingerprinting>
-    - failed to detect even the chrome dev tools
+	- failed to detect even the chrome dev tools
 
 ## Detect a virtual camera
 
@@ -85,6 +85,24 @@ Prevent injecting or modify code by applying **CSP**
 ```
 
 - [how to change a name of OBS virtual camera](https://blinksandbuttons.net/how-to-change-obs-virtual-camera-name/)
+
+## Polymorphic build
+
+- Split into two bundles
+- Shell bundle obfuscate and store statically.
+	- Add a random seed during a build
+- Validation bundle store on the proxy service
+	- When enter
+		- Load shell bundle
+		- Get user and session ids
+		- Hit for validation bundle passing user and session ids
+			- On proxy
+				- read validation bundle file
+				- replace encryption key placeholder with a fresh generated key
+				- obfuscate
+				- serve
+				- PS. in future replace other things as well, ie filed names when send a request
+		- When hit submit validate if user session key was generated recently
 
 ### Certificate pinning
 
