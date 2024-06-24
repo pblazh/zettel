@@ -30,6 +30,7 @@ FROM "inbox"
 LIMIT 5
 ```
 # [[Brag file]]
+## [[Soft skills Job Interview questions]]
 ## [[Job box]]
 
 ```dataview
