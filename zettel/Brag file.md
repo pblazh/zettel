@@ -1,6 +1,6 @@
 ---
 created: 2024.06.14 08:45
-updated: 2024.06.14 12:19
+updated: 2024.06.24 07:16
 ---
 
 #note
@@ -10,8 +10,12 @@ updated: 2024.06.14 12:19
 ## Revolut
 
 - **Led a Project for Securing Web Client Applications**
-	- Developed a unique solution to protect servers from untrustworthy clients. The project included a client TypeScript library and an Express server that applied cryptography, steganography, and fingerprinting techniques to safeguard the server from altered clients.
-- **Led the Development of a Web KYC Framework for Organizational Use**
+	- Developed a unique solution to protect servers from untrustworthy clients. The project included a client TypeScript library and an Express server to safeguard the server from altered clients.
+		- polymorphic builds
+		- steganography
+		- requests encryption
+		- fingerprinting SEON + inhouse
+- **Led the Development of a Web KYC Framework for Organisational Use**
 	- Created a framework that enabled web applications to record user videos and photos using a camera, ensuring output quality and liveness through the use of TensorFlow models, OpenCV, and proprietary algorithms.
 	- This framework proved to save six-figure euros per month for Revolut.
 - **Developed a Multi-Purpose Travel Booking Web Application**
