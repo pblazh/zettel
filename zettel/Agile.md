@@ -1,8 +1,13 @@
 ---
-created: 2023.07.23_07:37:51
-updated: 2023.07.25_06:28:52
+created: 2024.06.28 06:01
+updated: 2024.06.28 06:02
 ---
 
 #note
 
 # Agile
+
+ Agile is a project management approach that emphasizes flexibility, collaboration, and iterative development.
+
+- [[Kanban]]
+- [[Scrum]]
