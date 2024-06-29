@@ -7,7 +7,7 @@ updated: 2024.06.29 09:58
 
 # Lean startup
 
-The idea that [[Lean manufacturing]] principles are highly applicable to build a [[startup]].
+The idea that [[Lean manufacturing]] principles are highly applicable to build a [[Startup]].
 
 - work in small batches to minify wrongly spent resources
 
