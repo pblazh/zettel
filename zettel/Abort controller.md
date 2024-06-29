@@ -1,6 +1,6 @@
 ---
 created: 2024.01.09 08:57
-updated: 2024.02.01 02:04
+updated: 2024.06.29 05:43
 ---
 
 #note #programming #javascript
@@ -57,7 +57,7 @@ Signal is an event listener with one event `abort`.
 The following example output only once, the rest is skipped.
 
 ```javaScript
-const second = () => new Promise(res => setTimeout(res, 1000))
+const one_second = () => new Promise(res => setTimeout(res, 1000))
 
 const thread = async signal => {
   let cancelled = false
@@ -76,7 +76,7 @@ async function main() {
   const controller = new AbortController()
   thread(controller.signal)
 
-  await second()
+  await one_second()
   controller.abort()
 }
 

@@ -1,6 +1,6 @@
 ---
 created: 2023.10.27 02:01
-updated: 2024.03.29 12:59
+updated: 2024.06.29 05:58
 ---
 
 # Home
@@ -29,8 +29,13 @@ LIST
 FROM "inbox"
 LIMIT 5
 ```
+
 # [[Brag file]]
+
 ## [[Soft skills Job Interview questions]]
+
+## [[Node Interview questions]]
+
 ## [[Job box]]
 
 ```dataview
