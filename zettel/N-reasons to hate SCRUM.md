@@ -1,6 +1,6 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.01.20 10:43
+updated: 2024.06.29 09:51
 ---
 
 #note #management
@@ -13,13 +13,15 @@ updated: 2024.01.20 10:43
 2. To much power SCRUM master
 	SCRUM master should never manage how to organise the developing process
 3. Obsession with features
-    - Not everything could be treated as a feature. ie refactoring, refactor, testing etc
+	- Not everything could be treated as a feature. ie refactoring, refactor, testing etc
 4. Treating story-points as hours
 5. Refusing to cancel a sprint
-    - If something unexpected happened and sprint goal is not relevant anymore the sprint should be cancelled and start over
+	- If something unexpected happened and sprint goal is not relevant anymore the sprint should be cancelled and start over
 6. No clear acceptance criteria
 7. Burn-down chart is used for blaming. Comparing delivered story-point to compare team members
-	Keep burn-down chart to be an internal instrument
+	- Keep burn-down chart to be an internal instrument
+8. [[Agile]] is all about quick feedback loop with a consumer and [[Scrum]] is not pay much attention to that
+
 
 > [!INFO] See
 > [[Management]]
