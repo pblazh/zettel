@@ -6,7 +6,7 @@ updated: 2024.06.12 06:22
 # Input Box
 
 - [ ] [[Web security topics]]
-- [ ] [Fast async](https://v8.dev/blog/fast-async)
+- [x] [Fast async](https://v8.dev/blog/fast-async) [completion:: 2024.06.29]
 - [ ] [Docker at Stepic](https://stepik.org/course/1612/promo)
 - [ ] create a learning plan from the JS job requirements list
 	- [ ] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap)

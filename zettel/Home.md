@@ -1,6 +1,6 @@
 ---
 created: 2023.10.27 02:01
-updated: 2024.06.29 05:58
+updated: 2024.06.30 12:53
 ---
 
 # Home
@@ -35,6 +35,8 @@ LIMIT 5
 ## [[Soft skills Job Interview questions]]
 
 ## [[Node Interview questions]]
+
+## [[List of questions to an interviewer]]
 
 ## [[Job box]]
 
