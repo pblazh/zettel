@@ -1,23 +1,25 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.06.29 07:49
+updated: 2024.06.30 10:37
 ---
 
 #note #programming #nodejs #job-interview
 
 # Node Interview questions
 
+## Common questions
+
+- [ ] Describe main pillars of OOP
+
 ## For application backend programmer
 
 - [ ] What can you do with `for await`the object `request: IncomingMessage`?
-- [ ] How does a node natively hash passwords and in what cases are dependencies needed for this?
+- [ ] [[How does a node natively hash passwords|How does a node natively hash passwords and in what cases are dependencies needed for this?]]
 - [ ] What API does it implement `nodejs/undici`?
 - [ ] How to replace the node:domain API with a modern one?
-- [ ] When can we use synchronous versions of file operations `node:fs`instead of asynchronous ones, and what should we look for when making such a decision?
 - [ ] Provide best practices for error handling in asynchronous code.
 - [ ] How can vulnerabilities appear in node projects? Explain the choice of XSS, Path traversal, SQL injection, CSRF? How to protect yourself from them?
 - [ ] How is a race condition possible in asynchronous programming? And how to protect yourself from this?
-- [ ] What are the pros and cons of splitting code into .js and separate .d.ts typings?
 - [ ] Give several typical design patterns for Node.js (based on GoF and not only) with examples.
 - [ ] What is the problem with fat controllers? (with examples on the node)
 - [ ] Give examples of the flow of abstractions (typical for a node).
@@ -43,7 +45,6 @@ updated: 2024.06.29 07:49
 - [ ] How to implement an architectural boundary in node.js applications?
 - [ ] What is DI (Dependency Injection) and how to implement it on a node? (preferably several options)
 - [ ] How to reduce code snags in node.js applications?
-- [ ] Why do I need to add the node: prefix when loading built-ins?
 - [ ] JSON serialisation and deserialisation can take a long time and block the stream, what should I do about it?
 - [ ] How can all connections from the connection pool to the database leak and how to prevent this?
 - [ ] How do you organize the data access layer?
@@ -162,6 +163,7 @@ updated: 2024.06.29 07:49
 - [ ] How can we ensure safe processing of competing requests to a resource?
 - [ ] Why do we need locks API, such as Web Locks?
 - [ ] How can we use parallel programming primitives (semaphore, mutex, critical section, etc.) in async programming?
+- [ ] How Semaphore is different from Spinlock
 - [ ] Tell us about «Reactive programming» paradigm.
 - [ ] What is the difference between streams and signals approaches in reactive programming?
 - [ ] How can we handle and avoid deadlocks in asynchronous code?
@@ -236,3 +238,6 @@ updated: 2024.06.29 07:49
 
 - [x] [[Why is middleware an anti-pattern]] 🔒 [[2024-06-29]] 🕸️ Node Interview questions > For application backend programmer
 - [x] [[What is an AbortController?]] 🔒 [[2024-06-29]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[pros and cons of splitting code into .js and .d.ts files|What are the pros and cons of splitting code into .js and separate .d.ts typings?]] 🔒 [[2024-06-30]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[node prefix|Why do I need to add the node: prefix when loading built-ins?]] 🔒 [[2024-06-30]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[synchronous vs asynchronous io|When can we use synchronous versions of file operations `node:fs` instead of asynchronous ones, and what should we look for when making such a decision?]] 🔒 [[2024-06-30]] 🕸️ Node Interview questions > For application backend programmer
