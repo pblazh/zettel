@@ -1,6 +1,6 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.06.29 09:51
+updated: 2024.07.01 12:44
 ---
 
 #note #management
@@ -21,6 +21,7 @@ updated: 2024.06.29 09:51
 7. Burn-down chart is used for blaming. Comparing delivered story-point to compare team members
 	- Keep burn-down chart to be an internal instrument
 8. [[Agile]] is all about quick feedback loop with a consumer and [[Scrum]] is not pay much attention to that
+9. Why do you need a PO when you have a real customer
 
 
 > [!INFO] See

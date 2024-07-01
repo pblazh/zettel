@@ -1,6 +1,6 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.06.30 10:37
+updated: 2024.07.01 11:32
 ---
 
 #note #programming #nodejs #job-interview
@@ -14,7 +14,6 @@ updated: 2024.06.30 10:37
 ## For application backend programmer
 
 - [ ] What can you do with `for await`the object `request: IncomingMessage`?
-- [ ] [[How does a node natively hash passwords|How does a node natively hash passwords and in what cases are dependencies needed for this?]]
 - [ ] What API does it implement `nodejs/undici`?
 - [ ] How to replace the node:domain API with a modern one?
 - [ ] Provide best practices for error handling in asynchronous code.
@@ -23,7 +22,6 @@ updated: 2024.06.30 10:37
 - [ ] Give several typical design patterns for Node.js (based on GoF and not only) with examples.
 - [ ] What is the problem with fat controllers? (with examples on the node)
 - [ ] Give examples of the flow of abstractions (typical for a node).
-- [ ] How can you create `Singleton`using a modularity system in a node?
 - [ ] What is the easiest way to implement the Strategy pattern in JavaScript (and where to use it in a node)?
 - [ ] Give an example of a pattern `Adapter`from the node's built-in libraries (there are several).
 - [ ] What design pattern does `EventEmitter`?
@@ -241,3 +239,5 @@ updated: 2024.06.30 10:37
 - [x] [[pros and cons of splitting code into .js and .d.ts files|What are the pros and cons of splitting code into .js and separate .d.ts typings?]] 🔒 [[2024-06-30]] 🕸️ Node Interview questions > For application backend programmer
 - [x] [[node prefix|Why do I need to add the node: prefix when loading built-ins?]] 🔒 [[2024-06-30]] 🕸️ Node Interview questions > For application backend programmer
 - [x] [[synchronous vs asynchronous io|When can we use synchronous versions of file operations `node:fs` instead of asynchronous ones, and what should we look for when making such a decision?]] 🔒 [[2024-06-30]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[How does a node natively hash passwords|How does a node natively hash passwords and in what cases are dependencies needed for this?]] 🔒 [[2024-07-01]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[Singleton in nodejs|How can you create `Singleton`using a modularity system in a node?]] 🔒 [[2024-07-01]] 🕸️ Node Interview questions > For application backend programmer
