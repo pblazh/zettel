@@ -1,6 +1,6 @@
 ---
 created: 2024.07.01 01:08
-updated: 2024.07.01 01:08
+updated: 2024.07.01 01:29
 ---
 
 #note #citizenship
@@ -102,8 +102,3 @@ Zaświadczenie десь там в дорозі, на нього не чекає�
 Не забуваємо після отримання dowodu osobistego також повідомити банк і роботодавця.
 ==========================================
 ‼️ прохання звернути увагу на коментарі (зразки подань, тощо).
-
-> [!INFO] See
-> [nadanie_obywatelstwa_polskiego](https://www.malopolska.uw.gov.pl/default.aspx?page=nadanie_obywatelstwa_polskiego)
-
-> [!INFO] See
