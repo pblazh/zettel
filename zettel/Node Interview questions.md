@@ -1,6 +1,6 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.07.02 09:34
+updated: 2024.07.02 10:33
 ---
 
 #note #programming #nodejs #job-interview
@@ -26,10 +26,8 @@ updated: 2024.07.02 09:34
 - [ ] Give an example of a pattern `Adapter`from the node's built-in libraries (there are several).
 - [ ] What design pattern does `EventEmitter`?
 - [ ] How are contracts `EventEmitter`and `Readable`?
-- [x] [[anti-patterns|What anti-patterns (or examples of bad style) of programming for node.js can you give?]]
 - [ ] Why do we need the following fields `Error: error.cause, error.code, error.message, error.stack`?
 - [ ] How to copy a folder with attached files and folders using `node:fs`?
-- [ ] Can we make real-time applications using Node.js?
 - [ ] What approaches to logging are there? Their differences, pros and cons.
 - [ ] Where to keep secrets? (api keys, tokens and database passwords)
 - [ ] Why do you need to do it `return await`inside asynchronous functions and methods and not return a promise?
@@ -64,7 +62,7 @@ updated: 2024.07.02 09:34
 
 ## For a Node.js system programmer
 
-- [ ] What is missing in ESM that is (supported) in CJS?
+- [ ] [[ESM|What is missing in ESM that is (supported) in CJS?]]
 - [ ] What is new used for `Error.captureStackTrace`?
 - [ ] Why is node.js not single threaded? Prove that it wasn't even single-threaded.
 - [ ] How are `node:async_hooks`and connected `AsyncLocalStorage`?
@@ -241,3 +239,5 @@ updated: 2024.07.02 09:34
 - [x] [[synchronous vs asynchronous io|When can we use synchronous versions of file operations `node:fs` instead of asynchronous ones, and what should we look for when making such a decision?]] 🔒 [[2024-06-30]] 🕸️ Node Interview questions > For application backend programmer
 - [x] [[How does a node natively hash passwords|How does a node natively hash passwords and in what cases are dependencies needed for this?]] 🔒 [[2024-07-01]] 🕸️ Node Interview questions > For application backend programmer
 - [x] [[Singleton in nodejs|How can you create `Singleton`using a modularity system in a node?]] 🔒 [[2024-07-01]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[anti-patterns|What anti-patterns (or examples of bad style) of programming for node.js can you give?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[real-time apps in node|Can we make real-time applications using Node.js?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For application backend programmer

@@ -1,0 +1,12 @@
+---
+created: 2024.07.02 10:36
+updated: 2024.07.02 10:37
+---
+
+#note #job-interview #javascript #nodejs #programming
+
+# CJS
+
+CommonJS, a module system for JavaScript commonly used in Node.js environments. But being replaced with [[ESM]]
+
+> [!INFO] See
