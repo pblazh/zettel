@@ -1,6 +1,6 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.07.01 11:32
+updated: 2024.07.02 09:34
 ---
 
 #note #programming #nodejs #job-interview
@@ -26,7 +26,7 @@ updated: 2024.07.01 11:32
 - [ ] Give an example of a pattern `Adapter`from the node's built-in libraries (there are several).
 - [ ] What design pattern does `EventEmitter`?
 - [ ] How are contracts `EventEmitter`and `Readable`?
-- [ ] What anti-patterns (or examples of bad style) of programming for node.js can you give?
+- [x] [[anti-patterns|What anti-patterns (or examples of bad style) of programming for node.js can you give?]]
 - [ ] Why do we need the following fields `Error: error.cause, error.code, error.message, error.stack`?
 - [ ] How to copy a folder with attached files and folders using `node:fs`?
 - [ ] Can we make real-time applications using Node.js?
