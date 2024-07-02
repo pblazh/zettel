@@ -1,6 +1,6 @@
 ---
 created: 2024.07.02 10:31
-updated: 2024.07.02 10:33
+updated: 2024.07.02 10:40
 ---
 
 #note #job-interview #nodejs

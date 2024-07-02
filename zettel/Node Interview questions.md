@@ -1,6 +1,6 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.07.02 10:33
+updated: 2024.07.02 10:40
 ---
 
 #note #programming #nodejs #job-interview
@@ -39,7 +39,7 @@ updated: 2024.07.02 10:33
 - [ ] How to limit endpoint throughput (number of requests per unit of time)?
 - [ ] What is the danger of mixins for application code? (with typical examples in Node.js)
 - [ ] How to implement an architectural boundary in node.js applications?
-- [ ] What is DI (Dependency Injection) and how to implement it on a node? (preferably several options)
+- [ ] [[Dependency injection|What is DI (Dependency Injection) and how to implement it on a node? (preferably several options)]]
 - [ ] How to reduce code snags in node.js applications?
 - [ ] JSON serialisation and deserialisation can take a long time and block the stream, what should I do about it?
 - [ ] How can all connections from the connection pool to the database leak and how to prevent this?
@@ -62,7 +62,6 @@ updated: 2024.07.02 10:33
 
 ## For a Node.js system programmer
 
-- [ ] [[ESM|What is missing in ESM that is (supported) in CJS?]]
 - [ ] What is new used for `Error.captureStackTrace`?
 - [ ] Why is node.js not single threaded? Prove that it wasn't even single-threaded.
 - [ ] How are `node:async_hooks`and connected `AsyncLocalStorage`?
@@ -240,4 +239,6 @@ updated: 2024.07.02 10:33
 - [x] [[How does a node natively hash passwords|How does a node natively hash passwords and in what cases are dependencies needed for this?]] 🔒 [[2024-07-01]] 🕸️ Node Interview questions > For application backend programmer
 - [x] [[Singleton in nodejs|How can you create `Singleton`using a modularity system in a node?]] 🔒 [[2024-07-01]] 🕸️ Node Interview questions > For application backend programmer
 - [x] [[anti-patterns|What anti-patterns (or examples of bad style) of programming for node.js can you give?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[real-time apps in node|Can we make real-time applications using Node.js?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[ESM|What is missing in ESM that is (supported) in CJS?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For a Node.js system programmer
 - [x] [[real-time apps in node|Can we make real-time applications using Node.js?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For application backend programmer
