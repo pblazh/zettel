@@ -1,6 +1,6 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.07.02 10:40
+updated: 2024.07.02 10:46
 ---
 
 #note #programming #nodejs #job-interview
@@ -39,7 +39,6 @@ updated: 2024.07.02 10:40
 - [ ] How to limit endpoint throughput (number of requests per unit of time)?
 - [ ] What is the danger of mixins for application code? (with typical examples in Node.js)
 - [ ] How to implement an architectural boundary in node.js applications?
-- [ ] [[Dependency injection|What is DI (Dependency Injection) and how to implement it on a node? (preferably several options)]]
 - [ ] How to reduce code snags in node.js applications?
 - [ ] JSON serialisation and deserialisation can take a long time and block the stream, what should I do about it?
 - [ ] How can all connections from the connection pool to the database leak and how to prevent this?
@@ -242,3 +241,4 @@ updated: 2024.07.02 10:40
 - [x] [[real-time apps in node|Can we make real-time applications using Node.js?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For application backend programmer
 - [x] [[ESM|What is missing in ESM that is (supported) in CJS?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For a Node.js system programmer
 - [x] [[real-time apps in node|Can we make real-time applications using Node.js?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[Dependency injection|What is DI (Dependency Injection) and how to implement it on a node?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For application backend programmer
