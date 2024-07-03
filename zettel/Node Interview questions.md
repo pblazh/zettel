@@ -1,6 +1,6 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.07.03 09:21
+updated: 2024.07.03 09:39
 ---
 
 #note #programming #nodejs #job-interview
@@ -14,7 +14,7 @@ updated: 2024.07.03 09:21
 ## For application backend programmer
 
 - [ ] What can you do with `for await`the object `request: IncomingMessage`?
-- [ ] What is `async hook`?
+- [ ] [[Async hook|What is `async hook`]]?
 - [ ] What is `npm link`?
 - [ ] What is `npm` `shrinkwrap` file?
 - [ ] What API does it implement `nodejs/undici`?
@@ -37,7 +37,7 @@ updated: 2024.07.03 09:21
 - [ ] What programming styles and paradigms do you use in node.js applications? Why?
 - [ ] What is the difference between stateful and stateless approaches for node.js applications? How to choose?
 - [ ] How to limit endpoint throughput (number of requests per unit of time)?
-- [ ] What is the danger of mixins for application code? (with typical examples in Node.js)
+- [ ] What is the danger of mix-ins for application code? (with typical examples in Node.js)
 - [ ] How to implement an architectural boundary in node.js applications?
 - [ ] How to reduce code snags in node.js applications?
 - [ ] JSON serialisation and deserialisation can take a long time and block the stream, what should I do about it?
