@@ -1,6 +1,6 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.07.02 10:46
+updated: 2024.07.03 10:29
 ---
 
 #note #programming #nodejs #job-interview
@@ -20,21 +20,18 @@ updated: 2024.07.02 10:46
 - [ ] How can vulnerabilities appear in node projects? Explain the choice of XSS, Path traversal, SQL injection, CSRF? How to protect yourself from them?
 - [ ] How is a race condition possible in asynchronous programming? And how to protect yourself from this?
 - [ ] Give several typical design patterns for Node.js (based on GoF and not only) with examples.
-- [ ] What is the problem with fat controllers? (with examples on the node)
 - [ ] Give examples of the flow of abstractions (typical for a node).
 - [ ] What is the easiest way to implement the Strategy pattern in JavaScript (and where to use it in a node)?
 - [ ] Give an example of a pattern `Adapter`from the node's built-in libraries (there are several).
 - [ ] What design pattern does `EventEmitter`?
 - [ ] How are contracts `EventEmitter`and `Readable`?
 - [ ] Why do we need the following fields `Error: error.cause, error.code, error.message, error.stack`?
-- [ ] How to copy a folder with attached files and folders using `node:fs`?
 - [ ] What approaches to logging are there? Their differences, pros and cons.
 - [ ] Where to keep secrets? (api keys, tokens and database passwords)
 - [ ] Why do you need to do it `return await`inside asynchronous functions and methods and not return a promise?
 - [ ] How can you avoid blocking service from other users while processing a request from one of them?
 - [ ] What to do if processing a request led to the need to terminate the process (after all, it serves many requests in parallel)?
 - [ ] What programming styles and paradigms do you use in node.js applications? Why?
-- [ ] What are the weaknesses of node.js? What is bad or impossible to write on a node?
 - [ ] What is the difference between stateful and stateless approaches for node.js applications? How to choose?
 - [ ] How to limit endpoint throughput (number of requests per unit of time)?
 - [ ] What is the danger of mixins for application code? (with typical examples in Node.js)
@@ -51,9 +48,8 @@ updated: 2024.07.02 10:46
 - [ ] Why do we no longer need axios, request, node-fetch?
 - [ ] Why might we need queues inside the application and external MQ systems?
 - [ ] How can it be dangerous if a dependency patches global objects, classes and prototypes?
-- [ ] What is Node.js LTS and what does it give us?
 - [ ] Why do we need Websocket, why is using socket.io a bad option in 2023, and what should we buy for Websocket?
-- [ ] What does the flag do `--watch`?
+- [ ] [[Flag --watch|What does the flag do `--watch`?]]
 - [ ] What is the current state of the native test runner in node.js?
 - [ ] Is it possible in node.js to deliver an application as a single executable file, how and why?
 - [ ] What are the ways to track asynchronous contexts and are they needed at all?
@@ -95,7 +91,6 @@ updated: 2024.07.02 10:46
 - [ ] Where do the identifiers `__dirname`and `__filename`, `require`and `import`, `fetch`and come from `Array`?
 - [ ] Why should you stop using the library `node:url`?
 - [ ] What scaling strategies can you suggest for applications on a node? Compare them.
-- [ ] What is the difference between cpu-intensive, ram-intensive and io-intensive tasks? Give examples.
 - [ ] Why shouldn't you use `process.on('multipleResolves', handler)`?
 - [ ] Tell us what the effect of the option `noDelay`on servers, the method `setNoDelay`on request and socket is?
 - [ ] How does it work `keep-alive`in the http protocol and how can we control it from a node?
@@ -242,3 +237,8 @@ updated: 2024.07.02 10:46
 - [x] [[ESM|What is missing in ESM that is (supported) in CJS?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For a Node.js system programmer
 - [x] [[real-time apps in node|Can we make real-time applications using Node.js?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For application backend programmer
 - [x] [[Dependency injection|What is DI (Dependency Injection) and how to implement it on a node?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[Fat controller|What is the problem with fat controllers? (with examples on the node)]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[recursive folder copy|How to copy a folder with attached files and folders using `node:fs`?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[Nodejs weaknesses|What are the weaknesses of node.js? What is bad or impossible to write on a node?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[LTS|What is Node.js LTS and what does it give us?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[CPU-RAM-IO intensive|What is the difference between cpu-intensive, ram-intensive and io-intensive tasks? Give examples.]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For a Node.js system programmer
