@@ -1,6 +1,6 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.07.03 10:29
+updated: 2024.07.03 09:21
 ---
 
 #note #programming #nodejs #job-interview
@@ -14,6 +14,9 @@ updated: 2024.07.03 10:29
 ## For application backend programmer
 
 - [ ] What can you do with `for await`the object `request: IncomingMessage`?
+- [ ] What is `async hook`?
+- [ ] What is `npm link`?
+- [ ] What is `npm` `shrinkwrap` file?
 - [ ] What API does it implement `nodejs/undici`?
 - [ ] How to replace the node:domain API with a modern one?
 - [ ] Provide best practices for error handling in asynchronous code.
@@ -28,7 +31,7 @@ updated: 2024.07.03 10:29
 - [ ] Why do we need the following fields `Error: error.cause, error.code, error.message, error.stack`?
 - [ ] What approaches to logging are there? Their differences, pros and cons.
 - [ ] Where to keep secrets? (api keys, tokens and database passwords)
-- [ ] Why do you need to do it `return await`inside asynchronous functions and methods and not return a promise?
+- [?] [[Return await|Why do you need to `return await` inside asynchronous functions instead of returning a promise?]]
 - [ ] How can you avoid blocking service from other users while processing a request from one of them?
 - [ ] What to do if processing a request led to the need to terminate the process (after all, it serves many requests in parallel)?
 - [ ] What programming styles and paradigms do you use in node.js applications? Why?
@@ -39,17 +42,14 @@ updated: 2024.07.03 10:29
 - [ ] How to reduce code snags in node.js applications?
 - [ ] JSON serialisation and deserialisation can take a long time and block the stream, what should I do about it?
 - [ ] How can all connections from the connection pool to the database leak and how to prevent this?
-- [ ] How do you organize the data access layer?
+- [ ] How do you organise the data access layer?
 - [ ] What is the advantage `async/await`of promises over callbacks in a node? Where is it impossible to do without callback?
-- [ ] What if you need different versions of npm dependencies in two parts of the same application?
+- [ ] What if you need different versions of `npm` dependencies in two parts of the same application?
 - [ ] What Web APIs have appeared in the node recently and why are they being pulled there?
-- [ ] What can be used instead of the outdated pm2 and forever in the modern world?
 - [ ] How to make business logic independent of the framework and the protocol through which requests come?
-- [ ] Why do we no longer need axios, request, node-fetch?
 - [ ] Why might we need queues inside the application and external MQ systems?
 - [ ] How can it be dangerous if a dependency patches global objects, classes and prototypes?
-- [ ] Why do we need Websocket, why is using socket.io a bad option in 2023, and what should we buy for Websocket?
-- [ ] [[Flag --watch|What does the flag do `--watch`?]]
+- [ ] Why do we need WebSocket, why is using socket.io a bad option in 2023, and what should we buy for WebSocket?
 - [ ] What is the current state of the native test runner in node.js?
 - [ ] Is it possible in node.js to deliver an application as a single executable file, how and why?
 - [ ] What are the ways to track asynchronous contexts and are they needed at all?
@@ -58,7 +58,7 @@ updated: 2024.07.03 10:29
 ## For a Node.js system programmer
 
 - [ ] What is new used for `Error.captureStackTrace`?
-- [ ] Why is node.js not single threaded? Prove that it wasn't even single-threaded.
+- [ ] Why is node.js not single threaded? Prove that it even never was single-threaded.
 - [ ] How are `node:async_hooks`and connected `AsyncLocalStorage`?
 - [ ] What built-in serialisation tools in the node are similar to JSON only for binary serialisation?
 - [ ] How to monitor changes in files and directories on the disk and what problems may arise with this?
@@ -119,6 +119,8 @@ updated: 2024.07.03 10:29
 # Asynchronous programming
 
 - [ ] How can we write code to avoid blocking the event loop?
+- [ ] What is worker threads under the hood of Nodejs
+- [ ] How to detect blocked event loop. How to block even look?
 - [ ] How can we handle a blocked event loop to exit the blocking state from the same process?
 - [ ] What is callback hell, and how can we avoid it?
 - [ ] What are async generators and iterators, how do they work, and what are their use cases?
@@ -242,3 +244,5 @@ updated: 2024.07.03 10:29
 - [x] [[Nodejs weaknesses|What are the weaknesses of node.js? What is bad or impossible to write on a node?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
 - [x] [[LTS|What is Node.js LTS and what does it give us?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
 - [x] [[CPU-RAM-IO intensive|What is the difference between cpu-intensive, ram-intensive and io-intensive tasks? Give examples.]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For a Node.js system programmer
+- [x] [[Flag --watch|What does the flag do `--watch`?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[Axios, Request, Node-fetch|Why we don't need Axios, Request, Node-fetch anymore?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
