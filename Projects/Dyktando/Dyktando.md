@@ -1,6 +1,6 @@
 ---
 created: 2024.06.17 12:19
-updated: 2024.06.18 09:03
+updated: 2024.07.04 09:07
 ---
 
 #note #project
@@ -25,6 +25,11 @@ Create an application which let you train your literacy without any need to find
 
 - The idea is make an App which can generate unique writing exercises tailored specifically according to the user level interests and previous errors and also validate correctness automatically.
 - Generate funny dictations make it attractive just to listen and wait for the next sentance
+
+## Ideas
+
+- Generate different difficulty audios for the same dictation (Slower faster, with punctuation etc)
+- Make dictations fun. Generate texts is such way that you eager to hear the next portion. ie Dyktanda by S. Lem
 
 ## Key Questions & Decisions
 

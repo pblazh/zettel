@@ -34,7 +34,7 @@ LIMIT 5
 
 ## [[Soft skills Job Interview questions]]
 
-## [[Node Interview questions]]
+## [[Technical Interview questions]]
 
 ## [[List of questions to an interviewer]]
 
@@ -59,7 +59,7 @@ LIMIT 5
 ## Projects
 
 ```dataview
-LIST FROM "zettel" AND #project 
+LIST FROM "Projects" AND #project 
 SORT updated DESC, file.mtime DESC 
 GROUP BY file.link
 ```

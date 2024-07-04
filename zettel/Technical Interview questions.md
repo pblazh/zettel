@@ -1,11 +1,11 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.07.03 09:39
+updated: 2024.07.04 09:13
 ---
 
-#note #programming #nodejs #job-interview
+#note #job-interview
 
-# Node Interview questions
+# Technical Interview questions
 
 ## Common questions
 
@@ -222,6 +222,10 @@ updated: 2024.07.03 09:39
 - [ ] What is the difference between simple async programming and the RxJS approach?
 - [ ] What are async collections and how can they improve developer experience?
 
+# Databases
+
+- [ ] [[Prepared statement|What is Prepared statement?]]
+
 > [!INFO] See
 > [NodeJS-Interview-Questions](https://github.com/tshemsedinov/NodeJS-Interview-Questions)
 
@@ -246,3 +250,4 @@ updated: 2024.07.03 09:39
 - [x] [[CPU-RAM-IO intensive|What is the difference between cpu-intensive, ram-intensive and io-intensive tasks? Give examples.]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For a Node.js system programmer
 - [x] [[Flag --watch|What does the flag do `--watch`?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
 - [x] [[Axios, Request, Node-fetch|Why we don't need Axios, Request, Node-fetch anymore?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[ORM vs ODM|What is ORM and ODM?]] 🔒 [[2024-07-04]] 🕸️ Databases
