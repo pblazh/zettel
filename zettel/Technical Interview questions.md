@@ -119,7 +119,6 @@ updated: 2024.07.04 10:07
 # Asynchronous programming
 
 - [ ] How can we write code to avoid blocking the event loop?
-- [x] [[micro and macro tasks order|Solve the micro / macro tasks order question]]
 - [ ] What is worker threads under the hood of Nodejs
 - [ ] How to detect blocked event loop. How to block even look?
 - [ ] How can we handle a blocked event loop to exit the blocking state from the same process?
@@ -251,3 +250,4 @@ updated: 2024.07.04 10:07
 - [x] [[Promise.allSettled|What is the difference between `Promise.all()` and `Promise.allSettled()`?]] 🔒 [[2024-07-04]] 🕸️ Asynchronous programming
 - [x] [[catch in promises|What is the difference between `f2` and `f3` in the following expression: `promiseInstance.then(f1, f2).catch(f3)`?]] 🔒 [[2024-07-04]] 🕸️ Asynchronous programming
 - [x] [[multiple catch clauses|When and why might we have multiple catch clauses: `promiseInstance.catch(f1).catch(f2).catch(f3)`?]] 🔒 [[2024-07-04]] 🕸️ Asynchronous programming
+- [x] [[micro and macro tasks order|Solve the micro / macro tasks order question]] 🔒 [[2024-07-04]] 🕸️ Asynchronous programming
