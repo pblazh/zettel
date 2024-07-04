@@ -1,6 +1,6 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.07.04 09:39
+updated: 2024.07.04 10:07
 ---
 
 #note #job-interview
@@ -119,6 +119,7 @@ updated: 2024.07.04 09:39
 # Asynchronous programming
 
 - [ ] How can we write code to avoid blocking the event loop?
+- [x] [[micro and macro tasks order|Solve the micro / macro tasks order question]]
 - [ ] What is worker threads under the hood of Nodejs
 - [ ] How to detect blocked event loop. How to block even look?
 - [ ] How can we handle a blocked event loop to exit the blocking state from the same process?
