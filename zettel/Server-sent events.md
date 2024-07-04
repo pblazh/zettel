@@ -1,6 +1,6 @@
 ---
 created: 2024.01.13 09:23
-updated: 2024.01.16 12:25
+updated: 2024.07.04 11:07
 aliases:
   - SSE
 ---
@@ -79,15 +79,15 @@ app.listen(PORT, () => {
 });
 ```
 
- Advantages and Disadvantages of Server-sent events (SSE) if compare with [[WebSocket]]
+### Advantages and Disadvantages of Server-sent events (SSE) if compare with [[WebSocket]]
 
-### Advantages
+#### Advantages
 
 - Easier to implement
 - [[https]] by default
 - Reconnect and retry are implemented out of the box
 
-### Disadvantages
+#### Disadvantages
 
 - One direction only
 - Text payload only
