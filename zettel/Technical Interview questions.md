@@ -1,6 +1,6 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.07.04 09:26
+updated: 2024.07.04 09:39
 ---
 
 #note #job-interview
@@ -131,9 +131,6 @@ updated: 2024.07.04 09:26
 - [ ] How can we cancell async operations?
 - [ ] What is the difference between async contracts: callbacks, events, async/await, promises, etc.?
 - [ ] How are async contracts (callbacks, events, async/await, promises) related, and is it possible to eliminate older ones?
-- [x] [[Promise.allSettled|What is the difference between `Promise.all()` and `Promise.allSettled()`?]]
-- [ ] What is the difference between `f2` and `f3` in the following expression: `promiseInstance.then(f1, f2).catch(f3)`?
-- [ ] When and why might we have multiple catch clauses: `promiseInstance.catch(f1).catch(f2).catch(f3)`?
 - [ ] Why do we have `Promise` method `finally`, and what are its use cases?
 - [ ] How can we write async code with sync generators? What are the advantages and disadvantages of this approach?
 - [ ] Provide examples of using `yield` in async programming. How to rewrite it in modern JavaScript?
@@ -198,7 +195,6 @@ updated: 2024.07.04 09:26
 - [ ] Which operations can't be rewritten from callbacks to `async/await` syntax (but are possible with `Promises`)?
 - [ ] Propose use cases for `AbortSignal.timeout()`. Which well-known APIs support it?
 - [ ] Where and for what purposes can we use `AbortSignal.any(iterable)`?
-- [ ] What are the differences between `Promise` methods: `resolve` and `reject`?
 - [ ] How can we handle errors in `Promise.all`?
 - [ ] How can we chain async operations? (Please propose cases for as many contracts as you know)
 - [ ] What is the role of the event loop in async programming?
@@ -251,3 +247,6 @@ updated: 2024.07.04 09:26
 - [x] [[Flag --watch|What does the flag do `--watch`?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
 - [x] [[Axios, Request, Node-fetch|Why we don't need Axios, Request, Node-fetch anymore?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
 - [x] [[ORM vs ODM|What is ORM and ODM?]] 🔒 [[2024-07-04]] 🕸️ Databases
+- [x] [[Promise.allSettled|What is the difference between `Promise.all()` and `Promise.allSettled()`?]] 🔒 [[2024-07-04]] 🕸️ Asynchronous programming
+- [x] [[catch in promises|What is the difference between `f2` and `f3` in the following expression: `promiseInstance.then(f1, f2).catch(f3)`?]] 🔒 [[2024-07-04]] 🕸️ Asynchronous programming
+- [x] [[multiple catch clauses|When and why might we have multiple catch clauses: `promiseInstance.catch(f1).catch(f2).catch(f3)`?]] 🔒 [[2024-07-04]] 🕸️ Asynchronous programming
