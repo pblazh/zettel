@@ -1,6 +1,6 @@
 ---
 created: 2024.07.03 10:19
-updated: 2024.07.03 10:24
+updated: 2024.07.04 09:25
 aliases:
   - Nodejs weaknesses
 ---
@@ -21,3 +21,4 @@ aliases:
 In conclusion, Node.js may not be the ideal choice for applications requiring heavy computational tasks, real-time processing, or strong security features.
 
 > [!INFO] See
+> [[Technical Interview questions]]

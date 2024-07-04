@@ -14,3 +14,4 @@ For example, when additional security measures like salting or key stretching ar
 Another situation when external library is needed is when nodejs is built without crypto support
 
 > [!INFO] See
+> [[Technical Interview questions]]

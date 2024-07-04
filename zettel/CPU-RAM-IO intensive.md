@@ -12,3 +12,4 @@ CPU-intensive tasks require a lot of processing power, RAM-intensive tasks requi
 For example, video rendering is CPU-intensive, running large databases is RAM-intensive, and file transfers are IO-intensive.
 
 > [!INFO] See
+> [[Technical Interview questions]]

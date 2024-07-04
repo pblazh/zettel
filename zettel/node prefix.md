@@ -10,3 +10,4 @@ updated: 2024.06.30 01:24
 This is required to distinguish between built-in nodes and user-defined nodes, which might be a security issues if somebody publish a malicious package with a name of a build-in package ie `fs`, `http` etc
 
 > [!INFO] See
+> [[Technical Interview questions]]

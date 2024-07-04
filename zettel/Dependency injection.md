@@ -13,3 +13,4 @@ updated: 2024.07.02 10:45
 
 
 > [!INFO] See
+> [[Technical Interview questions]]

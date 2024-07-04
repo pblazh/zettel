@@ -1,6 +1,6 @@
 ---
 created: 2024.06.30 12:53
-updated: 2024.06.30 01:03
+updated: 2024.07.04 09:25
 ---
 
 #note #job-interview
@@ -17,3 +17,4 @@ updated: 2024.06.30 01:03
 - **Can you describe you personal impression of this interview, especially what didn't you like about it.**
 
 > [!INFO] See
+> [[Technical Interview questions]]

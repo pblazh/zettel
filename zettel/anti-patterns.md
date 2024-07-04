@@ -1,6 +1,6 @@
 ---
 created: 2024.07.02 09:34
-updated: 2024.07.02 10:26
+updated: 2024.07.04 09:24
 ---
 
 #note #job-interview #nodejs
@@ -21,4 +21,6 @@ updated: 2024.07.02 10:26
 - **Omitting error handling of callback functions**.
 - **Using external dependencies instead of built-in Node.js modules**
 - **Not validating input**: Especially JSON which comes from the outside
+
 > [!INFO] See
+> [[Technical Interview questions]]

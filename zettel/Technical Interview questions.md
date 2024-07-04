@@ -1,6 +1,6 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.07.04 09:13
+updated: 2024.07.04 09:26
 ---
 
 #note #job-interview
@@ -131,7 +131,7 @@ updated: 2024.07.04 09:13
 - [ ] How can we cancell async operations?
 - [ ] What is the difference between async contracts: callbacks, events, async/await, promises, etc.?
 - [ ] How are async contracts (callbacks, events, async/await, promises) related, and is it possible to eliminate older ones?
-- [ ] What is the difference between `Promise.all()` and `Promise.allSettled()`?
+- [x] [[Promise.allSettled|What is the difference between `Promise.all()` and `Promise.allSettled()`?]]
 - [ ] What is the difference between `f2` and `f3` in the following expression: `promiseInstance.then(f1, f2).catch(f3)`?
 - [ ] When and why might we have multiple catch clauses: `promiseInstance.catch(f1).catch(f2).catch(f3)`?
 - [ ] Why do we have `Promise` method `finally`, and what are its use cases?
