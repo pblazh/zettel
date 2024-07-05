@@ -1,6 +1,6 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.07.05 10:17
+updated: 2024.07.05 11:31
 ---
 
 #note #job-interview
@@ -57,19 +57,13 @@ updated: 2024.07.05 10:17
 
 # Asynchronous programming
 
-- [ ] [[Event loop blocking|How can we write code to avoid blocking the event loop?]]
 - [ ] What is worker threads under the hood of Nodejs
 - [ ] How to detect blocked event loop. How to block even look?
 - [ ] How can we handle a blocked event loop to exit the blocking state from the same process?
-- [ ] What is callback hell, and how can we avoid it?
 - [ ] What are async generators and iterators, how do they work, and what are their use cases?
 - [ ] How do we handle errors in async code?
-- [ ] When does try/catch capture async errors and when does it not?
 - [ ] Which async abstraction supports the `captureRejections` flag, and what is it for?
 - [ ] How can we avoid losing steps in the stack trace and improve debugging and understanding of control flow using async/await?
-- [ ] How can we cancell async operations?
-- [ ] What is the difference between async contracts: callbacks, events, async/await, promises, etc.?
-- [ ] How are async contracts (callbacks, events, async/await, promises) related, and is it possible to eliminate older ones?
 - [ ] Why do we have `Promise` method `finally`, and what are its use cases?
 - [ ] How can we write async code with sync generators? What are the advantages and disadvantages of this approach?
 - [ ] Provide examples of using `yield` in async programming. How to rewrite it in modern JavaScript?
@@ -84,7 +78,6 @@ updated: 2024.07.05 10:17
 - [ ] How can we ensure state isolation between different asynchronous requests in a single Node.js process?
 - [ ] What is CLS (continuation local storage), and do we have a modern substitution for this async technique in Node.js?
 - [ ] Which event loop phases are related to pending callbacks?
-- [ ] Tell us about `Thenable` contract and its relation to `Promise`.
 - [ ] How can we associate some state (collection or data structure) with the chain of async calls?
 - [ ] How can we track the chain of async calls from external requests (originating from API call via HTTP, UDP, IPC, WebSocket)?
 - [ ] How can we ensure safe processing of competing requests to a resource?
@@ -251,3 +244,10 @@ updated: 2024.07.05 10:17
 - [x] [[catch in promises|What is the difference between `f2` and `f3` in the following expression: `promiseInstance.then(f1, f2).catch(f3)`?]] 🔒 [[2024-07-04]] 🕸️ Asynchronous programming
 - [x] [[multiple catch clauses|When and why might we have multiple catch clauses: `promiseInstance.catch(f1).catch(f2).catch(f3)`?]] 🔒 [[2024-07-04]] 🕸️ Asynchronous programming
 - [x] [[micro and macro tasks order|Solve the micro / macro tasks order question]] 🔒 [[2024-07-04]] 🕸️ Asynchronous programming
+- [x] [[Thenable|Tell us about Thenable contract and its relation to Promise]] 🔒 [[2024-07-05]] 🕸️ Asynchronous programming
+- [x] [[Event loop blocking|How can we write code to avoid blocking the event loop?]] 🔒 [[2024-07-05]] 🕸️ Asynchronous programming
+- [x] [[Callback hell|What is callback hell, and how can we avoid it?]] 🔒 [[2024-07-05]] 🕸️ Asynchronous programming
+- [x] [[Catch capture async errors|When does try/catch capture async errors and when does it not?]] 🔒 [[2024-07-05]] 🕸️ Asynchronous programming
+- [x] [[Cancelling async|How can we cancel async operations?]] 🔒 [[2024-07-05]] 🕸️ Asynchronous programming
+- [x] [[callback vs event vs micro-task vs task|What is the difference between async contracts: callbacks, events, async/await, promises, etc.?]] 🔒 [[2024-07-05]] 🕸️ Asynchronous programming
+- [x] [[async await|How are async contracts (callbacks, events, async/await, promises) related, and is it possible to eliminate older ones?]] 🔒 [[2024-07-05]] 🕸️ Asynchronous programming

@@ -1,0 +1,15 @@
+---
+created: 2024.07.04 09:21
+updated: 2024.07.05 11:31
+---
+
+#note #job-interview #javascript
+
+# How are async contracts (callbacks, events, async/await, promises) related, and is it possible to eliminate older ones?
+
+Async/await is just a [[syntax sugar]] for [[Promise|promises]]. Not everything is possible with async ie `Promis.all`
+
+[[Promise|Promises]] on the other hand represent a return value, while callbacks are used for control flow, making it necessary to keep both in certain scenarios.
+
+> [!INFO] See
+> [[Technical Interview questions]]
