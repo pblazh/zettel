@@ -1,6 +1,6 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.07.04 10:07
+updated: 2024.07.05 10:17
 ---
 
 #note #job-interview
@@ -55,70 +55,9 @@ updated: 2024.07.04 10:07
 - [ ] What are the ways to track asynchronous contexts and are they needed at all?
 - [ ] When and how should I update node.js versions in projects?
 
-## For a Node.js system programmer
-
-- [ ] What is new used for `Error.captureStackTrace`?
-- [ ] Why is node.js not single threaded? Prove that it even never was single-threaded.
-- [ ] How are `node:async_hooks`and connected `AsyncLocalStorage`?
-- [ ] What built-in serialisation tools in the node are similar to JSON only for binary serialisation?
-- [ ] How to monitor changes in files and directories on the disk and what problems may arise with this?
-- [ ] How to replace deprecated `fs.exists`and why is it cut out of the node?
-- [ ] What is back pressure for streams and what problem would there be without it?
-- [ ] How to protect `SharedArrayBuffer`against writing from different `worker_threads`?
-- [ ] Prove that any module in a node, when loaded, is wrapped in a function and creates a closure?
-- [ ] Where in the node is the Revealing constructor pattern used (open constructor, there are many such places)?
-- [ ] How to override write for an instance `Writable`without creating a descendant class?
-- [ ] What is the reason for slow calls from JavaScript code to addons in C, C++ or connected via N-API?
-- [ ] What is `MessagePort`and `BroadcastChannel`?
-- [ ] What is the difference `fs.stat, fs.fstat, fs.lstat`?
-- [ ] Why is it important to follow the rule `eslint: consistent-return`given the v8 optimization?
-- [ ] Why does the node have WASI and what capabilities does it give us?
-- [ ] What can you do with node:vm (any examples)?
-- [ ] What deprecated APIs do you know and what is the strategy for deprecating them?
-- [ ] What problems, bugs and bottlenecks in node.js do you know?
-- [ ] Explain how one can write (or write) async `promisify`and `callbackify`?
-- [ ] Why does an event loop have phases? Why is one queue not enough?
-- [ ] What is the difference between microtasks and macrotasks?
-- [ ] What are the features of handling uncaught exceptions in Node.js?
-- [ ] What is the difference between `nextTick`, `setImmediate`and `setTimeout`?
-- [ ] Why do timers, sockets, servers and other similar classes have `ref()`them ?`unref()`
-- [ ] Why `server.connections`did they deprecated and how can I get connections now?
-- [ ] List the main cases leading to memory leaks and how to deal with it?
-- [ ] How is `node:cluster`and different `node:child_process`? And when `cluster`might it become a bottleneck?
-- [ ] In what cases should you disable automatic garbage collection and take it into your own hands?
-- [ ] What are some ways to debug applications and when do you use them?
-- [ ] How to reset the require cache for a specific library? What about ESM?
-- [ ] Where do the identifiers `__dirname`and `__filename`, `require`and `import`, `fetch`and come from `Array`?
-- [ ] Why should you stop using the library `node:url`?
-- [ ] What scaling strategies can you suggest for applications on a node? Compare them.
-- [ ] Why shouldn't you use `process.on('multipleResolves', handler)`?
-- [ ] Tell us what the effect of the option `noDelay`on servers, the method `setNoDelay`on request and socket is?
-- [ ] How does it work `keep-alive`in the http protocol and how can we control it from a node?
-- [ ] What is the module used for `node:perf_hooks`? And can it work with workers?
-- [ ] What do you think about the experimental API of iterable methods (filter, map, reduce…) for streams?
-- [ ] What ways do you know to internationalise applications?
-- [ ] Are you using the built-in test runner and library `node:assert`?
-- [ ] What keys did you use when starting the node?
-- [ ] How to dump the process's hip and what to do with it next?
-- [ ] How to build a flame graph?
-- [ ] Tell us about ALPN and SNI and their support in the node.
-- [ ] How to implement automatic process reboot using native tools when the code changes?
-- [ ] Why do we need a module called a module, namely `node:module`?
-- [ ] How to work with self-signed SSL certificates? And what are the limitations of their use?
-- [ ] Why is there a Web Crypto API in node.js and what is the difference with `node:crypto`?
-- [ ] Why does node.js have a Web Streams API and what is the difference with `node:stream`?
-- [ ] What are classes for `Blob`and `File`from `node:buffer`?
-- [ ] What is the difference between the access rights models `module-based`and `process-based`the ?
-- [ ] What and why was deprecated in `node:async_hooks`?
-- [ ] What is the class for `AsyncResource`and how to use it?
-- [ ] How to find calls to all deprecated APIs in a node.js application?
-- [ ] How to work with dependencies in single executable?
-- [ ] Are you aware of problems with the native test runner in node.js?
-- [ ] What new JavaScript features did you get in node.js when you upgraded to versions 18 and 20?
-
 # Asynchronous programming
 
-- [ ] How can we write code to avoid blocking the event loop?
+- [ ] [[Event loop blocking|How can we write code to avoid blocking the event loop?]]
 - [ ] What is worker threads under the hood of Nodejs
 - [ ] How to detect blocked event loop. How to block even look?
 - [ ] How can we handle a blocked event loop to exit the blocking state from the same process?
@@ -217,6 +156,67 @@ updated: 2024.07.04 10:07
 - [ ] What are the trade-offs between using `Promise` and `async/await`?
 - [ ] What is the difference between simple async programming and the RxJS approach?
 - [ ] What are async collections and how can they improve developer experience?
+
+## For a Node.js system programmer
+
+- [ ] What is new used for `Error.captureStackTrace`?
+- [ ] Why is node.js not single threaded? Prove that it even never was single-threaded.
+- [ ] How are `node:async_hooks`and connected `AsyncLocalStorage`?
+- [ ] What built-in serialisation tools in the node are similar to JSON only for binary serialisation?
+- [ ] How to monitor changes in files and directories on the disk and what problems may arise with this?
+- [ ] How to replace deprecated `fs.exists`and why is it cut out of the node?
+- [ ] What is back pressure for streams and what problem would there be without it?
+- [ ] How to protect `SharedArrayBuffer`against writing from different `worker_threads`?
+- [ ] Prove that any module in a node, when loaded, is wrapped in a function and creates a closure?
+- [ ] Where in the node is the Revealing constructor pattern used (open constructor, there are many such places)?
+- [ ] How to override write for an instance `Writable`without creating a descendant class?
+- [ ] What is the reason for slow calls from JavaScript code to addons in C, C++ or connected via N-API?
+- [ ] What is `MessagePort`and `BroadcastChannel`?
+- [ ] What is the difference `fs.stat, fs.fstat, fs.lstat`?
+- [ ] Why is it important to follow the rule `eslint: consistent-return`given the v8 optimization?
+- [ ] Why does the node have WASI and what capabilities does it give us?
+- [ ] What can you do with node:vm (any examples)?
+- [ ] What deprecated APIs do you know and what is the strategy for deprecating them?
+- [ ] What problems, bugs and bottlenecks in node.js do you know?
+- [ ] Explain how one can write (or write) async `promisify`and `callbackify`?
+- [ ] Why does an event loop have phases? Why is one queue not enough?
+- [ ] What is the difference between microtasks and macrotasks?
+- [ ] What are the features of handling uncaught exceptions in Node.js?
+- [ ] What is the difference between `nextTick`, `setImmediate`and `setTimeout`?
+- [ ] Why do timers, sockets, servers and other similar classes have `ref()`them ?`unref()`
+- [ ] Why `server.connections`did they deprecated and how can I get connections now?
+- [ ] List the main cases leading to memory leaks and how to deal with it?
+- [ ] How is `node:cluster`and different `node:child_process`? And when `cluster`might it become a bottleneck?
+- [ ] In what cases should you disable automatic garbage collection and take it into your own hands?
+- [ ] What are some ways to debug applications and when do you use them?
+- [ ] How to reset the require cache for a specific library? What about ESM?
+- [ ] Where do the identifiers `__dirname`and `__filename`, `require`and `import`, `fetch`and come from `Array`?
+- [ ] Why should you stop using the library `node:url`?
+- [ ] What scaling strategies can you suggest for applications on a node? Compare them.
+- [ ] Why shouldn't you use `process.on('multipleResolves', handler)`?
+- [ ] Tell us what the effect of the option `noDelay`on servers, the method `setNoDelay`on request and socket is?
+- [ ] How does it work `keep-alive`in the http protocol and how can we control it from a node?
+- [ ] What is the module used for `node:perf_hooks`? And can it work with workers?
+- [ ] What do you think about the experimental API of iterable methods (filter, map, reduce…) for streams?
+- [ ] What ways do you know to internationalise applications?
+- [ ] Are you using the built-in test runner and library `node:assert`?
+- [ ] What keys did you use when starting the node?
+- [ ] How to dump the process's hip and what to do with it next?
+- [ ] How to build a flame graph?
+- [ ] Tell us about ALPN and SNI and their support in the node.
+- [ ] How to implement automatic process reboot using native tools when the code changes?
+- [ ] Why do we need a module called a module, namely `node:module`?
+- [ ] How to work with self-signed SSL certificates? And what are the limitations of their use?
+- [ ] Why is there a Web Crypto API in node.js and what is the difference with `node:crypto`?
+- [ ] Why does node.js have a Web Streams API and what is the difference with `node:stream`?
+- [ ] What are classes for `Blob`and `File`from `node:buffer`?
+- [ ] What is the difference between the access rights models `module-based`and `process-based`the ?
+- [ ] What and why was deprecated in `node:async_hooks`?
+- [ ] What is the class for `AsyncResource`and how to use it?
+- [ ] How to find calls to all deprecated APIs in a node.js application?
+- [ ] How to work with dependencies in single executable?
+- [ ] Are you aware of problems with the native test runner in node.js?
+- [ ] What new JavaScript features did you get in node.js when you upgraded to versions 18 and 20?
 
 # Databases
 

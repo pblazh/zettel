@@ -1,6 +1,6 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.04 10:02
+updated: 2024.07.05 10:30
 ---
 
 #note #job-interview #javascript
@@ -79,3 +79,4 @@ myPromise(5000).then(res => console.log('p4'));
 
 > [!INFO] See
 > [[Technical Interview questions]]
+> [[Задачи на собеседованиях. Event loop]]
