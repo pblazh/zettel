@@ -1,6 +1,6 @@
 ---
-created: 2023.08.24_02:47:40
-updated: 2023.08.24_02:50:46
+created: 2023.08.25 08:54
+updated: 2024.07.05 09:22
 read: false
 rate: +
 
@@ -18,3 +18,4 @@ pub_date: 2006.06.26
 
 > [!INFO] See
 > [[Reading list]]
+> [[Neward Ted]]

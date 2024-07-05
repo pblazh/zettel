@@ -1,6 +1,6 @@
 ---
-created: 2023.09.02_08:59:22
-updated: 2023.09.02_09:01:17
+created: 2023.10.09 11:50
+updated: 2024.07.05 09:16
 read: false
 rate: +
 
@@ -20,3 +20,4 @@ Content
 
 > [!INFO] See
 > [[Reading list]]
+> [[Grinberg Darij]]

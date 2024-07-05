@@ -1,11 +1,11 @@
 ---
-created: 2022.08.14_08:26:38
+created: 2023.07.28 08:32
 read: false
 rate: ++
 
 author:   Philippe Kruchten
 pub_date: 1995.11.01
-updated: 2023.07.25_06:37:02
+updated: 2024.07.05 09:20
 ---
 
 #article
@@ -21,3 +21,4 @@ updated: 2023.07.25_06:37:02
 ![[4+1view-architecture.pdf]]
 
 > See [[Reading list]]
+> [[Kruchten Philippe]]

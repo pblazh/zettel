@@ -1,11 +1,11 @@
 ---
-created: 2022.08.17_05:26:01
+created: 2023.07.28 08:32
 read: false
 rate: ++
 
 author:   Roy Thomas Fielding
 pub_date: 2000.01.01
-updated: 2023.07.25_06:29:02
+updated: 2024.07.05 09:16
 ---
 
 #article#CS #system-design
@@ -19,3 +19,4 @@ updated: 2023.07.25_06:29:02
 > [!INFO] See
 > [[System Design]]
 > [[Reading list]]
+> [[Fielding Roy Thomas]]
