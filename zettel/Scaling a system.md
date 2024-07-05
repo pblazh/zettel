@@ -9,7 +9,7 @@ updated: 2023.07.29_09:36:31
 
 Design for scaling out in advance, or you just may and up being stuck with scale up.
 
-(C) [[Udi Dahan]]
+(C) [[Dahan Udi]]
 
 ## References:
 

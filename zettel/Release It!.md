@@ -1,6 +1,6 @@
 ---
-created: 2023.07.26_05:52:03
-updated: 2023.07.26_05:55:53
+created: 2023.07.28 08:32
+updated: 2024.07.05 08:33
 read: false
 current: false
 page: 0
@@ -21,4 +21,5 @@ ISBN:     9781680502398
 > A single dramatic software failure can cost a company millions of dollars - but can be avoided with simple changes to design and architecture. This new edition of the best-selling industry standard shows you how to create systems that run longer, with fewer failures, and recover better when bad things happen.
 
 > [!INFO] See
-> [[Reading list]]
+ [[Reading list]]
+> [[Nygard Michael T.]]

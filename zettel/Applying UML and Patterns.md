@@ -1,5 +1,5 @@
 ---
-created: 2023.06.28_07:53:24
+created: 2023.07.28 08:32
 read: false
 current: false
 page: 0
@@ -9,14 +9,15 @@ rate: +
 author:   Unknown
 published: 2004.10.04
 ISBN:     0131489062
-updated: 2023.07.25_06:29:01
+updated: 2024.07.05 08:23
 ---
 
 #book
 
 # Applying UML and Patterns
 
-> Author:  Craig Larman
+> Author: Craig Larman
 
 > [!INFO] See
 > [[Reading list]]
+> [[Larman Craig]]

@@ -1,6 +1,6 @@
 ---
-created: 2023.09.14_14:52:25
-updated: 2023.09.14_14:52:25
+created: 2023.10.09 11:50
+updated: 2024.07.05 08:43
 read: true
 current: false
 page: 240
@@ -11,6 +11,7 @@ author:   Kent Beck
 published: 2002.11.08
 ISBN:     9780321146533
 ---
+
 #book
 
 # Test Driven Development. By Example
@@ -18,11 +19,13 @@ ISBN:     9780321146533
 > Author: Kent Beck
 
 Extremely wordy book with not that match of a real content
-TDD example is good with a lot of details, but the code quality is awful. A bad example of a Java brain desiase. 
+
+TDD example is good with a lot of details, but the code quality is awful. A bad example of a Java brain desiase.
 
 ## Делаем реализацию реальной
 
 Bank
+
 ```java
 Money reduce(Expression source, String to) {
 if (source instanceof Money)
@@ -52,7 +55,7 @@ return source.reduce(to);
 *Page No.: 106*
 
 > [!Note]
-> Money,  Sum,  Expression,  Bank -- too many abstractions
+> Money, Sum, Expression, Bank -- too many abstractions
 
 -------------------
 
@@ -80,10 +83,10 @@ assertEquals(Money.dollar(1), result);
 
 *Page No.: 221*
 
-> [!Note] 
+> [!Note]
 > so you don't need to remember where you left yesterday
 
 -------------------
 
 > [!INFO] See
-> [[Reading list]]
+> [[Beck Kent]]

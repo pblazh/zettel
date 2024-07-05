@@ -1,12 +1,12 @@
 ---
-created: 2022.08.04_04:32:41
+created: 2023.07.28 08:32
 read: false
 rate: ++
 
 author:   Wladston Ferreira Filho
 published: 2017.01.17
 ISBN:     0997316020
-updated: 2023.07.25_06:29:56
+updated: 2024.07.05 08:25
 ---
 
 #book #CS
@@ -17,5 +17,4 @@ updated: 2023.07.25_06:29:56
 
 > [!INFO] See
 > [[Reading list]]
-
-
+> [[Filho Wladston Ferreira]]

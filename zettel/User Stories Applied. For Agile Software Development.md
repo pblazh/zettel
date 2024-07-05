@@ -1,6 +1,6 @@
 ---
-created: 2023.09.02_10:15:33
-updated: 2023.09.02_10:17:53
+created: 2023.10.09 11:50
+updated: 2024.07.05 08:46
 read: false
 current: false
 page: 0
@@ -24,3 +24,4 @@ ISBN:     0321205685
 
 > [!INFO] See
 > [[Reading list]]
+> [[Cohn Mike]]

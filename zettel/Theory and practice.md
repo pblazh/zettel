@@ -9,7 +9,7 @@ updated: 2023.07.29_09:36:55
 
 In theory there is no difference between theory and practice but in practice it is.
 
-(C) [[Udi Dahan]]
+(C) [[Dahan Udi]]
 
 ## References:
 

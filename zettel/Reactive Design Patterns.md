@@ -1,12 +1,12 @@
 ---
-created: 2022.08.10_07:32:49
+created: 2023.07.28 08:32
 read: false
 rate: ++
 
 author:   Jamie Allen
 published: 2017.02.21
 ISBN:     978-1617291807
-updated: 2023.07.25_06:34:06
+updated: 2024.07.05 08:32
 ---
 
 #book #CS
@@ -17,3 +17,4 @@ updated: 2023.07.25_06:34:06
 
 > [!INFO] See
 > [[Reading list]]
+> [[Allen Jamie]]

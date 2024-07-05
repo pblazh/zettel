@@ -19,7 +19,7 @@ updated: 2024.06.12 06:37
 - [ ] [Algorithms you should know before you take system design interviews](https://blog.bytebytego.com/p/algorithms-you-should-know-before)
 - [ ] [Architectural principles](https://docs.particular.net/nservicebus/architecture/principles)
 - [ ] [Architecture decision records (ADRs)](https://icepanel.medium.com/architecture-decision-records-adrs-5c66888d8723)
-- [ ] [Articles](https://udidahan.com/articles/) by [[Udi Dahan]]
+- [ ] [Articles](https://udidahan.com/articles/) by [[Dahan Udi]]
 - [ ] [Aspect-Oriented Programming in JavaScript](https://blog.bitsrc.io/aspect-oriented-programming-in-javascript-c4cb43f6bfcc)
 - [ ] [Aspect-oriented programming | Wikipedia](https://en.m.wikipedia.org/wiki/Aspect-oriented_programming)
 - [ ] [Asynchronous iteration • JavaScript for impatient programmers](https://exploringjs.com/impatient-js/ch_async-iteration.html)

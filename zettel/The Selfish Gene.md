@@ -1,6 +1,6 @@
 ---
-created: 2023.08.06_07:07:27
-updated: 2023.08.06_07:09:13
+created: 2023.08.25 08:54
+updated: 2024.07.05 08:45
 read: false
 current: false
 page: 0
@@ -20,3 +20,4 @@ ISBN:     978-0198788607
 
 > [!INFO] See
 > [[Reading list]]
+> [[Dawkins Richard]]

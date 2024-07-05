@@ -1,5 +1,5 @@
 ---
-created: 2022.11.21_12:58:14
+created: 2023.07.28 08:32
 read: false
 current: false
 page: 0
@@ -9,7 +9,7 @@ rate: ++++
 author:   Kent Beck
 published: 2004.11.17
 ISBN:     978-0321278654
-updated: 2023.07.25_06:30:44
+updated: 2024.07.05 08:26
 ---
 
 #book
@@ -21,3 +21,4 @@ updated: 2023.07.25_06:30:44
 > [!INFO] See
 > [[Agile]]
 > [[Reading list]]
+> [[Beck Kent]]

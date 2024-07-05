@@ -1,6 +1,6 @@
 ---
-created: 2023.07.26_12:08:53
-updated: 2023.07.26_12:10:24
+created: 2023.07.28 08:32
+updated: 2024.07.05 08:27
 read: false
 current: false
 page: 0
@@ -20,3 +20,7 @@ ISBN:     9780596007126
 
 > [!INFO] See
 > [[Reading list]]
+> [[Freeman Eric]]
+> [[Robson Elisabeth]]
+> [[Bates Bert]]
+> [[Sierra Kathy]]

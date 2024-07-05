@@ -1,6 +1,6 @@
 ---
-created: 2023.09.14_02:55:31
-updated: 2023.09.20_01:52:04
+created: 2023.10.27 02:01
+updated: 2024.07.05 08:43
 read: true
 current: false
 page: 680
@@ -22,3 +22,4 @@ ISBN: 1098116747
 
 > [!INFO] See
 > [[Reading list]]
+> [[Brikman Yevgeniy]]

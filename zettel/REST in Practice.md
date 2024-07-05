@@ -1,12 +1,12 @@
 ---
-created: 2022.09.13_09:55:27
+created: 2023.07.28 08:32
 read: false
 rate: +
 
 author:   Ian Robinson
 published: 2010.09.15
 ISBN:     9781449397128
-updated: 2023.07.26_05:57:43
+updated: 2024.07.05 08:33
 ---
 
 #book
@@ -17,3 +17,4 @@ updated: 2023.07.26_05:57:43
 
 > [!INFO] See
 > [[Reading list]]
+> [[Robinson Ian]]

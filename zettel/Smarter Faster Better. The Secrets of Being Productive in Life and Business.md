@@ -1,6 +1,6 @@
 ---
 created: 2024.06.24 01:14
-updated: 2024.06.24 01:15
+updated: 2024.07.05 08:37
 read: false
 current: false
 page: 0
@@ -21,3 +21,4 @@ At the core of Smarter Faster Better are eight key concepts—from motivation an
 
 > [!INFO] See
 > [[Reading list]]
+> [[Duhigg Charles]]

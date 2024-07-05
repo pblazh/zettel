@@ -69,7 +69,7 @@ updated: 2023.11015 9.022_08:34:18
 - [ ] [TDD, Where Did It All Go Wrong](https://www.youtube.com/watch?v=EZ05e7EMOLM)
 - [ ] [8 Key Data Structures That Power Modern Databases](https://www.youtube.com/watch?v=W_v05d_2RTo)
 - [ ] [HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI)
-- [ ] [Event sourcing](https://www.youtube.com/watch?v=-iuMjjKQnhg) by [[Udi Dahan]]
+- [ ] [Event sourcing](https://www.youtube.com/watch?v=-iuMjjKQnhg) by [[Dahan Udi]]
 - [ ] [Microservices and Rules Engines – a blast from the past](https://www.youtube.com/watch?v=Fuac__g928E)
 - [ ] [Clean architecture workshop](https://www.youtube.com/watch?v=cZYezl_2mZk)
 - [ ] [Functional Design Patterns -- Scott Wlaschin](https://www.youtube.com/watch?v=srQt1NAHYC0)

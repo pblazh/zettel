@@ -1,6 +1,6 @@
 ---
-created: 2023.08.09_04:54:27
-updated: 2023.08.09_04:56:05
+created: 2023.08.25 08:54
+updated: 2024.07.05 08:31
 read: false
 current: false
 page: 0
@@ -22,3 +22,4 @@ Delving into the history, philosophy, and even politics of object-oriented progr
 
 > [!INFO] See
 > [[Reading list]]
+> [[West David]]

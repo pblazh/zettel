@@ -9,7 +9,7 @@ updated: 2023.07.29_09:35:59
 
 Dedicated server is a pet. You give it a name, you take it to to a vet. Cloud servers is the cattle. One hundred died, who cares…
 
-(C)[[Udi Dahan]]
+(C)[[Dahan Udi]]
 
 ## References:
 

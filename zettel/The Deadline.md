@@ -1,5 +1,5 @@
 ---
-created: 2022.11.21_01:02:35
+created: 2023.07.28 08:32
 read: false
 current: false
 page: 0
@@ -9,7 +9,7 @@ rate: +
 author:   Tom DeMarco
 published: 2011.12.15
 ISBN:     0932633390
-updated: 2023.07.25_06:37:04
+updated: 2024.07.05 08:44
 ---
 
 #book
@@ -20,3 +20,4 @@ updated: 2023.07.25_06:37:04
 
 > [!INFO] See
 > [[Reading list]]
+> [[DeMarco Tom]]

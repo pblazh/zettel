@@ -1,6 +1,6 @@
 ---
 created: 2024.07.03 10:26
-updated: 2024.07.03 10:28
+updated: 2024.07.05 08:09
 ---
 
 #note #job-interview #system-design
@@ -13,3 +13,4 @@ For example, video rendering is CPU-intensive, running large databases is RAM-in
 
 > [!INFO] See
 > [[Technical Interview questions]]
+ [[Data-intensive VS Compute-intensive]]

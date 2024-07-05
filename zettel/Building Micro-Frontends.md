@@ -1,5 +1,5 @@
 ---
-created: 2022.11.04_11:59:02
+created: 2023.08.25 08:54
 read: false
 current: false
 page: 42
@@ -9,7 +9,7 @@ rate: ++++++
 author:    Luca Mezzalira
 published: 2021.11.17
 ISBN:      978-1492082996
-updated: 2023.07.31_10:34:13
+updated: 2024.07.05 08:23
 ---
 
 #book
@@ -20,3 +20,4 @@ updated: 2023.07.31_10:34:13
 
 
 > See [[Reading list]]
+> [[Mezzalira Luca]]

@@ -1,12 +1,12 @@
 ---
-created: 2022.08.04_05:02:17
+created: 2023.07.28 08:32
 read: false
 rate: +
 
 author:   Bartosz Milewski
 ISBN:     Unknown
 published: 2014.10.28
-updated: 2023.07.25_06:29:37
+updated: 2024.07.05 08:24
 ---
 
 #book #CS
@@ -18,3 +18,4 @@ updated: 2023.07.25_06:29:37
 
 
 > See [[Reading list]]
+> [[Milewski Bartosz]]

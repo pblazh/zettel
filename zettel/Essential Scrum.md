@@ -1,12 +1,12 @@
 ---
-created: 2022.08.24_03:04:38
+created: 2023.07.28 08:32
 read: false
 rate: +
 
 author:   Kenneth S. Rubin
 published: 2012.06.26
 ISBN:     0137043295
-updated: 2023.07.25_06:30:38
+updated: 2024.07.05 08:25
 ---
 
 #book
@@ -18,3 +18,4 @@ updated: 2023.07.25_06:30:38
 > [!INFO] See
 > [[Scrum]]
 > [[Reading list]]
+> [[Rubin Kenneth S.]]
