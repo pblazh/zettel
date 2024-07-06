@@ -1,12 +1,12 @@
 ---
 created: 2024.01.12 12:11
-updated: 2024.01.12 12:31
+updated: 2024.07.06 11:33
 progress: DONE
 ---
 
 #coding-task #javascript
 
-# Promise all
+# Promise.all
 
 Implement a promise `all` method.
 

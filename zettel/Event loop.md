@@ -1,6 +1,6 @@
 ---
 created: 2023.11.12 05:01
-updated: 2023.11.12 11:01
+updated: 2024.07.06 11:27
 ---
 
 #CS #programming #javascript
@@ -29,15 +29,19 @@ The two micro-task queues, however, are not part of **libuv**.
 
 ## Order of execution
 
-First executed a call stack, then if it is empty event queues are executed in order. After each queue **task** is executed **micro-task**s are executed
+First executed a call stack, then if it is empty event queues are executed in order. After each queue [[macro-task]] is executed [[micro-task||micro-tasks]] are executed
 
-1. Any callbacks in the micro-task queue are executed. First, tasks in the nextTick queue and only then tasks in the promise queue.
+1. Any callbacks in the [[micro-task]] queue are executed. First, tasks in the [[process.nextTick|nextTick]] queue and only then tasks in the promise queue.
 2. All callbacks within the timer queue are executed.
-3. Callbacks in the micro-task queue (if present) are executed after every callback in the timer queue. First, tasks in the nextTick queue, and then tasks in the promise queue.
+3. Callbacks in the [[micro-task]] queue (if present) are executed after every callback in the timer queue. First, tasks in the nextTick queue, and then tasks in the promise queue.
 4. All callbacks within the I/O queue are executed.
-5. Callbacks in the micro-task queues (if present) are executed, starting with nextTickQueue and then Promise queue.
+5. Callbacks in the [[micro-task]] queues (if present) are executed, starting with nextTickQueue and then Promise queue.
 6. All callbacks in the setImmediate queue are executed.
-7. Callbacks in the micro-task queues (if present) are executed after every callback in the check queue. First, tasks in the nextTick queue, and then tasks in the promise queue.
+7. Callbacks in the [[micro-task]] queues (if present) are executed after every callback in the check queue. First, tasks in the nextTick queue, and then tasks in the promise queue.
 8. All callbacks in the close queue are executed.
-9. For one final time in the same loop, the micro-task queues are executed. First, tasks in the nextTick queue, and then tasks in the promise queue.
+9. For one final time in the same loop, the [[micro-task]] queues are executed. First, tasks in the nextTick queue, and then tasks in the promise queue.
 10. If events are empty exit the process
+
+> [!INFO] See
+> [[callback vs event vs micro-task vs task]]
+> [[micro and macro tasks order]]

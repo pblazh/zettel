@@ -7,7 +7,7 @@ updated: 2024.07.04 10:07
 
 # queueMicrotask
 
-queues a [[microtask]] to be executed at a safe time prior to control returning to the browser's event loop.
+queues a [[micro-task]] to be executed at a safe time prior to control returning to the browser's event loop.
 
 ```javaScript
 window.queueMicrotask(() => {

@@ -1,11 +1,11 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.05 10:30
+updated: 2024.07.06 11:20
 ---
 
 #note #job-interview #javascript
 
-# Solve the micro / macro tasks order question
+# Solve the [[micro-task]] and [[macro-task]] order question
 
 ## Task #1
 

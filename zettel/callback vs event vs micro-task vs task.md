@@ -1,6 +1,6 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.05 11:24
+updated: 2024.07.06 11:28
 ---
 
 #note #job-interview #javascript
@@ -9,7 +9,7 @@ updated: 2024.07.05 11:24
 
 - Callbacks are just functions, and they are executed in a current call stack
 - async/await is syntactic sugar for promises. And promises are called [[micro and macro tasks order|microstask]] and they are scheduled for later but but in an ongoing [[Event loop]] iteration
-- events are [[macro task|macro tasks]] and they are scheduled on the future [[Event loop]] interations
+- events are [[macro-task|macro-tasks]] and they are scheduled on the future [[Event loop]] interations
 
 > [!INFO] See
 > [[Technical Interview questions]]
