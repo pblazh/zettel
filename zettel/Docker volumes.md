@@ -1,9 +1,9 @@
 ---
 created: 2024.02.16 02:56
-updated: 2024.02.16 03:07
+updated: 2024.07.08 09:44
 ---
 
-#note #docker #hint
+#note #docker #hint #devops
 
 # Docker volumes
 

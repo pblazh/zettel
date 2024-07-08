@@ -1,9 +1,9 @@
 ---
 created: 2024.02.14 02:44
-updated: 2024.02.15 09:17
+updated: 2024.07.08 09:44
 ---
 
-#note #network #docker #hint
+#note #network #docker #hint #devops
 
 # Docker network
 

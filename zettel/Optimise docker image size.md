@@ -1,9 +1,9 @@
 ---
 created: 2023.11.14 10:34
-updated: 2024.02.14 02:52
+updated: 2024.07.08 09:44
 ---
 
-#note #hint #docker
+#note #hint #docker #devops
 
 # Optimise docker image size
 
