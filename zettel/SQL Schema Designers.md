@@ -1,6 +1,6 @@
 ---
-created: 2023.10.09_11:41:54
-updated: 2023.10.09_11:43:33
+created: 2023.10.09 11:51
+updated: 2024.07.08 08:48
 ---
 
 #note #database #tools
@@ -14,4 +14,5 @@ updated: 2023.10.09_11:43:33
 - [ondras.zarovi.cz/sql/demo]
 
 > [!INFO] See
+> [[Tools]]
 > [[Database]]

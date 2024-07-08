@@ -1,6 +1,6 @@
 ---
 created: 2023.11.11 11:01
-updated: 2023.12.11 10:34
+updated: 2024.07.08 08:45
 ---
 
 #note
@@ -39,6 +39,15 @@ SORT file.name
 ```dataview
 LIST FROM #hint 
       AND #javascript 
+      AND "zettel" 
+SORT file.name
+```
+
+### CSS
+
+```dataview
+LIST FROM #hint 
+      AND #CSS
       AND "zettel" 
 SORT file.name
 ```
