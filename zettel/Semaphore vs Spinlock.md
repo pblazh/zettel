@@ -1,6 +1,7 @@
 ---
 created: 2024.07.04 09:21
 updated: 2024.07.08 10:13
+review: 1 week
 ---
 
 #note #job-interview #CS

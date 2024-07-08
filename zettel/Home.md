@@ -1,17 +1,14 @@
 ---
+id: Home
+aliases: []
+tags: []
 created: 2023.10.27 02:01
-updated: 2024.07.04 09:25
+updated: 2024.07.08 05:02
 ---
 
 # Home
 
 ## Today on `= dateformat(date(today), "cccc, dd MMMM yyyy")`
-
-```dataview
-TASK
-WHERE !completed
-AND file.name = dateformat(date(today), "yyyy-MM-dd")
-```
 
 ## [[Personal diet]]
 
@@ -24,11 +21,17 @@ AND file.name = "Input box"
 LIMIT 5
 ```
 
+# Review
+
 ```dataview
 LIST
-FROM "inbox"
+FROM "zettel"
+WHERE review
+AND date(updated,"yyyy.MM.dd hh:mm") + review <= date
 LIMIT 5
 ```
+
+---
 
 # [[Brag file]]
 
@@ -59,8 +62,8 @@ LIMIT 5
 ## Projects
 
 ```dataview
-LIST FROM "Projects" AND #project 
-SORT updated DESC, file.mtime DESC 
+LIST FROM "Projects" AND #project
+SORT updated DESC, file.mtime DESC
 GROUP BY file.link
 ```
 
@@ -96,10 +99,10 @@ LIMIT 1
 ## [[Coding tasks]]
 
 ```dataview
-LIST FROM #coding-task 
-WHERE progress = "PENDING" 
-   OR progress = "FOLLOW" 
-SORT progress DESC, updated DESC, file.mtime DESC 
+LIST FROM #coding-task
+WHERE progress = "PENDING"
+   OR progress = "FOLLOW"
+SORT progress DESC, updated DESC, file.mtime DESC
 ```
 
 ## [[Watching coding interview]]
@@ -126,15 +129,15 @@ LIMIT 1
 
 ```dataview
 TABLE round(page / pages * 100) + "%"  as "Progress"
-FROM #book  AND "zettel" 
+FROM #book  AND "zettel"
 WHERE current
 ```
 
 ### Next
 
 ```dataview
-LIST FROM #book 
-      AND "zettel" 
+LIST FROM #book
+      AND "zettel"
 WHERE !current AND !read
 SORT rate DESC
 LIMIT 3
@@ -152,7 +155,7 @@ LIMIT 3
 ## [[Courses]]
 
 ```dataview
-TASK 
+TASK
 WHERE !completed
 AND file.name = "Courses"
 LIMIT 3
@@ -161,7 +164,7 @@ LIMIT 3
 ## Recent notes
 
 ```dataview
-TABLE FROM "zettel" 
-SORT updated DESC, file.mtime DESC 
+TABLE FROM "zettel"
+SORT updated DESC, file.mtime DESC
 LIMIT 10
 ```

@@ -1,6 +1,7 @@
 ---
 created: 2024.07.04 08:53
-updated: 2024.07.04 09:00
+updated: 2024.07.08 05:07
+review: 1 month
 ---
 
 #note #job-interview

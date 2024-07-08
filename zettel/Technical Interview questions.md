@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: []
 created: 2024.06.29 04:54
-updated: 2024.07.08 12:40
+updated: 2024.07.08 05:05
 ---
 
 #note #job-interview
@@ -32,7 +32,7 @@ updated: 2024.07.08 12:40
 - [ ] What is the easiest way to implement the Strategy pattern in JavaScript (and where to use it in a node)?
 - [ ] Give an example of a pattern `Adapter`from the node's built-in libraries (there are several).
 - [ ] What design pattern does `EventEmitter`?
-- [ ] [[EventEmitter vs Readable|How are contracts EventEmitterand Readable?]]
+- [ ] [[EventEmitter vs Readable|How are contracts EventEmitter and Readable?]]
 - [ ] Why do we need the following fields `Error: error.cause, error.code, error.message, error.stack`?
 - [ ] What approaches to logging are there? Their differences, pros and cons.
 - [ ] Where to keep secrets? (api keys, tokens and database passwords)
@@ -65,17 +65,17 @@ updated: 2024.07.08 12:40
 - [x] [[node prefix|Why do I need to add the node: prefix when loading built-ins?]]
 - [x] [[synchronous vs asynchronous io|When can we use synchronous versions of file operations `node:fs` instead of asynchronous ones, and what should we look for when making such a decision?]]
 - [x] [[How does a node natively hash passwords|How does a node natively hash passwords and in what cases are dependencies needed for this?]]
-- [x] [[Singleton in nodejs|How can you create `Singleton`using a modularity system in a node?]]
+- [x] [[Singleton in nodejs|How can you create Singleton using a modularity system in a node?]]
 - [x] [[anti-patterns|What anti-patterns (or examples of bad style) of programming for Node can you give?]]
 - [x] [[real-time apps in node|Can we make real-time applications using Node?]]
 - [x] [[real-time apps in node|Can we make real-time applications using Node?]]
 - [x] [[Dependency injection|What is DI (Dependency Injection) and how to implement it on a node?]]
 - [x] [[Fat controller|What is the problem with fat controllers? (with examples on the node)]]
-- [x] [[recursive folder copy|How to copy a folder with attached files and folders using `node:fs`?]]
+- [x] [[recursive folder copy|How to copy a folder with attached files and folders using node:fs?]]
 - [x] [[Nodejs weaknesses|What are the weaknesses of Node? What is bad or impossible to write on a node?]]
 - [x] [[LTS|What is Node LTS and what does it give us?]]
-- [x] [[Flag --watch|What does the flag do `--watch`?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[Axios, Request, Node-fetch|Why we don't need Axios, Request, Node-fetch anymore?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[Flag --watch|What does the flag do `--watch`?]]
+- [x] [[Axios, Request, Node-fetch|Why we don't need Axios, Request, Node-fetch anymore?]]
 
 # Asynchronous programming
 
@@ -166,9 +166,9 @@ updated: 2024.07.08 12:40
 - [ ] What is the difference between simple async programming and the RxJS approach?
 - [ ] What are async collections and how can they improve developer experience?
 - [x] [[Throttling vs debouncing|What are throttling and debouncing in the context of asynchronous programming?]]
-- [x] [[Promise.allSettled|What is the difference between `Promise.all()` and `Promise.allSettled()`?]]
-- [x] [[catch in promises|What is the difference between `f2` and `f3` in the following expression: `promiseInstance.then(f1, f2).catch(f3)`?]]
-- [x] [[multiple catch clauses|When and why might we have multiple catch clauses: `promiseInstance.catch(f1).catch(f2).catch(f3)`?]]
+- [x] [[Promise.allSettled|What is the difference between Promise.all() and Promise.allSettled()?]]
+- [x] [[catch in promises|What is the difference between f2 and f3 in the following expression: promiseInstance.then(f1, f2).catch(f3)?]]
+- [x] [[multiple catch clauses|When and why might we have multiple catch clauses: promiseInstance.catch(f1).catch(f2).catch(f3)?]]
 - [x] [[micro and macro tasks order|Solve the micro / macro tasks order question]]
 - [x] [[Thenable|Tell us about Thenable contract and its relation to Promise]]
 - [x] [[Event loop blocking|How can we write code to avoid blocking the event loop?]]

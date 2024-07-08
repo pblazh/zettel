@@ -1,6 +1,7 @@
 ---
 created: 2024.07.02 09:34
 updated: 2024.07.04 09:24
+review: 2 weeks
 ---
 
 #note #job-interview #nodejs

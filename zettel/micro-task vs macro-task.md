@@ -1,6 +1,7 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.06 11:29
+updated: 2024.07.08 04:38
+review: 2 weeks
 ---
 
 #note #job-interview #javascript
