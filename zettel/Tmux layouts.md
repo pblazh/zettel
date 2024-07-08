@@ -1,9 +1,9 @@
 ---
 created: 2024.07.08 08:54
-updated: 2024.07.08 09:01
+updated: 2024.07.08 09:16
 ---
 
-#note #hint #tools #tmux
+#note #hint #tmux
 
 # Tmux layouts
 
@@ -91,5 +91,5 @@ M-1 to M-5 Arrange panes in one of the five preset layouts: even-horizontal, eve
 ```
 
 > [!INFO] See
-> [[Tools]]
 > [[Hints]]
+> [[Tmux hints]]

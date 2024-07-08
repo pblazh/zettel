@@ -1,6 +1,6 @@
 ---
 created: 2023.11.11 11:01
-updated: 2024.07.08 08:45
+updated: 2024.07.08 09:18
 ---
 
 #note
@@ -61,6 +61,15 @@ LIST FROM #hint
 SORT file.name
 ```
 
+### Tmux
+
+```dataview
+LIST FROM #hint 
+      AND #tmux
+      AND "zettel" 
+SORT file.name
+```
+
 ### Other
 
 ```dataview
@@ -70,6 +79,8 @@ LIST FROM #hint
       AND !#docker
       AND !#C
       AND !#javascript
+      AND !#tmux
+      AND !#CSS
       AND "zettel" 
 SORT file.name
 ```
