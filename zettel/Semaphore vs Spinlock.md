@@ -1,0 +1,13 @@
+---
+created: 2024.07.04 09:21
+updated: 2024.07.08 10:13
+---
+
+#note #job-interview #CS
+
+# How Semaphore is different from Spinlock?
+
+[[Semaphore]] is a mechanism which stops a thread execution until resource is available, while [[Spinlock]] is a busy-waiting mechanism where a thread waits in a loop repeatedly checking until the lock becomes available.
+
+> [!INFO] See
+> [[Technical Interview questions]]

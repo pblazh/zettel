@@ -1,6 +1,6 @@
 ---
 created: 2024.06.29 04:54
-updated: 2024.07.06 11:35
+updated: 2024.07.08 11:37
 ---
 
 #note #job-interview
@@ -72,7 +72,7 @@ updated: 2024.07.06 11:35
 - [ ] What are `process.hrtime` and `process.hrtime.bigint()`, and what is the difference?
 - [ ] Tell us about the following Node API: `const { performance } = require('node:perf_hooks');`
 - [ ] How can we efficiently handle asynchronous API requests at the client side that return large amounts of data?
-- [ ] How can we efficiently handle API requests at the server side that return large amounts of data asynchronously?
+- [x] [[handle large responces|How can we efficiently handle API requests at the server side that return large amounts of data asynchronously?]]
 - [ ] How can we ensure state isolation between different asynchronous requests in a single Node process?
 - [ ] What is CLS (continuation local storage), and do we have a modern substitution for this async technique in Node?
 - [ ] Which event loop phases are related to pending callbacks?
@@ -81,15 +81,12 @@ updated: 2024.07.06 11:35
 - [ ] How can we ensure safe processing of competing requests to a resource?
 - [ ] Why do we need locks API, such as Web Locks?
 - [ ] How can we use parallel programming primitives (semaphore, mutex, critical section, etc.) in async programming?
-- [ ] How Semaphore is different from Spinlock
 - [ ] Tell us about «Reactive programming» paradigm.
 - [ ] What is the difference between streams and signals approaches in reactive programming?
 - [ ] How can we handle and avoid deadlocks in asynchronous code?
 - [ ] How can we ensure high availability in asynchronous applications?
 - [ ] How can we handle asynchronous operations that depend on each other (parallel and sequential executions)?
-- [ ] What is a race condition, and how can we avoid it?
-- [x] [[Promise.race vs Promise.all vs Promise.allSettled|Provide use cases for `Promise.race`, `Promise.all`, and `Promise.allSettled`]]
-- [ ] What are throttling and debouncing in the context of asynchronous programming?
+- [x] [[Throttling vs debouncing|What are throttling and debouncing in the context of asynchronous programming?]]
 - [ ] How can we shape async calls (e.g., to limit request flow to an API)?
 - [ ] What abstractions implementing the `Observable` pattern do we have in JavaScript for backend and frontend?
 - [ ] Describe the `Signals` approach for reactive code.
@@ -171,7 +168,7 @@ updated: 2024.07.06 11:35
 - [ ] What problems, bugs and bottlenecks in Node do you know?
 - [ ] Explain how one can write (or write) async `promisify`and `callbackify`?
 - [ ] Why does an event loop have phases? Why is one queue not enough?
-- [ ] [[micro-task vs macro-task|What is the difference between micro-tasks and macro-tasks?]]
+- [x] [[micro-task vs macro-task|What is the difference between micro-tasks and macro-tasks?]]
 - [ ] What are the features of handling uncaught exceptions in Node?
 - [ ] What is the difference between `nextTick`, `setImmediate`and `setTimeout`?
 - [ ] Why do timers, sockets, servers and other similar classes have `ref()`them ?`unref()`
@@ -251,3 +248,6 @@ updated: 2024.07.06 11:35
 - [x] [[async await|How are async contracts (callbacks, events, async/await, promises) related, and is it possible to eliminate older ones?]] 🔒 [[2024-07-05]] 🕸️ Asynchronous programming
 - [x] [[Promise.finally|Why do we have Promise method finally, and what are its use cases?]] 🔒 [[2024-07-06]] 🕸️ Asynchronous programming
 - [x] [[micro-task vs macro-task|Describe micro-tasks and macro-tasks and their relation to the event loop.]] 🔒 [[2024-07-06]] 🕸️ Asynchronous programming
+- [x] [[Promise.race vs Promise.all vs Promise.allSettled|Provide use cases for `Promise.race`, `Promise.all`, and `Promise.allSettled`]] 🔒 [[2024-07-08]] 🕸️ Asynchronous programming
+- [x] [[Semaphore vs Spinlock|How Semaphore is different from Spinlock]] 🔒 [[2024-07-08]] 🕸️ Asynchronous programming
+- [x] [[Race condition|What is a race condition, and how can we avoid it?]] 🔒 [[2024-07-08]] 🕸️ Asynchronous programming

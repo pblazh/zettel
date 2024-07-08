@@ -1,16 +1,16 @@
 ---
-created: 2023.07.23_07:24:57
-updated: 2023.08.17_05:43:52
+created: 2023.11.12 09:12
+updated: 2024.07.08 10:21
 progress: DONE
 ---
 
 #coding-task #programming #javascript #snippet
 
-# Debounce
+# Write a debounce function
 
 Write a debounce function in JS
 
-#### Solution:
+#### Solution
 
 Solution description
 
@@ -58,3 +58,4 @@ run()
 > [!INFO] See
 > [[Coding tasks]]
 > [[JavaScript]]
+> [[Write a throttle function]]
