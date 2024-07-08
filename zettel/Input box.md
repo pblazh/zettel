@@ -1,21 +1,17 @@
 ---
 created: 2023.11.12 11:07
-updated: 2024.06.12 06:22
+updated: 2024.07.08 12:41
 ---
 
 # Input Box
 
 - [ ] [[Web security topics]]
-- [x] [Fast async](https://v8.dev/blog/fast-async) [completion:: 2024.06.29]
 - [ ] [Docker at Stepic](https://stepik.org/course/1612/promo)
 - [ ] create a learning plan from the JS job requirements list
 	- [ ] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap)
 - [ ] Move Medium read it later list to Obsidian
-- [ ] do market analysis on inpzu.pl
 - [ ] Find out a good app to draw architecture and play with it
 - [ ] code home assistant to not switch off if it was just switched on
-- [ ] Read 6 properties of RESTful
-- [ ] Describe main pillars of OOP
 - [ ] [Integrals](https://youtu.be/2lFUgZjhOH8)
 - [ ] [Algorithms You Should Know](https://twitter.com/alexxubyte/status/1694735702007955862?t=u2BIPm0ZGSQMkJCawNwDIg&s=09)
 - [ ] [Session, cookie, JWT, token, SSO, and OAuth 2.0](https://twitter.com/bytebytego/status/1697835230202376197?t=Z9dAaoa6boWKOBfizTNNAQ&s=09)
@@ -35,8 +31,6 @@ updated: 2024.06.12 06:22
 - [ ] [read Semaphore vs spinlock](https://write.geeksforgeeks.org/improve-post/5249778)
 - [ ] Read about new objects in python3 -> diamond problem -> MRO change
 - [ ] What is python slots
-- [ ] read about the push / pull model in event architecture
-- [ ]
 
 # Archived
 
@@ -49,3 +43,4 @@ updated: 2024.06.12 06:22
 - [x] Figure out auto templates in Obsidian (Templater plugin?) 🔒 [[2024-06-12]] 🕸️ Input Box
 - [x] Investigate about the Polish citizenship 🔒 [[2024-06-12]] 🕸️ Input Box
 - [x] Compare **tig** and **lazygit** 🔒 [[2024-06-12]] 🕸️ Input Box
+- [x] [Fast async](https://v8.dev/blog/fast-async) [completion:: 2024.06.29] 🔒 [[2024-07-08]] 🕸️ Input Box

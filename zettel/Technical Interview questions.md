@@ -1,6 +1,9 @@
 ---
+id: Technical Interview questions
+aliases: []
+tags: []
 created: 2024.06.29 04:54
-updated: 2024.07.08 11:37
+updated: 2024.07.08 12:40
 ---
 
 #note #job-interview
@@ -10,6 +13,8 @@ updated: 2024.07.08 11:37
 ## Common questions
 
 - [ ] Describe main pillars of OOP
+- [ ] What is pull and push model in software architecture
+- [ ] What are 6 properties of RESTful
 
 ## For application backend programmer
 
@@ -27,7 +32,7 @@ updated: 2024.07.08 11:37
 - [ ] What is the easiest way to implement the Strategy pattern in JavaScript (and where to use it in a node)?
 - [ ] Give an example of a pattern `Adapter`from the node's built-in libraries (there are several).
 - [ ] What design pattern does `EventEmitter`?
-- [ ] How are contracts `EventEmitter`and `Readable`?
+- [ ] [[EventEmitter vs Readable|How are contracts EventEmitterand Readable?]]
 - [ ] Why do we need the following fields `Error: error.cause, error.code, error.message, error.stack`?
 - [ ] What approaches to logging are there? Their differences, pros and cons.
 - [ ] Where to keep secrets? (api keys, tokens and database passwords)
@@ -54,6 +59,23 @@ updated: 2024.07.08 11:37
 - [ ] Is it possible in Node to deliver an application as a single executable file, how and why?
 - [ ] What are the ways to track asynchronous contexts and are they needed at all?
 - [ ] When and how should I update Node versions in projects?
+- [x] [[Why is middleware an anti-pattern]]
+- [x] [[What is an AbortController?]]
+- [x] [[pros and cons of splitting code into .js and .d.ts files|What are the pros and cons of splitting code into .js and separate .d.ts typings?]]
+- [x] [[node prefix|Why do I need to add the node: prefix when loading built-ins?]]
+- [x] [[synchronous vs asynchronous io|When can we use synchronous versions of file operations `node:fs` instead of asynchronous ones, and what should we look for when making such a decision?]]
+- [x] [[How does a node natively hash passwords|How does a node natively hash passwords and in what cases are dependencies needed for this?]]
+- [x] [[Singleton in nodejs|How can you create `Singleton`using a modularity system in a node?]]
+- [x] [[anti-patterns|What anti-patterns (or examples of bad style) of programming for Node can you give?]]
+- [x] [[real-time apps in node|Can we make real-time applications using Node?]]
+- [x] [[real-time apps in node|Can we make real-time applications using Node?]]
+- [x] [[Dependency injection|What is DI (Dependency Injection) and how to implement it on a node?]]
+- [x] [[Fat controller|What is the problem with fat controllers? (with examples on the node)]]
+- [x] [[recursive folder copy|How to copy a folder with attached files and folders using `node:fs`?]]
+- [x] [[Nodejs weaknesses|What are the weaknesses of Node? What is bad or impossible to write on a node?]]
+- [x] [[LTS|What is Node LTS and what does it give us?]]
+- [x] [[Flag --watch|What does the flag do `--watch`?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
+- [x] [[Axios, Request, Node-fetch|Why we don't need Axios, Request, Node-fetch anymore?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
 
 # Asynchronous programming
 
@@ -86,7 +108,6 @@ updated: 2024.07.08 11:37
 - [ ] How can we handle and avoid deadlocks in asynchronous code?
 - [ ] How can we ensure high availability in asynchronous applications?
 - [ ] How can we handle asynchronous operations that depend on each other (parallel and sequential executions)?
-- [x] [[Throttling vs debouncing|What are throttling and debouncing in the context of asynchronous programming?]]
 - [ ] How can we shape async calls (e.g., to limit request flow to an API)?
 - [ ] What abstractions implementing the `Observable` pattern do we have in JavaScript for backend and frontend?
 - [ ] Describe the `Signals` approach for reactive code.
@@ -144,6 +165,23 @@ updated: 2024.07.08 11:37
 - [ ] What are the trade-offs between using `Promise` and `async/await`?
 - [ ] What is the difference between simple async programming and the RxJS approach?
 - [ ] What are async collections and how can they improve developer experience?
+- [x] [[Throttling vs debouncing|What are throttling and debouncing in the context of asynchronous programming?]]
+- [x] [[Promise.allSettled|What is the difference between `Promise.all()` and `Promise.allSettled()`?]]
+- [x] [[catch in promises|What is the difference between `f2` and `f3` in the following expression: `promiseInstance.then(f1, f2).catch(f3)`?]]
+- [x] [[multiple catch clauses|When and why might we have multiple catch clauses: `promiseInstance.catch(f1).catch(f2).catch(f3)`?]]
+- [x] [[micro and macro tasks order|Solve the micro / macro tasks order question]]
+- [x] [[Thenable|Tell us about Thenable contract and its relation to Promise]]
+- [x] [[Event loop blocking|How can we write code to avoid blocking the event loop?]]
+- [x] [[Callback hell|What is callback hell, and how can we avoid it?]]
+- [x] [[Catch capture async errors|When does try/catch capture async errors and when does it not?]]
+- [x] [[Cancelling async|How can we cancel async operations?]]
+- [x] [[callback vs event vs micro-task vs task|What is the difference between async contracts: callbacks, events, async/await, promises, etc.?]]
+- [x] [[async await|How are async contracts (callbacks, events, async/await, promises) related, and is it possible to eliminate older ones?]]
+- [x] [[Promise.finally|Why do we have Promise method finally, and what are its use cases?]]
+- [x] [[micro-task vs macro-task|Describe micro-tasks and macro-tasks and their relation to the event loop.]]
+- [x] [[Promise.race vs Promise.all vs Promise.allSettled|Provide use cases for `Promise.race`, `Promise.all`, and `Promise.allSettled`]]
+- [x] [[Semaphore vs Spinlock|How Semaphore is different from Spinlock]]
+- [x] [[Race condition|What is a race condition, and how can we avoid it?]]
 
 ## For a Node system programmer
 
@@ -168,7 +206,6 @@ updated: 2024.07.08 11:37
 - [ ] What problems, bugs and bottlenecks in Node do you know?
 - [ ] Explain how one can write (or write) async `promisify`and `callbackify`?
 - [ ] Why does an event loop have phases? Why is one queue not enough?
-- [x] [[micro-task vs macro-task|What is the difference between micro-tasks and macro-tasks?]]
 - [ ] What are the features of handling uncaught exceptions in Node?
 - [ ] What is the difference between `nextTick`, `setImmediate`and `setTimeout`?
 - [ ] Why do timers, sockets, servers and other similar classes have `ref()`them ?`unref()`
@@ -205,49 +242,14 @@ updated: 2024.07.08 11:37
 - [ ] How to work with dependencies in single executable?
 - [ ] Are you aware of problems with the native test runner in Node?
 - [ ] What new JavaScript features did you get in Node when you upgraded to versions 18 and 20?
+- [x] [[micro-task vs macro-task|What is the difference between micro-tasks and macro-tasks?]]
+- [x] [[ESM|What is missing in ESM that is (supported) in CJS?]]
+- [x] [[CPU-RAM-IO intensive|What is the difference between cpu-intensive, ram-intensive and io-intensive tasks? Give examples.]]
 
 # Databases
 
 - [ ] [[Prepared statement|What is Prepared statement?]]
+- [x] [[ORM vs ODM|What is ORM and ODM?]]
 
 > [!INFO] See
 > [NodeJS-Interview-Questions](https://github.com/tshemsedinov/NodeJS-Interview-Questions)
-
-# Archived
-
-- [x] [[Why is middleware an anti-pattern]] 🔒 [[2024-06-29]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[What is an AbortController?]] 🔒 [[2024-06-29]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[pros and cons of splitting code into .js and .d.ts files|What are the pros and cons of splitting code into .js and separate .d.ts typings?]] 🔒 [[2024-06-30]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[node prefix|Why do I need to add the node: prefix when loading built-ins?]] 🔒 [[2024-06-30]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[synchronous vs asynchronous io|When can we use synchronous versions of file operations `node:fs` instead of asynchronous ones, and what should we look for when making such a decision?]] 🔒 [[2024-06-30]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[How does a node natively hash passwords|How does a node natively hash passwords and in what cases are dependencies needed for this?]] 🔒 [[2024-07-01]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[Singleton in nodejs|How can you create `Singleton`using a modularity system in a node?]] 🔒 [[2024-07-01]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[anti-patterns|What anti-patterns (or examples of bad style) of programming for Node can you give?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[real-time apps in node|Can we make real-time applications using Node?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[ESM|What is missing in ESM that is (supported) in CJS?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For a Node system programmer
-- [x] [[real-time apps in node|Can we make real-time applications using Node?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[Dependency injection|What is DI (Dependency Injection) and how to implement it on a node?]] 🔒 [[2024-07-02]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[Fat controller|What is the problem with fat controllers? (with examples on the node)]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[recursive folder copy|How to copy a folder with attached files and folders using `node:fs`?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[Nodejs weaknesses|What are the weaknesses of Node? What is bad or impossible to write on a node?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[LTS|What is Node LTS and what does it give us?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[CPU-RAM-IO intensive|What is the difference between cpu-intensive, ram-intensive and io-intensive tasks? Give examples.]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For a Node system programmer
-- [x] [[Flag --watch|What does the flag do `--watch`?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[Axios, Request, Node-fetch|Why we don't need Axios, Request, Node-fetch anymore?]] 🔒 [[2024-07-03]] 🕸️ Node Interview questions > For application backend programmer
-- [x] [[ORM vs ODM|What is ORM and ODM?]] 🔒 [[2024-07-04]] 🕸️ Databases
-- [x] [[Promise.allSettled|What is the difference between `Promise.all()` and `Promise.allSettled()`?]] 🔒 [[2024-07-04]] 🕸️ Asynchronous programming
-- [x] [[catch in promises|What is the difference between `f2` and `f3` in the following expression: `promiseInstance.then(f1, f2).catch(f3)`?]] 🔒 [[2024-07-04]] 🕸️ Asynchronous programming
-- [x] [[multiple catch clauses|When and why might we have multiple catch clauses: `promiseInstance.catch(f1).catch(f2).catch(f3)`?]] 🔒 [[2024-07-04]] 🕸️ Asynchronous programming
-- [x] [[micro and macro tasks order|Solve the micro / macro tasks order question]] 🔒 [[2024-07-04]] 🕸️ Asynchronous programming
-- [x] [[Thenable|Tell us about Thenable contract and its relation to Promise]] 🔒 [[2024-07-05]] 🕸️ Asynchronous programming
-- [x] [[Event loop blocking|How can we write code to avoid blocking the event loop?]] 🔒 [[2024-07-05]] 🕸️ Asynchronous programming
-- [x] [[Callback hell|What is callback hell, and how can we avoid it?]] 🔒 [[2024-07-05]] 🕸️ Asynchronous programming
-- [x] [[Catch capture async errors|When does try/catch capture async errors and when does it not?]] 🔒 [[2024-07-05]] 🕸️ Asynchronous programming
-- [x] [[Cancelling async|How can we cancel async operations?]] 🔒 [[2024-07-05]] 🕸️ Asynchronous programming
-- [x] [[callback vs event vs micro-task vs task|What is the difference between async contracts: callbacks, events, async/await, promises, etc.?]] 🔒 [[2024-07-05]] 🕸️ Asynchronous programming
-- [x] [[async await|How are async contracts (callbacks, events, async/await, promises) related, and is it possible to eliminate older ones?]] 🔒 [[2024-07-05]] 🕸️ Asynchronous programming
-- [x] [[Promise.finally|Why do we have Promise method finally, and what are its use cases?]] 🔒 [[2024-07-06]] 🕸️ Asynchronous programming
-- [x] [[micro-task vs macro-task|Describe micro-tasks and macro-tasks and their relation to the event loop.]] 🔒 [[2024-07-06]] 🕸️ Asynchronous programming
-- [x] [[Promise.race vs Promise.all vs Promise.allSettled|Provide use cases for `Promise.race`, `Promise.all`, and `Promise.allSettled`]] 🔒 [[2024-07-08]] 🕸️ Asynchronous programming
-- [x] [[Semaphore vs Spinlock|How Semaphore is different from Spinlock]] 🔒 [[2024-07-08]] 🕸️ Asynchronous programming
-- [x] [[Race condition|What is a race condition, and how can we avoid it?]] 🔒 [[2024-07-08]] 🕸️ Asynchronous programming
