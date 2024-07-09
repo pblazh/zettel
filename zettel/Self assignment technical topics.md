@@ -1,6 +1,6 @@
 ---
 created: 2024.07.09 08:04
-updated: 2024.07.09 03:00
+updated: 2024.07.09 03:11
 ---
 
 #note #job-interview
@@ -177,7 +177,7 @@ updated: 2024.07.09 03:00
   - [x] Virtual machine
   - [ ] Register-based VM
   - [ ] Stack-based VM
-  - [x] Containerization
+  - [x] Containerisation
   - [x] Debugger
   - [ ] Tracing
   - [x] Garbage collection
@@ -405,7 +405,7 @@ updated: 2024.07.09 03:00
 - [x] Metaprogramming
 - [x] Inversion of control (IoC)
 - [x] Dependency injection (DI)
-- [ ] Clean architecture
+- [x] Clean architecture
 - [x] Domain-driven design (DDD)
 - [ ] [[Pub-Sub]]
 - [x] Message brocker
@@ -417,7 +417,7 @@ updated: 2024.07.09 03:00
 - [ ] E-R data modeling
 - [ ] Entity-relationship diagram
 - [ ] IDEF1X
-- [ ] UML
+- [x] UML
 - [ ] Work breakdown structure
 - [x] Budget estimation
 - [ ] Distributed systems
@@ -764,11 +764,11 @@ updated: 2024.07.09 03:00
   - [ ] REST
   - [ ] RPC
   - [ ] Routing
-  - [ ] DoS
-  - [ ] DDoS
-  - [ ] XSS
+  - [ ] [[DoS]]
+  - [ ] [[DDoS]]
+  - [ ] [[XSS]]
   - [ ] Path traversal
-  - [ ] CSRF
+  - [ ] [[CSRF]]
   - [ ] DNS
   - [ ] SQL injection
   - [ ] noDelay
@@ -778,10 +778,10 @@ updated: 2024.07.09 03:00
 ### Technique and tools
 
   - [ ] Native test runner
-  - [ ] Logging
-  - [ ] Application configuring
-  - [ ] Testing
-  - [ ] CI/CD
+  - [x] Logging
+  - [x] Application configuring
+  - [x] Testing
+  - [x] CI/CD
   - [ ] Readable
   - [ ] Writable
   - [ ] Transform
