@@ -1,6 +1,6 @@
 ---
 created: 2024.07.09 08:04
-updated: 2024.07.09 11:39
+updated: 2024.07.09 02:56
 ---
 
 #note #job-interview
@@ -195,8 +195,8 @@ updated: 2024.07.09 11:39
 ### Antipatterns
 
   - [x] Magic numbers
-  - [ ] Hard code
-  - [ ] Soft code
+  - [x] [[Hardcoding]]
+  - [x] [[Softcoding]]
   - [x] Cryptic code
   - [ ] Improbability factor
   - [x] Accidental complexity
