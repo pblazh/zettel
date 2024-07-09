@@ -5,7 +5,7 @@ updated: 2024.06.29 07:41
 
 #note #job-interview #nodejs #javascript
 
-# What is it an `AbortController`? Provide examples of APIs where it is used
+# What is it an `AbortController`? Provide examples of APIs where it is used.
 
 [[Abort controller]] gives a way to pass a possibility to abort a long process to some consumer.
 

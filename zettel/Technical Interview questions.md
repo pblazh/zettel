@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: []
 created: 2024.06.29 04:54
-updated: 2024.07.08 05:05
+updated: 2024.07.09 07:28
 ---
 
 #note #job-interview
@@ -60,7 +60,7 @@ updated: 2024.07.08 05:05
 - [ ] What are the ways to track asynchronous contexts and are they needed at all?
 - [ ] When and how should I update Node versions in projects?
 - [x] [[Why is middleware an anti-pattern]]
-- [x] [[What is an AbortController?]]
+- [x] [[What is an AbortController|What is it an AbortController? Provide examples of APIs where it is used.]]
 - [x] [[pros and cons of splitting code into .js and .d.ts files|What are the pros and cons of splitting code into .js and separate .d.ts typings?]]
 - [x] [[node prefix|Why do I need to add the node: prefix when loading built-ins?]]
 - [x] [[synchronous vs asynchronous io|When can we use synchronous versions of file operations `node:fs` instead of asynchronous ones, and what should we look for when making such a decision?]]
