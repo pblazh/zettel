@@ -1,6 +1,6 @@
 ---
 created: 2024.07.09 07:44
-updated: 2024.07.09 07:52
+updated: 2024.07.09 10:15
 ---
 
 #note
@@ -14,7 +14,7 @@ updated: 2024.07.09 07:52
 - mam na imię Paweł
 - mieszkam przy ulicy Szafera 1/7
 - mamy problemy z sąsiadami którzy wynajmują mieszkanie nad nami
-- zrzucają pety na balkony
+- zrzucają pety nam na balkon
 - ja się boję żeby nie podpalili słomiane fotele
 - rozmawiałem z nimi przez domofon, bo mają zepsuty dzwonek
 - wczoraj poszli o krok dalej in napluli na fotel
