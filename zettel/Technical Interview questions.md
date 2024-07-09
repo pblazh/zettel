@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: []
 created: 2024.06.29 04:54
-updated: 2024.07.09 11:27
+updated: 2024.07.09 05:00
 ---
 
 #note #job-interview
@@ -79,7 +79,7 @@ updated: 2024.07.09 11:27
 
 # Asynchronous programming
 
-- [ ] What is worker threads under the hood of Nodejs
+- [?] [[Node workers under the hood|What is worker threads under the hood of Nodejs]]
 - [ ] How to detect blocked event loop. How to block even look?
 - [ ] How can we handle a blocked event loop to exit the blocking state from the same process?
 - [ ] What are async generators and iterators, how do they work, and what are their use cases?
@@ -89,7 +89,7 @@ updated: 2024.07.09 11:27
 - [ ] How can we write async code with sync generators? What are the advantages and disadvantages of this approach?
 - [ ] Provide examples of using `yield` in async programming. How to rewrite it in modern JavaScript?
 - [ ] Describe the differences between Web Workers, Shared Workers, and Worker Threads.
-- [ ] What are Worker Threads in Node, and how might we use this technique?
+- [x] [[Node workers|What are Worker Threads in Node, and how might we use this technique?]]
 - [ ] How can we measure I/O operations performance and resource usage?
 - [ ] What are `process.hrtime` and `process.hrtime.bigint()`, and what is the difference?
 - [ ] Tell us about the following Node API: `const { performance } = require('node:perf_hooks');`
