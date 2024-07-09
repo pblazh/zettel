@@ -1,0 +1,20 @@
+---
+created: 2024.07.04 09:21
+updated: 2024.07.09 09:34
+---
+
+#note #job-interview #javascript
+
+# What is idempotence? How can we ensure idempotence in async operations in JS and when do we need it?
+
+[[Idempotence]] refers to the property where an operation can be applied multiple times without changing the result beyond the initial application.
+
+It can be ensured by utilising:
+
+- pure functions
+- synchronisation mechanisms like [[Versioning clock]].
+- [[Saga pattern]]
+
+
+> [!INFO] See
+> [[Technical Interview questions]]

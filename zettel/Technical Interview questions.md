@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: []
 created: 2024.06.29 04:54
-updated: 2024.07.09 07:28
+updated: 2024.07.09 09:39
 ---
 
 #note #job-interview
@@ -40,7 +40,7 @@ updated: 2024.07.09 07:28
 - [ ] How can you avoid blocking service from other users while processing a request from one of them?
 - [ ] What to do if processing a request led to the need to terminate the process (after all, it serves many requests in parallel)?
 - [ ] What programming styles and paradigms do you use in Node applications? Why?
-- [ ] What is the difference between stateful and stateless approaches for Node applications? How to choose?
+- [x] [[stateful vs stateless|What is the difference between stateful and stateless approaches for Node applications? How to choose?]]
 - [ ] How to limit endpoint throughput (number of requests per unit of time)?
 - [ ] What is the danger of mix-ins for application code? (with typical examples in Node)
 - [ ] How to implement an architectural boundary in Node applications?
@@ -147,8 +147,8 @@ updated: 2024.07.09 07:28
 - [ ] How can we chain async operations? (Please propose cases for as many contracts as you know)
 - [ ] What is the role of the event loop in async programming?
 - [ ] How can we handle long-running async operations? (Processes may exit, results may become obsolete, etc.)
-- [ ] How can we ensure idempotency in async operations and when do we need it?
-- [ ] Can we write a real-time application in JavaScript and asynchronous programming?
+- [x] [[How can we ensure idempotency in async operations|How can we ensure idempotency in async operations and when do we need it?]]
+- [x] [[real-time apps in node|Can we write a real-time application in JavaScript and asynchronous programming?]]
 - [ ] How can we ensure the order of async operations? Please suggest cases in which we might experience problems.
 - [ ] How can we handle async code in a high-availability system?
 - [ ] What are observables and how can we use them in JavaScript?
