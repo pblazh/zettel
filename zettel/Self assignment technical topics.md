@@ -1,6 +1,6 @@
 ---
 created: 2024.07.09 08:04
-updated: 2024.07.09 02:56
+updated: 2024.07.09 03:00
 ---
 
 #note #job-interview
@@ -153,13 +153,13 @@ updated: 2024.07.09 02:56
 
   - [x] DNS
   - [x] CDN
-  - [x] CORS
+  - [x] [[CORS]]
   - [x] IPv4
   - [x] IPv6
   - [x] NAT
-  - [ ] URL
-  - [ ] URN
-  - [ ] URI
+  - [ ] [[URL]]
+  - [ ] [[URN]]
+  - [ ] [[URI]]
 
 ### Process and tools
 
