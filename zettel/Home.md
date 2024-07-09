@@ -3,7 +3,7 @@ id: Home
 aliases: []
 tags: []
 created: 2023.10.27 02:01
-updated: 2024.07.08 05:02
+updated: 2024.07.09 08:04
 ---
 
 # Home
@@ -38,6 +38,8 @@ LIMIT 5
 ## [[Soft skills Job Interview questions]]
 
 ## [[Technical Interview questions]]
+
+## [[Self assignment technical topics]]
 
 ## [[List of questions to an interviewer]]
 
