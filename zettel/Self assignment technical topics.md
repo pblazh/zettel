@@ -1,6 +1,6 @@
 ---
 created: 2024.07.09 08:04
-updated: 2024.07.09 03:11
+updated: 2024.07.09 04:37
 ---
 
 #note #job-interview
@@ -531,8 +531,8 @@ updated: 2024.07.09 03:11
 
 ### Async abstractions interfaces
 
-  - [ ] EventEmitter
-  - [ ] Observable/Observer
+  - [x] [[EventEmitter]]
+  - [ ] [[Observer|Observable/Observer]]
   - [x] Readable. See [[Node Streams]]
   - [x] Writable.See [[Node Streams]]
   - [x] Transform. See [[Node Streams]]
@@ -545,6 +545,7 @@ updated: 2024.07.09 03:11
 
 ### JavaScript & Node.js specific
 
+  - [ ] readline module
   - [x] Timers
   - [x] `setImmediate`
   - [x] `nextTick`
