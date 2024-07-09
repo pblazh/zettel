@@ -1,6 +1,6 @@
 ---
-created: 2023.07.25_06:57:42
-updated: 2023.07.29_07:07:18
+created: 2023.11.12 09:14
+updated: 2024.07.09 11:37
 aliases:
     - ORM
     - Object Relational Mapper
@@ -10,10 +10,6 @@ aliases:
 
 # ORM
 
-- pg <https://github.com/brianc/node-postgres>
-    the lowest level, closest to bare SQL
-- postgres.js <https://github.com/porsager/postgres>
-- knex <https://github.com/knex/knex>
 - kysely <https://github.com/kysely-org/kysely>
 - sequelize <https://github.com/sequelize/sequelize>
 - typeorm <https://github.com/typeorm/typeorm>
@@ -23,3 +19,4 @@ aliases:
 
 > [!INFO] See
 > [[JavaScript]]
+> [[ORM vs ODM]]

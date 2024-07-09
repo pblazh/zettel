@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: []
 created: 2024.06.29 04:54
-updated: 2024.07.09 09:39
+updated: 2024.07.09 11:27
 ---
 
 #note #job-interview
@@ -162,7 +162,7 @@ updated: 2024.07.09 09:39
 - [ ] How can we implement a priority queue for async tasks?
 - [ ] How can we use async functions with file system operations?
 - [ ] How can we ensure atomicity in async operations and what for?
-- [ ] What are the trade-offs between using `Promise` and `async/await`?
+- [x] What are the trade-offs between using `Promise` and `async/await`?
 - [ ] What is the difference between simple async programming and the RxJS approach?
 - [ ] What are async collections and how can they improve developer experience?
 - [x] [[Throttling vs debouncing|What are throttling and debouncing in the context of asynchronous programming?]]

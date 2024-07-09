@@ -1,6 +1,6 @@
 ---
 created: 2024.07.09 08:04
-updated: 2024.07.09 09:26
+updated: 2024.07.09 11:39
 ---
 
 #note #job-interview
@@ -792,13 +792,14 @@ updated: 2024.07.09 09:26
 
 ### Data access
 
-  - [ ] Data access layer
-  - [ ] Repository
+  - [ ] [[Data access layer]]
+  - [ ] [[Repository Pattern]]
   - [ ] Active record
-  - [ ] Query builder
-  - [ ] Object-Relational Mapping
-  - [ ] CRUD
-  - [ ] DTO
+  - [x] [[Query builder]]
+  - [x] [[ORM|Object-Relational Mapping]]
+  - [x] [[ODM|Object-Document Mapping]]
+  - [x] [[CRUD]]
+  - [x] [[DTO]]
 
 ### Error handling and debugging
 
