@@ -1,6 +1,6 @@
 ---
 created: 2024.07.09 10:23
-updated: 2024.07.09 11:22
+updated: 2024.07.09 12:08
 ---
 
 #note #tools #hint
@@ -36,6 +36,23 @@ If you use vi, Vifm gives you complete keyboard control over your files without 
 - `set incsearch` - incremental search
 - `set filetype *.html,*.htm links, lynx - open html with links or lynx in console
 - `set filextype *.html,*.htm firefox` - open html with Firefox in graphical environment
+- `set fileviewer *.tar,*.tar.gz  tar -tvf %c` - custom file viewer
+
+## Hints
+
+### User commands
+
+You can also create custom commands in `vifmrc`, e.g.:
+
+`command df df -h %m 2> /dev/null`
+
+`command diff vim -d %f %F`
+
+### Total size of selected files
+
+To get the total size of selected files change %s to %E in `vifmrc`, like so:
+
+`set statusline=" %t%= %A %10u:%-7g %15E %20d "`
 
 > [!INFO] See
 > [[Hints]]
