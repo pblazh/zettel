@@ -1,6 +1,6 @@
 ---
 created: 2024.07.09 08:04
-updated: 2024.07.09 08:33
+updated: 2024.07.09 09:26
 ---
 
 #note #job-interview
@@ -11,274 +11,272 @@ updated: 2024.07.09 08:33
 
 ### Concepts
 
-  - [ ] Model
-  - [ ] Modeling
-  - [ ] Subject domain
-  - [ ] Algorithm
-  - [ ] Syntax
-  - [ ] Semantics
-  - [ ] Abstraction
-  - [ ] Paradigm
-  - [ ] Programm
-  - [ ] Programming paradigm
-  - [ ] Programming language
-  - [ ] Contract
-  - [ ] Module
-  - [ ] Library
-  - [ ] Package
-  - [ ] Component
-  - [ ] Framework
-  - [ ] Platform
-  - [ ] Source code
-  - [ ] Object code
-  - [ ] Machine code
   - [ ] Microcode
-  - [ ] Software engineering
-  - [ ] Decomposition
-  - [ ] Control flow
-  - [ ] Data flow
-  - [ ] Code reuse
   - [ ] Defensive programming
-  - [ ] Don't repeat yourself (DRY)
-  - [ ] KISS principle
+  - [ ] Subject domain
+  - [ ] Semantics
+  - [x] Model
+  - [x] Modeling
+  - [x] Algorithm
+  - [x] Syntax
+  - [x] Abstraction
+  - [x] Paradigm
+  - [x] Programm
+  - [x] Programming paradigm
+  - [x] Programming language
+  - [x] Contract
+  - [x] Module
+  - [x] Library
+  - [x] Package
+  - [x] Component
+  - [x] Framework
+  - [x] Platform
+  - [x] Source code
+  - [x] Object code
+  - [x] Machine code
+  - [x] Software engineering
+  - [x] Decomposition
+  - [x] Control flow
+  - [x] Data flow
+  - [x] Code reuse
+  - [x] Don't repeat yourself (DRY)
+  - [x] KISS principle
 
 ### Syntax and concepts
 
-  - [ ] Value
-  - [ ] Identifier
-  - [ ] Variable
-  - [ ] Constant
-  - [ ] Scalar
-  - [ ] Literal
-  - [ ] Expression
-  - [ ] Heap
-  - [ ] Function
-  - [ ] Procedure
-  - [ ] Method
-  - [ ] Class
-  - [ ] Prototype
-  - [ ] Event
-  - [ ] Type
-  - [ ] Flag
-  - [ ] Lexical scope
-  - [ ] Code block
-  - [ ] Conditions
-  - [ ] Loops
-  - [ ] Assignment
-  - [ ] Regular expression
-  - [ ] Interface
-  - [ ] Namespaces
-  - [ ] Call stack
-  - [ ] Naming conventions
-  - [ ] Coding conventions
-  - [ ] Camel case
-  - [ ] Snake case
-  - [ ] Kebab case
-  - [ ] Trailing commas
-  - [ ] Return early
-  - [ ] Fail-fast
+  - [x] Value
+  - [x] Identifier
+  - [x] Variable
+  - [x] Constant
+  - [x] Scalar
+  - [x] Literal
+  - [x] Expression
+  - [x] Heap
+  - [x] Function
+  - [x] Procedure
+  - [x] Method
+  - [x] Class
+  - [x] Prototype
+  - [x] Event
+  - [x] Type
+  - [x] Flag
+  - [x] Lexical scope
+  - [x] Code block
+  - [x] Conditions
+  - [x] Loops
+  - [x] Assignment
+  - [x] Regular expression
+  - [x] Interface
+  - [x] Namespaces
+  - [x] Call stack
+  - [x] Naming conventions
+  - [x] Coding conventions
+  - [x] Camel case
+  - [x] Snake case
+  - [x] Kebab case
+  - [x] Trailing commas
+  - [x] Return early
+  - [x] [[Fail-fast|Circuit Breaker pattern]]
 
 ### Types
 
-  - [ ] Primitive types
-  - [ ] Reference types
-  - [ ] Type systems
-  - [ ] Strong typing
-  - [ ] Weak typing
-  - [ ] Duck typing
-  - [ ] Static typing
-  - [ ] Dynamic typing
-  - [ ] Nominal typing
-  - [ ] Structural typing
-  - [ ] Explicit typing
-  - [ ] Type inference
-  - [ ] Covariance
-  - [ ] Contravariance
+  - [x] Primitive types
+  - [x] Reference types
+  - [x] Type systems
+  - [x] Strong typing
+  - [x] Weak typing
+  - [x] Duck typing
+  - [x] Static typing
+  - [x] Dynamic typing
+  - [x] Nominal typing
+  - [x] Structural typing
+  - [x] Explicit typing
+  - [x] Type inference
+  - [x] [[Covariance and contravariance]]
 
 ### Functions
 
-  - [ ] Signature
-  - [ ] Argument
-  - [ ] Parameter
-  - [ ] Pure function
-  - [ ] Lambda expression
-  - [ ] Side effects
-  - [ ] Closure
-  - [ ] Partial application
-  - [ ] Currying
-  - [ ] Higher order
-  - [ ] Recursion
-  - [ ] Tail call optimisation
-  - [ ] Callback
-  - [ ] Listener
-  - [ ] Composition
-  - [ ] Pipe
-  - [ ] Memoize
-  - [ ] Wrapper
-  - [ ] Functor
   - [ ] Monad
   - [ ] Monoid
   - [ ] Generator
-  - [ ] Coroutine
+  - [x] Signature
+  - [x] Argument
+  - [x] Parameter
+  - [x] Pure function
+  - [x] Lambda expression
+  - [x] Side effects
+  - [x] Closure
+  - [x] Partial application
+  - [x] Currying
+  - [x] Higher order
+  - [x] Recursion
+  - [x] Tail call optimisation
+  - [x] Callback
+  - [x] Listener
+  - [x] Composition
+  - [x] Pipe
+  - [x] Memoize
+  - [x] Wrapper
+  - [x] Functor
+  - [x] Coroutine
 
 ### Data structures
 
-  - [ ] Array
-  - [ ] Structure
-  - [ ] Record
-  - [ ] Enum
-  - [ ] Instance
-  - [ ] Object
-  - [ ] Collection
-  - [ ] Set
-  - [ ] Hash table
-  - [ ] Linked list
-  - [ ] Doubly list
   - [ ] Unrolled list
-  - [ ] Circular list
-  - [ ] Queue
-  - [ ] Stack
   - [ ] Deque
-  - [ ] Tree
-  - [ ] Graph
-  - [ ] Iterator
-  - [ ] Mutable state
-  - [ ] Immutable state
-  - [ ] Serialization
-  - [ ] String parsing
-  - [ ] JSON
   - [ ] JSON5
-  - [ ] YAML
+  - [x] Array
+  - [x] Structure
+  - [x] Record
+  - [x] Enum
+  - [x] Instance
+  - [x] Object
+  - [x] Collection
+  - [x] Set
+  - [x] Hash table
+  - [x] Linked list
+  - [x] Double linked list
+  - [x] Circular list
+  - [x] Queue
+  - [x] Stack
+  - [x] Tree
+  - [x] Graph
+  - [x] Iterator
+  - [x] Mutable state
+  - [x] Immutable state
+  - [x] Serialization
+  - [x] String parsing
+  - [x] JSON
+  - [x] YAML
 
 ### Networking
 
-  - [ ] DNS
-  - [ ] CDN
-  - [ ] CORS
-  - [ ] IPv4
-  - [ ] IPv6
-  - [ ] NAT
+  - [x] DNS
+  - [x] CDN
+  - [x] CORS
+  - [x] IPv4
+  - [x] IPv6
+  - [x] NAT
   - [ ] URL
   - [ ] URN
   - [ ] URI
 
 ### Process and tools
 
-  - [ ] Compiler
-  - [ ] Just-in-time compilation
-  - [ ] Ahead-of-time compilation
-  - [ ] Transpiler
-  - [ ] Linter
-  - [ ] Polyfill
-  - [ ] Interpreter
-  - [ ] Linker
-  - [ ] Dynamic linking
-  - [ ] Static linking
-  - [ ] Runtime
-  - [ ] Virtual machine
+  - [x] Compiler
+  - [x] Just-in-time compilation
+  - [x] Ahead-of-time compilation
+  - [x] Transpiler
+  - [x] Linter
+  - [x] Polyfill
+  - [x] Interpreter
+  - [x] Linker
+  - [x] Dynamic linking
+  - [x] Static linking
+  - [x] Runtime
+  - [x] Virtual machine
   - [ ] Register-based VM
   - [ ] Stack-based VM
-  - [ ] Containerization
-  - [ ] Debugger
+  - [x] Containerization
+  - [x] Debugger
   - [ ] Tracing
-  - [ ] Garbage collection
-  - [ ] Refactoring
-  - [ ] Code review
-  - [ ] Exception
-  - [ ] Unittesting
-  - [ ] git
-  - [ ] Github
-  - [ ] Docker
-  - [ ] Kubernetes
-  - [ ] GCC
-  - [ ] LLVM
+  - [x] Garbage collection
+  - [x] Refactoring
+  - [x] Code review
+  - [x] Exception
+  - [x] Unit-testing
+  - [x] git
+  - [x] Github
+  - [x] Docker
+  - [x] Kubernetes
+  - [x] GCC
+  - [x] LLVM
 
 ### Antipatterns
 
-  - [ ] Magic numbers
+  - [x] Magic numbers
   - [ ] Hard code
   - [ ] Soft code
-  - [ ] Cryptic code
+  - [x] Cryptic code
   - [ ] Improbability factor
-  - [ ] Accidental complexity
+  - [x] Accidental complexity
   - [ ] Action at a distance
-  - [ ] Spaghetti
-  - [ ] Silver bullet
+  - [x] Spaghetti
+  - [x] Silver bullet
   - [ ] Not invented here
-  - [ ] Dead code
-  - [ ] Unreachable code
-  - [ ] Duplicate code
-  - [ ] Premature optimization
-  - [ ] Micro-optimization
-  - [ ] Nested loops
-  - [ ] Long method/function/procedure
-  - [ ] Long inheritance
-  - [ ] Large class/file
-  - [ ] Too many parameters
-  - [ ] Pass-through parameters
+  - [x] Dead code
+  - [x] Unreachable code
+  - [x] Duplicate code
+  - [x] Premature optimization
+  - [x] Micro-optimization
+  - [x] Nested loops
+  - [x] Long method/function/procedure
+  - [x] Long inheritance
+  - [x] Large class/file
+  - [x] Too many parameters
+  - [x] Pass-through parameters
   - [ ] Accumulate and fire
-  - [ ] Use switch/case
-  - [ ] Temporary field
-  - [ ] Handle object as instances and hashes at the same time
-  - [ ] Use fields instead of arguments
+  - [x] Use switch/case
+  - [x] Temporary field
+  - [x] Use fields instead of arguments
   - [ ] Data clump
   - [ ] Feature envy
-  - [ ] Monkey patch
+  - [x] Monkey patch
   - [ ] Yo-yo problem
 
 ### Runtimes and virtual machines
 
-  - [ ] Bytecode
-  - [ ] V8
+  - [x] Bytecode
+  - [x] V8
   - [ ] VJM
   - [ ] CLR
-  - [ ] Mono
+  - [x] Mono
 
 ### Operating systems
 
-  - [ ] Interrupts
-  - [ ] Drivers
-  - [ ] Kernel
+  - [x] Interrupts
+  - [x] Drivers
+  - [x] Kernel
   - [ ] Ring
-  - [ ] Virtual memory
-  - [ ] File system
-  - [ ] Linux
-  - [ ] Unix
-  - [ ] BSD
-  - [ ] MacOS
-  - [ ] Windows
-  - [ ] Real-time OS
-  - [ ] Embedded OS
+  - [x] Virtual memory
+  - [x] File system
+  - [x] Linux
+  - [x] Unix
+  - [x] BSD
+  - [x] MacOS
+  - [x] Windows
+  - [x] Real-time OS
+  - [x] Embedded OS
 
 ### - Standards
 
-  - ASCII
-  - Escape sequence
-  - RFC
-  - IETF
-  - IANA
-  - IEEE
-  - Base64
-  - ECMA
-  - ICANN
-  - ISO
-  - MIME
-  - OWASP
-  - UTF-8
-  - W3C
-  - ODMG
+  - [x] ASCII
+  - [x] Escape sequence
+  - [ ] RFC
+  - [ ] IETF
+  - [ ] IANA
+  - [ ] IEEE
+  - [x] Base64
+  - [ ] ECMA
+  - [ ] ICANN
+  - [x] ISO
+  - [x] MIME
+  - [x] OWASP
+  - [x] UTF-8
+  - [x] W3C
+  - [ ] ODMG
 
 ## Multi-paradigm programming
 
 ### Theory
 
-  - [ ] Procedural programming
-  - [ ] Imperative programming
-  - [ ] Structured programming
-  - [ ] Non-structured programming
-  - [ ] Functional programming
-  - [ ] Prototype-based programming
-  - [ ] Object-oriented programming
+  - [x] Procedural programming
+  - [x] Imperative programming
+  - [x] Structured programming
+  - [x] Non-structured programming
+  - [x] Functional programming
+  - [x] Prototype-based programming
+  - [x] Object-oriented programming
   - [ ] Object-based programming
   - [ ] Generic programming
   - [ ] Concurrent computing
@@ -287,37 +285,37 @@ updated: 2024.07.09 08:33
   - [ ] Reactive programming
   - [ ] Functional-reactive (FRP)
   - [ ] Automata-based programming
-  - [ ] Domain-specific languages
-  - [ ] Multi-paradigm programming
-  - [ ] Metaprogramming
+  - [x] Domain-specific languages
+  - [x] Multi-paradigm programming
+  - [x] Metaprogramming
   - [ ] Actor model
-  - [ ] Lambda calculus
-  - [ ] Black box
-  - [ ] Information hiding
+  - [x] Lambda calculus
+  - [x] Black box
+  - [x] Information hiding
   - [ ] Aspect-oriented programming
-  - [ ] Anemic domain model
-  - [ ] Class composition
+  - [x] Anemic domain model
+  - [x] Class composition
 
 ### OOP basics
 
-  - [ ] Constructor
-  - [ ] Operator `new`
-  - [ ] Static method
-  - [ ] Method
-  - [ ] Async method
-  - [ ] Getters, Setters
-  - [ ] Public fields
-  - [ ] Private fields
-  - [ ] Field declarations
-  - [ ] Inheritance
-  - [ ] Parent class
-  - [ ] Polymorphism
-  - [ ] Abstract class
-  - [ ] Interface
-  - [ ] Encapsulation
+  - [x] Constructor
+  - [x] Operator `new`
+  - [x] Static method
+  - [x] Method
+  - [x] Async method
+  - [x] Getters, Setters
+  - [x] Public fields
+  - [x] Private fields
+  - [x] Field declarations
+  - [x] Inheritance
+  - [x] Parent class
+  - [x] Polymorphism
+  - [x] Abstract class
+  - [x] Interface
+  - [x] Encapsulation
   - [ ] Hidden class
   - [ ] Object form
-  - [ ] Instance
+  - [x] Instance
   - [ ] Introspection
   - [ ] Reflection
   - [ ] The diamond problem
@@ -335,105 +333,105 @@ updated: 2024.07.09 08:33
 
 ### SOLID
 
-  - [ ] Single-responsibility principle (SRP)
-  - [ ] Open–closed principle (OCP)
-  - [ ] Liskov substitution principle (LSP)
-  - [ ] Interface segregation principle (ISP)
-  - [ ] Dependency inversion principle (DIP)
+  - [x] Single-responsibility principle (SRP)
+  - [x] Open–closed principle (OCP)
+  - [x] Liskov substitution principle (LSP)
+  - [x] Interface segregation principle (ISP)
+  - [x] Dependency inversion principle (DIP)
 
 ### Patterns
 
-  - [ ] Singleton
-  - [ ] Factory Method
-  - [ ] Abstract Factory
-  - [ ] Adapter
-  - [ ] Observer
-  - [ ] Strategy
-  - [ ] Facade
-  - [ ] Proxy
-  - [ ] Chain of Responsibility
-  - [ ] Command
-  - [ ] Iterator
-  - [ ] State
-  - [ ] Bridge
-  - [ ] Builder
-  - [ ] Prototype
-  - [ ] Composite
-  - [ ] Decorator
-  - [ ] Flyweight
-  - [ ] Mediator
-  - [ ] Memento
-  - [ ] Template Method
-  - [ ] Visitor
-  - [ ] Reactor
-  - [ ] Active object
-  - [ ] Delegation
+  - [ ] [[Abstract Factory pattern]]
+  - [ ] [[Active object pattern]]
+  - [ ] [[Adapter pattern]]
+  - [ ] [[Bridge pattern]]
+  - [ ] [[Builder pattern]]
+  - [ ] [[Chain of Responsibility pattern]]
+  - [ ] [[Command pattern]]
+  - [ ] [[Composite pattern]]
+  - [ ] [[Decorator pattern]]
+  - [ ] [[Delegation pattern]]
+  - [ ] [[Facade pattern]]
+  - [ ] [[Factory Method pattern]]
+  - [ ] [[Flyweight pattern]]
+  - [ ] [[Iterator pattern]]
+  - [ ] [[Mediator pattern]]
+  - [ ] [[Memento pattern]]
+  - [ ] [[Observer pattern]]
+  - [ ] [[Prototype pattern]]
+  - [ ] [[Proxy pattern]]
+  - [ ] [[Reactor pattern]]
+  - [ ] [[State pattern]]
+  - [ ] [[Strategy pattern]]
+  - [ ] [[Template Method pattern]]
+  - [ ] [[Visitor pattern]]
+  - [ ] [[Singleton pattern]]]]
 
 ## Architecture
 
 ### Application structure
 
-- [ ] Modularity
-- [ ] Components
-- [ ] Directories
+- [x] Modularity
+- [x] Components
+- [x] Directories
 - [ ] GRASP
-- [ ] SOLID
-- [ ] GoF patterns
+- [x] SOLID
+- [x] GoF patterns
 - [ ] CQS
-- [ ] Leaking abstractions
-- [ ] Multiparadigm code
-- [ ] Contract programming
-- [ ] Platform-agnostic
-- [ ] Transport-agnostic
-- [ ] Framework-agnostic
-- [ ] Code coverage
-- [ ] Cohesion
-- [ ] Coupling
-- [ ] Cyclomatic complexity
-- [ ] Reliability
-- [ ] Quality
-- [ ] Availability
-- [ ] Flexibility
-- [ ] Law of Demeter (LoD)
+- [x] Leaking abstractions
+- [x] Multiparadigm code
+- [x] Contract programming
+- [x] Platform-agnostic
+- [x] Transport-agnostic
+- [x] Framework-agnostic
+- [x] Code coverage
+- [x] Cohesion
+- [x] Coupling
+- [x] Cyclomatic complexity
+- [x] Reliability
+- [x] Quality
+- [x] Availability
+- [x] Flexibility
+- [x] [[Law of Demeter]]
 
 ### Application architecture
 
-- [ ] Isolation between layer
-- [ ] Domain-specific language (DSL)
-- [ ] System vs applied code
-- [ ] Multilayer approach
+- [x] Isolation between layer
+- [x] Domain-specific language (DSL)
+- [x] System vs applied code
+- [x] Multilayer approach
 - [ ] Hexagonal architecture
-- [ ] Separation of concerns (SoC)
-- [ ] Metaprogramming
-- [ ] Inversion of control (IoC)
-- [ ] Dependency injection (DI)
+- [x] Separation of concerns (SoC)
+- [x] Metaprogramming
+- [x] Inversion of control (IoC)
+- [x] Dependency injection (DI)
 - [ ] Clean architecture
-- [ ] Domain-driven design (DDD)
-- [ ] Pub/sub
-- [ ] Message brocker
+- [x] Domain-driven design (DDD)
+- [ ] [[Pub-Sub]]
+- [x] Message brocker
 - [ ] Agent
-- [ ] Service locator
-- [ ] Message Queue (MQ)
-- [ ] CQRS
-- [ ] Event sourcing
+- [x] Service locator
+- [x] Message Queue (MQ)
+- [x] CQRS
+- [x] Event sourcing
 - [ ] E-R data modeling
 - [ ] Entity-relationship diagram
 - [ ] IDEF1X
 - [ ] UML
 - [ ] Work breakdown structure
-- [ ] Budget estimation
+- [x] Budget estimation
 - [ ] Distributed systems
 - [ ] High-intensive computing
-- [ ] Load balancing
-- [ ] Gateways
+- [x] Load balancing
+- [x] Gateways
 - [ ] On-premises
-- [ ] IaaS
+- [x] IaaS
 - [ ] PaaS
 - [ ] SaaS
 - [ ] FaaS clouds
-- [ ] Serverless
-- [ ] Vendor lock-in
-- [ ] Bus factor
+- [x] Serverless
+- [x] Vendor lock-in
+- [x] Bus factor
 
 ### Solution architecture
 
@@ -446,86 +444,87 @@ updated: 2024.07.09 08:33
 - [ ] Solution components
 - [ ] Risk assessment
 - [ ] Non Functional Requirements (NFR)
-- [ ] Clouds
+- [x] Clouds
 - [ ] BPMN
-- [ ] Low-code
-- [ ] No-code
+- [x] Low-code
+- [x] No-code
 - [ ] Metric
 - [ ] Metric abuse
-- [ ] ACID
-- [ ] CAP theorem
-- [ ] Single source of truth (SSOT)
+- [x] [[ACID]]
+- [x] [[CAP theorem]]
+- [x] Single source of truth (SSOT)
 
 ### Enterprise architecture
 
-- [ ] Understanding business needs
+- [x] Understanding business needs
 - [ ] Enterprise strategy
-- [ ] Integration with subsystems
+- [x] Integration with subsystems
 - [ ] Enterprise vision
 - [ ] Enterprise capabilities
-- [ ] Project scope
+- [x] Project scope
 - [ ] Enterprise service bus
-- [ ] Service-oriented architecture
-- [ ] Microservices
-- [ ] Process choreography
-- [ ] Service orchestration
-- [ ] Data warehouse
+- [x] Service-oriented architecture
+- [x] Microservices
+- [x] Process choreography [[Orchestration VS Choreography]]
+- [x] Service orchestration
+- [x] Data [[Warehouse]]
 - [ ] Business Intelligence
 - [ ] OLAP
 - [ ] OLTP
-- [ ] Conways Law
+- [x] Conways Law
 - [ ] Quality assurance
 - [ ] Engineering Hygiene
 
 ## Asynchronous programming
 
-- [ ] Theory
-- [ ] Event loop
-- [ ] `try..catch`
-- [ ] Non-blocking
-- [ ] Async I/O
-- [ ] Thread pool
+### Theory
+
+- [x] Event loop
+- [x] `try..catch`
+- [x] Non-blocking
+- [x] Async I/O
+- [x] Thread pool
 - [ ] Pattern Reactor
 - [ ] CAS operations
 - [ ] epoll
 - [ ] kqueue
 - [ ] Completion ports
 - [ ] Event ports
-- [ ] libuv
-- [ ] Race conditions
-- [ ] Dead locks
-- [ ] Live locks
-- [ ] Concurrent programming
-- [ ] Parallel programming
+- [x] libuv
+- [x] [[Race condition]]
+- [ ] [[Dead lock]]
+- [ ] [[Live lock]]
+- [x] Concurrent programming
+- [x] Parallel programming
 - [ ] Actor Model
 - [ ] Thread
 - [ ] Process
 
 ### Async contracts
 
-  - [ ] Callbacks
-  - [ ] Callback-last-error-first
-  - [ ] Thenable
-  - [ ] Promise
-  - [ ] Async/await
+  - [x] Callbacks
+  - [x] Callback-last-error-first
+  - [x] [[Thenable]]
+  - [x] Promise
+  - [x] Async/await
   - [ ] Future
   - [ ] Deferred
   - [ ] Sync generator
   - [ ] Async Generator
   - [ ] Async Iterator
-  - [ ] Event
-  - [ ] Coroutine
-  - [ ] Goroutine
-  - [ ] Signal
-  - [ ] Stream
-  - [ ] Chain of responsibility
-  - [ ] Middleware
-  - [ ] Locks
+  - [x] Event
+  - [x] Coroutine
+  - [x] Goroutine
+  - [x] Signal
+  - [x] Stream
+  - [x] Chain of responsibility
+  - [x] Middleware
+  - [x] Locks
 
 ### Async adapters and utils
 
   - [ ] callbackify
-  - [ ] promisify
+  - [x] promisify
   - [ ] asyncify
   - [ ] Callbacks compose
   - [ ] Async compose
@@ -534,29 +533,29 @@ updated: 2024.07.09 08:33
 
   - [ ] EventEmitter
   - [ ] Observable/Observer
-  - [ ] Readable
-  - [ ] Writable
-  - [ ] Transform
+  - [x] Readable. See [[Node Streams]]
+  - [x] Writable.See [[Node Streams]]
+  - [x] Transform. See [[Node Streams]]
   - [ ] Async Pool
   - [ ] Async Queue
   - [ ] Async Collector
-  - [ ] Semaphore
+  - [ ] [[Semaphore]]
   - [ ] Mutex
-  - [ ] Spin Lock
+  - [ ] [[Spinlock]]
 
 ### JavaScript & Node.js specific
 
-  - [ ] Timers
-  - [ ] `setImmediate`
-  - [ ] `nextTick`
-  - [ ] AbortController
-  - [ ] AbortSignal
-  - [ ] Promise unhandled rejection
+  - [x] Timers
+  - [x] `setImmediate`
+  - [x] `nextTick`
+  - [x] [[Abort controller]]t
+  - [x] [[Abort controller|AbortSignal]]
+  - [x] Promise unhandled rejection
   - [ ] Promise double resolve
   - [ ] Atomics
-  - [ ] High resolution clock
-  - [ ] Callback hell
-  - [ ] Promise hell
+  - [ ] High resolution clock. See [[Monotonic clock]]
+  - [x] [[Callback hell]]
+  - [x] Promise hell
   - [ ] ref() and unref()
   - [ ] Error handling in async code
   - [ ] Better stack traces with return await
@@ -567,10 +566,10 @@ updated: 2024.07.09 08:33
 ### Techniques
 
   - [ ] Async.js library
-  - [ ] RxJS library
-  - [ ] Promise.all
-  - [ ] Promise.allSettled
-  - [ ] Promise.race
+  - [x] RxJS library
+  - [x] [[Promise.all]]
+  - [x] [[Promise.allSettled]]
+  - [x] [[Promise.race vs Promise.all vs Promise.allSettled|Promise.race]]
   - [ ] Promise.any
   - [ ] Web Locks API
   - [ ] IPC
@@ -581,175 +580,140 @@ updated: 2024.07.09 08:33
 
 ### Language
 
-  - [ ] `Object`
-  - [ ] `Function`
-  - [ ] `Boolean`
-  - [ ] `Number`
-  - [ ] `BigInt`
-  - [ ] `String`
-  - [ ] `Symbol`
-  - [ ] `Infinity`
-  - [ ] `NaN`
-  - [ ] `undefined`
-  - [ ] `null`
-  - [ ] `this`
-  - [ ] `instanceof`
-  - [ ] `…spread`
-  - [ ] `…rest`
-  - [ ] `typeof`
-  - [ ] Destructuring
-  - [ ] Generators
-  - [ ] Iterators
+  - [x] `Object`
+  - [x] `Function`
+  - [x] `Boolean`
+  - [x] `Number`
+  - [x] `BigInt`
+  - [x] `String`
+  - [x] `Symbol`
+  - [x] `Infinity`
+  - [x] `NaN`
+  - [x] `undefined`
+  - [x] `null`
+  - [x] `this`
+  - [x] `instanceof`
+  - [x] `…spread`
+  - [x] `…rest`
+  - [x] `typeof`
+  - [x] Destructuring
+  - [x] Generators
+  - [x] Iterators
   - [ ] Async generator
   - [ ] Async iterator
-  - [ ] Chaining
-  - [ ] Optional chaining
-  - [ ] IIFE
+  - [x] Chaining
+  - [x] Optional chaining
+  - [x] IIFE
   - [ ] Async IIFE
-  - [ ] `global`
-  - [ ] `globalThis`
-  - [ ] `window`
-- [ ] Getters and setters
-  - [ ] `__proto__`
-  - [ ] `prototype`
-  - [ ] Equality operators
-  - [ ] Logical operators
-  - [ ] Logical Assignment
-  - [ ] Bitwise operators
-  - [ ] Ternary operator
-  - [ ] `void`
-  - [ ] `yield`
-  - [ ] `await`
-  - [ ] Template literal
-  - [ ] Strict mode
-  - [ ] Hoisting
-  - [ ] `delete`
-  - [ ] `in`
-  - [ ] `super`
-  - [ ] `eval`
-  - [ ] `static`
-  - [ ] `Number.parseInt`
-  - [ ] `Number.parseFloat`
+  - [x] `global`
+  - [x] `globalThis`
+  - [x] `window`
+  - [x] Getters and setters
+  - [x] `__proto__`
+  - [x] `prototype`
+  - [x] Equality operators
+  - [x] Logical operators
+  - [x] Logical Assignment
+  - [x] Bitwise operators
+  - [x] Ternary operator
+  - [x] `void`
+  - [x] `yield`
+  - [x] `await`
+  - [x] Template literal
+  - [x] Strict mode
+  - [x] Hoisting
+  - [x] `delete`
+  - [x] `in`
+  - [x] `super`
+  - [x] `eval`
+  - [x] `static`
+  - [x] `Number.parseInt`
+  - [x] `Number.parseFloat`
   - [ ] Property descriptors
   - [ ] Sealing properties
   - [ ] Freezing properties
   - [ ] Computed properties
-  - [ ] Instance class fields
-  - [ ] Static class fields
-  - [ ] Private class fields
-  - [ ] Private class methods
-
-### Statements
-
-  - [ ] `if`
-  - [ ] `while`
-  - [ ] `do..while`
-  - [ ] `for`
-  - [ ] `for..in`
-  - [ ] `for..of`
-  - [ ] `for await`
-  - [ ] `throw`
-  - [ ] `break`
-  - [ ] `continue`
-  - [ ] `import`
-  - [ ] `export`
-  - [ ] `label`
-  - [ ] `try..catch`
-  - [ ] `switch`
-  - [ ] `class`
-  - [ ] `extends`
-  - [ ] `with`
-  - [ ] `new`
-
-### Functions
-
-  - [ ] Arrow function
-  - [ ] Async function
-  - [ ] Function declaration
-  - [ ] Function expression
-  - [ ] Default parameters
-  - [ ] Functional object
-  - [ ] `Function.prototype.call`
-  - [ ] `Function.prototype.bind`
-  - [ ] `Function.prototype.apply`
-  - [ ] `return`
+  - [x] Instance class fields
+  - [x] Static class fields
+  - [x] Private class fields
+  - [x] Private class methods
 
 ### Data structures
 
-  - [ ] `Array`
-  - [ ] `Map`
-  - [ ] `Set`
-  - [ ] `WeakMap`
-  - [ ] `WeakSet`
+  - [x] `Array`
+  - [x] `Map`
+  - [x] `Set`
+  - [x] `WeakMap`
+  - [x] `WeakSet`
   - [ ] Typed arrays
   - [ ] Mixins
-  - [ ] `Object.assign`
+  - [x] `Object.assign`
 
 ### Standard classes and namespaces
 
   - [ ] `Proxy`
-  - [ ] `RegExp`
-  - [ ] `Date`
-  - [ ] `Math`
+  - [x] `RegExp`
+  - [x] `Date`
+  - [x] `Math`
   - [ ] `Reflect`
-  - [ ] `Error`
+  - [x] `Error`
   - [ ] `Atomics`
-  - [ ] `JSON`
-  - [ ] `WeakRef`
+  - [x] `JSON`
+  - [x] `WeakRef`
   - [ ] `FinalizationRegistry`
   - [ ] `Intl`
-  - [ ] `Promise`
-  - [ ] `console`
+  - [x] `Promise`
+  - [x] `console`
   - [ ] Timers
 
 ### Infrastructure
 
-  - [ ] V8
-  - [ ] Node.js
-  - [ ] npm
-  - [ ] prettier
-  - [ ] MDN
-  - [ ] TC39
+  - [x] V8
+  - [x] Node.js
+  - [x] npm
+  - [x] prettier
+  - [x] MDN
+  - [x] TC39
 
 ## Node.js and backend
 
 ### Internals and concepts
 
   - [ ] Strong and weak sides of node.js
-  - [ ] Stateful and stateless servers
-  - [ ] Nonblocking I/O and blocking code
+  - [x] Stateful and stateless servers
+  - [x] Nonblocking I/O and blocking code
   - [ ] Event loop phases
-  - [ ] Event loop microtasks and macrotasks
-  - [ ] Garbage collection
+  - [x] [[micro-task vs macro-task|Event loop microtasks and macrotasks]]
+  - [x] Garbage collection
   - [ ] Node.js LTS schedule
-  - [ ] I/O-bound, CPU-bound, memory-bound tasks
-  - [ ] Interactive applications (close to real-time)
+  - [x] [[CPU-RAM-IO intensive|I/O-bound, CPU-bound, memory-bound tasks]]
+  - [x] Interactive applications (close to real-time)
 
 ### Modularity, layers and dependencies
 
-  - [ ] CommonJS modules
-  - [ ] ECMAScript modules
+  - [x] CommonJS modules
+  - [x] ECMAScript modules
   - [ ] Module `node:module`
   - [ ] Caching in CJS and ESM
-  - [ ] Modules as singletons
+  - [x] [[Singleton in nodejs|Modules as singletons]]
   - [ ] Contexts and scripts module `node:vm`
-  - [ ] Dependencies: `npm`, `node_modules`
-  - [ ] Files `package.json`, `package-lock.json`
+  - [x] Dependencies: `npm`, `node_modules`
+  - [x] Files `package.json`, `package-lock.json`
   - [ ] Module-based permissions model
   - [ ] Isolation with modularity
-  - [ ] Dependency injection
+  - [x] Dependency injection
   - [ ] DI containers
-  - [ ] Coupling and cohesion
-  - [ ] Framework agnostic approach
+  - [x] Coupling and cohesion
+  - [x] Framework agnostic approach
 
 ### Environment
 
-  - [ ] Command line arguments
-  - [ ] Node.js CLI
+  - [x] Command line arguments
+  - [x] Node.js CLI
   - [ ] Process-based permissions
-  - [ ] Graceful shutdown
+  - [x] Graceful shutdown
   - [ ] Clustering
-  - [ ] Watch filesystem changes with --watch
+  - [x] [[Flag --watch|Watch filesystem changes with --watch]]
 
 ### Internal API
 
@@ -794,7 +758,7 @@ updated: 2024.07.09 08:33
   - [ ] UDP
   - [ ] TLS
   - [ ] Websocket
-  - [ ] SSE
+  - [x] [[Server-sent events]]
   - [ ] HTTP/3 (QUIC)
   - [ ] Long polling
   - [ ] REST
@@ -951,28 +915,28 @@ updated: 2024.07.09 08:33
 
 ### Engines
 
-  - [ ] PostgreSQL
-  - [ ] Oracle
-  - [ ] MySQL
-  - [ ] MariaDB
-  - [ ] MS SQL Server
-  - [ ] Redis
-  - [ ] Rabbit
-  - [ ] MongoDB
+  - [x] PostgreSQL
+  - [x] Oracle
+  - [x] MySQL
+  - [x] MariaDB
+  - [x] MS SQL Server
+  - [x] Redis
+  - [x] Rabbit
+  - [x] MongoDB
   - [ ] Memcached
   - [ ] Riak
   - [ ] DB2
-  - [ ] SQLite
-  - [ ] DynamoDB
+  - [x] SQLite
+  - [x] DynamoDB
   - [ ] Firebase
 
 ### Data engineering
 
-  - [ ] Data warehousing
+  - [x] [[Warehouse|Data warehousing]]
   - [ ] Business intelligence
-  - [ ] Big data
+  - [x] Big data
   - [ ] Data analysis
   - [ ] AI tools
-  - [ ] Cloud databases
+  - [x] Cloud databases
   - [ ] Data Visualization
 > [!INFO] See
