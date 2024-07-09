@@ -1,6 +1,6 @@
 ---
 created: 2024.07.09 05:05
-updated: 2024.07.09 05:13
+updated: 2024.07.09 05:16
 ---
 
 #note #health
@@ -31,3 +31,4 @@ updated: 2024.07.09 05:13
 - **Kraków**, WałowaMed, ul. Wałowa 11, tel. 696 082 139
 
 > [!INFO] See
+> <https://www.nfz-krakow.pl/dla-pacjenta/profiaktyka-/programy-profilaktyczne/programy-profilaktyki-raka-piersi/>
