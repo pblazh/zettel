@@ -1,9 +1,11 @@
 ---
 created: 2024.07.10 09:00
 updated: 2024.07.10 09:36
+aliases:
+  - QR
 ---
 
-#note
+#note #programming
 
 # QR code
 
