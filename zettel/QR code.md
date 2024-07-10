@@ -1,0 +1,27 @@
+---
+created: 2024.07.10 09:00
+updated: 2024.07.10 09:36
+---
+
+#note
+
+# QR code
+
+A QR code is a type of matrix barcode that can be scanned using a smartphone camera to access information or websites. It uses [[Reed–Solomon error correction]] algorithm. Blocks of information are interleaved so physical damage do not destroy a block completely.
+
+## Supports data encoding
+
+- numeric up to 7089 characters
+- Alphanumeric up to 4296
+- Byte encoding up to 2953
+- Kanj up to 1817
+
+## And levels of errors correcting
+
+- Level L (Low):7% of data bytes can be restored.
+- Level M (Medium):15% of data bytes can be restored.
+- Level Q (Quartile):25% of data bytes can be restored.
+- Level H (High):30% of data bytes can be restored.
+
+
+> [!INFO] See
