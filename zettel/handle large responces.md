@@ -1,6 +1,6 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.08 11:37
+updated: 2024.07.10 01:13
 review: 3 days
 ---
 
@@ -11,7 +11,8 @@ review: 3 days
 By implement pagination or streaming techniques.
 
 - Data chunking
-- [[Node Streams]]
+- [[Web streams]]
+- [[Node streams]]
 - [[WebSocket]]
 - [[Server-sent events]]
 

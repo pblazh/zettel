@@ -1,6 +1,6 @@
 ---
 created: 2024.07.10 09:00
-updated: 2024.07.10 09:36
+updated: 2024.07.10 12:24
 aliases:
   - QR
 ---
@@ -13,10 +13,10 @@ A QR code is a type of matrix barcode that can be scanned using a smartphone cam
 
 ## Supports data encoding
 
-- numeric up to 7089 characters
-- Alphanumeric up to 4296
-- Byte encoding up to 2953
-- Kanj up to 1817
+- **Numeric** up to 7089 characters
+- **Alphanumeric** up to 4296 characters
+- **Byte** up to 2953 characters
+- **Kanj** up to 1817 characters
 
 ## And levels of errors correcting
 

@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: []
 created: 2024.06.29 04:54
-updated: 2024.07.09 05:00
+updated: 2024.07.10 01:14
 ---
 
 #note #job-interview
@@ -80,6 +80,7 @@ updated: 2024.07.09 05:00
 # Asynchronous programming
 
 - [?] [[Node workers under the hood|What is worker threads under the hood of Nodejs]]
+- [!] [[Async iteration protocol|What is Async iteration protocol?]]
 - [ ] How to detect blocked event loop. How to block even look?
 - [ ] How can we handle a blocked event loop to exit the blocking state from the same process?
 - [ ] What are async generators and iterators, how do they work, and what are their use cases?
@@ -93,7 +94,7 @@ updated: 2024.07.09 05:00
 - [ ] How can we measure I/O operations performance and resource usage?
 - [ ] What are `process.hrtime` and `process.hrtime.bigint()`, and what is the difference?
 - [ ] Tell us about the following Node API: `const { performance } = require('node:perf_hooks');`
-- [ ] How can we efficiently handle asynchronous API requests at the client side that return large amounts of data?
+- [x] [[handle large responces|How can we efficiently handle asynchronous API requests at the client side that return large amounts of data?]]
 - [x] [[handle large responces|How can we efficiently handle API requests at the server side that return large amounts of data asynchronously?]]
 - [ ] How can we ensure state isolation between different asynchronous requests in a single Node process?
 - [ ] What is CLS (continuation local storage), and do we have a modern substitution for this async technique in Node?
@@ -162,7 +163,7 @@ updated: 2024.07.09 05:00
 - [ ] How can we implement a priority queue for async tasks?
 - [ ] How can we use async functions with file system operations?
 - [ ] How can we ensure atomicity in async operations and what for?
-- [x] What are the trade-offs between using `Promise` and `async/await`?
+- [ ] What are the trade-offs between using `Promise` and `async/await`?
 - [ ] What is the difference between simple async programming and the RxJS approach?
 - [ ] What are async collections and how can they improve developer experience?
 - [x] [[Throttling vs debouncing|What are throttling and debouncing in the context of asynchronous programming?]]
@@ -230,10 +231,10 @@ updated: 2024.07.09 05:00
 - [ ] How to build a flame graph?
 - [ ] Tell us about ALPN and SNI and their support in the node.
 - [ ] How to implement automatic process reboot using native tools when the code changes?
-- [ ] Why do we need a module called a module, namely `node:module`?
+- [x] [[Module module|Why do we need a module called a module, namely node:module?]]
 - [ ] How to work with self-signed SSL certificates? And what are the limitations of their use?
 - [ ] Why is there a Web Crypto API in Node and what is the difference with `node:crypto`?
-- [ ] Why does Node have a Web Streams API and what is the difference with `node:stream`?
+- [x] [[Web streams|Why does Node have a Web Streams API and what is the difference with node:stream?]]
 - [ ] What are classes for `Blob`and `File`from `node:buffer`?
 - [ ] What is the difference between the access rights models `module-based`and `process-based`the ?
 - [ ] What and why was deprecated in `node:async_hooks`?

@@ -533,9 +533,9 @@ updated: 2024.07.09 04:37
 
   - [x] [[EventEmitter]]
   - [ ] [[Observer|Observable/Observer]]
-  - [x] Readable. See [[Node Streams]]
-  - [x] Writable.See [[Node Streams]]
-  - [x] Transform. See [[Node Streams]]
+  - [x] Readable. See [[Node streams]]
+  - [x] Writable.See [[Node streams]]
+  - [x] Transform. See [[Node streams]]
   - [ ] Async Pool
   - [ ] Async Queue
   - [ ] Async Collector

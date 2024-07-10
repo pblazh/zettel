@@ -1,6 +1,6 @@
 ---
 created: 2024.07.08 11:16
-updated: 2024.07.08 11:35
+updated: 2024.07.10 01:10
 ---
 
 #note
@@ -26,7 +26,7 @@ readableStream.push('ping!')
 readableStream.push('pong!')
 ```
 
-The preferred way to read a stream is an [[async for loop]]
+The preferred way to read a stream is an [[Async iteration protocol]]
 
 ```javaScript
 import * as fs from 'fs';
