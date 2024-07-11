@@ -1,6 +1,6 @@
 ---
 created: 2024.06.14 08:45
-updated: 2024.06.24 07:16
+updated: 2024.07.11 12:00
 ---
 
 #note
@@ -15,6 +15,7 @@ updated: 2024.06.24 07:16
 		- steganography
 		- requests encryption
 		- fingerprinting SEON + inhouse
+		The biggest challenge was request signing and key rotations as keys has to be secretly delivered to the client
 - **Led the Development of a Web KYC Framework for Organisational Use**
 	- Created a framework that enabled web applications to record user videos and photos using a camera, ensuring output quality and liveness through the use of TensorFlow models, OpenCV, and proprietary algorithms.
 	- This framework proved to save six-figure euros per month for Revolut.

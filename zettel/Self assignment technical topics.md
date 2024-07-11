@@ -352,7 +352,7 @@ updated: 2024.07.09 04:37
   - [ ] [[Decorator pattern]]
   - [ ] [[Delegation pattern]]
   - [ ] [[Facade pattern]]
-  - [ ] [[Factory Method pattern]]
+  - [ ] [[Factory method pattern]]
   - [ ] [[Flyweight pattern]]
   - [ ] [[Iterator pattern]]
   - [ ] [[Mediator pattern]]

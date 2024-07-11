@@ -1,6 +1,6 @@
 ---
-created: 2023.07.23_09:10:29
-updated: 2023.07.26_07:46:12
+created: 2023.07.28 08:32
+updated: 2024.07.11 08:44
 ---
 
 #note #programming #pattern
@@ -10,6 +10,7 @@ updated: 2023.07.26_07:46:12
 ## Creational
 
 - [[Factory pattern]]
+- [[Factory method pattern]]
 - [[Builder pattern]]
 - [[Singleton pattern]]
 

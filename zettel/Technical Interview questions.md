@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: []
 created: 2024.06.29 04:54
-updated: 2024.07.10 01:14
+updated: 2024.07.11 11:29
 ---
 
 #note #job-interview
@@ -22,8 +22,8 @@ updated: 2024.07.10 01:14
 - [ ] [[Async hook|What is `async hook`]]?
 - [ ] What is `npm link`?
 - [ ] What is `npm` `shrinkwrap` file?
-- [ ] What API does it implement `nodejs/undici`?
-- [ ] How to replace the node:domain API with a modern one?
+- [x] [[undici|What API does it implement nodejs undici?]]
+- [?] [[node domain api|How to replace the node:domain API with a modern one?]]
 - [ ] Provide best practices for error handling in asynchronous code.
 - [ ] How can vulnerabilities appear in node projects? Explain the choice of XSS, Path traversal, SQL injection, CSRF? How to protect yourself from them?
 - [ ] How is a race condition possible in asynchronous programming? And how to protect yourself from this?
