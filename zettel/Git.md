@@ -1,6 +1,6 @@
 ---
 created: 2023.12.20 06:47
-updated: 2024.03.26 04:59
+updated: 2024.07.11 03:42
 ---
 
 #note #hint #git
@@ -71,6 +71,7 @@ updated: 2024.03.26 04:59
 - **git checkout -b FIX origin/FIX** - create branch FIX and fetch data for ir from an origin
 - **git push origin FIX** - push branch into a server
 - **git push origin --delete FIX** - delete remote branch
+- **git push origin -u FIX** - push and update origin
 - **git rebase master** - rebase
 
 ## Bisect
