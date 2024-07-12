@@ -1,14 +1,37 @@
 ---
-created: 2024.07.12_15:41:44
-updated: 2024.07.12_15:41:44
+created: 2024.07.12 03:41
+updated: 2024.07.12 04:06
+aliases:
+  - JavaScript iterable protocol
 ---
 
-#note
+#note #javascript #programming
 
 # JavaScript iterator protocol is
-a way to define a sequence and potentially iterate over it.
+
+[[iterable protocol|JavaScript iterable protocol]] is an object with a method `[Symbol.iterator]` which returns an object conforming an [[iterator protocol]]
+
+It gives a way to define a sequence and potentially iterate over it.
 
 ```javaScript
+const iterator = {
+    value: 0,
 
+    next() {
+      this.value = Math.min(this.value + 1, 4);
+      return { done: this.value > 3, value: this.value };
+    },
+
+    [Symbol.iterator]() {
+      return this;
+    },
+  };
+
+  for (const item of iterator) {
+    console.log(item);
+  }
+
+```
 
 > [!INFO] See
+> [[Programming]]

@@ -1,6 +1,6 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.12 03:41
+updated: 2024.07.12 03:58
 ---
 
 #note #job-interview #javascript
@@ -11,21 +11,9 @@ Async generators and iterators are used in JavaScript to work with asynchronous 
 
 They are essential for handling asynchronous operations and enabling efficient data processing in JavaScript applications.
 
-Async iterator in an object which conforms to the async [[iterator protocol]].
+[[Async iterator]] in an object which conforms to the [[Async iterator protocol]].
 
-```javaScript
-class AsyncIterator {
-    private value = 0;
-    async next() {
-        this.value++;
-        return { done: value > 3, value: this.value }
-    }
-}
-const iter = new AsyncIterator()
-for await(value of iter){
-    console.log(value)
-}
-```
+Async generator is a [[Generator function]] which returns an [[Async iterator]]
 
 > [!INFO] See
 > [[Technical Interview questions]]

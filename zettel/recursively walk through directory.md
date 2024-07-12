@@ -7,7 +7,7 @@ updated: 2024.07.03 10:11
 
 # Recursively walk trough directory
 
-Walk over entries by using a [[generator function]] and a [[async for loop]]
+Walk over entries by using a [[Generator function]] and a [[async for loop]]
 
 ```javaScript
 
