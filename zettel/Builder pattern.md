@@ -1,9 +1,9 @@
 ---
-created: 2023.07.26_11:08:51
-updated: 2023.07.26_12:06:15
+created: 2023.07.28 08:32
+updated: 2024.07.12 09:08
 ---
 
-#note #programming #pattern
+#note #programming #pattern #CS
 
 # Builder pattern
 

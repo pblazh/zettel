@@ -1,9 +1,9 @@
 ---
 created: 2024.07.11 08:37
-updated: 2024.07.11 08:44
+updated: 2024.07.12 09:07
 ---
 
-#note #CS #pattern
+#note #CS #pattern #programming
 
 # Factory method pattern
 
