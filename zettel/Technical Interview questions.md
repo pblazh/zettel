@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: []
 created: 2024.06.29 04:54
-updated: 2024.07.11 11:29
+updated: 2024.07.12 03:17
 ---
 
 #note #job-interview
@@ -22,6 +22,7 @@ updated: 2024.07.11 11:29
 - [ ] [[Async hook|What is `async hook`]]?
 - [ ] What is `npm link`?
 - [ ] What is `npm` `shrinkwrap` file?
+- [x] [[ArrayBuffer|What is ArrayBuffer?]]
 - [x] [[undici|What API does it implement nodejs undici?]]
 - [?] [[node domain api|How to replace the node:domain API with a modern one?]]
 - [ ] Provide best practices for error handling in asynchronous code.
@@ -49,7 +50,7 @@ updated: 2024.07.11 11:29
 - [ ] How can all connections from the connection pool to the database leak and how to prevent this?
 - [ ] How do you organise the data access layer?
 - [ ] What is the advantage `async/await`of promises over callbacks in a node? Where is it impossible to do without callback?
-- [ ] What if you need different versions of `npm` dependencies in two parts of the same application?
+- [x] [[Npm dependencies|What if you need different versions of `npm` dependencies in two parts of the same application?]]
 - [ ] What Web APIs have appeared in the node recently and why are they being pulled there?
 - [ ] How to make business logic independent of the framework and the protocol through which requests come?
 - [ ] Why might we need queues inside the application and external MQ systems?
@@ -83,7 +84,7 @@ updated: 2024.07.11 11:29
 - [!] [[Async iteration protocol|What is Async iteration protocol?]]
 - [ ] How to detect blocked event loop. How to block even look?
 - [ ] How can we handle a blocked event loop to exit the blocking state from the same process?
-- [ ] What are async generators and iterators, how do they work, and what are their use cases?
+- [ ] [[Async generator|What are async generators and iterators, how do they work, and what are their use cases?]]
 - [ ] How do we handle errors in async code?
 - [ ] Which async abstraction supports the `captureRejections` flag, and what is it for?
 - [ ] How can we avoid losing steps in the stack trace and improve debugging and understanding of control flow using async/await?

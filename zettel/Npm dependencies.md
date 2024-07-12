@@ -1,0 +1,14 @@
+---
+created: 2024.07.04 09:21
+updated: 2024.07.12 03:11
+---
+
+#note #job-interview #javascript
+
+# What if you need different versions of `npm` dependencies in two parts of the same application?
+
+One solution is to use [[npm-shrinkwrap |npm-shrinkwrap.json]] file or `package-lock.json` to lock the dependency versions for each part of the application.
+
+
+> [!INFO] See
+> [[Technical Interview questions]]
