@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: []
 created: 2024.06.29 04:54
-updated: 2024.07.13 09:53
+updated: 2024.07.13 10:22
 ---
 
 #note #job-interview
@@ -50,7 +50,7 @@ updated: 2024.07.13 09:53
 - [ ] How can all connections from the connection pool to the database leak and how to prevent this?
 - [ ] How do you organise the data access layer?
 - [ ] What is the advantage `async/await`of promises over callbacks in a node? Where is it impossible to do without callback?
-- [x] [[Npm dependencies|What if you need different versions of `npm` dependencies in two parts of the same application?]]
+- [x] [[Npm dependencies|What if you need different versions of npm dependencies in two parts of the same application?]]
 - [ ] What Web APIs have appeared in the node recently and why are they being pulled there?
 - [ ] How to make business logic independent of the framework and the protocol through which requests come?
 - [ ] Why might we need queues inside the application and external MQ systems?
@@ -84,7 +84,7 @@ updated: 2024.07.13 09:53
 - [!] [[Async iteration protocol|What is Async iteration protocol?]]
 - [ ] How to detect blocked event loop. How to block even look?
 - [ ] How can we handle a blocked event loop to exit the blocking state from the same process?
-- [ ] [[Async generator|What are async generators and iterators, how do they work, and what are their use cases?]]
+- [x] [[Async generator|What are async generators and iterators, how do they work, and what are their use cases?]]
 - [ ] How do we handle errors in async code?
 - [ ] Which async abstraction supports the `captureRejections` flag, and what is it for?
 - [ ] How can we avoid losing steps in the stack trace and improve debugging and understanding of control flow using async/await?
@@ -111,7 +111,7 @@ updated: 2024.07.13 09:53
 - [ ] How can we ensure high availability in asynchronous applications?
 - [ ] How can we handle asynchronous operations that depend on each other (parallel and sequential executions)?
 - [ ] How can we shape async calls (e.g., to limit request flow to an API)?
-- [x] [[Observable|What abstractions implementing the `Observable` pattern do we have in JavaScript for backend and frontend?]]
+- [x] [[Observable|What abstractions implementing the Observable pattern do we have in JavaScript for backend and frontend?]]
 - [ ] Describe the `Signals` approach for reactive code.
 - [ ] Why are `Streams` useful to improve code semantics as a high-level abstraction?
 - [ ] What is back pressure?

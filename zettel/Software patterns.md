@@ -1,6 +1,6 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.07.13 08:59
+updated: 2024.07.13 10:22
 ---
 
 #note #programming #pattern
@@ -28,6 +28,7 @@ updated: 2024.07.13 08:59
 - [[State pattern]]
 - [[Strategy pattern]]
 - [[Observer pattern]] AKA [[Pub-Sub]]
+- [[Observable pattern]]
 - [[State machine]]
 
 > [!INFO] See
