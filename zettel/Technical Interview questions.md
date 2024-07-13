@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: []
 created: 2024.06.29 04:54
-updated: 2024.07.13 09:18
+updated: 2024.07.13 09:53
 ---
 
 #note #job-interview
@@ -111,7 +111,7 @@ updated: 2024.07.13 09:18
 - [ ] How can we ensure high availability in asynchronous applications?
 - [ ] How can we handle asynchronous operations that depend on each other (parallel and sequential executions)?
 - [ ] How can we shape async calls (e.g., to limit request flow to an API)?
-- [ ] What abstractions implementing the `Observable` pattern do we have in JavaScript for backend and frontend?
+- [x] [[Observable|What abstractions implementing the `Observable` pattern do we have in JavaScript for backend and frontend?]]
 - [ ] Describe the `Signals` approach for reactive code.
 - [ ] Why are `Streams` useful to improve code semantics as a high-level abstraction?
 - [ ] What is back pressure?

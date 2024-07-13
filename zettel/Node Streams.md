@@ -1,6 +1,6 @@
 ---
 created: 2024.07.08 11:16
-updated: 2024.07.10 01:10
+updated: 2024.07.13 09:55
 ---
 
 #note
@@ -162,5 +162,10 @@ pipeline(
   }
 );
 ```
+
+## Observable
+
+In some way they are close to the [[Observable pattern]] as readable streams support: **flatMap**, **take**, **drop** , **map**, **filter**, **reduce**, **every**, **tee**
+
 > [!INFO] See
 > [[Stream powered Node APIs]]

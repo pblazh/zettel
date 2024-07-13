@@ -1,0 +1,17 @@
+---
+created: 2024.07.04 09:21
+updated: 2024.07.13 09:54
+---
+
+#note #job-interview #javascript
+
+# What abstractions implementing the `Observable` pattern do we have in JavaScript for backend and frontend?
+
+[[Node streams#Observable|Node streams]] in some way is very close to observables
+
+There is a TC39 proposal in stage 1 forever.
+
+In JavaScript we have libraries like **RxJS** and **Bacon.js**.
+
+> [!INFO] See
+> [[Technical Interview questions]]
