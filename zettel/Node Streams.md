@@ -1,9 +1,10 @@
 ---
 created: 2024.07.08 11:16
-updated: 2024.07.13 09:55
+updated: 2024.07.13 10:40
+review: 2 weeks
 ---
 
-#note
+#note #CS #nodejs #programming
 
 # Streams in Node.js
 
