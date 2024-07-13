@@ -1,6 +1,6 @@
 ---
 created: 2024.07.12 03:56
-updated: 2024.07.12 04:01
+updated: 2024.07.13 09:32
 ---
 
 #note #programming #javascript
@@ -10,17 +10,40 @@ updated: 2024.07.12 04:01
 Generator function returns a Generator object which conforms to both the [[Iterable protocol]] and the [[Iterator protocol]].
 
 ```javaScript
-const foo = function* () {
-  yield 'a';
-  yield 'b';
-  yield 'c';
-};
-
-let str = '';
-for (const val of foo()) {
-  str = str + val;
+function* letters() {
+  yield "a";
+  yield "b";
+  yield "c";
 }
 
-console.log(str);
-// Expected output: "abc"
+function* numbers() {
+  let resp = yield 1; // <- waits after first call and stores the second
+  yield resp * 2;     //    and stores the second call parameter
+  yield* letters();   // <- when yield* unrolls the generator
+  yield 3
+}
+
+// for (n of numbers()) {
+//   console.log(n);
+// }
+
+const gen = numbers();
+console.log(gen.next());
+console.log(gen.next(6));
+console.log(gen.next());
+console.log(gen.next());
+console.log(gen.next());
+console.log(gen.next());
+console.log(gen.next());
+
+/*
+Expected output:
+{ value: 1, done: false }
+{ value: 12, done: false }
+{ value: 'a', done: false }
+{ value: 'b', done: false }
+{ value: 'c', done: false }
+{ value: '3', done: false }
+{ value: undefined, done: true }
+*/
 ```

@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: []
 created: 2024.06.29 04:54
-updated: 2024.07.12 03:17
+updated: 2024.07.13 09:18
 ---
 
 #note #job-interview
@@ -105,7 +105,7 @@ updated: 2024.07.12 03:17
 - [ ] How can we ensure safe processing of competing requests to a resource?
 - [ ] Why do we need locks API, such as Web Locks?
 - [ ] How can we use parallel programming primitives (semaphore, mutex, critical section, etc.) in async programming?
-- [ ] Tell us about «Reactive programming» paradigm.
+- [ ] Tell us about "Reactive programming" paradigm.
 - [ ] What is the difference between streams and signals approaches in reactive programming?
 - [ ] How can we handle and avoid deadlocks in asynchronous code?
 - [ ] How can we ensure high availability in asynchronous applications?
