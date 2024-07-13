@@ -1,6 +1,6 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.07.11 08:44
+updated: 2024.07.13 08:59
 ---
 
 #note #programming #pattern
@@ -23,6 +23,7 @@ updated: 2024.07.11 08:44
 
 - [[Decorator pattern]]
 - [[Circuit Breaker pattern]]
+- [[Command pattern]]
 - [[Iterator pattern]]
 - [[State pattern]]
 - [[Strategy pattern]]

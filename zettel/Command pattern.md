@@ -1,0 +1,32 @@
+---
+created: 2024.07.13 08:59
+updated: 2024.07.13 09:08
+---
+
+#note #CS #pattern
+
+# Command pattern
+
+The Command pattern is a behavioural design pattern that turns a request into a stand-alone object, allowing **parameterisation** of clients with different requests, **queuing**, and **logging** of requests, and supporting **undoable** operations.
+
+```TypeScript
+type Command = {
+    do: VoidFunction
+    undo: VoidFunction
+}
+
+const upper: Command = {
+    do: () => {
+        editor.text = editor.text.toUpperCase()
+    },
+    undo: () => {
+        editor.text = editor.text.toLowerCase()
+    }
+}
+
+buttonPanel.uppeButton.command = upper
+```
+
+
+> [!INFO] See
+> [[Software patterns]]
