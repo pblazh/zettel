@@ -1,6 +1,6 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.07.13 10:22
+updated: 2024.07.14 12:31
 ---
 
 #note #programming #pattern
@@ -18,6 +18,7 @@ updated: 2024.07.13 10:22
 
 - [[Adapter pattern]]
 - [[Facade pattern]]
+- [[Null object pattern]]
 
 ## Behavioural
 
