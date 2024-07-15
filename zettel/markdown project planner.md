@@ -1,11 +1,6 @@
 ---
 created: 2024.07.15 02:54
-updated: 2024.07.15 02:56
----
-
----
-created: 2024.07.15_14:54:30
-updated: 2024.07.15_14:54:30
+updated: 2024.07.15 03:24
 ---
 
 #note #idea
@@ -21,7 +16,13 @@ Jira project planer which stores a project in markdown file ing [[Git]]
 
 ## More
 
-Continuation
+- when finished task just mark it as done in project file, so any time you could say git blame there
+- vscode, nvim extension
+- github, gitlab, gitea extension
+- cli tool to analyse project
+- show todos in code related to the task
+- draw digrams
+
 
 > [!INFO] See
 > https://github.com/rexgarland/markdown-plan-viewer?tab=readme-ov-file
