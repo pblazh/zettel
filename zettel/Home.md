@@ -3,7 +3,7 @@ id: Home
 aliases: []
 tags: []
 created: 2023.10.27 02:01
-updated: 2024.07.15 09:48
+updated: 2024.07.15 02:06
 ---
 
 # Home
@@ -26,22 +26,28 @@ LIMIT 5
 ```dataview
 LIST
 FROM "zettel"
-WHERE review
-AND date(updated,"yyyy.MM.dd hh:mm") + review <= date
+WHERE (review  AND (date(updated,"yyyy.MM.dd hh:mm") + review <= date)
+OR (review_at AND date(review_at,"yyyy.MM.dd") <= date))
 LIMIT 5
 ```
 ```dataview
 LIST
 FROM "01. Projects"
-WHERE review
-AND date(updated,"yyyy.MM.dd hh:mm") + review <= date
+WHERE (review  AND (date(updated,"yyyy.MM.dd hh:mm") + review <= date)
+OR (review_at AND date(review_at,"yyyy.MM.dd") <= date))
 LIMIT 5
 ```
 ```dataview
 LIST
 FROM "02. Areas"
-WHERE review
-AND date(updated,"yyyy.MM.dd hh:mm") + review <= date
+WHERE (review  AND (date(updated,"yyyy.MM.dd hh:mm") + review <= date)
+OR (review_at AND date(review_at,"yyyy.MM.dd") <= date))
+LIMIT 5
+```
+```dataview
+LIST
+FROM "02. Areas"
+WHERE ((review_at))
 LIMIT 5
 ```
 

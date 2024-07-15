@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: []
 created: 2024.06.29 04:54
-updated: 2024.07.13 10:22
+updated: 2024.07.15 02:41
 ---
 
 #note #job-interview
@@ -114,8 +114,8 @@ updated: 2024.07.13 10:22
 - [x] [[Observable|What abstractions implementing the Observable pattern do we have in JavaScript for backend and frontend?]]
 - [ ] Describe the `Signals` approach for reactive code.
 - [ ] Why are `Streams` useful to improve code semantics as a high-level abstraction?
-- [ ] What is back pressure?
-- [ ] What is the difference between creating a `Stream` with `extends` vs. passing `read`, `write`, or `transform` function to a revealing constructor?
+- [x] [[back pressure|What is back pressure?]]
+- [ ] [[creating streams|What is the difference between creating a Stream with extends vs passing read, write, or transform function to a revealing constructor?]]
 - [ ] Why do we have three sets of timers: in the global context (e.g., `setTimeout`), `node:timers`, and `node:timers.promises`?
 - [ ] What promisified APIs do you know, and how can we manually promisify other APIs?
 - [ ] Tell us about testing of asynchronous code.
@@ -145,8 +145,8 @@ updated: 2024.07.13 10:22
 - [ ] Which operations can't be rewritten from callbacks to `async/await` syntax (but are possible with `Promises`)?
 - [ ] Propose use cases for `AbortSignal.timeout()`. Which well-known APIs support it?
 - [ ] Where and for what purposes can we use `AbortSignal.any(iterable)`?
-- [ ] How can we handle errors in `Promise.all`?
-- [ ] How can we chain async operations? (Please propose cases for as many contracts as you know)
+- [x] [[Promise.all errors|How can we handle errors in `Promise.all`?]]
+- [x] [[chaining asyncs|How can we chain async operations?]]
 - [ ] What is the role of the event loop in async programming?
 - [ ] How can we handle long-running async operations? (Processes may exit, results may become obsolete, etc.)
 - [x] [[How can we ensure idempotency in async operations|How can we ensure idempotency in async operations and when do we need it?]]
