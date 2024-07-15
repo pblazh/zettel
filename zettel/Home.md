@@ -3,7 +3,7 @@ id: Home
 aliases: []
 tags: []
 created: 2023.10.27 02:01
-updated: 2024.07.09 08:04
+updated: 2024.07.15 09:48
 ---
 
 # Home
@@ -30,8 +30,20 @@ WHERE review
 AND date(updated,"yyyy.MM.dd hh:mm") + review <= date
 LIMIT 5
 ```
-
----
+```dataview
+LIST
+FROM "01. Projects"
+WHERE review
+AND date(updated,"yyyy.MM.dd hh:mm") + review <= date
+LIMIT 5
+```
+```dataview
+LIST
+FROM "02. Areas"
+WHERE review
+AND date(updated,"yyyy.MM.dd hh:mm") + review <= date
+LIMIT 5
+```
 
 # [[Brag file]]
 
