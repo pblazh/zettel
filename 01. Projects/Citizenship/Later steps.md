@@ -1,11 +1,13 @@
 ---
 created: 2024.07.01 01:08
-updated: 2024.07.01 01:29
+updated: 2024.07.15 01:28
 ---
 
 #note #citizenship
 
 # Later steps
+
+[[Dowod osobisty]]
 
 Szanowni państwo, дії з документами після отримання громадянства RP.
 ==========================================
