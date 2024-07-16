@@ -3,7 +3,7 @@ id: Home
 aliases: []
 tags: []
 created: 2023.10.27 02:01
-updated: 2024.07.16 12:05
+updated: 2024.07.16 12:23
 ---
 
 # Home
@@ -28,6 +28,7 @@ LIST
 FROM "zettel" or "01. Projects" OR "02. Areas"
 WHERE (review  AND (date(updated,"yyyy.MM.dd hh:mm") + review <= date(today))
 OR (review_at AND date(review_at,"yyyy.MM.dd") <= date(today)))
+SORT updated DESC, file.mtime DESC
 LIMIT 15
 ```
 
@@ -41,15 +42,6 @@ LIMIT 15
 
 ## [[List of questions to an interviewer]]
 
-## [[Job box]]
-
-```dataview
-TASK
-WHERE !completed
-AND file.name = "Job box"
-LIMIT 5
-```
-
 ## [[Programming box]]
 
 ```dataview
@@ -57,14 +49,6 @@ TASK
 WHERE !completed
 AND file.name = "Programming box"
 LIMIT 5
-```
-
-## Projects
-
-```dataview
-LIST FROM "Projects" AND #project
-SORT updated DESC, file.mtime DESC
-GROUP BY file.link
 ```
 
 ## Udemy
