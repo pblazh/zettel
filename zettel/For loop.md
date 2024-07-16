@@ -1,8 +1,6 @@
 ---
 created: 2024.01.09 11:59
 updated: 2024.01.09 02:10
-created_: 2024-01-09_{{time24}}
-updated_: 2024-01-09_{{time24}}
 ---
 
 #note #programming #hint

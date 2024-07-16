@@ -1,8 +1,6 @@
 ---
 created: 2024.02.20 04:04
-updated: 2024.02.20 04:06
-created_: 2024-02-20_{{time24}}
-updated_: 2024-02-20_{{time24}}
+updated: 2024.07.16 10:57
 ---
 
 #note #programming #network

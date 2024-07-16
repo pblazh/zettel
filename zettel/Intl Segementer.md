@@ -1,8 +1,6 @@
 ---
 created: 2024.06.12 05:54
 updated: 2024.06.12 05:55
-created_: 2024-06-12_{{time24}}
-updated_: 2024-06-12_{{time24}}
 ---
 
 #note #programming #javascript #nodejs

@@ -1,8 +1,6 @@
 ---
 created: 2024.02.12 10:34
 updated: 2024.02.12 10:35
-created_: 2024-02-12_{{time24}}
-updated_: 2024-02-12_{{time24}}
 ---
 
 #note #hint #javascript

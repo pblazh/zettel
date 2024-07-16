@@ -1,8 +1,6 @@
 ---
 created: 2024.06.24 12:56
 updated: 2024.06.24 01:03
-created_: 2024-06-24_{{time24}}
-updated_: 2024-06-24_{{time24}}
 ---
 
 #note

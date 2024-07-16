@@ -1,8 +1,6 @@
 ---
 created: 2024.06.29 05:59
-updated: 2024.06.29 06:15
-created_: 2024-06-29_{{time24}}
-updated_: 2024-06-29_{{time24}}
+updated: 2024.07.16 10:58
 ---
 
 #note #job-interview #programming
