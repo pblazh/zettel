@@ -1,7 +1,7 @@
 ---
 created: 2024.07.03 09:59
-updated: 2024.07.08 05:04
-review: 1 week
+updated: 2024.07.16 12:07
+review: 3 weeks
 ---
 
 #note #job-interview #nodejs
@@ -19,7 +19,7 @@ cp(source_folder, destination_folder, { recursive: true }, (err) => {
 });
 ```
 
-You can also use the `fs-extra` library in Node.js, which provides additional file system methods including `copy` and`copySync` for recursively copying folders with files and subfolders.
+You can also use the `fs-extra` library in [[Node]], which provides additional file system methods including `copy` and`copySync` for recursively copying folders with files and subfolders.
 
 Another option is by utilising `child_process` `exec`. Here is an example
 

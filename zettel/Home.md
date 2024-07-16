@@ -3,7 +3,7 @@ id: Home
 aliases: []
 tags: []
 created: 2023.10.27 02:01
-updated: 2024.07.16 11:06
+updated: 2024.07.16 12:05
 ---
 
 # Home
@@ -21,7 +21,7 @@ AND file.name = "Input box"
 LIMIT 5
 ```
 
-# Review
+# Reviews
 
 ```dataview
 LIST
@@ -29,12 +29,6 @@ FROM "zettel" or "01. Projects" OR "02. Areas"
 WHERE (review  AND (date(updated,"yyyy.MM.dd hh:mm") + review <= date(today))
 OR (review_at AND date(review_at,"yyyy.MM.dd") <= date(today)))
 LIMIT 15
-```
-
-```dataview
-table 
-FROM "02. Areas" or "zettel"
-LIMIT 5
 ```
 
 # [[Brag file]]
