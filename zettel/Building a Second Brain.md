@@ -1,8 +1,8 @@
 ---
 created: 2024.07.08 12:34
-updated: 2024.07.16 12:12
+updated: 2024.07.16 12:13
 read: true
-current: true
+current: false
 page: 272
 pages: 272
 rate: ++
@@ -13,7 +13,7 @@ ISBN: "1982167386"
 
 #book #management #self-improvement
 
-# Building a Second Brain: A Proven Method to Organize Your Digital Life and Unlock Your Creative Potential
+# Building a Second Brain: A Proven Method to Organise Your Digital Life and Unlock Your Creative Potential
 
 > Author: Tiago Forte
 

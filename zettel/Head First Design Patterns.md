@@ -1,15 +1,14 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.07.05 08:27
+updated: 2024.07.16 12:14
 read: false
-current: false
-page: 0
+current: true
+page: 300
 pages: 692
 rate: ++++
-
-author:   Eric Freeman, Elisabeth Robson, Bert Bates, Kathy Sierra
+author: Eric Freeman, Elisabeth Robson, Bert Bates, Kathy Sierra
 published: 2004.10.01
-ISBN:     9780596007126
+ISBN: 9780596007126
 ---
 
 #book
