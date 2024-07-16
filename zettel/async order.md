@@ -1,0 +1,34 @@
+---
+created: 2024.07.04 09:21
+updated: 2024.07.16 09:46
+---
+
+#note #job-interview #javascript
+
+# How can we ensure the order of async operations in JavaScript?
+
+**Please suggest cases in which we might experience problems.**
+
+- Await syntax allows to write async operations as they are synchronous.
+- Using [[Promise.then]], [[Promise.all]], [[Promise.allSettled]] etc
+- Using a queue data structure to maintain the order of execution.
+- Using [[Semaphore]], [[Spinlock]] etc
+
+Another option is not to use [[Promise]] but relay on callbacks, however in such case you have to be cautious to not get [[Callback hell]] problem
+
+## Please suggest cases in which we might experience problems
+
+- [[Callback hell]]
+- [[Race condition]] due to asynchronous nature.
+- Inconsistent timing issues.
+- Memory leaks due to unresolved promises.
+- Difficulty in debugging asynchronous code.
+- Difficulty in coordinating parallel asynchronous tasks.
+- Difficulty in proper error handling for asynchronous operations.
+- Performance issues due to managing [[micro-task|micro]] and [[macro-task|macro]] tasks.
+- Lack of readability and maintainability in complex asynchronous code.
+- Difficulty in ensuring the correct order of execution for multiple asynchronous tasks.
+
+
+> [!INFO] See
+> [[Technical Interview questions]]

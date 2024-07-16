@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: []
 created: 2024.06.29 04:54
-updated: 2024.07.15 02:41
+updated: 2024.07.16 10:23
 ---
 
 #note #job-interview
@@ -115,7 +115,7 @@ updated: 2024.07.15 02:41
 - [ ] Describe the `Signals` approach for reactive code.
 - [ ] Why are `Streams` useful to improve code semantics as a high-level abstraction?
 - [x] [[back pressure|What is back pressure?]]
-- [ ] [[creating streams|What is the difference between creating a Stream with extends vs passing read, write, or transform function to a revealing constructor?]]
+- [x] [[creating streams|What is the difference between creating a Stream with extends vs passing read, write, or transform function to a revealing constructor?]]
 - [ ] Why do we have three sets of timers: in the global context (e.g., `setTimeout`), `node:timers`, and `node:timers.promises`?
 - [ ] What promisified APIs do you know, and how can we manually promisify other APIs?
 - [ ] Tell us about testing of asynchronous code.
@@ -148,14 +148,14 @@ updated: 2024.07.15 02:41
 - [x] [[Promise.all errors|How can we handle errors in `Promise.all`?]]
 - [x] [[chaining asyncs|How can we chain async operations?]]
 - [ ] What is the role of the event loop in async programming?
-- [ ] How can we handle long-running async operations? (Processes may exit, results may become obsolete, etc.)
+- [x] [[async with application restart|How can we handle long-running async operations? (Processes may exit, results may become obsolete, etc.)]]
 - [x] [[How can we ensure idempotency in async operations|How can we ensure idempotency in async operations and when do we need it?]]
 - [x] [[real-time apps in node|Can we write a real-time application in JavaScript and asynchronous programming?]]
-- [ ] How can we ensure the order of async operations? Please suggest cases in which we might experience problems.
-- [ ] How can we handle async code in a high-availability system?
-- [ ] What are observables and how can we use them in JavaScript?
-- [ ] What are the main problems of handling state in asynchronous code in a stateful application?
-- [ ] When can we use internal async queues and when do we need external queue systems?
+- [x] [[async order|How can we ensure the order of async operations? Please suggest cases in which we might experience problems.]]
+- [ ] [[async vs high-availability|How can we handle async code in a high-availability system?]]
+- [x] [[Observable|What are observables and how can we use them in JavaScript?]]
+- [x] [[async in stateful|What are the main problems of handling state in asynchronous code in a stateful application?]]
+- [x] [[async vs message broker|When can we use internal async queues and when do we need external queue systems?]]
 - [ ] How can we use async functions with caching, memoization, and recalculations on state updates?
 - [ ] How can we use async functions with database connections and what are the use cases?
 - [ ] How can we separate async code from business logic and why might we want to do this?

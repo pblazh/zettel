@@ -1,6 +1,6 @@
 ---
 created: 2023.11.14 08:04
-updated: 2023.11.16 01:19
+updated: 2024.07.16 08:31
 aliases:
   - Zoom in / out excercise
 ---
@@ -16,6 +16,8 @@ Try to zoom out and see a broader picture, asking "Why I'm doing this?" And then
 Then go in opposite direction, zooming in into details.
 
 The goal is to change a perspective which might help to see a problem differently and solve it.
+
+It is somehow similar to the [[5 why]] from the [[Lean manufacturing]]
 
 > [!INFO] See
 > [Youtube video Powsers of Ten](https://www.youtube.com/watch?v=0fKBhvDjuy0)

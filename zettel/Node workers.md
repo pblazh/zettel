@@ -1,11 +1,16 @@
 ---
 created: 2024.03.28 05:10
-updated: 2024.03.28 05:22
+updated: 2024.07.16 10:13
+aliases:
+  - Worker thread
+  - Node thread
 ---
 
 #note #hint #javascript #nodejs
 
 # Node workers
+
+Even though technically [[Node workers|worker threads]] are [[Thread|threads]] they do not share common [[javascript]] [[heap]] .
 
 ```js
 const {

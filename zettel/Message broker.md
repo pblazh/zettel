@@ -1,6 +1,6 @@
 ---
-created: 2023.07.21_04:11:00
-updated: 2023.07.29_11:26:15
+created: 2023.08.25 08:54
+updated: 2024.07.16 10:22
 ---
 
 #note #CS #system-design
@@ -21,6 +21,11 @@ A piece of software which enables applications systems and services communicate 
 - it is **asynchronous**
 - **one way** only
 
+## Ready made solutions
+
+- [[RabbitMQ]]
+- [[Kafka]]
+- [[Amazon SQS]]
 > [!INFO] See
 > [[System Design]]
 > [[Byzantine Generals Problem]]
