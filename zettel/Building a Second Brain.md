@@ -1,11 +1,11 @@
 ---
 created: 2024.07.08 12:34
-updated: 2024.07.08 12:37
-read: false
+updated: 2024.07.16 12:12
+read: true
 current: true
-page: 100
+page: 272
 pages: 272
-rate: ++++
+rate: ++
 author: Forte Tiago
 published: 2022.06.14
 ISBN: "1982167386"
