@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: []
 created: 2024.06.29 04:54
-updated: 2024.07.16 10:23
+updated: 2024.07.16 11:02
 ---
 
 #note #job-interview
@@ -18,13 +18,12 @@ updated: 2024.07.16 10:23
 
 ## For application backend programmer
 
+- [?] [[node domain api|How to replace the node:domain API with a modern one?]]
+- [?] [[Return await|Why do you need to `return await` inside asynchronous functions instead of returning a promise?]]
 - [ ] What can you do with `for await`the object `request: IncomingMessage`?
 - [ ] [[Async hook|What is `async hook`]]?
 - [ ] What is `npm link`?
 - [ ] What is `npm` `shrinkwrap` file?
-- [x] [[ArrayBuffer|What is ArrayBuffer?]]
-- [x] [[undici|What API does it implement nodejs undici?]]
-- [?] [[node domain api|How to replace the node:domain API with a modern one?]]
 - [ ] Provide best practices for error handling in asynchronous code.
 - [ ] How can vulnerabilities appear in node projects? Explain the choice of XSS, Path traversal, SQL injection, CSRF? How to protect yourself from them?
 - [ ] How is a race condition possible in asynchronous programming? And how to protect yourself from this?
@@ -37,11 +36,9 @@ updated: 2024.07.16 10:23
 - [ ] Why do we need the following fields `Error: error.cause, error.code, error.message, error.stack`?
 - [ ] What approaches to logging are there? Their differences, pros and cons.
 - [ ] Where to keep secrets? (api keys, tokens and database passwords)
-- [?] [[Return await|Why do you need to `return await` inside asynchronous functions instead of returning a promise?]]
 - [ ] How can you avoid blocking service from other users while processing a request from one of them?
 - [ ] What to do if processing a request led to the need to terminate the process (after all, it serves many requests in parallel)?
 - [ ] What programming styles and paradigms do you use in Node applications? Why?
-- [x] [[stateful vs stateless|What is the difference between stateful and stateless approaches for Node applications? How to choose?]]
 - [ ] How to limit endpoint throughput (number of requests per unit of time)?
 - [ ] What is the danger of mix-ins for application code? (with typical examples in Node)
 - [ ] How to implement an architectural boundary in Node applications?
@@ -50,7 +47,6 @@ updated: 2024.07.16 10:23
 - [ ] How can all connections from the connection pool to the database leak and how to prevent this?
 - [ ] How do you organise the data access layer?
 - [ ] What is the advantage `async/await`of promises over callbacks in a node? Where is it impossible to do without callback?
-- [x] [[Npm dependencies|What if you need different versions of npm dependencies in two parts of the same application?]]
 - [ ] What Web APIs have appeared in the node recently and why are they being pulled there?
 - [ ] How to make business logic independent of the framework and the protocol through which requests come?
 - [ ] Why might we need queues inside the application and external MQ systems?
@@ -60,6 +56,10 @@ updated: 2024.07.16 10:23
 - [ ] Is it possible in Node to deliver an application as a single executable file, how and why?
 - [ ] What are the ways to track asynchronous contexts and are they needed at all?
 - [ ] When and how should I update Node versions in projects?
+- [x] [[ArrayBuffer|What is ArrayBuffer?]]
+- [x] [[undici|What API does it implement nodejs undici?]]
+- [x] [[stateful vs stateless|What is the difference between stateful and stateless approaches for Node applications? How to choose?]]
+- [x] [[Npm dependencies|What if you need different versions of npm dependencies in two parts of the same application?]]
 - [x] [[Why is middleware an anti-pattern]]
 - [x] [[What is an AbortController|What is it an AbortController? Provide examples of APIs where it is used.]]
 - [x] [[pros and cons of splitting code into .js and .d.ts files|What are the pros and cons of splitting code into .js and separate .d.ts typings?]]
@@ -84,19 +84,15 @@ updated: 2024.07.16 10:23
 - [!] [[Async iteration protocol|What is Async iteration protocol?]]
 - [ ] How to detect blocked event loop. How to block even look?
 - [ ] How can we handle a blocked event loop to exit the blocking state from the same process?
-- [x] [[Async generator|What are async generators and iterators, how do they work, and what are their use cases?]]
 - [ ] How do we handle errors in async code?
 - [ ] Which async abstraction supports the `captureRejections` flag, and what is it for?
 - [ ] How can we avoid losing steps in the stack trace and improve debugging and understanding of control flow using async/await?
 - [ ] How can we write async code with sync generators? What are the advantages and disadvantages of this approach?
 - [ ] Provide examples of using `yield` in async programming. How to rewrite it in modern JavaScript?
 - [ ] Describe the differences between Web Workers, Shared Workers, and Worker Threads.
-- [x] [[Node workers|What are Worker Threads in Node, and how might we use this technique?]]
 - [ ] How can we measure I/O operations performance and resource usage?
 - [ ] What are `process.hrtime` and `process.hrtime.bigint()`, and what is the difference?
 - [ ] Tell us about the following Node API: `const { performance } = require('node:perf_hooks');`
-- [x] [[handle large responces|How can we efficiently handle asynchronous API requests at the client side that return large amounts of data?]]
-- [x] [[handle large responces|How can we efficiently handle API requests at the server side that return large amounts of data asynchronously?]]
 - [ ] How can we ensure state isolation between different asynchronous requests in a single Node process?
 - [ ] What is CLS (continuation local storage), and do we have a modern substitution for this async technique in Node?
 - [ ] Which event loop phases are related to pending callbacks?
@@ -111,11 +107,8 @@ updated: 2024.07.16 10:23
 - [ ] How can we ensure high availability in asynchronous applications?
 - [ ] How can we handle asynchronous operations that depend on each other (parallel and sequential executions)?
 - [ ] How can we shape async calls (e.g., to limit request flow to an API)?
-- [x] [[Observable|What abstractions implementing the Observable pattern do we have in JavaScript for backend and frontend?]]
 - [ ] Describe the `Signals` approach for reactive code.
 - [ ] Why are `Streams` useful to improve code semantics as a high-level abstraction?
-- [x] [[back pressure|What is back pressure?]]
-- [x] [[creating streams|What is the difference between creating a Stream with extends vs passing read, write, or transform function to a revealing constructor?]]
 - [ ] Why do we have three sets of timers: in the global context (e.g., `setTimeout`), `node:timers`, and `node:timers.promises`?
 - [ ] What promisified APIs do you know, and how can we manually promisify other APIs?
 - [ ] Tell us about testing of asynchronous code.
@@ -145,17 +138,7 @@ updated: 2024.07.16 10:23
 - [ ] Which operations can't be rewritten from callbacks to `async/await` syntax (but are possible with `Promises`)?
 - [ ] Propose use cases for `AbortSignal.timeout()`. Which well-known APIs support it?
 - [ ] Where and for what purposes can we use `AbortSignal.any(iterable)`?
-- [x] [[Promise.all errors|How can we handle errors in `Promise.all`?]]
-- [x] [[chaining asyncs|How can we chain async operations?]]
 - [ ] What is the role of the event loop in async programming?
-- [x] [[async with application restart|How can we handle long-running async operations? (Processes may exit, results may become obsolete, etc.)]]
-- [x] [[How can we ensure idempotency in async operations|How can we ensure idempotency in async operations and when do we need it?]]
-- [x] [[real-time apps in node|Can we write a real-time application in JavaScript and asynchronous programming?]]
-- [x] [[async order|How can we ensure the order of async operations? Please suggest cases in which we might experience problems.]]
-- [ ] [[async vs high-availability|How can we handle async code in a high-availability system?]]
-- [x] [[Observable|What are observables and how can we use them in JavaScript?]]
-- [x] [[async in stateful|What are the main problems of handling state in asynchronous code in a stateful application?]]
-- [x] [[async vs message broker|When can we use internal async queues and when do we need external queue systems?]]
 - [ ] How can we use async functions with caching, memoization, and recalculations on state updates?
 - [ ] How can we use async functions with database connections and what are the use cases?
 - [ ] How can we separate async code from business logic and why might we want to do this?
@@ -167,6 +150,23 @@ updated: 2024.07.16 10:23
 - [ ] What are the trade-offs between using `Promise` and `async/await`?
 - [ ] What is the difference between simple async programming and the RxJS approach?
 - [ ] What are async collections and how can they improve developer experience?
+- [x] [[async vs high-availability|How can we handle async code in a high-availability system?]]
+- [x] [[Async generator|What are async generators and iterators, how do they work, and what are their use cases?]]
+- [x] [[Node workers|What are Worker Threads in Node, and how might we use this technique?]]
+- [x] [[handle large responces|How can we efficiently handle asynchronous API requests at the client side that return large amounts of data?]]
+- [x] [[handle large responces|How can we efficiently handle API requests at the server side that return large amounts of data asynchronously?]]
+- [x] [[Observable|What abstractions implementing the Observable pattern do we have in JavaScript for backend and frontend?]]
+- [x] [[back pressure|What is back pressure?]]
+- [x] [[creating streams|What is the difference between creating a Stream with extends vs passing read, write, or transform function to a revealing constructor?]]
+- [x] [[Promise.all errors|How can we handle errors in `Promise.all`?]]
+- [x] [[chaining asyncs|How can we chain async operations?]]
+- [x] [[async with application restart|How can we handle long-running async operations? (Processes may exit, results may become obsolete, etc.)]]
+- [x] [[How can we ensure idempotency in async operations|How can we ensure idempotency in async operations and when do we need it?]]
+- [x] [[real-time apps in node|Can we write a real-time application in JavaScript and asynchronous programming?]]
+- [x] [[async order|How can we ensure the order of async operations? Please suggest cases in which we might experience problems.]]
+- [x] [[Observable|What are observables and how can we use them in JavaScript?]]
+- [x] [[async in stateful|What are the main problems of handling state in asynchronous code in a stateful application?]]
+- [x] [[async vs message broker|When can we use internal async queues and when do we need external queue systems?]]
 - [x] [[Throttling vs debouncing|What are throttling and debouncing in the context of asynchronous programming?]]
 - [x] [[Promise.allSettled|What is the difference between Promise.all() and Promise.allSettled()?]]
 - [x] [[catch in promises|What is the difference between f2 and f3 in the following expression: promiseInstance.then(f1, f2).catch(f3)?]]
