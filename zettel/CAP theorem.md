@@ -1,7 +1,8 @@
 ---
 created: 2023.07.28 08:32
-updated: 2023.11.12 11:01
+updated: 2024.07.16 10:43
 ---
+
 #note #CS #system-design
 
 # CAP theorem
@@ -12,7 +13,7 @@ updated: 2023.11.12 11:01
 
 All clients see the same data at the same time no matter which node they are connected to
 
-### [[Availability]]
+### [[High availability|Availability]]
 
 All clients will be responded no matter if some nodes are down
 

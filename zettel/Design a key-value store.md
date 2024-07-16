@@ -1,6 +1,6 @@
 ---
-created: 2022.08.05_10:09:43
-updated: 2023.07.25_06:28:27
+created: 2023.07.28 08:32
+updated: 2024.07.16 10:43
 ---
 
 #note #system-design #system-design-task
@@ -53,19 +53,19 @@ class Node{
 
 ### Read path
 
-1. Read from  memory
+1. Read from memory
 2. If it was not found in the memory read from the disk [[Bloom filter]]
 
 ## Key features
 
-| Feature                  | technique                                                    |
-| ------------------------ | -------------------------------------------------------------|
-| Store big data           | Use consistent hashing and multiple nodes                    |
-| High availability read   | Data replication                                             |
-| High availability writes | Versioning and conflict resolution with [[Versioning clock]] |
-| Tunable consistency      | [[Quorum consensus]]                                             |
-| Temporal failures        | [[Gossip protocol]], [[Sloppy quorum]]                               |
-| Permanent failures       | [[Hash tree]]                                                    |
+| Feature                      | technique                                                    |
+| ---------------------------- | ------------------------------------------------------------ |
+| Store big data               | Use consistent hashing and multiple nodes                    |
+| [[High availability]] read   | Data replication                                             |
+| [[High availability]] writes | Versioning and conflict resolution with [[Versioning clock]] |
+| Tunable consistency          | [[Quorum consensus]]                                         |
+| Temporal failures            | [[Gossip protocol]], [[Sloppy quorum]]                       |
+| Permanent failures           | [[Hash tree]]                                                |
 
 > [!INFO] See
 > [[System Design]]
