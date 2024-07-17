@@ -1,17 +1,17 @@
 ---
-created: {{date:YYYY.MM.DD_HH:mm:ss}}
-updated: {{date:YYYY.MM.DD_HH:mm:ss}}
+created: "{{date:YYYY.MM.DD HH:mm}}"
+updated: "{{date:YYYY.MM.DD HH:mm}}"
 read: false
 current: false
 page: 0
 pages: 0
 rate: +
-
-author:   Unknown
+author: Unknown
 published: 0000.00.00
-ISBN:     Unknown
+ISBN: Unknown
+tags:
+  - book
 ---
-#book
 
 # {{title}}
 > Author: Unknown

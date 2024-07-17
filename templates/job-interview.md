@@ -1,9 +1,10 @@
 ---
-created: 2024.07.04 09:21
-updated: 2024.07.04 09:22
+created: "{{date:YYYY.MM.DD HH:mm}}"
+updated: "{{date:YYYY.MM.DD HH:mm}}"
+tags:
+  - note
+  - job-interview
 ---
-
-#note #job-interview #javascript
 
 # {{title}}
 

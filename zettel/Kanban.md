@@ -1,6 +1,6 @@
 ---
 created: 2024.06.29 10:05
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:17
 tags: [note, management, software-lifecycle]
 ---
 
@@ -10,5 +10,9 @@ Kanban is a [[Agile]] management approach based on [[Lean manufacturing]] ideas 
 
 - Kanban has a more granular pull model than [[scrum]]
 - Kanban is similar to [[TDD]]. Short iterations, each should end with a confirmation of approach, otherwise rollback and adjust.
+
+However it has few disadvantages
+
+[Requires stable process](../Omnivore/What%20Is%20the%20Kanban%20System-#disadvantages)
 
 > [!INFO] See

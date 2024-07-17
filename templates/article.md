@@ -1,14 +1,13 @@
 ---
-created: {{date:YYYY.MM.DD_HH:mm:ss}}
-updated: {{date:YYYY.MM.DD_HH:mm:ss}}
+created: "{{date:YYYY.MM.DD HH:mm}}"
+updated: "{{date:YYYY.MM.DD HH:mm}}"
 read: false
 rate: +
-
-author:   Unknown
+author: Unknown
 pub_date: 0000.00.00
+tags:
+  - article
 ---
-#article 
-
 # {{title}}
 > Author: Unknown
 

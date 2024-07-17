@@ -1,6 +1,6 @@
 ---
-created: {{date:YYYY.MM.DD_HH:mm:ss}}
-updated: {{date:YYYY.MM.DD_HH:mm:ss}}
+created: "{{date:YYYY.MM.DD HH:mm}}"
+updated: "{{date:YYYY.MM.DD HH:mm}}"
 ---
 # {{date}}
 ```tasks
