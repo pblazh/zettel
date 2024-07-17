@@ -1,6 +1,6 @@
 ---
 created: 2024.07.12 03:41
-updated: 2024.07.12 04:06
+updated: 2024.07.17 08:02
 aliases:
   - JavaScript iterable protocol
 ---
@@ -35,3 +35,4 @@ const iterator = {
 
 > [!INFO] See
 > [[Programming]]
+> [[Iterator pattern]]

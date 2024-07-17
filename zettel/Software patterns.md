@@ -1,6 +1,6 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.07.15 09:12
+updated: 2024.07.17 08:09
 ---
 
 #note #programming #pattern
@@ -19,6 +19,7 @@ updated: 2024.07.15 09:12
 - [[Adapter pattern]]
 - [[Facade pattern]]
 - [[Null object pattern]]
+- [[Composite pattern]]
 
 ## Behavioural
 
@@ -29,6 +30,7 @@ updated: 2024.07.15 09:12
 - [[Iterator pattern]]
 - [[State pattern]]
 - [[Strategy pattern]]
+- [[Chain of Responsibility pattern]]
 - [[Observer pattern]] AKA [[Pub-Sub]]
 - [[Observable pattern]]
 - [[State machine]]

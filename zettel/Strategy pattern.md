@@ -1,6 +1,6 @@
 ---
 created: 2024.07.15 09:09
-updated: 2024.07.15 09:12
+updated: 2024.07.17 07:29
 ---
 
 #note #CS #pattern
@@ -47,6 +47,8 @@ context.executeStrategy();
 context.strategy = new ConcreteStrategy2();
 context.executeStrategy();
 ```
+
+In a some way it's close to the [[State pattern]]. Both of them incapsulate behaviour in an object, however intentions are different, where the [[Strategy pattern]] allow client to select an exact behaviour in runtime [[State pattern]] do this behind the scene based on a current state.
 
 > [!INFO] See
 > [[Software patterns]]
