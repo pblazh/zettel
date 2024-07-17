@@ -6,14 +6,13 @@ rate: +
 author:   Martin Fowler
 ISBN:     0321127420
 published: 2002.11.05
-updated: 2024.07.05 08:32
+updated: 2024.07.17 06:53
+tags: [book, CS]
 ---
-
-#book #CS
 
 # Patterns of enterprise application architecture
 
-> Author: Martin Fowler
+> Author: [Martin Fowler](Fowler%20Martin.md)
 
 > [!INFO] See
 > [[Reading list]]

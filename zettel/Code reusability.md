@@ -1,9 +1,8 @@
 ---
-created: 2022.08.14_08:05:29
-updated: 2023.07.25_06:29:46
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, CS, system-design, thought]
 ---
-
-#note #CS #system-design #thought
 
 # Code reusability
 
@@ -11,13 +10,13 @@ The more reusable code --> it's used in more places --> more dependencies --> mo
 
 This way **DRY** contradicts Single Responsibility principle.
 
-### Example:
+## Example
 
-Consider the situation when some business logic rule repeated at a few files.  The main fear is not a repetition per se, but a possibility in case of changes to forget one file.
+Consider the situation when some business logic rule repeated at a few files. The main fear is not a repetition per se, but a possibility in case of changes to forget one file.
 
 One solution is to implement it once and have an import it with all the disadvantages of it.
 
-### Alternative:
+## Alternative
 
 Another solution is to use Issue tracker and properly formed PRs.
 

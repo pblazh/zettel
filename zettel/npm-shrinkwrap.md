@@ -1,9 +1,8 @@
 ---
 created: 2024.07.12 03:12
-updated: 2024.07.12 03:15
+updated: 2024.07.17 06:34
+tags: [note, javascript, tools, npm]
 ---
-
-#note #javascript #tools #npm
 
 # npm-shrinkwrap
 

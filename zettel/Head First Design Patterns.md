@@ -1,6 +1,6 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.07.16 12:14
+updated: 2024.07.17 06:53
 read: false
 current: true
 page: 300
@@ -9,13 +9,12 @@ rate: ++++
 author: Eric Freeman, Elisabeth Robson, Bert Bates, Kathy Sierra
 published: 2004.10.01
 ISBN: 9780596007126
+tags: [book]
 ---
-
-#book
 
 # Head First Design Patterns
 
-> Author: Eric Freeman, Elisabeth Robson, Bert Bates, Kathy Sierra
+> Author: [Eric Freeman](Freeman%20Eric.md), [Elisabeth Robson](Robson%20Elisabeth.md), [Bert Bates](Bates%20Bert.md), [Kathy Sierra](Sierra%20Kathy.md)
 
 > [!INFO] See
 > [[Reading list]]

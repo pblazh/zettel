@@ -1,16 +1,15 @@
 ---
-created: 2022.08.25_03:57:58
+created: 2023.07.28 08:32
 progress: TODO
-updated: 2023.07.25_06:29:25
+updated: 2024.07.17 06:53
+tags: [coding-task]
 ---
-
-#coding-task #tree
 
 # Build order
 
 Given a list of pairs (project, dependency project) return an order in which projects has to be build. Detect circular dependencies.
 
-#### Solution:
+## Solution
 
 Solution description
 
@@ -23,4 +22,3 @@ print('\n')
 > [!INFO] See
 > [[Cracking the coding interview]] 4.7
 > [[Coding tasks]]
-

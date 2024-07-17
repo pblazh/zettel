@@ -1,18 +1,17 @@
 ---
 created: 2023.10.09 11:50
-updated: 2024.07.05 09:16
+updated: 2024.07.17 03:36
 read: false
 rate: +
 
 author:   Darij Grinberg
 pub_date: 2003.08.02
+tags: [article]
 ---
-
-#article
 
 # An introduction to graph theory
 
-> Author: Darij Grinberg
+> Author: [Darij Grinberg](Grinberg%20Darij.md)
 
 ![[An introduction to graph theory.pdf]]
 

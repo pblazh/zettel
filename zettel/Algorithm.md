@@ -1,8 +1,7 @@
 ---
-created: 2023.07.23_07:33:47
-updated: 2023.07.25_06:28:07
+created: 2023.07.28 08:32
+updated: 2024.07.17 11:32
+tags: [note]
 ---
-
-#note
 
 # Algorithm

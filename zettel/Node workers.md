@@ -1,12 +1,11 @@
 ---
 created: 2024.03.28 05:10
-updated: 2024.07.16 10:13
+updated: 2024.07.17 06:53
 aliases:
   - Worker thread
   - Node thread
+tags: [note, hint, javascript, nodejs]
 ---
-
-#note #hint #javascript #nodejs
 
 # Node workers
 

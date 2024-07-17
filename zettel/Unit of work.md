@@ -1,9 +1,8 @@
 ---
 created: 2024.06.11 06:05
-updated: 2024.06.11 06:11
+updated: 2024.07.17 06:53
+tags: [note, programming, pattern]
 ---
-
-#note #programming #pattern
 
 # Unit of work
 

@@ -1,16 +1,15 @@
 ---
-created: 2022.08.15_11:41:20
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.25_06:32:52
+updated: 2024.07.17 06:53
+tags: [coding-task, data-structure]
 ---
-
-#coding-task #data-structure
 
 # Create a minimum stack [[Data structure]]
 
 Create a stack which in addition to pop has `min` which returns a minimum element.
 
-#### Solution:
+## Solution
 
 Have a stack of the minimal values. Each time pushed value is less or equal last minimum push it to the minimums stack. Each time pop value which is equal last minimum pop it from the minimums stack as well.
 
@@ -63,4 +62,3 @@ assert out == [
 > [!INFO] See
 > [[Cracking the coding interview]] 3.2
 > [[Coding tasks]]
-

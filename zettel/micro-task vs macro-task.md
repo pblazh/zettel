@@ -1,10 +1,9 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.08 04:38
+updated: 2024.07.17 06:53
 review: 2 weeks
+tags: [note, job-interview, javascript]
 ---
-
-#note #job-interview #javascript
 
 # Describe [[micro-task]] and [[macro-task]] and their relation to the event loop
 

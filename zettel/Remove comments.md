@@ -1,10 +1,9 @@
 ---
 progress: DONE
 created: 2023.07.28 08:32
-updated: 2024.01.08 10:57
+updated: 2024.07.17 06:53
+tags: [coding-task, string]
 ---
-
-#coding-task #string
 
 # Remove comments
 

@@ -1,10 +1,9 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.16 11:59
+updated: 2024.07.17 06:53
 review: 3 weeks
+tags: [note, job-interview, javascript]
 ---
-
-#note #job-interview #javascript
 
 # When does try/catch capture async errors and when does it not?
 

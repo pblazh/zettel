@@ -1,9 +1,8 @@
 ---
 created: 2024.06.29 09:59
-updated: 2024.07.09 03:41
+updated: 2024.07.17 06:53
+tags: [quote]
 ---
-
-#quote
 
 # Lean [[Startup]]
 

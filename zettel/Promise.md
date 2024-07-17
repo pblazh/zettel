@@ -1,8 +1,8 @@
 ---
-created: 2023.11.12_17:40:07
-updated: 2023.11.12_17:40:07
+created: 2023.11.12 05:40
+updated: 2024.07.17 06:37
+tags: [note, programming, javascript]
 ---
-#note #programming #javascript
 
 # Promise
 

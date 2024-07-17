@@ -1,14 +1,13 @@
 ---
-created: 2023.07.28_02:45:18
-updated: 2023.07.29_07:06:04
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
 aliases:
     - LSM
     - Log Structrured Merge Tree
     - SStable
     - Sorted String Table
+tags: [note, programming, database, data-structure]
 ---
-
-#note #programming #database #data-structure #tree
 
 # Log Structured Merge Tree
 

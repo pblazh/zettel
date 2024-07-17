@@ -5,14 +5,13 @@ rate: +
 
 author:   Jim Weirich
 pub_date: 1999.12.28
-updated: 2024.07.05 09:15
+updated: 2024.07.17 06:53
+tags: [article, CS]
 ---
-
-#article #CS
 
 # Coffee
 
-> Author: Jim Weirich
+> Author: [Jim Weirich](Weirich%20Jim.md)
 
 ![[files/coffee.pdf]]
 

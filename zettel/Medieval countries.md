@@ -1,9 +1,8 @@
 ---
-created: 2023.07.16_09:17:49
-updated: 2023.07.25_06:32:43
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, thought]
 ---
-
-#note #thought
 
 # Medieval countries
 

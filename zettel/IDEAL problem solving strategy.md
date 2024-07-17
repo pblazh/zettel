@@ -1,9 +1,8 @@
 ---
 created: 2024.01.18 08:54
-updated: 2024.01.18 09:09
+updated: 2024.07.17 06:53
+tags: [note, problem-solving]
 ---
-
-#note #problem-solving
 
 # IDEAL problem solving strategy
 

@@ -1,14 +1,13 @@
 ---
-created: 2022.08.18_04:08:24
+created: 2023.08.25 08:54
 progress: DONE
-updated: 2023.08.04_09:04:16
+updated: 2024.07.17 06:53
+tags: [coding-task, linked-list]
 ---
-
-#coding-task #linked-list
 
 # Remove middle from a linked list
 
-#### Example
+## Example
 
 Given: a list and a node remove it from the list
 
@@ -29,7 +28,7 @@ flowchart LR
     A --> B --> D --> E
 ```
 
-#### Solution:
+## Solution
 
 ```python
 from dataclasses import dataclass
@@ -73,11 +72,11 @@ assert to_str(head) == "1->2->2->1->"
 print("\n")
 ```
 
-### Follow up:
+# Follow up
 
 Remove the value if only link to a node is given, and it is not the last and the first node
 
-#### Solution
+## Solution
 
  As it is not possible to change a previous node link the only option is move values of nodes.
 
@@ -119,4 +118,3 @@ print("Done")
 > [!INFO] See
 > [[Coding tasks]]
 > [[Cracking the coding interview]] 2.3
-

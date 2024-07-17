@@ -1,14 +1,13 @@
 ---
-created: 2022.08.17_06:57:25
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.25_06:31:01
+updated: 2024.07.17 06:53
+tags: [coding-task, linked-list]
 ---
-
-#coding-task #linked-list
 
 # Find N-th to the end element in a linked list
 
-#### Solution:
+## Solution
 
 ```python
 from dataclasses import dataclass
@@ -64,4 +63,3 @@ print("\n")
 > [!INFO] See
 > [[Cracking the coding interview]] 2.2
 > [[Coding tasks]]
-

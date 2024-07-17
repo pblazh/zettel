@@ -1,16 +1,15 @@
 ---
 created: 2023.11.12 07:22
-updated: 2023.11.30 04:51
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Courses
 
 - [ ] [Creative Thinking: Techniques and Tools for Success](https://www.coursera.org/learn/creative-thinking-techniques-and-tools-for-success/home/welcome)
 - [ ] [Creative Problem Solving](https://www.coursera.org/learn/creative-problem-solving)
 - [ ] [Creative Thinking](https://www.coursera.org/learn/creative-thinking-techniques-and-tools-for-success)
-- [ ] [The [[System Design]] Interview Prep Handbook](https://www.educative.io/courses/system-design-interview-handbook]
+- [ ] [The [[System Design]] Interview Prep Handbook](<https://www.educative.io/courses/system-design-interview-handbook>]
 - [ ] [Algorithms: Design and Analysis | by Stanford](https://online.stanford.edu/courses/soe-ycsalgorithms1-algorithms-design-and-analysis-part-1)
 - [ ] [Artificial Intelligence for Robotics | by Stanford](https://www.udacity.com/course/artificial-intelligence-for-robotics--cs373)
 - [ ] [Machine Learning Introduction | by Stanford](https://www.coursera.org/specializations/machine-learning-introduction)

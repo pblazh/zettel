@@ -1,9 +1,8 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.16 09:46
+updated: 2024.07.17 03:38
+tags: [note, job-interview, javascript]
 ---
-
-#note #job-interview #javascript
 
 # How can we ensure the order of async operations in JavaScript?
 

@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_01:18:44
-updated: 2023.09.20_01:26:31
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, system-design, database]
 ---
-
-#note #system-design #database
 
 # Two-phase locking
 

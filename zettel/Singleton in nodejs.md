@@ -1,9 +1,8 @@
 ---
 created: 2024.07.01 11:14
-updated: 2024.07.01 11:31
+updated: 2024.07.17 06:53
+tags: [note, job-interview, nodejs, javascript]
 ---
-
-#note #job-interview #nodejs #javascript
 
 # How can you create [[Singleton pattern|Singleton]] using a module system in a node?
 

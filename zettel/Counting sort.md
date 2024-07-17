@@ -1,16 +1,15 @@
 ---
-created: 2023.06.28_06:47:56
-updated: 2023.07.25_06:30:04
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task, sorting]
 ---
-
-#coding-task #sorting
 
 # Counting sort
 
 Implement sort by counting
 
-#### Solution:
+## Solution
 
 Count occurrences of each element and then fill the array. It is the fastest solution if number of different values is limited.
 

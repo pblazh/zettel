@@ -1,9 +1,8 @@
 ---
 created: 2024.06.30 01:12
-updated: 2024.06.30 01:19
+updated: 2024.07.17 06:53
+tags: [note, job-interview, javascript, typescript]
 ---
-
-#note #job-interview #javascript #typescript
 
 # What are the pros and cons of splitting code into .js and separate .d.ts typings?
 

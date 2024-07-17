@@ -1,9 +1,8 @@
 ---
 created: 2024.07.05 11:08
-updated: 2024.07.05 11:09
+updated: 2024.07.17 06:53
+tags: [note, job-interview]
 ---
-
-#note #job-interview
 
 # What is callback hell, and how can we avoid it?
 

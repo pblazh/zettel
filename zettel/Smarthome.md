@@ -1,14 +1,8 @@
 ---
-created: 2023.08.21_11:29:18
-updated: 2023.08.21_06:30:16
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:42
+tags: [note, idea]
 ---
-
----
-created: 2023.08.21_11:29:25
-updated: 2023.08.21_11:29:25
----
-
-#note #idea
 
 # Smarthome
 

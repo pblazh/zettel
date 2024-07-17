@@ -1,12 +1,11 @@
 ---
 created: 2024.07.09 03:03
-updated: 2024.07.09 03:08
+updated: 2024.07.17 06:53
 aliases:
   - XSS
   - Cross Site Scripting
+tags: [note, web-development, security]
 ---
-
-#note #web-development #security
 
 # Cross Site Scripting
 

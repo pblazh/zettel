@@ -1,9 +1,8 @@
 ---
-created: 2023.07.28_04:20:59
-updated: 2023.07.28_09:34:00
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, CS, database]
 ---
-
-#note #CS #database
 
 # Fuzzy index
 

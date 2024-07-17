@@ -1,19 +1,18 @@
 ---
-created: 2022.08.25_02:40:42
-updated: 2023.07.25_06:31:50
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, CS, data-structure, graph]
 ---
-
-#note #CS #data-structure #graph
 
 # Graph [[Data structure]]
 
-##### Directed
+## Directed
 
-##### Acyclic
+## Acyclic
 
-##### Connected
+## Connected
 
-###### Coding tasks:
+### Coding tasks
 
 - [[Depth first traversal]]
 - [[Breadth first traversal]]

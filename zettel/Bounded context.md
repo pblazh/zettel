@@ -1,9 +1,8 @@
 ---
-created: 2022.09.10_09:39:21
-updated: 2023.07.25_06:29:24
+created: 2023.11.12 09:15
+updated: 2024.07.17 06:53
+tags: [note, system-design, DDD]
 ---
-
-#note #system-design #DDD
 
 # Bounded context
 

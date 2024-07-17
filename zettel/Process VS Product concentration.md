@@ -1,9 +1,8 @@
 ---
 created: 2023.11.21 03:43
-updated: 2023.11.21 04:27
+updated: 2024.07.17 06:53
+tags: [note, self-improvement]
 ---
-
-#note #self-improvement
 
 # Process VS Product concentration
 

@@ -1,9 +1,8 @@
 ---
 created: 2024.07.16 10:09
-updated: 2024.07.16 10:11
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Process vs Thread
 

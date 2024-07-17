@@ -1,12 +1,11 @@
 ---
-created: 2023.07.24_01:12:53
-updated: 2023.07.29_08:04:32
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
 aliases:
     - SSL
     - Secure Socket Layer 
+tags: [note, programming, network, security]
 ---
-
-#note #programming #network #security
 
 # SSL
 
@@ -15,4 +14,3 @@ aliases:
 > [!INFO] See
 > [[TLS]]
 > [[Programming]]
-

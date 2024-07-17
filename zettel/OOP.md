@@ -1,9 +1,8 @@
 ---
 created: 2024.07.15 09:49
-updated: 2024.07.15 09:50
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # OOP
 

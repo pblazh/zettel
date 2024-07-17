@@ -1,9 +1,8 @@
 ---
-created: 2023.07.17_08:45:45
-updated: 2023.07.25_06:40:49
+created: 2023.07.28 08:32
+updated: 2024.07.17 03:36
+tags: [note, thinking, logical-fallacy]
 ---
-
-#note #thinking #logical-fallacy
 
 # Appeal to emotion
 

@@ -1,9 +1,8 @@
 ---
-created: 2022.08.09_06:56:30
-updated: 2023.07.25_06:30:24
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, CS, system-design, system-design-task]
 ---
-
-#note #CS #system-design #system-design-task
 
 # Design a web crawler
 
@@ -14,11 +13,11 @@ Consider:
 - relevance. How close the url to the starting point
 - politeness. To not DDOS the same domain
 
-#### Politness
+## Politness
 
 Have separate queues for domains. Each queue has a timer, when a task from this queue could be picked
 
-#### Prioritiser
+## Prioritiser
 
 Some component which getting the url compute its priority. Might have an inner state affected by previous URLs
 

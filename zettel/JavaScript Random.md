@@ -1,9 +1,8 @@
 ---
-created: 2023.07.29_07:54:31
-updated: 2023.07.29_07:58:25
+created: 2023.11.12 09:13
+updated: 2024.07.17 06:53
+tags: [note, programming, javascript]
 ---
-
-#note #programming #javascript
 
 # JavaScript Random
 

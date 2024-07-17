@@ -1,9 +1,8 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.05 11:31
+updated: 2024.07.17 03:37
+tags: [note, job-interview, javascript]
 ---
-
-#note #job-interview #javascript
 
 # How are async contracts (callbacks, events, async/await, promises) related, and is it possible to eliminate older ones?
 

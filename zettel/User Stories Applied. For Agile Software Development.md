@@ -1,6 +1,6 @@
 ---
 created: 2023.10.09 11:50
-updated: 2024.07.05 08:46
+updated: 2024.07.17 06:53
 read: false
 current: false
 page: 0
@@ -10,17 +10,16 @@ rate: +
 author:   Mike Cohn
 published: 2004.03.01
 ISBN:     0321205685
+tags: [book]
 ---
-
-#book
 
 # User Stories Applied. For Agile Software Development
 
-> Author: Mike Cohn
+> Author: [Mike Cohn](Cohn%20Mike.md)
 
 > Thoroughly reviewed and eagerly anticipated by the agile community, User Stories Applied offers a requirements process that saves time, eliminates rework, and leads directly to better software.
 >
-> The best way to build software that meets users' needs is to begin with "user stories": simple, clear, brief descriptions of functionality that will be valuable to real users. In User Stories Applied, Mike Cohn provides you with a front-to-back blueprint for writing these user stories and weaving them into your development lifecycle.
+> The best way to build software that meets users' needs is to begin with "user stories": simple, clear, brief descriptions of functionality that will be valuable to real users. In User Stories Applied, [Mike Cohn](Cohn%20Mike.md) provides you with a front-to-back blueprint for writing these user stories and weaving them into your development lifecycle.
 
 > [!INFO] See
 > [[Reading list]]

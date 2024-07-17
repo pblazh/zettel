@@ -1,9 +1,8 @@
 ---
-created: 2022.11.04_12:05:54
-updated: 2023.09.20_10:40:44
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, system-design, system-design-bit]
 ---
-
-#note #system-design  #system-design-bit
 
 # Versioning clock
 

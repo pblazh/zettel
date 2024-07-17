@@ -1,9 +1,8 @@
 ---
 created: 2024.07.01 01:04
-updated: 2024.07.01 01:19
+updated: 2024.07.17 06:53
+tags: [note, citizenship]
 ---
-
-#note #citizenship
 
 # List of documents
 

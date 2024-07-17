@@ -1,9 +1,8 @@
 ---
-created: 2023.07.21_07:37:09
-updated: 2023.07.26_08:08:51
+created: 2023.11.12 09:15
+updated: 2024.07.17 06:53
+tags: [note, programming, javascript]
 ---
-
-#note #programming #javascript
 
 # Redux
 
@@ -13,4 +12,3 @@ The problem is this state machine is indeterministic and it is not that easy to 
 
 > [!INFO] See
 > [[JavaScript]]
-

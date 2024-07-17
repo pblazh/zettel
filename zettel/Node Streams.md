@@ -1,10 +1,9 @@
 ---
 created: 2024.07.08 11:16
-updated: 2024.07.13 10:40
+updated: 2024.07.17 06:53
 review: 2 weeks
+tags: [note, CS, nodejs, programming]
 ---
-
-#note #CS #nodejs #programming
 
 # Streams in Node.js
 
@@ -67,7 +66,7 @@ readable.on('data', (chunk) => {
 
 - In **paused mode**, the `stream.read()` method must be called explicitly to read chunks of data from the stream.
 
-##### Flow mode
+#### Flow mode
 
 ```javascript
 var fs = require("fs");
@@ -93,7 +92,7 @@ readerStream.on('error', function(err) {
 console.log("Program Ended");
 ```
 
-##### Paused mode
+#### Paused mode
 
 ```javascript
 var fs = require('fs');

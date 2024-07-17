@@ -1,9 +1,8 @@
 ---
-created: 2022.09.13_11:47:49
-updated: 2023.07.25_06:30:08
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, system-design]
 ---
-
-#note #system-design
 
 # Data-intensive VS Compute-intensive
 

@@ -1,9 +1,8 @@
 ---
 created: 2024.07.08 08:43
-updated: 2024.07.08 08:46
+updated: 2024.07.17 06:53
+tags: [note, hint, CSS]
 ---
-
-#note #hint #CSS
 
 # Full height mobile page
 

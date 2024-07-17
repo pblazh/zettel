@@ -1,18 +1,17 @@
 ---
 created: 2024.06.17 07:50
-updated: 2024.06.17 07:51
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Wordl
 
 Make a game on JS
 
-#### Solution
+## Solution
 
-https://gitlab.com/pblazh/wordle
+<https://gitlab.com/pblazh/wordle>
 
 > [!INFO] See
 > [[Coding tasks]]

@@ -1,9 +1,8 @@
 ---
 created: 2024.07.08 08:36
-updated: 2024.07.08 08:47
+updated: 2024.07.17 06:53
+tags: [note, tools]
 ---
-
-#note #tools
 
 # Spread sheets
 

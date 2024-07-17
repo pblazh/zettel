@@ -1,16 +1,15 @@
 ---
-created: 2023.08.03_06:46:32
-updated: 2023.08.03_06:56:32
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task]
 ---
-
-#coding-task
 
 # First Duplicate Value
 
 Given an array of integers between 1 and n, inclusive, where n is the length of the array, write a function that returns the first integer that appears more than once (when the array is read from left to right).
 
-#### Solution:
+## Solution
 
 Brute force solution is `$ O(n ^ 2) $` of time and `$ O(1) $` of space.
 

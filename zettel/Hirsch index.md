@@ -1,10 +1,9 @@
 ---
-created: 2023.06.28_05:41:55
+created: 2023.08.25 08:54
 progress: FOLLOW
-updated: 2023.08.04_09:05:00
+updated: 2024.07.17 06:53
+tags: [coding-task, sorting]
 ---
-
-#coding-task #sorting
 
 # Hirsch index
 
@@ -14,7 +13,7 @@ ie.
 
 `3, 0, 6, 1, 5 -> 3` because there are `3` articles `3, 6, 5` whose value at least `3`
 
-#### Solution:
+## Solution
 
 Sort indexes. After that we know that maximum possible index is the first of indexes and the minimum index is 1.
 
@@ -46,7 +45,7 @@ print('Done')
 
 PS. Here could be used a [[Counting sort]] because the maximum meaningful value here is a length of the list as Hirsch index can not be bigger than the length of the list. If done so complexity will be `O(n)` instead of `O(n log n)`
 
-## Follow up
+# Follow up
 
 Do the same but for stream when numbers appears one by one and on each step we have to calculate index.
 

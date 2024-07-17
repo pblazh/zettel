@@ -1,9 +1,8 @@
 ---
 created: 2023.12.11 08:23
-updated: 2023.12.11 08:27
+updated: 2024.07.17 06:53
+tags: [note, hint, C]
 ---
-
-#note #hint #C
 
 # LLDB
 

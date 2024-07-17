@@ -1,11 +1,10 @@
 ---
 created: 2024.07.10 09:00
-updated: 2024.07.10 12:24
+updated: 2024.07.17 06:53
 aliases:
   - QR
+tags: [note, programming]
 ---
-
-#note #programming
 
 # QR code
 

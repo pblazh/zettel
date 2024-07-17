@@ -1,9 +1,8 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.06 11:16
+updated: 2024.07.17 06:53
+tags: [note, job-interview, javascript]
 ---
-
-#note #job-interview #javascript
 
 # Why do we have [[Promise]] method `finally`, and what are its use cases?
 

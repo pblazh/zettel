@@ -1,9 +1,8 @@
 ---
-created: 2023.07.11_07:37:04
-updated: 2023.07.25_06:34:33
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, CS, system-design]
 ---
-
-#note #CS #system-design
 
 # SLA
 
@@ -11,7 +10,7 @@ updated: 2023.07.25_06:34:33
 
 Typically is web application the uptime is used. People say about a number of nines. For example *3 nines* is *99.9%* of time.
 
-### Downtime for a year it is:
+## Downtime for a year it is
 
 - *99%* is *88 hours*
 - *99.9%* is *9 hours*

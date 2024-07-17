@@ -1,9 +1,8 @@
 ---
-created: 2022.08.08_05:13:18
-updated: 2023.07.25_06:30:22
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, CS, system-design, system-design-task]
 ---
-
-#note #CS #system-design #system-design-task
 
 # Design a url shortener
 
@@ -15,25 +14,25 @@ Introduce a database table
 | --- | ---------- |
 | 1   | google.com |
 
-#### When asked to shorten URL
+### When asked to shorten URL
 
 1. Get next id using some kind of increment
 2. Write down the id and the long URL
 3. Somehow encode id into a string. For example hex
 4. Return encoded id
 
-#### When asked for a long URL
+### When asked for a long URL
 
 1. Decode id
 2. Look up the database for that id
 3. Return a found long URL
 
-#### Pros:
+### Pros
 
 - Simple
 - URLs are ordered
 
-#### Cons:
+### Cons
 
 - Might to be considered unsecure, as a user could decode an id and ask for a URL for the next one
 
@@ -45,25 +44,25 @@ Introduce a database table
 | ------- | ---------- |
 | 2fd4e1c | google.com |
 
-#### When asked to shorten URL
+### When asked to shorten URL
 
 1. Calculate a hash for a long URL
-2. Shorten the hash i.e. use only  the first 7 symbols.
+2. Shorten the hash i.e. use only the first 7 symbols.
 3. Check if that hash exists in the DB
 4. If so, add a random string to the URL and go to the step 1.
 5. Otherwise write the hash into the database
 6. Return hash
 
-#### When asked for a long URL
+### When asked for a long URL
 
-1. Look up the database for that hash.  See [[Bloom filter]]
+1. Look up the database for that hash. See [[Bloom filter]]
 2. Return a found long URL
 
-#### Pros:
+### Pros
 
 - URLs are secure
 
-#### Cons:
+### Cons
 
 - Looking up for collision is a resources consuming task
 

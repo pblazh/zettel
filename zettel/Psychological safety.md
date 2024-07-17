@@ -1,9 +1,8 @@
 ---
 created: 2024.07.01 12:49
-updated: 2024.07.01 12:52
+updated: 2024.07.17 06:53
+tags: [note, software-lifecycle, management]
 ---
-
-#note #software-lifecycle #management
 
 # Psychological safety
 

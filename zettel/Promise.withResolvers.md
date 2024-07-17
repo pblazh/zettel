@@ -1,8 +1,8 @@
 ---
-created: 2023.11.12_17:34:58
-updated: 2023.11.12_17:34:58
+created: 2023.11.12 05:34
+updated: 2024.07.17 06:53
+tags: [note, programming, javascript, snippet]
 ---
-#note #programming #javascript #snippet
 
 # Promise.withResolvers
 
@@ -28,6 +28,7 @@ export function defer<T = void>(): Deferred<T> {
 ```
 
 The proposal is to have:
+
 ```JavaScript
 const { promise, resolve, reject } = Promise.withResolvers();
 ```

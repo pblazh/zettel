@@ -1,9 +1,8 @@
 ---
-created: 2023.06.09_04:58:11
-updated: 2023.07.25_06:28:53
+created: 2023.07.28 08:32
+updated: 2024.07.17 11:32
+tags: [note]
 ---
-
-#note
 
 # [[Agile]] manifesto
 

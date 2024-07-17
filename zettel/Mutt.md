@@ -1,8 +1,8 @@
 ---
-created: 2023.11.11_09:59:50
-updated: 2023.11.11_09:59:50
+created: 2023.11.11 11:01
+updated: 2024.07.17 06:32
+tags: [note, hint, mutt, use, to, or]
 ---
-#note #hint #mutt
 
 # Mutt
 
@@ -10,14 +10,15 @@ updated: 2023.11.11_09:59:50
 
 pipe_decode= true
 
-
 set alias_file="~/.muttalias"
+
 set reverse_alias #use names from my own address book, if they exist
 
 set implicit_autoview
-auto_view text/html application/x-pgp-message
-set mailcap_path="~/.mailcap"
 
+auto_view text/html application/x-pgp-message
+
+set mailcap_path="~/.mailcap"
 
 bind generic L bottom-page #to the bottom,
 
@@ -34,6 +35,7 @@ macro index ,a 's=archive \r'
 # mailcap
 
 application/msword; antiword %s ; copiousoutput
+
 // doesn't include antiword, try the application wvText instead, which
 
 # try

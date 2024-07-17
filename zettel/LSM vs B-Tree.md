@@ -1,9 +1,8 @@
 ---
 created: 2023.08.25 08:54
-updated: 2023.11.12 10:16
+updated: 2024.07.17 06:53
+tags: [note, system-design, database, data-structure]
 ---
-
-#note #system-design #database #data-structure #tree
 
 # [[LSM]] vs [[B-Tree]]
 

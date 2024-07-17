@@ -1,9 +1,8 @@
 ---
 created: 2024.07.09 11:33
-updated: 2024.07.09 11:34
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # PostgreSQL
 

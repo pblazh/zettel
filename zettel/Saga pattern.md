@@ -1,9 +1,8 @@
 ---
-created: 2023.08.02_02:19:13
-updated: 2023.08.02_04:45:46
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, system-design, pattern]
 ---
-
-#note #system-design #pattern
 
 # Saga pattern
 

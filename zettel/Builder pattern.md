@@ -1,9 +1,8 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.07.12 09:08
+updated: 2024.07.17 06:53
+tags: [note, programming, pattern, CS]
 ---
-
-#note #programming #pattern #CS
 
 # Builder pattern
 

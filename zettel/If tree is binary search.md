@@ -1,16 +1,15 @@
 ---
-created: 2022.08.25_03:39:04
+created: 2023.08.25 08:54
 progress: DONE
-updated: 2023.07.29_08:14:21
+updated: 2024.07.17 06:53
+tags: [coding-task]
 ---
-
-#coding-task
 
 # If tree is binary search
 
-Check if a tree is a [[Tree#Binary search tree]]
+Check if a [Tree](Tree.md) is a [[Tree#Binary search tree]]
 
-#### Solution:
+## Solution
 
 Go recursively and check if left subtree is BST and right subtree is BST and max left value <= own value and min right value > than own value
 
@@ -90,4 +89,3 @@ print('Done\n')
 > [!INFO] See
 > [[Cracking the coding interview]] 4.5
 > [[Coding tasks]]
-

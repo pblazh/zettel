@@ -6,14 +6,13 @@ rate: ++
 author:   Wladston Ferreira Filho
 published: 2017.01.17
 ISBN:     0997316020
-updated: 2024.07.05 08:25
+updated: 2024.07.17 06:53
+tags: [book, CS]
 ---
-
-#book #CS
 
 # Computer Science Distilled: Learn the Art of Solving Computational Problems
 
-> Author: Wladston Ferreira Filho
+> Author: [Wladston Ferreira Filho](Filho%20Wladston%20Ferreira.md)
 
 > [!INFO] See
 > [[Reading list]]

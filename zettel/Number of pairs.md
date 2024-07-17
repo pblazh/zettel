@@ -1,18 +1,21 @@
 ---
-created: 2022.08.11_02:54:06
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.14_02:54:55
+updated: 2024.07.17 06:53
+tags: [coding-task, array]
 ---
-#coding-task #array
 
 # Number of pairs
- Given an array of distinct integer values, count the number of  pairs of integers that have difference `k` 
+
+ Given an array of distinct integer values, count the number of pairs of integers that have difference `k`
+
  For example given an array `[1, 7, 5, 9, 2, 12, 3]` and the difference `k = 2`, there are `4` pairs with difference `2 -> (7, 5), (7, 9), (1, 3), (5, 3)`
 
 >[!HINT]-
 >Use sorting
 
 ## Solution
+
 Go over list and store which number could make pair with the current one.
 
 ```python

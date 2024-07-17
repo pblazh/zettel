@@ -1,9 +1,8 @@
 ---
 created: 2024.03.29 12:28
-updated: 2024.03.29 12:58
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Personal diet
 

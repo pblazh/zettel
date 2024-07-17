@@ -1,8 +1,8 @@
 ---
-created: 2023.11.11_09:48:59
-updated: 2023.11.11_09:48:59
+created: 2023.11.11 11:01
+updated: 2024.07.17 06:53
+tags: [note, hint, bash]
 ---
-#note #hint #bash
 
 # Bash
 

@@ -1,35 +1,34 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.07.16 10:43
+updated: 2024.07.17 06:53
+tags: [note, system-design, system-design-task]
 ---
-
-#note #system-design #system-design-task
 
 # Design a key-value store
 
-### Data partition
+## Data partition
 
  Use multiple nodes and [[Consistent hashing]] or [[Rendezvous hashing]]
 
-### Data replication
+## Data replication
 
-### Consistency
+## Consistency
 
 Use [[Quorum consensus]]
 
-### Inconsistency resolution
+## Inconsistency resolution
 
-#### Versioning
+### Versioning
 
 Each pease of date contains a version which is a pair (Server, Version) if client get the value, update and write is back, version is compared with the one existing on a server if it is the same value is update and version is incremented. If version is different it means the client operates on the obsolete data and updating is rejected forcing the client refetch data and resolve a conflict by itself.
 
-### Handling failures
+## Handling failures
 
 [[Gossip protocol]]
 
 [[hash tree]]
 
-### System architecture diagram
+## System architecture diagram
 
 ![[key-value-architcture.png]]
 
@@ -45,18 +44,18 @@ class Node{
 }
 ```
 
-### Write path
+## Write path
 
 1. Log
 2. Write to memory
 3. If memory is full dump on a disk
 
-### Read path
+## Read path
 
 1. Read from memory
 2. If it was not found in the memory read from the disk [[Bloom filter]]
 
-## Key features
+# Key features
 
 | Feature                      | technique                                                    |
 | ---------------------------- | ------------------------------------------------------------ |

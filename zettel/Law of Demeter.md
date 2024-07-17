@@ -1,9 +1,8 @@
 ---
 created: 2024.07.09 08:59
-updated: 2024.07.09 09:00
+updated: 2024.07.17 06:53
+tags: [note, CS]
 ---
-
-#note #CS
 
 # Law of Demeter
 

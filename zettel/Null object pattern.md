@@ -1,9 +1,8 @@
 ---
 created: 2024.07.14 12:31
-updated: 2024.07.14 12:36
+updated: 2024.07.17 06:34
+tags: [note, CS, pattern]
 ---
-
-#note #CS #pattern
 
 # Null object pattern
 

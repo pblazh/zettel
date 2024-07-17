@@ -1,9 +1,8 @@
 ---
 created: 2023.11.11 11:01
-updated: 2024.01.10 04:11
+updated: 2024.07.17 06:53
+tags: [note, programming, security]
 ---
-
-#note #programming #security
 
 # Web security topics
 
@@ -18,7 +17,7 @@ updated: 2024.01.10 04:11
 
 [[security/candidates_need_to_know.org][Need-to-know list to test candidates on the frontend dev positions]]
 
-- Testing for DOM based Cross Site Scripting
+- Testing for DOM based [Cross Site Scripting](XSS.md)
 - Testing for JavaScript Execution
 - Testing for HTML Injection
 - Testing for Client Side URL Redirect
@@ -39,19 +38,19 @@ the same domain. This means that any JavaScript running on your site will
 
 have access to web storage, and because of this can be vulnerable to
 
-cross-site scripting (XSS) attacks. XSS in a nutshell is a type of
+cross-site scripting ([XSS](XSS.md)) attacks. [XSS](XSS.md) in a nutshell is a type of
 
 vulnerability where an attacker can inject JavaScript that will run on your
 
-page. Basic XSS attacks attempt to inject JavaScript through form inputs,
+page. Basic [XSS](XSS.md) attacks attempt to inject JavaScript through form inputs,
 
 where the attacker puts alert('You are Hacked'); into a form to see if it is
 
 run by the browser and can be viewed by other users.
 
-### Prevention
+## Prevention
 
-To prevent XSS, the common response is to escape and encode all untrusted
+To prevent [XSS](XSS.md), the common response is to escape and encode all untrusted
 
 data. But this is far from the full story. In 2015, modern web apps use
 
@@ -67,7 +66,7 @@ What if only one of the scripts you use is compromised? Malicious JavaScript
 
 can be embedded on the page, and Web Storage is compromised. These types of
 
-XSS attacks can get everyone’s Web Storage that visits your site, without
+[XSS](XSS.md) attacks can get everyone’s Web Storage that visits your site, without
 
 their knowledge. This is probably why a bunch of organizations advise not to
 
@@ -81,11 +80,11 @@ during transfer. Whoever reads Web Storage and uses it must do their due
 
 diligence to ensure they always send the JWT over HTTPS and never HTTP.
 
-## Cookies Problems
+# Cookies Problems
 
 Cookies, when used with the HttpOnly cookie flag, are not accessible through
 
-JavaScript, and are immune to XSS. You can also set the Secure cookie flag to
+JavaScript, and are immune to [XSS](XSS.md). You can also set the Secure cookie flag to
 
 guarantee the cookie is only sent over HTTPS. This is one of the main reasons
 
@@ -103,7 +102,7 @@ encapsulates everything the server needs to serve the request.
 
 However, cookies are vulnerable to a different type of attack: cross-site
 
-request forgery (CSRF). A CSRF attack is a type of attack that occurs when a
+request forgery ([CSRF](CSRF.md)). A [CSRF](CSRF.md) attack is a type of attack that occurs when a
 
 malicious web site, email, or blog causes a user’s web browser to perform an
 
@@ -119,9 +118,9 @@ for a request regardless of whether you are on galaxies.com or
 
 hahagonnahackyou.com.
 
-### Prevention
+## Prevention
 
-CSRF can be prevented by using synchronized token patterns. This sounds
+[CSRF](CSRF.md) can be prevented by using synchronized token patterns. This sounds
 
 complicated, but all modern web frameworks have support for this.
 
@@ -137,7 +136,7 @@ only JavaScript that runs on your domain can read the cookie, your server can
 
 be assured that the XHR came from JavaScript running on your domain. You can
 
-make this CSRF protection stateless by including a xsrfToken JWT claim:
+make this [CSRF](CSRF.md) protection stateless by including a xsrfToken JWT claim:
 
 { "iss": "http://galaxies.com", "exp": 1300819380, "scopes": ["explorer",
 
@@ -145,18 +144,18 @@ make this CSRF protection stateless by including a xsrfToken JWT claim:
 
 "d9b9714c-7ac0-42e0-8696-2dae95dbc33e" } Leveraging your web app framework’s
 
-CSRF protection makes cookies rock solid for storing a JWT. CSRF can also be
+[CSRF](CSRF.md) protection makes cookies rock solid for storing a JWT. [CSRF](CSRF.md) can also be
 
 partially prevented by checking the HTTP Referer and Origin header from your
 
-API. CSRF attacks will have Referer and Origin headers that are unrelated to
+API. [CSRF](CSRF.md) attacks will have Referer and Origin headers that are unrelated to
 
 your application.
 
 The full article can be found here:
 
-https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage/
+<https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage/>
 
-## Tools
+# Tools
 
 - [Helmet: express security headers](https://github.com/helmetjs/helmet)

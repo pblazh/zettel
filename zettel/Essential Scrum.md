@@ -6,14 +6,13 @@ rate: +
 author:   Kenneth S. Rubin
 published: 2012.06.26
 ISBN:     0137043295
-updated: 2024.07.05 08:25
+updated: 2024.07.17 06:53
+tags: [book]
 ---
-
-#book
 
 # Essential Scrum: A Practical Guide to the Most Popular [[Agile]] Process
 
-> Author: Kenneth S. Rubin
+> Author: [Kenneth S. Rubin](Rubin%20Kenneth%20S..md)
 
 > [!INFO] See
 > [[Scrum]]

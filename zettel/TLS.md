@@ -1,13 +1,12 @@
 ---
-created: 2023.07.24_01:01:28
-updated: 2023.07.25_06:37:15
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:46
+tags: [note]
 ---
-
-#note
 
 # TLS
 
-- **T**ransport  **L**ayer  **S**ecurity
+- **T**ransport **L**ayer **S**ecurity
 
 [[HTTP]] over [[TLS]] also known as [[HTTPS]]
 
@@ -42,19 +41,19 @@ end
 ```
 
 - **Client hello**:
-    - *supported TLS version*
-    - *supported ciphers*
-    - *client random*: random string of bytes
+	- *supported TLS version*
+	- *supported ciphers*
+	- *client random*: random string of bytes
 - **Server hello**:
-    - *selected cipher*
-    - *[[SSL]] certificate*
-    - *server random*: signed random string of bytes
+	- *selected cipher*
+	- *[[SSL]] certificate*
+	- *server random*: signed random string of bytes
 - **Pre master secret**:
-    - random string of bytes encrypted by [[SSL]] public key
+	- random string of bytes encrypted by [[SSL]] public key
 - **Session keys**:
-    Created on a client and a server as *client random* + *master random* + *premaster secret*
+	Created on a client and a server as *client random* + *master random* + *premaster secret*
 - **is ready**:
-    "finished" message encrypted with a session key
+	"finished" message encrypted with a session key
 
 > [!INFO] See
 > [[SSL]]

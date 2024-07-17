@@ -1,9 +1,8 @@
 ---
 created: 2024.06.14 08:45
-updated: 2024.07.11 12:00
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Brag file
 

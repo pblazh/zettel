@@ -1,9 +1,8 @@
 ---
 created: 2023.11.11 11:01
-updated: 2024.04.04 08:39
+updated: 2024.07.17 06:53
+tags: [collection, culinary]
 ---
-
-#collection #culinary
 
 # Culinary
 

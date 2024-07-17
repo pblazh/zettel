@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_09:51:19
-updated: 2023.09.20_10:34:15
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, system-design]
 ---
-
-#note #system-design
 
 # Concurrent write
 

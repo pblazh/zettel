@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_09:32:59
-updated: 2023.09.20_10:32:10
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:32
+tags: [note, system-design, database]
 ---
-
-#note #system-design #database
 
 # Multileader replication
 
@@ -22,10 +21,9 @@ There is a background process which [[Eventual consistency|eventually]] repairs 
 
 ## R/W quorum
 
-- Read   -> any odd N
+- Read -> any odd N
 - Write -> (N + 1) / 2
 
 > [!INFO] See
 > [[Replication]]
 > [[Sloppy quorum]]
-

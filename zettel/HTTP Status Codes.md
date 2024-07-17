@@ -1,9 +1,8 @@
 ---
-created: 2023.07.24_05:22:43
-updated: 2023.07.29_08:02:57
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, programming, network]
 ---
-
-#note #programming #network
 
 # HTTP Status Codes
 
@@ -37,4 +36,3 @@ updated: 2023.07.29_08:02:57
 > [!INFO] See
 > [[HTTP]]
 > [[Programming]]
-

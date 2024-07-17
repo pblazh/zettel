@@ -9,14 +9,13 @@ rate: +
 author: Neal Ford, Mark Richards,  Pramod Sadalage, Zhamak Dehghani 
 published: 2021.11.30
 ISBN: 1492086894
-updated: 2024.07.05 08:38
+updated: 2024.07.17 06:53
+tags: [book]
 ---
-
-#book
 
 # Software Architecture: The Hard Parts: Modern Trade-Off Analyses for Distributed Architectures
 
-> Author: Neal Ford, Mark Richards, Pramod Sadalage, Zhamak Dehghani
+> Author: [Neal Ford](Ford%20Neal.md), [Mark Richards](Richards%20Mark.md), [Pramod Sadalage](Sadalage%20Pramod.md), [Zhamak Dehghani](Dehghani%20Zhamak.md)
 
 > [!INFO] See
 > [[Reading list]]

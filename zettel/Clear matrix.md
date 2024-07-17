@@ -1,16 +1,15 @@
 ---
-created: 2022.08.12_05:06:03
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.25_06:29:42
+updated: 2024.07.17 06:53
+tags: [coding-task, array]
 ---
-
-#coding-task #array
 
 # Clear matrix
 
 [[Rotate matrix]] in place.
 
-#### Example:
+## Example
 
 ```
 1 2 3          1 0 3
@@ -18,7 +17,7 @@ updated: 2023.07.25_06:29:42
 7 8 9          7 0 9
 ```
 
-#### Solution:
+## Solution
 
 ```python
 def clear_matrix(matirx, x, y):
@@ -39,4 +38,3 @@ print("\n")
 > [!INFO] See
 > [[Cracking the coding interview]] 1.8
 > [[Coding tasks]]
-

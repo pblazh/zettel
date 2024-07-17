@@ -1,9 +1,8 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.16 10:21
+updated: 2024.07.17 03:38
+tags: [note, job-interview, CS]
 ---
-
-#note #job-interview #CS
 
 # When can we use internal async queues and when do we need external queue systems?
 

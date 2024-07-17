@@ -1,13 +1,12 @@
 ---
-created: 2023.07.14_01:05:17
-updated: 2023.07.25_06:31:11
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, idea]
 ---
-
-#note #idea
 
 # Genealogical Tree
 
-Make an application to create and materialise a nice looking genealogical tree.
+Make an application to create and materialise a nice looking genealogical [Tree](Tree.md).
 
 ## Downsides of existing solutions
 

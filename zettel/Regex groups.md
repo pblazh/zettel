@@ -1,9 +1,8 @@
 ---
 created: 2024.07.03 08:59
-updated: 2024.07.03 09:04
+updated: 2024.07.17 06:53
+tags: [note, programming, hint]
 ---
-
-#note #programming #hint
 
 # Regex groups
 

@@ -1,9 +1,8 @@
 ---
 created: 2023.11.28 08:11
-updated: 2023.11.06.28 508:14
+updated: 2024.07.17 06:53
+tags: [note, problem-solving]
 ---
-
-#note #problem-solving
 
 # Tasks order
 

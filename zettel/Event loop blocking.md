@@ -1,9 +1,8 @@
 ---
 created: 2024.07.05 10:17
-updated: 2024.07.05 10:30
+updated: 2024.07.17 06:53
+tags: [note, job-interview, javascript]
 ---
-
-#note #job-interview #javascript
 
 # How can we write code to avoid blocking the [[Event loop]]?
 

@@ -1,9 +1,8 @@
 ---
 created: 2023.11.13 09:30
-updated: 2023.11.13 10:02
+updated: 2024.07.17 06:53
+tags: [note, javascript, snippet]
 ---
-
-#note #javascript #snippet
 
 # Interrupt forEach
 

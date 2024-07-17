@@ -1,16 +1,15 @@
 ---
-created: 2022.08.13_01:24:18
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.14_02:55:31
+updated: 2024.07.17 06:53
+tags: [coding-task, stack]
 ---
-
-#coding-task #stack
 
 # Sort a stack
 
 Sort a stack so minimal elements are on the top. You might use another temporal stack, but no other data structures.
 
-#### Solution
+## Solution
 
 When pushing use insertion sort with a temporal stack
 
@@ -70,4 +69,3 @@ assert out == [
 ```
 
 > [[Cracking the coding interview]] 3.5
-

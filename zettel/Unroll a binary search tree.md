@@ -1,16 +1,15 @@
 ---
-created: 2022.08.25_04:05:38
+created: 2023.07.28 08:32
 progress: TODO
-updated: 2023.07.23_10:41:45
+updated: 2024.07.17 06:53
+tags: [coding-task, array]
 ---
-
-#coding-task #array #tree
 
 # Unroll a binary search tree
 
-Given a [[Tree#Binary search tree]] built by traversing an array from left to right and inserting nodes return all possible arrays that could have led to this tree.
+Given a [[Tree#Binary search tree]] built by traversing an array from left to right and inserting nodes return all possible arrays that could have led to this [Tree](Tree.md).
 
-#### Solution:
+## Solution
 
 Solution description
 
@@ -23,4 +22,3 @@ print('\n')
 > [!INFO] See
 > [[Cracking the coding interview]] 4.9
 > [[Coding tasks]]
-

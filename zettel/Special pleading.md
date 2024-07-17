@@ -1,9 +1,8 @@
 ---
-created: 2023.07.17_08:58:43
-updated: 2023.07.25_06:44:28
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, thinking, logical-fallacy]
 ---
-
-#note #thinking #logical-fallacy
 
 # Special pleading
 

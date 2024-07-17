@@ -1,13 +1,12 @@
 ---
-created: 2023.09.20_12:46:54
-updated: 2023.09.20_01:12:34
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, system-design]
 ---
-
-#note #system-design
 
 # Two-phase commit
 
-### Success
+## Success
 
 If the coordinator received an agreement message from all participants during the commit-request phase:
 
@@ -45,7 +44,7 @@ Note over Coordinator: Commited
 
 ```
 
-### Failure
+## Failure
 
 If any participant votes No during the commit-request phase (or the coordinator's timeout expires):
 

@@ -1,16 +1,15 @@
 ---
-created: 2022.08.25_02:55:59
+created: 2023.07.28 08:32
 progress: TODO
-updated: 2023.07.23_10:25:11
+updated: 2024.07.17 06:53
+tags: [coding-task, data-structure, graph]
 ---
-
-#coding-task #data-structure #graph
 
 # Bidirectional breadth first search
 
 Find a shortest path between two nodes in a graph [[Data structure]]
 
-#### Solution:
+## Solution
 
 Solution description
 
@@ -24,4 +23,3 @@ print('\n')
 
 > [!INFO] See
 > [[Coding tasks]]
-

@@ -1,6 +1,6 @@
 ---
 created: 2023.08.25 08:54
-updated: 2024.07.05 08:45
+updated: 2024.07.17 06:53
 read: false
 current: false
 page: 0
@@ -10,9 +10,8 @@ rate: ++++
 author:   Dawkins Richard
 published: 2016.06.02
 ISBN:     978-0198788607
+tags: [book]
 ---
-
-#book
 
 # The Selfish Gene
 

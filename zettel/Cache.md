@@ -1,9 +1,8 @@
 ---
-created: 2023.07.12_08:08:08
-updated: 2023.07.28_03:28:13
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:03
+tags: [note, system-design, system-design-bit, database]
 ---
-
-#note #system-design #system-design-bit  #database
 
 # Cache
 

@@ -1,11 +1,10 @@
 ---
 created: 2024.06.29 05:39
-updated: 2024.06.29 07:41
+updated: 2024.07.17 06:53
+tags: [note, job-interview, nodejs, javascript]
 ---
 
-#note #job-interview #nodejs #javascript
-
-# What is it an `AbortController`? Provide examples of APIs where it is used.
+# What is it an `AbortController`? Provide examples of APIs where it is used
 
 [[Abort controller]] gives a way to pass a possibility to abort a long process to some consumer.
 

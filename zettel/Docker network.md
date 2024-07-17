@@ -1,9 +1,8 @@
 ---
 created: 2024.02.14 02:44
-updated: 2024.07.08 09:44
+updated: 2024.07.17 06:53
+tags: [note, network, docker, hint, devops]
 ---
-
-#note #network #docker #hint #devops
 
 # Docker network
 

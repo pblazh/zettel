@@ -1,6 +1,6 @@
 ---
 created: 2023.10.09 11:50
-updated: 2024.07.05 08:43
+updated: 2024.07.17 06:53
 read: true
 current: false
 page: 240
@@ -10,9 +10,8 @@ rate: +
 author:   Kent Beck
 published: 2002.11.08
 ISBN:     9780321146533
+tags: [book]
 ---
-
-#book
 
 # Test Driven Development. By Example
 

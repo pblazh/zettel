@@ -1,9 +1,8 @@
 ---
 created: 2024.07.01 01:08
-updated: 2024.07.15 01:28
+updated: 2024.07.17 06:53
+tags: [note, citizenship]
 ---
-
-#note #citizenship
 
 # Later steps
 

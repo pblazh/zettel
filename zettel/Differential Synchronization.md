@@ -1,14 +1,13 @@
 ---
-created: 2022.08.24_02:48:14
+created: 2023.07.28 08:32
 read: false
 rate: +
 
 author:   Google.inc
 pub_date: 0000.00.00
-updated: 2023.07.25_06:30:30
+updated: 2024.07.17 06:53
+tags: [article]
 ---
-
-#article
 
 # Differential Synchronization
 

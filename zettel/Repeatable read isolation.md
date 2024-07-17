@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_11:47:58
-updated: 2023.09.20_12:18:42
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, database]
 ---
-
-#note #database
 
 # Repeatable read isolation
 

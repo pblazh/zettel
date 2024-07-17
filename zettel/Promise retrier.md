@@ -1,16 +1,15 @@
 ---
-created: 2022.11.06_11:00:10
+created: 2023.08.25 08:54
 progress: DONE
-updated: 2023.08.17_05:04:40
+updated: 2024.07.17 06:37
+tags: [coding-task, javascript]
 ---
-
-#coding-task #javascript
 
 # Promise retrier
 
 Create a function witch tries to run an executer a number of times or until is successful using [[Promise]]
 
-#### Await solution:
+## Await solution
 
 ```javascript
 const fetcher = tries => 
@@ -37,7 +36,7 @@ autoRetry(2, fetcher(3))
     .catch(console.error)
 ```
 
-#### Promise solution:
+## Promise solution
 
 ```javascript
 const fetcher = (tries) => () =>
@@ -56,7 +55,7 @@ autoRetry(3, fetcher(3))
     .catch(console.error);
 ```
 
-### Typescript with a retry builder
+# Typescript with a retry builder
 
 ```typescript
 const fetcher = (tries: number) => () =>

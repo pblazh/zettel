@@ -1,9 +1,8 @@
 ---
-created: 2022.08.01_07:16:38
-updated: 2023.07.25_06:29:08
+created: 2023.07.28 08:32
+updated: 2024.07.17 03:37
+tags: [note, CS, programming]
 ---
-
-#note #CS #programming
 
 # ascii-encoding
 

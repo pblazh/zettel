@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_11:41:50
-updated: 2023.09.20_12:15:35
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:38
+tags: [note, database]
 ---
-
-#note #database
 
 # Read committed isolation
 

@@ -1,9 +1,8 @@
 ---
-created: 2022.09.13_11:02:15
-updated: 2023.07.14_02:46:23
+created: 2023.07.28 08:32
+updated: 2024.07.17 11:32
+tags: [note]
 ---
-
-#note
 
 # Aggregate
 
@@ -19,4 +18,3 @@ The main property of an Aggregate is a [[Transactional transparency]] and it be 
 > - Reference other Aggregates only by id.
 > - An only ==one== aggregate could be committed in one transaction.
 > - Update other Aggregates using [[Eventual consistency]]
-

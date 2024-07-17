@@ -1,9 +1,8 @@
 ---
-created: 2022.08.17_06:57:30
-updated: 2023.07.29_08:03:29
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, programming, network]
 ---
-
-#note #programming #network
 
 # Polling
 
@@ -21,7 +20,7 @@ Server wait until some event and only then send to a client and close the connec
 
 As soon as connection closed the client open it again.
 
-### Cons:
+### Cons
 
 - There is no way to detect if client is disconnected
 - Does not work with [[Round-robin scheduling]]

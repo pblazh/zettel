@@ -1,11 +1,10 @@
 ---
 created: 2024.01.13 09:23
-updated: 2024.07.04 11:07
+updated: 2024.07.17 06:53
 aliases:
   - SSE
+tags: [note, programming, javascript, web-development]
 ---
-
-#note #programming #javascript #web-development
 
 # Server-sent events
 

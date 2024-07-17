@@ -1,9 +1,8 @@
 ---
 created: 2023.11.11 11:01
-updated: 2024.07.09 03:09
+updated: 2024.07.17 06:24
+tags: [note, security, programming]
 ---
-
-#note #security #programming
 
 # Front-end candidates need-to-know-about security
 
@@ -111,7 +110,7 @@ updated: 2024.07.09 03:09
 
   for a given page and prevent from embeding inline scripts.
 
-  This helps guard against cross-site scripting attacks (XSS).
+  This helps guard against cross-site scripting attacks ([XSS](XSS.md)).
 
 ### Vulnerability types
 
@@ -154,9 +153,9 @@ updated: 2024.07.09 03:09
 
 [fn:4] Content Security Policy
 
-[fn:5] Cross Site Scripting
+[fn:5] [Cross Site Scripting](XSS.md)
 
-[fn:6] Cross-Site Request Forgery
+[fn:6] [Cross-Site Request Forgery](CSRF.md)
 
 > [!INFO] See
 > [[Web security topics]]

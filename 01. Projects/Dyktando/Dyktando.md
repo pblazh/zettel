@@ -1,9 +1,8 @@
 ---
 created: 2024.06.17 12:19
-updated: 2024.07.04 09:07
+updated: 2024.07.17 06:53
+tags: [note, project]
 ---
-
-#note #project
 
 # Dyktando
 

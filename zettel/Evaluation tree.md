@@ -1,10 +1,9 @@
 ---
-created: 2023.07.27_07:29:50
-updated: 2023.07.27_07:43:33
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task, tree]
 ---
-
-#coding-task #tree
 
 # Evaluation tree
 
@@ -17,9 +16,9 @@ You're given a tree where value is a number if number is positive it is just a n
 | -3    | //        |
 | -4    | *         |
 
-Evaluate a tree to a single value.
+Evaluate a [Tree](Tree.md) to a single value.
 
-#### Solution:
+## Solution
 
 Evaluate each node bottom up.
 

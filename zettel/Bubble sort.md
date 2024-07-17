@@ -1,14 +1,13 @@
 ---
 created: 2024.07.16 04:56
-updated: 2024.07.16 04:58
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Bubble sort
 
-#### Solution
+## Solution
 
 ```python
 def bubble_sort(lst):

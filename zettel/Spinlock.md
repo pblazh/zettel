@@ -1,9 +1,8 @@
 ---
 created: 2024.07.08 10:08
-updated: 2024.07.08 10:11
+updated: 2024.07.17 06:53
+tags: [note, CS]
 ---
-
-#note #CS
 
 # Spinlock
 

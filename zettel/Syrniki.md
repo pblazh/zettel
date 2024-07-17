@@ -1,14 +1,13 @@
 ---
 created: 2024.04.03 08:52
-updated: 2024.04.03 09:27
+updated: 2024.07.17 06:53
 created_: 2024-04-03_{{time24}}
 aliases:
   - syrnyki
   - syrniki
   - сирники
+tags: [note, culinary]
 ---
-
-#note #culinary
 
 # Cheesecakes
 

@@ -1,10 +1,9 @@
 ---
-created: 2023.08.04_07:58:33
-updated: 2023.08.04_08:02:19
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Best Seat
 
@@ -12,7 +11,7 @@ You walk into a theatre you're about to see a show in. The usher within the thea
 
 Given the theatre row represented as an integer array, return the seat index of where you should sit. Ones represent occupied seats and zeroes represent empty seats.
 
-#### Solution:
+## Solution
 
 Go through the row looking for a longest subarray of zeros the pick the middle.
 

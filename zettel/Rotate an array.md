@@ -1,10 +1,9 @@
 ---
 created: 2024.06.05 06:26
-updated: 2024.06.05 06:31
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Rotate an array
 
@@ -14,7 +13,7 @@ Rotate an array on a given value. ie:
 1, 2, 3, 4, 5 ->  3, 4, 5, 1, 2
 ```
 
-#### Solution
+## Solution
 
 - First reverse the whole array
 ```

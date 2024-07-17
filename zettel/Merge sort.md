@@ -1,16 +1,15 @@
 ---
-created: 2023.07.17_12:05:44
-updated: 2023.07.25_06:32:44
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
 progress: TODO
+tags: [coding-task, sorting, array]
 ---
-
-#coding-task #sorting #array
 
 # Merge sort
 
 Implement the merge sort algorithm
 
-#### Solution:
+## Solution
 
 Solution description
 

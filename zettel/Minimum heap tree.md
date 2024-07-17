@@ -1,16 +1,15 @@
 ---
-created: 2022.08.25_02:31:14
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.25_06:32:50
+updated: 2024.07.17 06:53
+tags: [coding-task, data-structure]
 ---
-
-#coding-task #data-structure #tree
 
 # Minimum heap tree [[Data structure]]
 
-Create a minimum heap tree
+Create a minimum heap [Tree](Tree.md)
 
-#### Solution:
+## Solution
 
 ```mermaid
 flowchart TB
@@ -113,4 +112,3 @@ print('Done\n')
 > [!INFO] See
 > [[Cracking the coding interview]] 4.2
 > [[Coding tasks]]
-

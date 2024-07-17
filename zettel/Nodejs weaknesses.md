@@ -1,11 +1,10 @@
 ---
 created: 2024.07.03 10:19
-updated: 2024.07.04 09:25
+updated: 2024.07.17 06:53
 aliases:
   - Nodejs weaknesses
+tags: [note, job-interview, nodejs]
 ---
-
-#note #job-interview #nodejs
 
 # What are the weaknesses of node.js? What is bad or impossible to write on a node?
 

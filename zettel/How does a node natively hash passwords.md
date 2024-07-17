@@ -1,10 +1,9 @@
 ---
 created: 2024.06.30 01:29
-updated: 2024.07.16 12:11
+updated: 2024.07.17 06:53
 review: 3 weeks
+tags: [note, job-interview, nodejs, javascript]
 ---
-
-#note #job-interview #nodejs #javascript
 
 # How does a node natively hash passwords and in what cases are dependencies needed for this?
 

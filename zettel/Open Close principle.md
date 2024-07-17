@@ -1,8 +1,8 @@
 ---
-created: 2023.08.09_16:48:55
-updated: 2023.08.09_16:48:55
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-#note
 
 # Open Close principle
 

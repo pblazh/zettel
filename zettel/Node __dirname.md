@@ -1,9 +1,8 @@
 ---
 created: 2024.04.26 12:04
-updated: 2024.04.26 01:57
+updated: 2024.07.17 06:53
+tags: [note, hint, javascript, nodejs]
 ---
-
-#note #hint #javascript #nodejs
 
 # Node \_\_dirname
 

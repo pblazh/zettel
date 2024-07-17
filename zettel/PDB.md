@@ -1,8 +1,8 @@
 ---
-created: 2023.11.11_10:00:49
-updated: 2023.11.11_10:00:49
+created: 2023.11.11 11:01
+updated: 2024.07.17 06:53
+tags: [note, hint, python]
 ---
-#note #hint #python
 
 # PDB
 

@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_01:36:02
-updated: 2023.09.20_01:49:53
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Serialisable Snapshot Isolation
 

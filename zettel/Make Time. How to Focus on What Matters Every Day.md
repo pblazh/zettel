@@ -1,6 +1,6 @@
 ---
 created: 2024.06.24 12:32
-updated: 2024.07.05 08:30
+updated: 2024.07.17 06:53
 read: false
 current: false
 page: 0
@@ -9,15 +9,14 @@ rate: +
 author: Jake Knapp, John Zeratsky
 published: 2018.01.01
 ISBN: "0593079582"
+tags: [book, self-improvement]
 ---
-
-#book #self-improvement
 
 # Make Time. How to Focus on What Matters Every Day
 
-> Author: Jake Knapp, John Zeratsky
+> Author: [Jake Knapp](Knapp%20Jake.md), [John Zeratsky](Zeratsky%20John.md)
 
-Productivity experts Jake Knapp and John Zeratsky have created a four-step framework that anyone can use, packed with more than 80 tactics to help you design your day around the things that matter.
+Productivity experts [Jake Knapp](Knapp%20Jake.md) and [John Zeratsky](Zeratsky%20John.md) have created a four-step framework that anyone can use, packed with more than 80 tactics to help you design your day around the things that matter.
 
 > [!INFO] See
 > [[Reading list]]

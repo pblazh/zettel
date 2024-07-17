@@ -1,10 +1,9 @@
 ---
 created: 2024.07.02 09:34
-updated: 2024.07.04 09:24
+updated: 2024.07.17 03:36
 review: 2 weeks
+tags: [note, job-interview, nodejs]
 ---
-
-#note #job-interview #nodejs
 
 # What anti-patterns (or examples of bad style) of programming for node.js can you give?
 

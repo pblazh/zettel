@@ -1,9 +1,8 @@
 ---
-created: 2023.07.29_09:30:59
-updated: 2023.07.29_09:38:01
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, programming, quote]
 ---
-
-#note #programming #quote
 
 # Fancy algorithms
 
@@ -17,7 +16,7 @@ simple algorithms as well as simple data structures.
 
 Rule 5. **Data dominates**. If you’ve chosen the right data structures and organized things well, the algorithms will almost always be self-evident. Data structures, not algorithms, are central to programming.
 
-(C) "Notes on Programming in C" by Rob Pike
+(C) "Notes on Programming in C" by [Rob Pike](Pike%20Rob.md)
 
 > [!INFO] See
 > [[Programming]]

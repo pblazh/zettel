@@ -1,9 +1,8 @@
 ---
 created: 2024.07.17 07:47
-updated: 2024.07.17 08:02
+updated: 2024.07.17 06:53
+tags: [note, CS, pattern]
 ---
-
-#note #CS #pattern
 
 # Iterator pattern
 

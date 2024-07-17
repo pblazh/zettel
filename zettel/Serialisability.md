@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_12:41:56
-updated: 2023.09.20_12:44:56
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, database]
 ---
-
-#note #database
 
 # Serialisability
 

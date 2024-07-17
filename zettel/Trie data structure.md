@@ -1,9 +1,8 @@
 ---
-created: 2022.08.17_02:49:07
-updated: 2023.07.25_06:37:19
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:46
+tags: [note, CS, data-structure]
 ---
-
-#note #CS #data-structure
 
 # Trie [[Data structure]]
 

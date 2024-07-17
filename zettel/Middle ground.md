@@ -1,9 +1,8 @@
 ---
-created: 2023.07.17_11:27:15
-updated: 2023.07.25_06:43:44
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:31
+tags: [note, thinking, logical-fallacy]
 ---
-
-#note #thinking #logical-fallacy
 
 # Middle ground
 

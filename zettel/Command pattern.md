@@ -1,9 +1,8 @@
 ---
 created: 2024.07.13 08:59
-updated: 2024.07.14 11:43
+updated: 2024.07.17 06:53
+tags: [note, CS, pattern]
 ---
-
-#note #CS #pattern
 
 # Command pattern
 

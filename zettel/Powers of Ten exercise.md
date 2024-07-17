@@ -1,11 +1,10 @@
 ---
 created: 2023.11.14 08:04
-updated: 2024.07.16 08:31
+updated: 2024.07.17 06:53
 aliases:
   - Zoom in / out excercise
+tags: [note, problem-solving]
 ---
-
-#note #problem-solving
 
 # Powers of Ten exercise
 

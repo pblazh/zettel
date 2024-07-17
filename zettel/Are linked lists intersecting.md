@@ -1,16 +1,15 @@
 ---
-created: 2022.08.13_08:41:38
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.23_10:23:50
+updated: 2024.07.17 03:37
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Are linked lists intersecting
 
 Two linked lists are intersecting if they contains at least one common node. (By reference, not by value)
 
-#### Solution:
+## Solution
 
 If lists are intersecting they have the same last node.
 

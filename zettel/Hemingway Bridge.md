@@ -1,9 +1,8 @@
 ---
 created: 2024.07.09 03:23
-updated: 2024.07.09 03:28
+updated: 2024.07.17 06:53
+tags: [note, self-improvement, management, quote]
 ---
-
-#note #self-improvement #management #quote
 
 # Hemingway Bridge
 

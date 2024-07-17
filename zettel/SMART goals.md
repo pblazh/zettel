@@ -1,11 +1,10 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.01.20 10:44
+updated: 2024.07.17 06:42
+tags: [note, management, thought]
 ---
 
 # SMART goals
-
-#note #management #thought
 
 ==SMART== goals stands for
 

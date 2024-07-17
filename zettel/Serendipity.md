@@ -1,10 +1,9 @@
 ---
 created: 2024.07.09 03:22
-updated: 2024.07.17 08:14
+updated: 2024.07.17 06:53
 review: 1 month
+tags: [note]
 ---
-
-#note
 
 # Serendipity
 

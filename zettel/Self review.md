@@ -1,10 +1,9 @@
 ---
 created: 2024.07.09 03:48
-updated: 2024.07.09 03:50
+updated: 2024.07.17 06:53
 review: 4 days
+tags: [note, self-improvement]
 ---
-
-#note #self-improvement
 
 # Self review
 

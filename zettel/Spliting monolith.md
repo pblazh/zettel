@@ -1,9 +1,8 @@
 ---
-created: 2022.08.07_09:26:09
-updated: 2023.07.31_12:15:54
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, CS, system-design]
 ---
-
-#note #CS #system-design
 
 # Spliting monolith
 

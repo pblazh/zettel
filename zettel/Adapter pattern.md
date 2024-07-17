@@ -1,9 +1,8 @@
 ---
 created: 2024.07.15 08:48
-updated: 2024.07.15 08:55
+updated: 2024.07.17 11:32
+tags: [note, CS, pattern]
 ---
-
-#note #CS #pattern
 
 # Adapter pattern
 

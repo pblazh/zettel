@@ -1,9 +1,8 @@
 ---
 created: 2024.01.30 06:58
-updated: 2024.01.30 06:59
+updated: 2024.07.17 06:53
+tags: [note, web-development]
 ---
-
-#note #web-development
 
 # XPath
 

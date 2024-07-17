@@ -1,9 +1,8 @@
 ---
 created: 2024.07.16 08:28
-updated: 2024.07.16 08:29
+updated: 2024.07.17 06:53
+tags: [note, self-improvement]
 ---
-
-#note #self-improvement
 
 # Do not change what you want to achieve change you who you are
 

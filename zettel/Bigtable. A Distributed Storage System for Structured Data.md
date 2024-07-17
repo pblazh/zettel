@@ -1,14 +1,13 @@
 ---
-created: 2022.08.24_02:50:11
+created: 2023.07.28 08:32
 read: false
 rate: +
 
 author:   Google.inc
 pub_date: 2006.01.01
-updated: 2023.07.25_06:29:19
+updated: 2024.07.17 06:53
+tags: [article]
 ---
-
-#article
 
 # Bigtable. A Distributed Storage System for Structured Data
 

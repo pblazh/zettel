@@ -1,9 +1,8 @@
 ---
-created: 2023.10.09_12:55:09
-updated: 2023.10.09_12:57:47
+created: 2023.10.19 06:08
+updated: 2024.07.17 06:32
+tags: [note]
 ---
-
-#note
 
 # Multi-version concurrency control
 

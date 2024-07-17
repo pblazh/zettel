@@ -1,9 +1,8 @@
 ---
 created: 2024.07.12 04:36
-updated: 2024.07.12 04:41
+updated: 2024.07.17 06:53
+tags: [note, CS, programming]
 ---
-
-#note #CS #programming
 
 # UTF
 

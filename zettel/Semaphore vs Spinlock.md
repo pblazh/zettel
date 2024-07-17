@@ -1,10 +1,9 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.16 11:14
+updated: 2024.07.17 06:53
 review: 1 month
+tags: [note, job-interview, CS]
 ---
-
-#note #job-interview #CS
 
 # How Semaphore is different from Spinlock?
 

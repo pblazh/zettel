@@ -1,8 +1,8 @@
 ---
-created: 2023.11.11_09:29:29
-updated: 2023.11.11_09:29:29
+created: 2023.11.11 11:01
+updated: 2024.07.17 06:53
+tags: [note, culinary]
 ---
-#note #culinary
 
 # Granola
 
@@ -27,9 +27,10 @@ updated: 2023.11.11_09:29:29
 ## Directions
 
 Preheat the oven to 325 degrees F (165 degrees C). Line two large baking sheets with parchment or aluminium foil.
-Combine the oats, wheat germ, oat bran, sunflower seeds, almonds, pecans, and walnuts in a large bowl. Stir together the salt, brown sugar, maple syrup, honey, oil, cinnamon, and vanilla in a saucepan. Bring to a boil over medium heat, then pour over the dry ingredients, and stir to coat. Spread the mixture out evenly on the baking sheets.
-Bake in the preheated oven until crispy and toasted, about 20 minutes. Stir once halfway through. Cool, then stir in the raisins or cranberries before storing in an airtight container.
 
+Combine the oats, wheat germ, oat bran, sunflower seeds, almonds, pecans, and walnuts in a large bowl. Stir together the salt, brown sugar, maple syrup, honey, oil, cinnamon, and vanilla in a saucepan. Bring to a boil over medium heat, then pour over the dry ingredients, and stir to coat. Spread the mixture out evenly on the baking sheets.
+
+Bake in the preheated oven until crispy and toasted, about 20 minutes. Stir once halfway through. Cool, then stir in the raisins or cranberries before storing in an airtight container.
 
 > [!INFO] See
 > [[Culinary]]

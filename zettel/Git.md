@@ -1,9 +1,8 @@
 ---
 created: 2023.12.20 06:47
-updated: 2024.07.11 03:42
+updated: 2024.07.17 06:53
+tags: [note, hint, git]
 ---
-
-#note #hint #git
 
 # Git
 

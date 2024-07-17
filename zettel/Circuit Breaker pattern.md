@@ -1,9 +1,8 @@
 ---
-created: 2023.07.26_05:27:40
-updated: 2023.07.26_07:38:37
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, system-design, system-design-bit]
 ---
-
-#note #system-design #system-design-bit
 
 # Circuit Breaker pattern
 

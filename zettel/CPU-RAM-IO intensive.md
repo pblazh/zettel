@@ -1,9 +1,8 @@
 ---
 created: 2024.07.03 10:26
-updated: 2024.07.05 08:09
+updated: 2024.07.17 06:53
+tags: [note, job-interview, system-design]
 ---
-
-#note #job-interview #system-design
 
 # What is the difference between CPU-intensive, RAM-intensive and IO-intensive tasks? Give examples
 

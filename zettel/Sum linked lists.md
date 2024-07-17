@@ -1,22 +1,21 @@
 ---
-created: 2022.08.20_02:47:14
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.14_02:52:15
+updated: 2024.07.17 06:53
+tags: [coding-task, linked-list]
 ---
-
-#coding-task #linked-list
 
 # Sum linked lists
 
 Given that numbers are represented as linked lists where each digit is a node and nodes are in reverse order. Make a function which calculates sum and return a linked list of result.
 
-###### Example:
+## Example
 
 `(7, 1, 6) + (5, 9, 2) = 617 + 295 = 912 = (2, 1, 9)`
 
 Make function to sum linked lists stored in a forward order.
 
-###### Example:
+## Example
 
 `(6, 1, 7) + (2, 9, 5) = 617 + 295 = 912 = (9, 1, 2)`
 

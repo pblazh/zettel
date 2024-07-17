@@ -1,13 +1,14 @@
 ---
 created: 2023.11.11 11:01
-updated: 2024.07.08 09:18
+updated: 2024.07.17 11:25
+tags: [note]
 ---
 
 #note
 
 # Hints
 
-### Git
+## Git
 
 ```dataview
 LIST FROM #hint 
@@ -16,7 +17,7 @@ LIST FROM #hint
 SORT file.name
 ```
 
-### Vim
+## Vim
 
 ```dataview
 LIST FROM #hint 
@@ -25,7 +26,7 @@ LIST FROM #hint
 SORT file.name
 ```
 
-### C
+## C
 
 ```dataview
 LIST FROM #hint 
@@ -34,7 +35,7 @@ LIST FROM #hint
 SORT file.name
 ```
 
-### JavaScript
+## JavaScript
 
 ```dataview
 LIST FROM #hint 
@@ -43,7 +44,7 @@ LIST FROM #hint
 SORT file.name
 ```
 
-### CSS
+## CSS
 
 ```dataview
 LIST FROM #hint 
@@ -52,7 +53,7 @@ LIST FROM #hint
 SORT file.name
 ```
 
-### Docker
+## Docker
 
 ```dataview
 LIST FROM #hint 
@@ -61,7 +62,7 @@ LIST FROM #hint
 SORT file.name
 ```
 
-### Tmux
+## Tmux
 
 ```dataview
 LIST FROM #hint 
@@ -70,7 +71,7 @@ LIST FROM #hint
 SORT file.name
 ```
 
-### Other
+## Other
 
 ```dataview
 LIST FROM #hint 

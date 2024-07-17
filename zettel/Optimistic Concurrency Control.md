@@ -1,10 +1,9 @@
 ---
 created: 2023.11.23 07:40
-updated: 2023.11.23 07:49
+updated: 2024.07.17 06:53
 aliases: []
+tags: [note, system-design, CS]
 ---
-
-#note #system-design #CS
 
 # Optimistic Concurrency Control
 

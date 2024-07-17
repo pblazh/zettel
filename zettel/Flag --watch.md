@@ -1,9 +1,8 @@
 ---
 created: 2024.07.03 10:17
-updated: 2024.07.03 10:18
+updated: 2024.07.17 06:53
+tags: [note, job-interview, nodejs]
 ---
-
-#note #job-interview #nodejs
 
 # What does the flag do `--watch`?
 

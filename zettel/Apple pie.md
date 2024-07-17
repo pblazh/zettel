@@ -1,9 +1,8 @@
 ---
 created: 2023.11.11 11:01
-updated: 2024.04.04 08:36
+updated: 2024.07.17 03:36
+tags: [note, culinary, bakery]
 ---
-
-#note #culinary #bakery
 
 # Apple pie
 

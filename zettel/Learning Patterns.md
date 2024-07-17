@@ -6,14 +6,13 @@ rate: +
 author:   Lydia Hallie, Addy Osmani
 ISBN:     Unknown
 pub_date: 2021.01.01
-updated: 2024.07.05 08:29
+updated: 2024.07.17 06:53
+tags: [book, CS, react]
 ---
-
-#book #CS #react
 
 # Learning Patterns
 
-> Authors: Lydia Hallie, Addy Osmani
+> Authors: [Lydia Hallie](Hallie%20Lydia.md), Addy Osmani
 
 > [!INFO] See
 > [[Reading list]]

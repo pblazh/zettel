@@ -1,16 +1,15 @@
 ---
-created: 2022.08.12_05:02:54
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.14_02:50:18
+updated: 2024.07.17 06:53
+tags: [coding-task, array]
 ---
-
-#coding-task #array
 
 # Rotate matrix
 
 Rotate matrix in place.
 
-#### Example:
+## Example
 
 ```
 1 2 3      7 4 1
@@ -18,7 +17,7 @@ Rotate matrix in place.
 7 8 9      9 6 3
 ```
 
-#### Solution:
+## Solution
 
 For each node calculate four other nodes on the same ring and move values clockwise. Do that in a loop in a next order
 
@@ -75,4 +74,3 @@ print("\n")
 ```
 
 > [[Cracking the coding interview]] 1.7
-

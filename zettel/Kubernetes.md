@@ -1,9 +1,8 @@
 ---
 created: 2023.11.03 06:06
-updated: 2024.07.08 09:43
+updated: 2024.07.17 06:53
+tags: [note, hint, kubernetes, devops]
 ---
-
-#note #hint #kubernetes #devops
 
 # Kubernetes
 
@@ -28,7 +27,7 @@ updated: 2024.07.08 09:43
 - **kubectl exec -it *POD_NAME* *CMD*** - execute a command in a running pod
 - **kubectl rollout restart deployment *NAME*** - update docker images
 
-### Configuration helpers
+## Configuration helpers
 
 - **kubectl api-resources** - get api *Kinds*
 - **kubectl explain service --recursive** - explain all the possible configuration keys for service and their types

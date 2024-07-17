@@ -1,9 +1,8 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.11 10:23
+updated: 2024.07.17 06:53
+tags: [note, javascript, nodejs]
 ---
-
-#note #javascript #nodejs
 
 # node:domain
 

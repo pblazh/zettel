@@ -1,9 +1,8 @@
 ---
 created: 2023.11.21 03:46
-updated: 2024.01.18 09:04
+updated: 2024.07.17 06:53
+tags: [collection, self-improvement]
 ---
-
-#collection #self-improvement
 
 # Self-Improvement
 

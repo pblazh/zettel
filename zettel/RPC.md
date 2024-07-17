@@ -1,9 +1,8 @@
 ---
-created: 2023.07.24_06:49:58
-updated: 2023.07.29_07:47:57
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, system-design]
 ---
-
-#note #system-design
 
 # RPC
 

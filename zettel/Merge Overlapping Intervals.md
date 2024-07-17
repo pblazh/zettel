@@ -1,10 +1,9 @@
 ---
-created: 2023.08.04_08:02:59
-updated: 2023.08.04_08:06:33
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Merge Overlapping Intervals
 
@@ -16,7 +15,7 @@ Note that back-to-back intervals aren't considered to be overlapping. For exampl
 
 Also note that the start of any particular interval will always be less than or equal to the end of that interval.
 
-#### Solution:
+## Solution
 
 Sort interval by the beginning and then iterate trying to merge a consecutive with the previous.
 

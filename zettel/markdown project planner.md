@@ -1,9 +1,8 @@
 ---
 created: 2024.07.15 02:54
-updated: 2024.07.15 03:24
+updated: 2024.07.17 06:31
+tags: [note, idea]
 ---
-
-#note #idea
 
 # markdown project planner
 
@@ -25,5 +24,5 @@ Jira project planer which stores a project in markdown file ing [[Git]]
 
 
 > [!INFO] See
-> https://github.com/rexgarland/markdown-plan-viewer?tab=readme-ov-file
+> <https://github.com/rexgarland/markdown-plan-viewer?tab=readme-ov-file>
 > [[Ideas]]

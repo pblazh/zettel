@@ -6,14 +6,13 @@ rate: +
 author:   Bartosz Milewski
 ISBN:     Unknown
 published: 2014.10.28
-updated: 2024.07.05 08:24
+updated: 2024.07.17 06:53
+tags: [book, CS]
 ---
-
-#book #CS
 
 # Category Theory for Programmers
 
-> Author: Bartosz Milewski
+> Author: [Bartosz Milewski](Milewski%20Bartosz.md)
 > Source: [bartoszmilewski.com](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
 
 

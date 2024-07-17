@@ -1,6 +1,6 @@
 ---
 created: 2023.11.11 11:01
-updated: 2024.07.05 08:36
+updated: 2024.07.17 06:53
 read: false
 current: false
 page: 0
@@ -9,13 +9,12 @@ rate: +++++
 author: Daniel Deogun, Dan Bergh Johnsson, Daniel Sawano
 published: 2019.09.09
 ISBN: "617294357"
+tags: [book]
 ---
-
-#book
 
 # Secure By Design
 
-> Author: Daniel Deogun, Dan Bergh Johnsson, Daniel Sawano
+> Author: [Daniel Deogun](Deogun%20Daniel.md), [Dan Bergh Johnsson](Johnsson%20Dan%20Bergh.md), [Daniel Sawano](Sawano%20Daniel.md)
 
 Secure by Design teaches developers how to use design to drive security in software development. This book is full of patterns, best practices, and mindsets that you can directly apply to your real world development. You'll also learn to spot weaknesses in legacy code and how to address them.
 

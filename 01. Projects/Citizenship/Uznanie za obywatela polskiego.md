@@ -1,9 +1,8 @@
 ---
 created: 2024.07.01 01:21
-updated: 2024.07.01 01:25
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Uznanie za obywatela polskiego
 
@@ -14,4 +13,4 @@ Cudzoziemca przebywającego nieprzerwanie na terytorium Rzeczypospolitej Polskie
 - [[Later steps]]
 
 > [!INFO] See
-> https://www.malopolska.uw.gov.pl/default.aspx?page=uznanie_za_obywatela_polskiego
+> <https://www.malopolska.uw.gov.pl/default.aspx?page=uznanie_za_obywatela_polskiego>

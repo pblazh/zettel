@@ -1,9 +1,8 @@
 ---
-created: 2023.07.10_04:22:17
-updated: 2023.07.25_06:28:03
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:05
+tags: [note, CS, system-design, system-design-task]
 ---
-
-#note #CS #system-design  #system-design-task
 
 # Coffee maker
 

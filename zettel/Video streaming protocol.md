@@ -1,9 +1,8 @@
 ---
-created: 2022.08.22_03:15:43
-updated: 2023.07.31_12:57:14
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, technology]
 ---
-
-#note #technology
 
 # Video streaming [[Protocol]]
 
@@ -15,5 +14,3 @@ There are a bunch of streaming protocols with it's own pros and contras:
 - Dynamic Adaptive Streaming over HTTP (MPEG-DASH)
 - Microsoft Smooth Streaming (MSS)
 - Web Real-Time Communication (WebRTC)
-
-

@@ -1,16 +1,15 @@
 ---
-created: 2022.08.27_09:07:28
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.25_06:31:54
+updated: 2024.07.17 06:53
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Hex to digital
 
 Write a function `htoi` to transform a string with hex digit into a string with decimal digits
 
-#### Solution:
+## Solution
 
 Notice recursive `itoa`
 

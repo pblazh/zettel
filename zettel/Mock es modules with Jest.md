@@ -1,9 +1,8 @@
 ---
 created: 2023.11.17 03:36
-updated: 2024.01.23 11:14
+updated: 2024.07.17 06:53
+tags: [note, programming, hint, javascript, testing]
 ---
-
-#note #programming #hint #javascript #testing
 
 # Mock es modules with Jest
 

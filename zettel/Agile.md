@@ -1,9 +1,8 @@
 ---
 created: 2024.06.28 06:01
-updated: 2024.06.28 06:02
+updated: 2024.07.17 11:32
+tags: [note]
 ---
-
-#note
 
 # Agile
 

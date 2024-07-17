@@ -1,9 +1,8 @@
 ---
 created: 2023.08.25 08:54
-updated: 2023.11.15 08:720:54
+updated: 2024.07.17 03:37
+tags: [note, todo]
 ---
-
-#note #todo
 
 # Articles to see
 

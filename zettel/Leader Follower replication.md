@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_10:41:42
-updated: 2023.09.20_10:43:18
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Leader Follower replication
 

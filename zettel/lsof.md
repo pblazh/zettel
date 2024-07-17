@@ -1,9 +1,8 @@
 ---
 created: 2023.12.22 01:02
-updated: 2023.12.22 01:03
+updated: 2024.07.17 06:53
+tags: [note, hint, unix]
 ---
-
-#note #hint #unix
 
 # lsof
 

@@ -1,9 +1,8 @@
 ---
 created: 2023.10.09 11:50
-updated: 2024.01.20 10:45
+updated: 2024.07.17 06:53
+tags: [note, management]
 ---
-
-#note #management
 
 # User story
 

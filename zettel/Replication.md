@@ -1,9 +1,8 @@
 ---
 created: 2023.10.09 11:50
-updated: 2023.11.12 10:13
+updated: 2024.07.17 06:53
+tags: [note, system-design, database]
 ---
-
-#note #system-design #database
 
 # Replication
 
@@ -32,7 +31,7 @@ To create a replica you:
 
 All [[SQL]] statement sent to replicas
 
-#### Disadvantages
+### Disadvantages
 
 - If there is **NOW()** in [[SQL]] data might be skewed. [[Data Anomalies]]
 - hard to guarantee [[Idempotence]] and deal with *autoincrements*
@@ -41,7 +40,7 @@ All [[SQL]] statement sent to replicas
 
 Send [[Write ahead log]] to replicas. [[LSM|SStable]]
 
-#### Disadvantages
+### Disadvantages
 
 - too low level and might break if [[Database]] versions are inconsistent.
 
@@ -53,7 +52,7 @@ Write a log in form dedicated to replication and send it to replicas
 
 Add triggers on [[Database]] to send data to replicas immediately
 
-#### Disadvantages
+### Disadvantages
 
 - hard to use for [[Async replication]]
 

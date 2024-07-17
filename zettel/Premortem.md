@@ -1,9 +1,8 @@
 ---
 created: 2024.07.09 03:36
-updated: 2024.07.09 03:45
+updated: 2024.07.17 06:53
+tags: [note, management]
 ---
-
-#note #management
 
 # Project premortem
 

@@ -1,17 +1,14 @@
 ---
-created: 2022.08.08_05:43:23
-updated: 2023.07.25_06:37:28
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
 aliases:
   - Udi Dahan
+tags: [author]
 ---
-
-#author
 
 # Dahan Udi
 
-## Resources:
+## Resources
 
 - [learn.particular.net](https://learn.particular.net)
 - [Articles](https://udidahan.com/articles/)
-
-

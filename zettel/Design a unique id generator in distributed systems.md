@@ -2,8 +2,6 @@
 created: 2022.08.08_04:29:29
 updated: 2023.07.23_10:30:16
 ---
-#note #CS  #system-design #system-design-task 
-
 # Design a unique id generator in distributed systems
 ## Multi-master replication
 Each database server has it's `start_id` and `step`, where `step` is equal number of servers. The first record is created with `id=start_id` and auto-increment is equal `step` 

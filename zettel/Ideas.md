@@ -1,9 +1,8 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.01.18 09:03
+updated: 2024.07.17 06:53
+tags: [collection]
 ---
-
-#collection
 
 # Ideas
 

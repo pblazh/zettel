@@ -1,9 +1,8 @@
 ---
 created: 2024.07.08 02:00
-updated: 2024.07.08 03:43
+updated: 2024.07.17 06:53
+tags: [note, tools, git]
 ---
-
-#note #tools #git
 
 # git-delta
 

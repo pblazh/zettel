@@ -1,9 +1,8 @@
 ---
-created: 2023.08.04_04:59:19
-updated: 2023.08.04_05:18:50
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, programming, network]
 ---
-
-#note #programming #network
 
 # HTTP Status Codes for errors
 

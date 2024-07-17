@@ -1,6 +1,6 @@
 ---
 created: 2024.06.24 01:14
-updated: 2024.07.05 08:37
+updated: 2024.07.17 06:53
 read: false
 current: false
 page: 0
@@ -9,13 +9,12 @@ rate: +
 author: Charles Duhigg
 published: 2017.03.07
 ISBN: "0812983599"
+tags: [book]
 ---
-
-#book
 
 # Smarter Faster Better. The Secrets of Being Productive in Life and Business
 
-> Author: Charles Duhigg
+> Author: [Charles Duhigg](Duhigg%20Charles.md)
 
 At the core of Smarter Faster Better are eight key concepts—from motivation and goal setting to focus and decision making—that explain why some people and companies get so much done. Drawing on the latest findings in neuroscience, psychology, and behavioral economics—as well as the experiences of CEOs, educational reformers, four-star generals, FBI agents, airplane pilots, and Broadway songwriters—this book reveals that the most productive people, companies, and organizations don’t merely act differently. They view the world, and their choices, in profoundly different ways.
 

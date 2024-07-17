@@ -1,12 +1,11 @@
 ---
 created: 2023.08.25 08:54
-updated: 2023.11.12 10:16
+updated: 2024.07.17 03:38
 aliases:
     - Async replication
     - Sync replication
+tags: [note, system-design, database]
 ---
-
-#note #system-design #database
 
 # Async replication
 

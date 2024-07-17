@@ -1,22 +1,21 @@
 ---
-created: 2022.08.18_04:08:24
+created: 2023.07.28 08:32
 progress: FOLLOW
-updated: 2023.07.25_06:32:15
+updated: 2024.07.17 06:53
+tags: [coding-task, linked-list]
 ---
-
-#coding-task #linked-list
 
 # Is linked list a palindrome
 
 Check is given Is linked list a palindrome.
 
-###### Example:
+## Example
 
 `('a', 'b', 'c', 'b', 'a')` is a palindrome
 
 `('a', 'b', 'c')` is not
 
-###### Solution:
+## Solution
 
 Copy a linked list into reversed and than compare with the original
 
@@ -69,11 +68,10 @@ assert is_palindrome(head)
 print("\n")
 ```
 
-### Follow up:
+# Follow up
 
 You could copy only the first half of the list and then compare.
 
 > [!INFO] See
 > [[Cracking the coding interview]] 2.6
 > [[Coding tasks]]
-

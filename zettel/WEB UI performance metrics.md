@@ -1,9 +1,8 @@
 ---
 created: 2024.01.15 07:16
-updated: 2024.01.16 10:47
+updated: 2024.07.17 06:53
+tags: [note, web-development]
 ---
-
-#note #web-development
 
 # WEB UI performance metrics
 

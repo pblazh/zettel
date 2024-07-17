@@ -1,9 +1,8 @@
 ---
 created: 2024.06.30 01:21
-updated: 2024.06.30 01:24
+updated: 2024.07.17 06:53
+tags: [note, job-interview, nodejs]
 ---
-
-#note #job-interview #nodejs
 
 # Why do I need to add the `node:` prefix when loading built-ins?
 

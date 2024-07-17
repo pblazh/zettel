@@ -1,9 +1,8 @@
 ---
-created: 2023.08.01_01:24:39
-updated: 2023.08.01_01:47:35
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, CS]
 ---
-
-#note #CS
 
 # P vs NP
 

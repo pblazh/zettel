@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_01:42:06
-updated: 2023.09.20_01:42:49
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, programming]
 ---
-
-#note #programming
 
 # Time of a day clock
 

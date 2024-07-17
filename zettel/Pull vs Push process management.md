@@ -1,9 +1,8 @@
 ---
 created: 2024.01.20 10:13
-updated: 2024.01.20 10:265
+updated: 2024.07.17 06:53
+tags: [note, management]
 ---
-
-#note #management
 
 # Pull vs Push process management
 

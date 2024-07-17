@@ -1,9 +1,8 @@
 ---
 created: 2024.06.11 08:52
-updated: 2024.06.11 09:30
+updated: 2024.07.17 06:53
+tags: [note, self-improvement, thinking]
 ---
-
-#note #self-improvement #thinking
 
 # Thinking fast and slow
 

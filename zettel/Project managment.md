@@ -1,9 +1,8 @@
 ---
 created: 2024.07.09 03:42
-updated: 2024.07.09 03:43
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Project managment
 

@@ -1,9 +1,8 @@
 ---
-created: 2023.10.09_11:05:28
-updated: 2023.10.09_11:58:08
+created: 2023.10.19 06:08
+updated: 2024.07.17 06:53
+tags: [note, database, programming]
 ---
-
-#note #database #programming
 
 # Polymorphic association
 

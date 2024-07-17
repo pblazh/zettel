@@ -1,9 +1,11 @@
 ---
 created: 2022.08.02_05:21:06
 updated: 2023.07.25_07:45:29
+tags:
+  - note
+  - CS
+  - system-design
 ---
-#note #CS #system-design
-
 > [Source](https://learn.particular.net/courses/take/distributed-systems-design-fundamentals-online/)
 
 # Fallacies of Distributed Computing

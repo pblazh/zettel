@@ -1,9 +1,8 @@
 ---
-created: 2023.07.29_12:24:53
-updated: 2023.07.29_12:29:45
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, system-design, database]
 ---
-
-#note #system-design #database
 
 # Chain Replication
 

@@ -1,10 +1,9 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.16 10:46
+updated: 2024.07.17 03:38
 review: 3 days
+tags: [note, job-interview, javascript]
 ---
-
-#note #job-interview #javascript
 
 # How can we handle async code in a high-availability system?
 

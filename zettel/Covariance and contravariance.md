@@ -1,21 +1,20 @@
 ---
-created: 2023.08.08_08:22:29
-updated: 2023.08.09_04:41:57
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, CS]
 ---
-
-#note #CS
 
 # Covariance and contravariance
 
 **Variance** is how complex types follow the subtypes of their parts.
 
-### For example
+## For example
 
 If **Cat** is subtype of **Animal**.
 
 Then *lists* are **covariant** if List of Cats is subtype of List of Animals.
 
-Then *functions* are **contravariant** if `(a: Animal) -> string` is a  subtype of `(a: Cat) -> string`
+Then *functions* are **contravariant** if `(a: Animal) -> string` is a subtype of `(a: Cat) -> string`
 
 ```Java
 class Animal {}

@@ -1,9 +1,8 @@
 ---
 created: 2023.11.12 07:22
-updated: 2024.06.12 06:37
+updated: 2024.07.17 06:53
+tags: [note, todo]
 ---
-
-#note #todo
 
 # Pages to see
 

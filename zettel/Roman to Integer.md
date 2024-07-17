@@ -1,16 +1,15 @@
 ---
 created: 2024.06.07 08:35
-updated: 2024.06.07 08:38
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Roman to Integer
 
 Convert roman number into arabic.
 
-#### Solution
+## Solution
 
 To convert roman to arabic go back to force and add if number is bigger and subtract is smaller then previous.
 

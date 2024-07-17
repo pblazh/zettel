@@ -1,9 +1,8 @@
 ---
-created: 2023.07.19_03:24:21
-updated: 2023.07.25_06:28:47
+created: 2023.07.28 08:32
+updated: 2024.07.17 11:32
+tags: [note, typescript]
 ---
-
-#note #typescript
 
 # {} [[Typescript]] type
 

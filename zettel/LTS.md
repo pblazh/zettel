@@ -1,11 +1,10 @@
 ---
 created: 2024.07.03 10:15
-updated: 2024.07.03 10:16
+updated: 2024.07.17 06:53
 aliases:
   - LTS
+tags: [note]
 ---
-
-#note
 
 # What is Node.js LTS and what does it give us?
 

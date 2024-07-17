@@ -2,17 +2,18 @@
 created: 2023.07.28 08:32
 read: false
 rate: ++
-
-author:   Roy Thomas Fielding
+author: Roy Thomas Fielding
 pub_date: 2000.01.01
-updated: 2024.07.05 09:16
+updated: 2024.07.17 03:36
+tags:
+  - article
+  - system-design
+  - CS
 ---
-
-#article#CS #system-design
 
 # Architectural Styles and the Design of Network-based Software Architectures
 
-> Author: Roy Thomas Fielding
+> Author: [Roy Thomas Fielding](Fielding%20Roy%20Thomas.md)
 
 [Architectural Styles and the Design of Network-based Software Architectures](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)
 

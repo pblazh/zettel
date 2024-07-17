@@ -1,14 +1,14 @@
 ---
-created: 2023.11.11_09:28:27
-updated: 2023.11.11_09:28:27
+created: 2023.11.11 11:01
+updated: 2024.07.17 06:53
 aliases:
   - gofry
+tags: [note, culinary]
 ---
-#note #culinary
 
 # Waffle
 
-## Ингредиенты:
+## Ингредиенты
 
 - 2 стакана муки
 - 1 ст. ложка пекарского порошка (разрыхлителя)
@@ -22,11 +22,14 @@ aliases:
 ## Directions
 
 Отделить желтки от белков. В миске соединить молоко, постное масло и желтки. Добавить ванилин.
-Теперь смешиваем сухую смесь с молочной. Тесто мешаем венчиком до однородности.
-Отдельно взбить белки в некрутую пену.Осторожно вмешать их в тесто.
-Разогреть вафельницу, смазать половинки маслом.Наливать тесто в разогретую вафельницу, выпекать до золотистого цвета или когда пар перестанет выходить из вафельницы. Подавать сразу, горячими со взбитыми сливками, сиропом, любимым вареньем,свежими ягодами, шоколадным соусом, мороженым...
 
-## Ingredients:
+Теперь смешиваем сухую смесь с молочной. Тесто мешаем венчиком до однородности.
+
+Отдельно взбить белки в некрутую пену.Осторожно вмешать их в тесто.
+
+Разогреть вафельницу, смазать половинки маслом.Наливать тесто в разогретую вафельницу, выпекать до золотистого цвета или когда пар перестанет выходить из вафельницы. Подавать сразу, горячими со взбитыми сливками, сиропом, любимым вареньем,свежими ягодами, шоколадным соусом, мороженым…
+
+## Ingredients
 
 Original recipe makes 10 to 12 wafflesChange Servings
 
@@ -42,11 +45,14 @@ Original recipe makes 10 to 12 wafflesChange Servings
 ## Directions
 
 In a large bowl, mix together flour, salt, baking powder and sugar; set aside.
-Preheat waffle iron to desired temperature.In a separate bowl, beat the eggs.
-Stir in the milk, butter and vanilla. Pour the milk mixture into the flour mixture;
-beat until blended.Ladle the batter into a preheated waffle iron.
-Cook the waffles until golden and crisp. Serve immediately.
 
+Preheat waffle iron to desired temperature.In a separate bowl, beat the eggs.
+
+Stir in the milk, butter and vanilla. Pour the milk mixture into the flour mixture;
+
+beat until blended.Ladle the batter into a preheated waffle iron.
+
+Cook the waffles until golden and crisp. Serve immediately.
 
 > [!INFO] See
 > [[Culinary]]

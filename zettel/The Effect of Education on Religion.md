@@ -1,14 +1,13 @@
 ---
-created: 2023.07.15_12:16:32
-updated: 2023.07.25_06:37:05
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
 read: false
 rate: +
 
 author:   Daniel M. Hungerman
 pub_date: 2013.08.01
+tags: [article]
 ---
-
-#article
 
 # The Effect of Education on Religion
 

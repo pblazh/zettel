@@ -1,9 +1,8 @@
 ---
 created: 2024.07.09 10:23
-updated: 2024.07.09 12:08
+updated: 2024.07.17 06:53
+tags: [note, tools, hint]
 ---
-
-#note #tools #hint
 
 # ViFM
 

@@ -1,9 +1,8 @@
 ---
 created: 2024.03.22 11:09
-updated: 2024.03.22 11:19
+updated: 2024.07.17 06:53
+tags: [note, hint, javascript]
 ---
-
-#note #hint #javascript
 
 # NMP overrides
 
