@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:43
 tags: [note, job-interview, javascript]
 ---
 
@@ -17,4 +17,4 @@ It can be ensured by utilising:
 
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

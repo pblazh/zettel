@@ -78,5 +78,5 @@ myPromise(5000).then(res => console.log('p4'));
 | **p4** | console.log('p4') |           |                         |
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]
 > [[Задачи на собеседованиях. Event loop]]

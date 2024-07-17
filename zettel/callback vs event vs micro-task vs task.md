@@ -12,4 +12,4 @@ tags: [note, job-interview, javascript]
 - events are [[macro-task|macro-tasks]] and they are scheduled on the future [[Event loop]] interations
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]

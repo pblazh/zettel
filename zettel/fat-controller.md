@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.03 09:56
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:42
 tags: [note, job-interview]
 ---
 
@@ -10,4 +10,4 @@ tags: [note, job-interview]
 Fat controllers violate the single responsibility principle and lead to bloated, hard-to-maintain code.
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:45
 tags: [note, job-interview, javascript]
 ---
 
@@ -14,4 +14,4 @@ There is a TC39 proposal in stage 1 forever.
 In JavaScript we have libraries like **RxJS** and **Bacon.js**.
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

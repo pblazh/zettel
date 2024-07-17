@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:05
 tags: [note, job-interview, javascript]
 ---
 
@@ -10,4 +10,4 @@ tags: [note, job-interview, javascript]
 `f3` will catch errors happened inside `f` or `f2`
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

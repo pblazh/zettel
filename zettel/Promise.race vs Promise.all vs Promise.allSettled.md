@@ -14,7 +14,7 @@ tags: [note, job-interview, javascript]
 `Promise.allSettled` is handy when we want to handle multiple promises concurrently and need to know their final state regardless of success or failure.
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]
 > [[Promise]]
 > [[Promise.all]]
 > [[Promise.finally]]

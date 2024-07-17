@@ -12,4 +12,4 @@ Stateful approaches maintain the state of the application on the server, while s
 Stateful application stores user client state in memory while stateless might utilise the [[Saga pattern]]
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]

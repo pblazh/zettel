@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:02
 tags: [note, job-interview, javascript]
 ---
 
@@ -12,4 +12,4 @@ Async/await is just a [[syntax sugar]] for [[Promise|promises]]. Not everything 
 [[Promise|Promises]] on the other hand represent a return value, while callbacks are used for control flow, making it necessary to keep both in certain scenarios.
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

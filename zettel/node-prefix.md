@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.06.30 01:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:44
 tags: [note, job-interview, nodejs]
 ---
 
@@ -10,4 +10,4 @@ tags: [note, job-interview, nodejs]
 This is required to distinguish between built-in nodes and user-defined nodes, which might be a security issues if somebody publish a malicious package with a name of a build-in package ie `fs`, `http` etc
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

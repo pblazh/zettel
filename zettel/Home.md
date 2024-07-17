@@ -3,7 +3,7 @@ id: Home
 aliases: []
 tags: []
 created: 2023.10.27 02:01
-updated: 2024.07.17 11:03
+updated: 2024.07.17 09:00
 ---
 
 # Home
@@ -44,9 +44,9 @@ LIMIT 3
 
 # [[Brag file]]
 
-## [[Soft skills Job Interview questions]]
+## [Soft skills Job Interview questions](./soft-skills-job-interview-questions.md)
 
-## [[Technical Interview questions]]
+## [Technical Interview questions](./technical-interview-questions.md)
 
 ## [[Self assignment technical topics]]
 

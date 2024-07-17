@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.02 10:40
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:41
 tags: [note, job-interview, nodejs, javascript]
 ---
 
@@ -13,4 +13,4 @@ tags: [note, job-interview, nodejs, javascript]
 
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

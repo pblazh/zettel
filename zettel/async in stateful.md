@@ -12,7 +12,7 @@ tags: [note, job-interview, javascript]
 	- [[ACID]] principles are applicable to the application as well
 - Rolling back in case errors
 	- [[Saga pattern]]
-- handling [[async with application restart|application restart]]
+- handling [[async-with-application-restart|application restart]]
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]

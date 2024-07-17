@@ -10,4 +10,4 @@ tags: [note, job-interview, nodejs]
 It enables automatic file changes monitoring and reloading
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]

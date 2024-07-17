@@ -14,8 +14,8 @@ tags: [note, job-interview, javascript]
 - async/await
 - [[Generator function]]
 - continuation style callback
-- [[Observable]]
+- [[observable]]
 - [[Node streams]]
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]

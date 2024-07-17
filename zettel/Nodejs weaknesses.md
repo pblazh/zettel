@@ -20,4 +20,4 @@ tags: [note, job-interview, nodejs]
 In conclusion, Node.js may not be the ideal choice for applications requiring heavy computational tasks, real-time processing, or strong security features.
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]

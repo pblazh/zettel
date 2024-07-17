@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:07
 review: 1 month
 tags: [note, job-interview, javascript]
 ---
@@ -42,4 +42,4 @@ const myWritable = new Writable({
 ```
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

@@ -55,7 +55,7 @@ secondProduct.operation();
 
 Here `produce` is a [[Factory method pattern]]
 
-However where [[Factory method pattern]] based on inheritance [[Factory p*attern]] is more about composition as often a concrete factory is used in [[Dependency injection]]
+However where [[Factory method pattern]] based on inheritance [[Factory p*attern]] is more about composition as often a concrete factory is used in [[dependency-injection]]
 
 > [!INFO] See
 > [[Software patterns]]

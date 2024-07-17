@@ -22,4 +22,4 @@ setTimeout(() => {
 ```
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]

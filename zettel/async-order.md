@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:03
 tags: [note, job-interview, javascript]
 ---
 
@@ -10,7 +10,7 @@ tags: [note, job-interview, javascript]
 **Please suggest cases in which we might experience problems.**
 
 - Await syntax allows to write async operations as they are synchronous.
-- Using [[Promise.then]], [[Promise.all]], [[Promise.allSettled]] etc
+- Using [[Promise.then]], [[Promise.all]], [[promise.allsettled]] etc
 - Using a queue data structure to maintain the order of execution.
 - Using [[Semaphore]], [[Spinlock]] etc
 
@@ -31,4 +31,4 @@ Another option is not to use [[Promise]] but relay on callbacks, however in such
 
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.03 10:26
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:07
 tags: [note, job-interview, system-design]
 ---
 
@@ -12,5 +12,5 @@ CPU-intensive tasks require a lot of processing power, RAM-intensive tasks requi
 For example, video rendering is CPU-intensive, running large databases is RAM-intensive, and file transfers are IO-intensive.
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)
  [[Data-intensive VS Compute-intensive]]

@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.06.30 12:53
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:43
 review: 1 month
 tags: [note, job-interview]
 ---
@@ -18,4 +18,4 @@ tags: [note, job-interview]
 - **Can you describe you personal impression of this interview, especially what didn't you like about it.**
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

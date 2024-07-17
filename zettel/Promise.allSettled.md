@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.04 09:20
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:45
 tags: [note, job-interview, javascript]
 ---
 
@@ -10,4 +10,4 @@ tags: [note, job-interview, javascript]
 `Promise.all()` waits for all promises to be resolved or any to be rejected, while `Promise.allSettled()` waits for all promises to be settled (either resolved or rejected).
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

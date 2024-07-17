@@ -10,4 +10,4 @@ tags: [note, job-interview, javascript]
 The `finally` method in JavaScript Promises is used to execute a callback function after a Promise is settled, regardless of whether it was fulfilled or rejected. Common use cases include cleanup operations, like closing resources or handling loading indicators.
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]

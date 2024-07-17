@@ -15,4 +15,4 @@ tags:
 # {{title}}
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

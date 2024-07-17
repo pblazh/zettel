@@ -569,7 +569,7 @@ tags: [note, job-interview]
   - [ ] Async.js library
   - [x] RxJS library
   - [x] [[Promise.all]]
-  - [x] [[Promise.allSettled]]
+  - [x] [[promise.allsettled]]
   - [x] [[Promise.race vs Promise.all vs Promise.allSettled|Promise.race]]
   - [ ] Promise.any
   - [ ] Web Locks API
@@ -684,10 +684,10 @@ tags: [note, job-interview]
   - [x] Stateful and stateless servers
   - [x] Nonblocking I/O and blocking code
   - [ ] Event loop phases
-  - [x] [[micro-task vs macro-task|Event loop microtasks and macrotasks]]
+  - [x] [[micro-task-vs-macro-task|Event loop microtasks and macrotasks]]
   - [x] Garbage collection
   - [ ] Node.js [LTS](LTS.md) schedule
-  - [x] [[CPU-RAM-IO intensive|I/O-bound, CPU-bound, memory-bound tasks]]
+  - [x] [[cpu-ram-io-intensive|I/O-bound, CPU-bound, memory-bound tasks]]
   - [x] Interactive applications (close to real-time)
 
 ### Modularity, layers and dependencies

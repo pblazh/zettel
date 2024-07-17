@@ -14,4 +14,4 @@ ESM stands for ECMAScript Modules, which is a standardised way to work with modu
 Synchronous loading
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]

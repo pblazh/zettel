@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:04
 tags: [note, job-interview, javascript]
 ---
 
@@ -16,4 +16,4 @@ Another way is to spin off a separate [[Process]] for such tasks and use some ki
 However in real life the best approach is to to store job requests into a [[Database]] or better a [[Message broker]] system like [[RabbitMQ]] and then let a dedicated worker process to pick up and execute these requests asynchronously.
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

@@ -16,4 +16,4 @@ They are essential for handling asynchronous operations and enabling efficient d
 Async generator is a [[Generator function]] which returns an [[Async iterator]]
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]

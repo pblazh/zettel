@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.02 09:34
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:01
 review: 2 weeks
 tags: [note, job-interview, nodejs]
 ---
@@ -24,4 +24,4 @@ tags: [note, job-interview, nodejs]
 - **Not validating input**: Especially JSON which comes from the outside
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

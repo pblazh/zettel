@@ -11,4 +11,4 @@ tags: [note, job-interview, CS]
 [[Semaphore]] is a mechanism which stops a thread execution until resource is available, while [[Spinlock]] is a busy-waiting mechanism where a thread waits in a loop repeatedly checking until the lock becomes available.
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]

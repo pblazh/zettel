@@ -11,4 +11,4 @@ tags: [note, job-interview, javascript]
 Try/catch captures async errors within the same event loop iteration, but not across multiple iterations. So basically it does not catch after any of scheduled [[micro and macro tasks order|macro tasks|]] execution
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]

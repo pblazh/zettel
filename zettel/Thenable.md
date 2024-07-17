@@ -13,4 +13,4 @@ The `Thenable` contract defines an object that has a `then` method, similar to a
 `
 
 > [!INFO] See
-[[Technical Interview questions]]
+[[technical-interview-questions]]

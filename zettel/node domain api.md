@@ -99,4 +99,4 @@ if (cluster.isPrimary) {
 
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]

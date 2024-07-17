@@ -8,5 +8,5 @@ tags: [note, job-interview, javascript]
 # How are contracts EventEmitter and Readable?
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [[technical-interview-questions]]
 > [[Node EventEmitter]]

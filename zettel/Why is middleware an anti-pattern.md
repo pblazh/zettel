@@ -15,7 +15,7 @@ tags: [note, job-interview, programming]
 
 Alternatives for the middleware pattern is
 
-- [[Dependency injection]]
+- [[dependency-injection]]
 - [[Monad]]s and Pipelines
 - [[Aspect-oriented programming]]
 

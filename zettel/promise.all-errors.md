@@ -1,13 +1,13 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:45
 tags: [note, job-interview, javascript]
 ---
 
 # How can we handle errors in `Promise.all`?
 
-Best option is to replace with [[Promise.allSettled]]
+Best option is to replace with [[promise.allsettled]]
 
 If now, then implement the same behaviour by yourself by wrapping each promise with a `.catch()` to ensure all promises are settled regardless of success or failure.
 
@@ -25,4 +25,4 @@ Promise.all([wrap(p1), wrap(p2), wrap(p3)]).then(console.log)
 ```
 
 > [!INFO] See
-> [[Technical Interview questions]]
+> [Technical Interview questions](./technical-interview-questions.md)
