@@ -1,6 +1,12 @@
+<%*
+  let title = tp.file.title
+  let modTitle = title.replace(/ /g, "-").toLowerCase()
+
+  await tp.file.rename(modTitle)
+_%>
 ---
-created: "{{date:YYYY.MM.DD HH:mm}}"
-updated: "{{date:YYYY.MM.DD HH:mm}}"
+created: <% tp.date.now("YYYY.MM.DD HH:mm") %>
+updated: <% tp.date.now("YYYY.MM.DD HH:mm") %>
 read: false
 rate: +
 author: Unknown
