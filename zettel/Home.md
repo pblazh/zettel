@@ -3,7 +3,7 @@ id: Home
 aliases: []
 tags: []
 created: 2023.10.27 02:01
-updated: 2024.07.17 08:14
+updated: 2024.07.17 11:03
 ---
 
 # Home
@@ -32,6 +32,16 @@ SORT updated DESC, file.mtime DESC
 LIMIT 15
 ```
 
+## Omnivore
+
+```dataview
+LIST
+FROM "Omnivore"
+WHERE !reviewed
+SORT updated DESC, file.mtime DESC
+LIMIT 3
+```
+
 # [[Brag file]]
 
 ## [[Soft skills Job Interview questions]]
@@ -39,8 +49,6 @@ LIMIT 15
 ## [[Technical Interview questions]]
 
 ## [[Self assignment technical topics]]
-
-## [[List of questions to an interviewer]]
 
 ## [[Programming box]]
 

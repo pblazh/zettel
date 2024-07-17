@@ -1,6 +1,6 @@
 ---
 created: 2024.07.09 08:04
-updated: 2024.07.09 04:37
+updated: 2024.07.17 11:04
 ---
 
 #note #job-interview
@@ -262,7 +262,7 @@ updated: 2024.07.09 04:37
   - [x] ISO
   - [x] MIME
   - [x] OWASP
-  - [x] UTF-8
+  - [x] [UTF](UTF.md)
   - [x] W3C
   - [ ] ODMG
 
