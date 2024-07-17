@@ -1,9 +1,8 @@
 ---
 created: 2024.06.30 01:27
-updated: 2024.06.30 01:28
+updated: 2024.07.17 06:53
+tags: [note, job-interview, nodejs, javascript]
 ---
-
-#note #job-interview #nodejs #javascript
 
 # When can we use synchronous versions of file operations `node:fs`instead of asynchronous ones, and what should we look for when making such a decision?
 

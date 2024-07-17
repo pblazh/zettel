@@ -1,10 +1,9 @@
 ---
-created: 2023.08.01_09:16:31
-updated: 2023.08.01_09:21:27
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Longest peak
 
@@ -14,7 +13,7 @@ A peak is defined as adjacent integers in the array that are **strictly** increa
 
 For example, the integers 1, 4, 10, 2 form a peak, but the integers 4, 0, 10 don't and neither do the integers 1, 2, 2, 0. Similarly, the integers 1, 2, 3 don't form a peak because there aren't any strictly decreasing integers after the 3.
 
-#### Solution:
+## Solution
 
 Iterate over an array checking if there is pointer inside of a possible peak. When condition broke check if it was the longest peak so far.
 

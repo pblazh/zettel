@@ -1,9 +1,8 @@
 ---
 created: 2023.11.11 11:01
-updated: 2024.04.04 08:33
+updated: 2024.07.17 06:53
+tags: [note, culinary, bakery]
 ---
-
-#note #culinary #bakery
 
 # Bread with onions and rosemary
 
@@ -59,9 +58,9 @@ A spoonful of butter, a spoonful of olive oil. Fry the onion until golden, then 
 ### Log
 
 - A bit gummy.
-    - +30g of water
-    - -10deg + 10min when bake
-    - knead better
+	- +30g of water
+	- -10deg + 10min when bake
+	- knead better
 
 > [!INFO] See
 > [[Culinary]]

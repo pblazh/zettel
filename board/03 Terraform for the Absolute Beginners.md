@@ -1,9 +1,8 @@
 ---
 created: 2023.10.09 11:50
-updated: 2024.07.05 09:24
+updated: 2024.07.17 11:28
+tags: [devops]
 ---
-
-#devops
 
 # 03 Terraform for the Absolute Beginners
 

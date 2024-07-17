@@ -6,14 +6,13 @@ rate: +
 author:   Ian Robinson
 published: 2010.09.15
 ISBN:     9781449397128
-updated: 2024.07.05 08:33
+updated: 2024.07.17 06:53
+tags: [book]
 ---
-
-#book
 
 # REST in Practice: Hypermedia and Systems Architecture
 
-> Author: Ian Robinson
+> Author: [Ian Robinson](Robinson%20Ian.md)
 
 > [!INFO] See
 > [[Reading list]]

@@ -1,9 +1,8 @@
 ---
 created: 2024.07.04 10:04
-updated: 2024.07.04 10:07
+updated: 2024.07.17 06:53
+tags: [note, javascript, programming]
 ---
-
-#note #javascript #programming
 
 # queueMicrotask
 

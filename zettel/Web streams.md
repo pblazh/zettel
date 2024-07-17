@@ -1,10 +1,9 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.10 01:06
+updated: 2024.07.17 06:53
 review: 1 week
+tags: [note, job-interview, javascript]
 ---
-
-#note #job-interview #javascript
 
 # Why does Node have a Web Streams API and what is the difference with `node:stream`?
 
@@ -38,7 +37,7 @@ const stream = new ReadableStream({
 })();
 ```
 
-### Transform stream
+## Transform stream
 
 ```js
 const {
@@ -57,7 +56,7 @@ const transformedStream = stream.pipeThrough(transform);
 
 ```
 
-### Writable stream
+## Writable stream
 
 ```js
 import {

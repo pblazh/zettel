@@ -1,11 +1,10 @@
 ---
 created: 2023.11.20 09:03
-updated: 2023.11.20 09:06
+updated: 2024.07.17 11:32
 aliases:
   - note-taking
+tags: [note, self-improvement]
 ---
-
-#note #self-improvement
 
 # 30 seconds note technique
 

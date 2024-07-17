@@ -1,10 +1,9 @@
 ---
-created: 2023.08.04_06:38:14
-updated: 2023.08.05_12:40:57
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Zero Sum Subarray
 
@@ -12,7 +11,7 @@ You're given a list of integers numbers. Write a function that returns a boolean
 
 A zero-sum subarray is any subarray where all of the values add up to zero. A subarray is any contiguous section of the array. For the purposes of this problem, a subarray can be as small as one element and as long as the original array.
 
-#### Solution:
+## Solution
 
 Calculate sums from of subarrays `[0, i]` from the beginning to the end of a given array.
 

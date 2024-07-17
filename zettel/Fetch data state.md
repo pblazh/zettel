@@ -1,9 +1,8 @@
 ---
 created: 2024.02.01 02:06
-updated: 2024.07.16 10:57
+updated: 2024.07.17 06:53
+tags: [note, programming, javascript, hint]
 ---
-
-#note #programming #javascript #hint
 
 # Fetch data state
 

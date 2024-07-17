@@ -1,16 +1,15 @@
 ---
-created: 2022.08.27_08:27:28
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.25_06:34:22
+updated: 2024.07.17 06:53
+tags: [coding-task, string]
 ---
-
-#coding-task #string
 
 # Reverse polish notation
 
 Create a calculator to calculate in a reverse polish notation
 
-#### Solution:
+## Solution
 
 Read tokens one by one. If token is number push it to stack, if token is an operation get operands from the stack and push result back
 

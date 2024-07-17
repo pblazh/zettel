@@ -1,17 +1,18 @@
 ---
-created: 2023.11.01_19:13:55
-updated: 2023.11.01_19:13:55
+created: 2023.11.03 06:06
+updated: 2024.07.17 06:53
+tags: [note, programming, network, security]
 ---
-#note #programming #network #security
 
 # JSON Web Token
 
 A way to securely pass small bits of information between services
 
-It is a string `header.payload.signature` where three substrings joined by a dot. 
-Header is a JSON object like `{ "alg": "HS256", "typ": "JWT" }`
-Body is a JSON object like `{ "email": "john@mail.com", "admin": true }`
+It is a string `header.payload.signature` where three substrings joined by a dot.
 
+Header is a JSON object like `{ "alg": "HS256", "typ": "JWT" }`
+
+Body is a JSON object like `{ "email": "john@mail.com", "admin": true }`
 
 ```javaScript
 const header = base64(JSON.stringify({ alg: "RSA", typ: "JWT" }))

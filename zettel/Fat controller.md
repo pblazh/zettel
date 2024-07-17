@@ -1,9 +1,8 @@
 ---
 created: 2024.07.03 09:56
-updated: 2024.07.04 09:25
+updated: 2024.07.17 06:53
+tags: [note, job-interview]
 ---
-
-#note #job-interview
 
 # What is the problem with fat controllers?
 

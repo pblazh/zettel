@@ -1,9 +1,8 @@
 ---
 created: 2023.08.25 08:54
-updated: 2024.01.18 09:04
+updated: 2024.07.17 06:53
+tags: [collection, system-design]
 ---
-
-#collection #system-design
 
 # System Design
 

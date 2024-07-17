@@ -1,10 +1,9 @@
 ---
-created: 2023.08.09_07:17:27
-updated: 2023.08.09_07:48:33
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Majority Element
 
@@ -14,9 +13,9 @@ An array's majority element is an element of the array that appears in over half
 
 You can assume that the input array will always have a majority element.
 
-#### Solution:
+## Solution
 
-##### Naive
+### Naive
 
 Sort the input and then select the middle element. As it is stated that there is always a majority element so it's continuous repeating chunk will definitely go over the middle.
 
@@ -31,7 +30,7 @@ print('Done')
 
 Time complexity is `$ O(n * log n) $` because of sorting and space complexity depends on the sorting [[Algorithm]]
 
-##### Smart
+### Smart
 
 Use [[Greedy algorithm]]. Start with the subarray of the first element. It has a majority element by default, then extend subarray by one, if the same element is added the majority remains, but if different elements wore added more then previous majority, it means that subarray has no majority.
 
@@ -60,7 +59,7 @@ print('Done')
 
 Time complexity is `$ O(n) $` and space complexity is `$ O(1) $`
 
-##### Bit manipulation solution
+### Bit manipulation solution
 
 Go over all the bits in numbers one by one. If this bit is set on a *majority* number it is also set for most of the numbers.
 

@@ -1,9 +1,8 @@
 ---
 created: 2024.02.16 02:56
-updated: 2024.07.08 09:44
+updated: 2024.07.17 06:53
+tags: [note, docker, hint, devops]
 ---
-
-#note #docker #hint #devops
 
 # Docker volumes
 

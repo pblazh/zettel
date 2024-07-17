@@ -1,8 +1,8 @@
 ---
-created: 2022.08.15_07:35:47
-updated: 2023.07.14_02:57:02
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, CS, system-design]
 ---
-#note #CS #system-design 
 
 # Segregating APIs by performance
 

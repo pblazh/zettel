@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_12:29:16
-updated: 2023.09.20_12:34:14
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, SQL, database]
 ---
-
-#note #SQL #database
 
 # SQL Explicit lock
 

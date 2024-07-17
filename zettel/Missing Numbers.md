@@ -1,10 +1,9 @@
 ---
-created: 2023.08.07_07:41:39
-updated: 2023.08.07_08:15:42
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Missing Numbers
 
@@ -14,9 +13,9 @@ Write a function that takes in this list and returns a new list with the two mis
 
 If given `[1, 4, 3]` outputs `[2, 5]`, meaning the completed list should be `[1, 2, 3, 4, 5]`
 
-#### Solution:
+## Solution
 
-##### Brute force
+### Brute force
 
 Sort an array then iterate and look for a missed number.
 
@@ -48,7 +47,7 @@ assert missing_numbers([1, 4, 3]) == [2, 5]
 print('Done')
 ```
 
-##### Smart
+### Smart
 
 Find a sum of missing numbers which is a sum of full list - sum of given list. Now you know that you need two numbers, one of them is smaller then the half of expected sum and other is bigger.
 

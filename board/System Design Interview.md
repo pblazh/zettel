@@ -1,20 +1,18 @@
 ---
-
 kanban-plugin: basic
 
-created: 2022.08.01_11:34:31
-updated: 2023.07.17_11:46:37
+created: 2023.07.28 08:32
+updated: 2024.07.17 11:28
+tags: [board, CS, system-design]
 ---
-#board #CS #system-design  
+
+# System Design Interview
 
 ## TODO
-
-
 
 ## IN PROGRESS
 
 - [ ] [[Rate limiter implementation]]
-
 
 ## DONE
 
@@ -36,11 +34,10 @@ updated: 2023.07.17_11:46:37
 - [x] Design google drive
 - [x] The learning continues
 
-
-
-
 %% kanban:settings
+
 ```
 {"kanban-plugin":"basic"}
 ```
+
 %%

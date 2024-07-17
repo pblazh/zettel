@@ -1,9 +1,8 @@
 ---
-created: 2023.07.11_07:29:48
-updated: 2023.07.25_06:32:30
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, CS, system-design]
 ---
-
-#note #CS #system-design
 
 # Latency Vs Throughput
 

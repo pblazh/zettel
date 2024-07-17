@@ -1,13 +1,12 @@
 ---
-created: 2023.07.29_09:20:20
-updated: 2023.07.29_12:09:18
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
 aliases:
     - Leader based replication
     - Master-slave replication
     - Active-passive replication
+tags: [note, system-design, database]
 ---
-
-#note #system-design #database
 
 # Leader based replication
 

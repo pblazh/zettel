@@ -1,9 +1,8 @@
 ---
-created: 2022.08.08_05:41:52
-updated: 2023.07.29_09:36:55
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [programming, quote]
 ---
-
-#programming #quote
 
 # Theory and practice
 
@@ -11,7 +10,7 @@ In theory there is no difference between theory and practice but in practice it 
 
 (C) [[Dahan Udi]]
 
-## References:
+## References
 
 > [!INFO] See
 > [[Programming]]

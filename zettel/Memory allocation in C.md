@@ -1,9 +1,8 @@
 ---
 created: 2023.12.04 10:55
-updated: 2023.12.04 11:01
+updated: 2024.07.17 06:53
+tags: [note, programming, C]
 ---
-
-#note #programming #C
 
 # Memory allocation in C
 

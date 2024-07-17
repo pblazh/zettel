@@ -1,9 +1,8 @@
 ---
-created: 2023.09.02_10:26:25
-updated: 2023.09.02_10:29:10
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, programming]
 ---
-
-#note #programming
 
 # URL vs URI
 

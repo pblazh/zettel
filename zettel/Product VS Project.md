@@ -1,9 +1,8 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.01.20 10:44
+updated: 2024.07.17 06:53
+tags: [note, management]
 ---
-
-#note #management
 
 # Product VS Project
 

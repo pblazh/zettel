@@ -1,9 +1,8 @@
 ---
 created: 2024.07.12 03:56
-updated: 2024.07.13 09:32
+updated: 2024.07.17 06:53
+tags: [note, programming, javascript]
 ---
-
-#note #programming #javascript
 
 # Generator function
 

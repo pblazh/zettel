@@ -1,9 +1,8 @@
 ---
-created: 2022.09.13_11:02:15
-updated: 2023.07.25_06:30:37
+created: 2023.11.12 09:12
+updated: 2024.07.17 06:13
+tags: [note, system-design, DDD]
 ---
-
-#note #system-design #DDD
 
 # Entity
 

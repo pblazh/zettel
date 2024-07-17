@@ -1,9 +1,8 @@
 ---
-created: 2023.07.26_07:39:30
-updated: 2023.07.26_07:43:59
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, system-design]
 ---
-
-#note #system-design
 
 # Errors flood
 

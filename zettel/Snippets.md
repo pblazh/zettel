@@ -1,8 +1,8 @@
 ---
-created: 2023.11.12_17:59:07
-updated: 2023.11.12_17:59:07
+created: 2023.11.12 05:59
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-#note
 
 # Snippets
 

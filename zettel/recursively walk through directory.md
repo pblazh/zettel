@@ -1,9 +1,8 @@
 ---
 created: 2024.07.03 10:07
-updated: 2024.07.03 10:11
+updated: 2024.07.17 06:53
+tags: [note, programming, javascript, nodejs]
 ---
-
-#note #programming #javascript #nodejs
 
 # Recursively walk trough directory
 

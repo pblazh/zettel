@@ -1,10 +1,9 @@
 ---
-created: 2022.08.18_04:08:24
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.25_06:34:14
+updated: 2024.07.17 06:53
+tags: [coding-task, linked-list]
 ---
-
-#coding-task #linked-list
 
 # Remove dups in a linked list
 
@@ -12,7 +11,7 @@ Remove duplicates from unsorted linked list.
 
 How would you solve the problem if temporary buffer is not allowed?
 
-#### Solution:
+## Solution
 
 Iterate with one pointer from the beginning to the end and in the nested loop iterate with a second pointer from the first pointer to the end looking for collisions
 
@@ -58,7 +57,7 @@ remove_duplicates(head)
 assert to_str(head) == "1->2->3->"
 ```
 
-#### Insertion sort
+## Insertion sort
 
 ```python
 from dataclasses import dataclass

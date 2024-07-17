@@ -1,11 +1,12 @@
 ---
-
 kanban-plugin: basic
 
-created: 2022.08.01_12:14:22
-updated: 2023.07.17_11:47:03
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [board, CS, system-design, algorithm]
 ---
-#board #CS #system-design  #algorithm  
+
+# Cracking the coding interview
 
 ## TODO
 
@@ -20,22 +21,19 @@ updated: 2023.07.17_11:47:03
 - [ ] Concepts: System design and scalability
 - [ ] Concepts: Sorting and searching
 
-
 ## IN PROGRESS
 
 - [ ] Technical questions<br>- [x] Linked list<br>- [x] Trie<br>- [ ] Heap<br>- [ ] Vector<br>- [ ] Merge sort<br>- [ ] [[Quick sort]]
-
 
 ## DONE
 
 **Complete**
 - [x] [[Big O]]
 
-
-
-
 %% kanban:settings
+
 ```
 {"kanban-plugin":"basic"}
 ```
+
 %%

@@ -1,9 +1,8 @@
 ---
-created: 2022.12.06_04:41:10
-updated: 2023.07.25_06:34:10
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, system-design]
 ---
-
-#note #system-design
 
 # Redundancy
 

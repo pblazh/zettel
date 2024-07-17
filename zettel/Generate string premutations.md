@@ -1,20 +1,19 @@
 ---
-created: 2022.08.11_03:07:14
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.25_06:31:13
+updated: 2024.07.17 06:24
+tags: [coding-task, array, string]
 ---
-
-#coding-task #array #string
 
 # Generate string permutations
 
 Generate all the permutations of characters in a string.
 
-###### Given:
+## Given
 
 `abc`
 
-###### Generate:
+## Generate
 
 `abc`, `acb`, `bac`, `bca`, `cab`, `cba`,
 

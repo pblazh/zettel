@@ -1,9 +1,8 @@
 ---
 created: 2024.07.12 03:02
-updated: 2024.07.12 03:06
+updated: 2024.07.17 03:37
+tags: [note, programming, javascript]
 ---
-
-#note #programming #javascript
 
 # What is ArrayBuffer?
 

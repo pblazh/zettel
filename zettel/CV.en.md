@@ -1,14 +1,28 @@
+---
+created: 2023.10.27 02:01
+updated: 2024.07.17 06:53
+---
+
+# CV.en
+
 Name: Pavlo Blazhyievskyi
+
 Location: Krakow, Poland
+
 Email: p.blazhyievskyi@gmail.com
+
 Phone: +48 579 512 666
-Linkedin: https://www.linkedin.com/in/pawe%C5%82-b%C5%82a%C5%BCejewski-a29a408a/
+
+Linkedin: <https://www.linkedin.com/in/pawe%C5%82-b%C5%82a%C5%BCejewski-a29a408a/>
 
 Professional Summary:
+
 Experienced software engineer with a proven track record at leading companies, including Revolut, William Hill, Leo Burnett, and Ogilvy. I excel in web and game development, with expertise in a range of technologies. I have a passion for using the right tools for the job and optimising team processes to deliver high-quality solutions.
+
 I'm skilled at working with remote, large, and widely spread-out teams, improving Scrum practices within them.
 
 Technical Skills:
+
 - **Common**: Proficient in software design patterns and OOP principles, with a strong inclination for functional approaches and deep problem analysis.
 - **Programming Languages**: TypeScript/JavaScript, Python, Clojure, Java, ActionScript
 - **Web Development**: ReactJS, Redux, Saga, Backbone/Marionette, WebGL, HTML, CSS/SCSS, GraphQL
@@ -36,7 +50,7 @@ Professional Experience:
    - Contributed to user-journey validation services using Terraform and AWS S3, Lambda, DynamoDB, RDS/PostgreSQL
    - Developed cross-company internal tooling for change-log generation, code-quality control, babel, and post-CSS plugins for internal usage.
    - I took an active part in the development of a cross-company library of React components.
-   - Mentored and contributed company technical articles on Medium https://medium.com/grand-parade
+   - Mentored and contributed company technical articles on Medium <https://medium.com/grand-parade>
    - Was a member of the security team, leading to training and certification from Niebiezpiecznik.pl
 
 3. Yggdrasil Gaming, Krakow, Poland (June 2016 – October 2017)
@@ -57,16 +71,19 @@ Professional Experience:
    - Designed and illustrated content
 
 Education:
+
 - South Ukrainian State University, "Graphics and Arts" Institute
   - Master of Arts in Panel Painting
 
 Languages:
+
 - English: Advanced (C1)
 - Polish: Advanced (C2)
 - German: Beginner (A2)
 - Ukrainian: Native Speaker
 
 Hobbies:
+
 - Ancient 8-bit computer game development
 - Visual arts
 - Linguistics

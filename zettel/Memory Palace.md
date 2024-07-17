@@ -1,9 +1,8 @@
 ---
 created: 2023.11.23 01:01
-updated: 2023.11.23 01:04
+updated: 2024.07.17 06:53
+tags: [note, self-improvement]
 ---
-
-#note #self-improvement
 
 # Memory Palace
 

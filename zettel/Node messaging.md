@@ -1,13 +1,12 @@
 ---
 created: 2024.03.28 05:03
-updated: 2024.03.28 05:24
+updated: 2024.07.17 06:53
+tags: [note, hint, javascript, nodejs]
 ---
-
-#note #hint #javascript #nodejs
 
 # Node messaging
 
-### MessageChannel
+## MessageChannel
 
 ```js
 const { MessageChannel } = require('node:worker_threads');
@@ -40,7 +39,7 @@ const sharedUint8Array = new Uint8Array(new SharedArrayBuffer(4));
 port2.postMessage(sharedUint8Array);
 ```
 
-### Broadcast channel
+## Broadcast channel
 
 ```js
 const {

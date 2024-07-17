@@ -1,9 +1,8 @@
 ---
 created: 2024.07.09 03:39
-updated: 2024.07.09 03:40
+updated: 2024.07.17 06:53
+tags: [note, logical-fallacy]
 ---
-
-#note #logical-fallacy
 
 # Let's try and see fallacy
 

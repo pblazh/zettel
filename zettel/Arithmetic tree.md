@@ -1,16 +1,15 @@
 ---
 progress: TODO
 created: 2023.08.25 08:54
-updated: 2023.11.12 10:15
+updated: 2024.07.17 03:37
+tags: [coding-task]
 ---
-
-#coding-task #tree
 
 # Arithmetic tree
 
-Given a [[Tree#Binary tree|binary tree]] which contains integer numbers and a number find all the subpaths in the tree where a sum of visited nodes is equal to a given number.
+Given a [[Tree#Binary tree|binary tree]] which contains integer numbers and a number find all the subpaths in the [Tree](Tree.md) where a sum of visited nodes is equal to a given number.
 
-#### Solution
+## Solution
 
 Solution description
 

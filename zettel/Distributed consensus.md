@@ -1,9 +1,8 @@
 ---
-created: 2022.08.10_04:24:38
-updated: 2023.07.25_06:30:32
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, CS]
 ---
-
-#note #CS
 
 # Distributed consensus
 
@@ -37,7 +36,7 @@ sequenceDiagram
     deactivate Performer_2
 ```
 
-#### Fallacies
+### Fallacies
 
 - It's blocking. All the participants wait for the slowest one
 - It might have dead locks

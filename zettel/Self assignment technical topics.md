@@ -1,9 +1,8 @@
 ---
 created: 2024.07.09 08:04
-updated: 2024.07.17 11:04
+updated: 2024.07.17 06:53
+tags: [note, job-interview]
 ---
-
-#note #job-interview
 
 # Self assignment technical topics
 
@@ -139,7 +138,7 @@ updated: 2024.07.17 11:04
   - [x] Circular list
   - [x] Queue
   - [x] Stack
-  - [x] Tree
+  - [x] [Tree](Tree.md)
   - [x] Graph
   - [x] Iterator
   - [x] Mutable state
@@ -686,7 +685,7 @@ updated: 2024.07.17 11:04
   - [ ] Event loop phases
   - [x] [[micro-task vs macro-task|Event loop microtasks and macrotasks]]
   - [x] Garbage collection
-  - [ ] Node.js LTS schedule
+  - [ ] Node.js [LTS](LTS.md) schedule
   - [x] [[CPU-RAM-IO intensive|I/O-bound, CPU-bound, memory-bound tasks]]
   - [x] Interactive applications (close to real-time)
 
@@ -750,12 +749,12 @@ updated: 2024.07.17 11:04
   - [ ] Endpoint throttling
   - [ ] ALPN
   - [ ] SNI callback
-  - [ ] SSL certificates
+  - [ ] [SSL](SSL.md) certificates
   - [ ] Protocol agnostic approach
   - [ ] Fetch API
   - [ ] IncomingMessage
   - [ ] HTTP(S)
-  - [ ] TCP/SSL
+  - [ ] TCP/[SSL](SSL.md)
   - [ ] UDP
   - [ ] TLS
   - [ ] Websocket

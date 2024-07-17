@@ -1,9 +1,8 @@
 ---
 created: 2023.12.06 08:47
-updated: 2023.12.06 08:58
+updated: 2024.07.17 06:53
+tags: [note, problem-solving]
 ---
-
-#note #problem-solving
 
 # Post-it technique
 

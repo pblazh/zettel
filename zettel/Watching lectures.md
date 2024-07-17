@@ -1,13 +1,12 @@
 ---
-created: 2023.10809 .1170_06:52:46
-updated: 2023.11015 9.022_08:34:18
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, CS, watching]
 ---
-
-#note #CS #watching
 
 # Watching lectures
 
-### JavaScript
+## JavaScript
 
 - [ ] [TypeScript Wizardry: Recursive Template Literals](https://www.youtube.com/watch?v=Y0lT9Fck7qI)
 - [ ] [Typescript Performance: Going Beyond The Surface](https://www.youtube.com/watch?v=lJ63-j0OHG0)
@@ -29,7 +28,7 @@ updated: 2023.11015 9.022_08:34:18
 - [ ] [Comparative study of reactivity across frameworks and implications for Resumability](https://www.youtube.com/watch?v=vf1v7n2ApHI)
 - [ ] [SolidJS: Why all the Suspense?](https://www.youtube.com/watch?v=oQ1zn7cdtyU)
 
-### System design
+## System design
 
 - [ ] [How orders get to the exchange](https://www.youtube.com/watch?v=lEBiyNojTqY)
 - [ ] [How to Build an Exchange](https://www.youtube.com/watch?v=b1e4t2k2KJY)
@@ -41,7 +40,7 @@ updated: 2023.11015 9.022_08:34:18
 - [ ] [Performance Matters](https://www.youtube.com/watch?v=r-TLSBdHe1A&t=1946s)
 - [ ] [It's Not You, It's the API: Automatically Avoiding API Misuses](https://www.youtube.com/watch?v=KqhvZ4xTnhQ)
 
-### Architecture
+## Architecture
 
 - [ ] [What is DDD - Eric Evans - DDD Europe 2019](https://www.youtube.com/watch?v=pMuiVlnGqjk)
 - [ ] [The Fractal Geometry of Software Design](https://www.youtube.com/watch?v=1ZyR_tgGTp8)
@@ -57,14 +56,14 @@ updated: 2023.11015 9.022_08:34:18
 - [ ] [MVC, MVVM Архитектура. Наглядная теория и примеры](https://www.youtube.com/watch?v=X85soC5evw0)
 - [ ] [Workflows, a new abstraction for distributed systems](https://www.youtube.com/watch?v=V_5WeVmyhzg)
 
-### Interviews
+## Interviews
 
 - [ ] [John Carmack: Best programming setup and IDE](https://www.youtube.com/watch?v=tzr7hRXcwkw)
 - [ ] [Guido van Rossum: Why Python 3.11 is so fast](https://www.youtube.com/watch?v=TLhRuZ9cJWc)
 - [ ] [Dan Abramov: SLAYS Frontend Interview](https://www.youtube.com/watch?v=uqII0AOW1NM)
 - [ ] [Leo White: Language Design](https://www.youtube.com/watch?v=t7eNBh-zrOQ)
 
-### Rest
+## Rest
 
 - [ ] [TDD, Where Did It All Go Wrong](https://www.youtube.com/watch?v=EZ05e7EMOLM)
 - [ ] [8 Key Data Structures That Power Modern Databases](https://www.youtube.com/watch?v=W_v05d_2RTo)
@@ -93,14 +92,14 @@ updated: 2023.11015 9.022_08:34:18
 - [ ] [How to Recommend Tools for Finding and Fixing Software Errors](https://www.youtube.com/watch?v=P_x3M57paZ8)
 - [ ] [Stop Writing Dead Programs](https://www.youtube.com/watch?v=8Ab3ArE8W3s)
 
-### Functional programming
+## Functional programming
 
 - [ ] [Monad I Love You Now Get Out Of My Type System](https://www.youtube.com/watch?v=2PxsyWqZ5dI)
 - [ ] [Categories for the Working Hacker](https://www.youtube.com/watch?v=gui_SE8rJUM)
 - [ ] [We Really Don't Know How to Compute!](https://www.youtube.com/watch?v=HB5TrK7A4pI)
 - [ ] [C9 Lectures: Dr. Erik Meijer - Functional Programming Fundamentals](https://www.youtube.com/watch?v=UIUlFQH4Cvo)
 
-### Courses
+## Courses
 
 - [ ] [Docker для Начинающих - Полный Курс](https://www.youtube.com/watch?v=n9uCgUzfeRQ)
 - [ ] [Kubernetes Crash Course](https://www.youtube.com/watch?v=XuSQU5Grv1g)

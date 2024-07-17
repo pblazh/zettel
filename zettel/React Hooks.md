@@ -1,11 +1,8 @@
 ---
 created: 2024.01.26 08:39
-updated: 2024.07.16 10:58
+updated: 2024.07.17 06:38
+tags: [note, programming, javascript, react]
 ---
-
-.
-
-#note #programming #javascript #react
 
 # React Hooks
 

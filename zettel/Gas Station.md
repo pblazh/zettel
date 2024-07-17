@@ -1,10 +1,9 @@
 ---
 created: 2024.06.14 05:03
-updated: 2024.06.14 06:58
+updated: 2024.07.17 06:53
 progress: TODO
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Gas Station
 
@@ -27,11 +26,11 @@ Travel to station 2. Your tank = 6 - 4 + 3 = 5
 Travel to station 3. The cost is 5. Your gas is just enough to travel back to station 3.
 Therefore, return 3 as the starting index.
 
-#### Brute force solution
+## Brute force solution
 
 Start from a random station and move forward recalculating the tank at each step. When failed start from station `n+1`. Complexity is `O(n^2)`
 
-#### Smart solution
+## Smart solution
 
 When we started at `n` with `+N` liter of gas and run out of gas on a station `m` it means that if we started at `n+1` we'll have `N` liter of gas less so there is no way this attempt is successful. The same is true about `n + 2` and so on until `m` . So we should continue checking form station `m + 1`
 

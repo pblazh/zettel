@@ -1,9 +1,8 @@
 ---
 created: 2024.07.08 08:48
-updated: 2024.07.08 08:49
+updated: 2024.07.17 06:46
+tags: [note]
 ---
-
-#note
 
 # Tools
 

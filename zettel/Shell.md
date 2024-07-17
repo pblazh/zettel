@@ -1,9 +1,8 @@
 ---
 created: 2023.12.25 01:09
-updated: 2024.01.19 11:03
+updated: 2024.07.17 06:53
+tags: [note, hint, shell]
 ---
-
-#note #hint #shell
 
 # Shell
 
@@ -31,7 +30,7 @@ three
 END
 ```
 
-### Signals
+## Signals
 
 Clear on exit
 

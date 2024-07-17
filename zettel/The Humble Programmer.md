@@ -1,17 +1,16 @@
 ---
 created: 2023.11.11 11:01
-updated: 2024.07.05 09:22
+updated: 2024.07.17 06:53
 read: false
 rate: +
 author: Edsger W. Dijkstra
 pub_date: 1972.01.01
+tags: [article]
 ---
-
-#article
 
 # The Humble Programmer
 
-> Author: Edsger W. Dijkstra
+> Author: [Edsger W. Dijkstra](Dijkstra%20Edsger%20W..md)
 
 As a result of a long sequence of coincidences I entered the programming profession officially on the first spring morning of 1952 and as far as I have been able to trace, I was the first Dutchman to do so in my country. In retrospect the most amazing thing was the slowness with which, at least in my part of the world, the programming profession emerged, a slowness which is now hard to believe. But I am grateful for two vivid recollections from that period that establish that slowness beyond any doubt.
 

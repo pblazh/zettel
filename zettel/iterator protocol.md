@@ -1,11 +1,10 @@
 ---
 created: 2024.07.12 03:41
-updated: 2024.07.17 08:02
+updated: 2024.07.17 06:53
 aliases:
   - JavaScript iterable protocol
+tags: [note, javascript, programming]
 ---
-
-#note #javascript #programming
 
 # JavaScript iterator protocol is
 

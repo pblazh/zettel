@@ -1,10 +1,9 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.16 12:06
+updated: 2024.07.17 06:53
 review: 2 months
+tags: [note, job-interview, javascript, nodejs]
 ---
-
-#note #job-interview #javascript #nodejs
 
 # How can we efficiently handle API requests at the server side that return large amounts of data asynchronously?
 

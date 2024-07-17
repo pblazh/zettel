@@ -1,11 +1,10 @@
 ---
-created: 2022.08.02_03:26:37
-updated: 2023.07.25_06:29:58
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, CS, system-design]
 ---
 
-#note #CS #system-design
-
-#  Consistent hashing
+# Consistent hashing
 
 Consistent hashing in an [[Algorithm]] such as if you have to rehash the minimum number of entries has to be replaced into another bucket
 

@@ -1,9 +1,8 @@
 ---
-created: 2023.07.31_12:58:00
-updated: 2023.08.02_10:31:37
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Video steaming player
 

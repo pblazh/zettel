@@ -1,9 +1,8 @@
 ---
 created: 2024.01.25 12:09
-updated: 2024.01.25 12:28
+updated: 2024.07.17 06:53
+tags: [note, programming, system-design]
 ---
-
-#note #programming #system-design
 
 # Bloom filter
 
@@ -22,7 +21,7 @@ Downside of [[Bloom filter]] is that you can not remove value from the set, anot
 
 To make it more accurate many hash functions are used at once and every hash is **OR**ed with filter.
 
-#### Counting Bloom filter
+## Counting Bloom filter
 
 To make removal of a value possible instead of storing bits could be used integer counters
 

@@ -1,10 +1,9 @@
 ---
-created: 2023.07.28_09:27:49
-updated: 2023.07.29_12:24:42
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
 aliases: Star architecture
+tags: [note, system-design, database]
 ---
-
-#note #system-design #database
 
 # Snowflake architecture
 

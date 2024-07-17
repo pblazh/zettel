@@ -1,16 +1,15 @@
 ---
-created: 2023.07.23_02:00:27
-updated: 2023.07.25_06:32:39
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Lonely number
 
 Given a list of numbers where al the numbers except one have a pair. Find that one number without a pair.
 
-#### Solution:
+## Solution
 
 If you make *xor* of the same number you'll receive *0* so if you *xor* all the numbers in the list you'll have a number which has no pair.
 

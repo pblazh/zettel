@@ -1,9 +1,8 @@
 ---
 created: 2024.01.09 11:59
-updated: 2024.01.09 02:10
+updated: 2024.07.17 06:53
+tags: [note, programming, hint]
 ---
-
-#note #programming #hint
 
 # For loop
 

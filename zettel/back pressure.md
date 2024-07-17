@@ -1,10 +1,9 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.15 02:19
+updated: 2024.07.17 06:01
 review: 1 month
+tags: [note, job-interview, javascript]
 ---
-
-#note #job-interview #javascript
 
 # What is back pressure?
 

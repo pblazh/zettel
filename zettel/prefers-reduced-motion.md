@@ -1,8 +1,8 @@
 ---
-created: 2023.11.11_13:53:28
-updated: 2023.11.11_13:53:28
+created: 2023.11.11 01:55
+updated: 2024.07.17 06:53
+tags: [note, programming, css]
 ---
-#note #programming #css
 
 # prefers-reduced-motion
 

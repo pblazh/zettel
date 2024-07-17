@@ -1,9 +1,8 @@
 ---
-created: 2023.07.28_09:21:52
-updated: 2023.07.28_09:26:40
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, system-design, database]
 ---
-
-#note #system-design #database
 
 # Warehouse
 

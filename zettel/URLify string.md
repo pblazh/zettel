@@ -1,20 +1,19 @@
 ---
-created: 2022.08.19_06:11:41
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.23_10:41:52
+updated: 2024.07.17 06:53
+tags: [coding-task, string]
 ---
-
-#coding-task #string
 
 # URLify a string
 
 Write a function to replace all the spaces in a string with `%20`. Use an array of characters with an additional empty space in the end.
 
-###### Given:
+## Given
 
 `abc def g `
 
-###### Returns:
+## Returns
 
 `abc%20def%20g
 

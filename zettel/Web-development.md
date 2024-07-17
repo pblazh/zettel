@@ -1,9 +1,8 @@
 ---
 created: 2024.01.16 10:45
-updated: 2024.01.18 09:00
+updated: 2024.07.17 06:53
+tags: [collection]
 ---
-
-#collection
 
 # Web-development
 

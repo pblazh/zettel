@@ -1,9 +1,8 @@
 ---
-created: 2022.08.01_04:14:57
-updated: 2023.07.25_06:34:04
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [reading, CS]
 ---
-
-#reading #CS
 
 # [[Rate limiter]] implementation
 
@@ -462,6 +461,6 @@ class SlidingWindowCounterRateLimiter(object):
 		return True
 ```
 
-### Reference:
+### Reference
 
 <https://medium.com/@saisandeepmopuri/system-design-rate-limiter-and-data-modelling-9304b0d18250>

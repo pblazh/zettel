@@ -1,10 +1,9 @@
 ---
 created: 2023.10.27 02:01
-updated: 2024.07.09 08:34
+updated: 2024.07.17 06:53
 review: 1 month
+tags: [note, job-interview]
 ---
-
-#note #job-interview
 
 # Soft skills Job Interview questions
 
@@ -16,7 +15,7 @@ review: 1 month
 	- [x] How do you ensure clear and effective communication within your development team?
 		- Standups
 		- Retros
-		- All the decisions are made together and written down to ADR file
+		- All the decisions are made together and written down to [ADR](Architecture%20Decision%20Record.md) file
 
 - Teamwork and Collaboration:
 	- [ ] Describe a time when you had to work closely with a team to achieve a common goal. How did you contribute to the team's success?

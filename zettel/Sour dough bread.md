@@ -1,9 +1,8 @@
 ---
 created: 2024.04.04 08:19
-updated: 2024.04.04 08:32
+updated: 2024.07.17 06:53
+tags: [note, culinary, bakery]
 ---
-
-#note #culinary #bakery
 
 # Sour dough bread
 

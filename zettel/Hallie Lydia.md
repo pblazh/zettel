@@ -1,10 +1,9 @@
 ---
 created: 2024.07.05 08:29
-updated: 2024.07.05 09:01
+updated: 2024.07.17 06:26
 aliases:
   - Lydia Hallie
+tags: [author]
 ---
-
-#author
 
 # Hallie Lydia

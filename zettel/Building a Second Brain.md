@@ -1,6 +1,6 @@
 ---
 created: 2024.07.08 12:34
-updated: 2024.07.16 12:13
+updated: 2024.07.17 06:03
 read: true
 current: false
 page: 272
@@ -9,9 +9,8 @@ rate: ++
 author: Forte Tiago
 published: 2022.06.14
 ISBN: "1982167386"
+tags: [book, management, self-improvement]
 ---
-
-#book #management #self-improvement
 
 # Building a Second Brain: A Proven Method to Organise Your Digital Life and Unlock Your Creative Potential
 

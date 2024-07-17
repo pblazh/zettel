@@ -1,16 +1,15 @@
 ---
-created: 2023.08.17_04:13:39
-updated: 2023.08.17_07:33:56
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:37
 progress: DONE
+tags: [coding-task, javascript]
 ---
-
-#coding-task #javascript
 
 # Promise cancel
 
 Cancel a running [[promise]]
 
-#### Solution:
+## Solution
 
 Use abort controller. That is also possible to use `Promise.race`, but that way cancelled promise stays in ram.
 

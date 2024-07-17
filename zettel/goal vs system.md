@@ -1,9 +1,8 @@
 ---
 created: 2024.07.16 08:24
-updated: 2024.07.16 08:28
+updated: 2024.07.17 06:53
+tags: [note, self-improvement, problem-solving]
 ---
-
-#note #self-improvement #problem-solving
 
 # Instead of setting a goal set a system
 

@@ -1,9 +1,8 @@
 ---
 created: 2024.01.30 06:36
-updated: 2024.01.30 06:45
+updated: 2024.07.17 06:53
+tags: [note, programming, hint, javascript]
 ---
-
-#note #programming #hint #javascript
 
 # RegExp
 

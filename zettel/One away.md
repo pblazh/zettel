@@ -1,16 +1,15 @@
 ---
-created: 2022.08.12_04:51:46
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.14_02:54:57
+updated: 2024.07.17 06:53
+tags: [coding-task, string]
 ---
-
-#coding-task #string
 
 # One away
 
 There is three ways to edit a string: remove, add and replace. Create a function which checks if one string could be transformed into another in one move.
 
-#### Solution:
+## Solution
 
 Go through strings symbol by symbol.
 
@@ -55,4 +54,3 @@ print('\n')
 ```
 
 > [[Cracking the coding interview]] 1.5
-

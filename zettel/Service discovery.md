@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_11:20:28
-updated: 2023.09.20_11:22:19
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Service discovery
 
@@ -16,4 +15,3 @@ Discover an address of a node.
 > [[Database sharding]]
 > [[Load balancer]]
 > [[Dynamic partitioning]]
-

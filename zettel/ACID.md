@@ -1,9 +1,8 @@
 ---
 created: 2023.08.25 08:54
-updated: 2024.01.08 09:21
+updated: 2024.07.17 11:32
+tags: [note, CS, database]
 ---
-
-#note #CS #database
 
 # ACID
 

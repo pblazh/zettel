@@ -1,9 +1,8 @@
 ---
 created: 2024.07.09 06:50
-updated: 2024.07.09 06:53
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Retro
 

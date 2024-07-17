@@ -1,104 +1,103 @@
 ---
-created: 2022.11.07_11:28:49
-updated: 2023.07.26_05:48:50
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note]
 ---
 
-#note
-
-#  Job requirements
+# Job requirements
 
 ## Reading
 
-- [x] [[OSI model]]  [completion:: 2023-07-26]
-- [x] [[SSL]] / [[TLS]]  [completion:: 2023-07-26]
-- [x] [[Circuit Breaker pattern]]  [completion:: 2023-07-26]
-- [ ]  OpenID
-- [ ]  OAuth
-- [ ]  Micro Frontend Architecture
-- [ ]  Domains
-- [ ]  SOAP
-- [ ]  REST
-- [ ]  [[BPMN]]
-- [ ]  [[UML]]
+- [x] [[OSI model]] [completion:: 2023-07-26]
+- [x] [[SSL]] / [[TLS]] [completion:: 2023-07-26]
+- [x] [[Circuit Breaker pattern]] [completion:: 2023-07-26]
+- [ ] OpenID
+- [ ] OAuth
+- [ ] Micro Frontend Architecture
+- [ ] Domains
+- [ ] SOAP
+- [ ] REST
+- [ ] [[BPMN]]
+- [ ] [[UML]]
 - [ ] [[CQRS]]
 - [ ] OWASP
 
 ## Try
 
-- [ ]  GraphQL
+- [ ] GraphQL
 
 ## Services
 
-- [ ]  OpenCart
-- [ ]  Stripe
+- [ ] OpenCart
+- [ ] Stripe
 
 ## JavaScript
 
-- [ ]  MobX
-- [ ]  [[WebSocket]]
-- [ ]  PWA
-- [ ]  D3
-- [ ]  RxJS
+- [ ] MobX
+- [ ] [[WebSocket]]
+- [ ] PWA
+- [ ] D3
+- [ ] RxJS
 
 ## Tools
 
-- [ ]  CircleCI
-- [ ]  [[Docker]]
-- [ ]  Sentry
-- [ ]  NewRelic
-- [ ]  Swagger
-- [ ]  Airflow [workflow management platform](https://en.wikipedia.org/wiki/Workflow_management_system)
+- [ ] CircleCI
+- [ ] [[Docker]]
+- [ ] Sentry
+- [ ] NewRelic
+- [ ] Swagger
+- [ ] Airflow [workflow management platform](https://en.wikipedia.org/wiki/Workflow_management_system)
 
 ## Databases
 
-- [ ]  [[SQL]]
-- [ ]  Postgress
-- [ ]  [Redis](https://redis.com/solutions/use-cases/messaging/)
+- [ ] [[SQL]]
+- [ ] Postgress
+- [ ] [Redis](https://redis.com/solutions/use-cases/messaging/)
 - [ ] [[ORM]]
-- [ ]  MongoDB
-- [ ]  ElasticSearch
+- [ ] MongoDB
+- [ ] ElasticSearch
 
 ## Message brokers
 
-- [ ]  SQS
-- [ ]  Redis
-- [ ]  Kafka
-- [ ]  [[RabbitMQ]]
-- [ ]  Celery (Distributed Task [[Queue]])
+- [ ] SQS
+- [ ] Redis
+- [ ] Kafka
+- [ ] [[RabbitMQ]]
+- [ ] Celery (Distributed Task [[Queue]])
 
 ## Cloud
 
-- [ ]  [[Kubernetes]]
-- [ ]  Terraform
-- [ ]  AWS
-    - Lambda
-    - CloudFormation
-    - SNS
-    - SQS
-    - Aurora
-    - DynamoDB
-    - Step Functions with Lambda
-    - Cloud watch
-    - Event bridge
+- [ ] [[Kubernetes]]
+- [ ] Terraform
+- [ ] AWS
+	- Lambda
+	- CloudFormation
+	- SNS
+	- SQS
+	- Aurora
+	- DynamoDB
+	- Step Functions with Lambda
+	- Cloud watch
+	- Event bridge
 
 ## Testing
 
-- [ ]  [Karma](https://karma-runner.github.io/6.4/index.html)
-- [ ]  Cypress
-- [ ]  Puppeteer
-- [ ]  Selenium
+- [ ] [Karma](https://karma-runner.github.io/6.4/index.html)
+- [ ] Cypress
+- [ ] Puppeteer
+- [ ] Selenium
 
 ## AI
 
-- [ ]  TensorFlow
+- [ ] TensorFlow
 
 ## Python
 
-- [ ]  FastAPI
-- [ ]  Keras
-- [ ]  SciPy
-- [ ]  NumPy
-- [ ]  Pandas
+- [ ] FastAPI
+- [ ] Keras
+- [ ] SciPy
+- [ ] NumPy
+- [ ] Pandas
 
 ## Our requirements
 

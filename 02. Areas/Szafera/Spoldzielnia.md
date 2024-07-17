@@ -1,9 +1,8 @@
 ---
 created: 2024.07.09 07:44
-updated: 2024.07.09 10:15
+updated: 2024.07.17 11:28
+tags: [note]
 ---
-
-#note
 
 # Spółdzielnia
 

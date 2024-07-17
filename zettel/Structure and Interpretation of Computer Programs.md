@@ -6,14 +6,13 @@ rate: +++++
 author:  Harold Abelson, Gerald Jay Sussman, Julie Sussman
 published: 1996.09.01
 ISBN:     0262510871
-updated: 2024.07.05 08:42
+updated: 2024.07.17 06:53
+tags: [book, CS]
 ---
-
-#book #CS
 
 # Structure and Interpretation of Computer Programs
 
-> Authors: Harold Abelson, Gerald Jay Sussman, Julie Sussman
+> Authors: [Harold Abelson](Abelson%20Harold.md), [Gerald Jay Sussman](Sussman%20Gerald%20Jay.md), [Julie Sussman](Sussman%20Julie.md)
 
 > See [[Reading list]]
 > [[Abelson Harold]]

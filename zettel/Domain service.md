@@ -1,9 +1,8 @@
 ---
-created: 2023.06.28_05:41:29
-updated: 2023.07.25_06:30:34
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Domain service
 

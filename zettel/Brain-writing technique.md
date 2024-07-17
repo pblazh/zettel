@@ -1,9 +1,8 @@
 ---
 created: 2023.12.06 08:42
-updated: 2023.12.06 08:56
+updated: 2024.07.17 06:53
+tags: [note, problem-solving]
 ---
-
-#note #problem-solving
 
 # Brain-writing technique
 

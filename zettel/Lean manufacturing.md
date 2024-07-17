@@ -1,15 +1,14 @@
 ---
 created: 2024.06.28 05:51
-updated: 2024.06.29 09:54
+updated: 2024.07.17 06:53
+tags: [note, management]
 ---
-
-#note #management
 
 # Lean manufacturing
 
 Is a manufactory strategy originated in Toyota. The goal was to to eliminate waste and maximise productivity.
 
-### Waste is
+## Waste is
 
 - unnecessary transportation
 - excess inventory
@@ -17,7 +16,7 @@ Is a manufactory strategy originated in Toyota. The goal was to to eliminate was
 - overproduction and excessive storage capacity
 - etc
 
-### The main principles are
+## The main principles are
 
 - **value** is estimated from the customer point of view
 - **map value stream** identify and eliminate waste in the process.

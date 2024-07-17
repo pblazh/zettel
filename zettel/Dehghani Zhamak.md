@@ -1,10 +1,9 @@
 ---
 created: 2024.07.05 08:40
-updated: 2024.07.05 09:07
+updated: 2024.07.17 06:53
 aliases:
   - Zhamak Dehghani
+tags: [author]
 ---
-
-#author
 
 # Dehghani Zhamak

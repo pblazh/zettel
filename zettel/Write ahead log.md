@@ -1,9 +1,8 @@
 ---
-created: 2023.07.28_03:25:04
-updated: 2023.07.28_09:33:15
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, system-design, database]
 ---
-
-#note #system-design #database
 
 # Write ahead log
 

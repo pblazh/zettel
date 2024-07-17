@@ -1,9 +1,8 @@
 ---
 created: 2024.07.08 12:55
-updated: 2024.07.08 12:56
+updated: 2024.07.17 06:53
+tags: [note, tools]
 ---
-
-#note #tools
 
 # WTF - the terminal dashboard
 

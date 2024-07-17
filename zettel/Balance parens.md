@@ -1,14 +1,13 @@
 ---
-created: 2022.08.21_09:30:06
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.25_06:29:09
+updated: 2024.07.17 06:01
+tags: [coding-task, stack, string]
 ---
-
-#coding-task #stack #string
 
 # Balance parens
 
-#### Solution:
+## Solution
 
 Use stack to put there when `(` and pop when `)`
 

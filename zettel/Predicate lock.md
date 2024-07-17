@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_01:27:21
-updated: 2023.09.20_01:35:07
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, database]
 ---
-
-#note #database
 
 # Predicate lock
 

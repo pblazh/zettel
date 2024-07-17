@@ -1,9 +1,8 @@
 ---
 created: 2024.07.10 09:39
-updated: 2024.07.10 09:47
+updated: 2024.07.17 06:53
+tags: [note, programming]
 ---
-
-#note #programming
 
 # Base 64 encoding
 

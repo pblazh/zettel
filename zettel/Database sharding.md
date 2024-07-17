@@ -1,9 +1,8 @@
 ---
-created: 2022.08.10_08:30:35
-updated: 2023.09.20_10:51:36
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, system-design, database]
 ---
-
-#note #system-design #database
 
 # Database sharding
 

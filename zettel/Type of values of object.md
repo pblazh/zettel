@@ -1,9 +1,8 @@
 ---
 created: 2023.11.24 10:31
-updated: 2023.11.24 10:42
+updated: 2024.07.17 06:53
+tags: [note, programming, typescript, snippet]
 ---
-
-#note #programming #typescript #snippet
 
 # Type of values of object
 

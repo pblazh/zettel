@@ -1,9 +1,8 @@
 ---
-created: 2023.07.29_11:34:01
-updated: 2023.07.29_11:43:07
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:38
+tags: [note, system-design, database]
 ---
-
-#note #system-design #database
 
 # Read after write consistency
 

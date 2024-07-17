@@ -1,10 +1,9 @@
 ---
 created: 2024.06.05 09:00
-updated: 2024.06.06 06:01
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Best buy
 
@@ -19,7 +18,7 @@ Return _the maximum profit you can achieve from this transaction_. If you canno
 **Input:** prices = [7,1,5,3,6,4]
 **Output:** 5
 
-#### Solution
+## Solution
 
 Iterate over days and
 

@@ -1,9 +1,8 @@
 ---
-created: 2023.08.14_09:54:54
-updated: 2023.08.14_09:59:03
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, programming, hint, git]
 ---
-
-#note #programming #hint #git
 
 # Git reflog
 

@@ -1,11 +1,10 @@
 ---
 created: 2024.07.05 08:04
-updated: 2024.07.09 07:58
+updated: 2024.07.17 11:32
 aliases:
   - five whys
+tags: [note, management, self-improvement]
 ---
-
-#note #management #self-improvement
 
 # 5 Why
 

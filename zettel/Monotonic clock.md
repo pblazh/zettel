@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_01:38:50
-updated: 2023.09.20_01:44:46
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, programming, CS]
 ---
-
-#note #programming #CS
 
 # Monotonic clock
 

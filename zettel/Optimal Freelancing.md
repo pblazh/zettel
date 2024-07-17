@@ -1,16 +1,15 @@
 ---
-created: 2023.07.26_09:04:40
-updated: 2023.07.26_09:31:45
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Optimal Freelancing
 
 You have a list of order for freelance with payment and a dead line. Calculate how much you can earn in 7 days.
 
-#### Solution:
+## Solution
 
 Sort orders by payment and then insert into schedule one by one placing them as late as possible to increase a possibility to insert something else.
 

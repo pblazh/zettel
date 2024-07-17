@@ -1,12 +1,10 @@
 ---
 id: Technical Interview questions
 aliases: []
-tags: []
+tags: [note, job-interview]
 created: 2024.06.29 04:54
-updated: 2024.07.16 11:02
+updated: 2024.07.17 06:53
 ---
-
-#note #job-interview
 
 # Technical Interview questions
 
@@ -25,7 +23,7 @@ updated: 2024.07.16 11:02
 - [ ] What is `npm link`?
 - [ ] What is `npm` `shrinkwrap` file?
 - [ ] Provide best practices for error handling in asynchronous code.
-- [ ] How can vulnerabilities appear in node projects? Explain the choice of XSS, Path traversal, SQL injection, CSRF? How to protect yourself from them?
+- [ ] How can vulnerabilities appear in node projects? Explain the choice of [XSS](XSS.md), Path traversal, SQL injection, [CSRF](CSRF.md)? How to protect yourself from them?
 - [ ] How is a race condition possible in asynchronous programming? And how to protect yourself from this?
 - [ ] Give several typical design patterns for Node (based on GoF and not only) with examples.
 - [ ] Give examples of the flow of abstractions (typical for a node).
@@ -233,7 +231,7 @@ updated: 2024.07.16 11:02
 - [ ] Tell us about ALPN and SNI and their support in the node.
 - [ ] How to implement automatic process reboot using native tools when the code changes?
 - [x] [[Module module|Why do we need a module called a module, namely node:module?]]
-- [ ] How to work with self-signed SSL certificates? And what are the limitations of their use?
+- [ ] How to work with self-signed [SSL](SSL.md) certificates? And what are the limitations of their use?
 - [ ] Why is there a Web Crypto API in Node and what is the difference with `node:crypto`?
 - [x] [[Web streams|Why does Node have a Web Streams API and what is the difference with node:stream?]]
 - [ ] What are classes for `Blob`and `File`from `node:buffer`?

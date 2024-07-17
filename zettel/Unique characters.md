@@ -1,20 +1,19 @@
 ---
-created: 2022.08.12_04:00:43
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.23_10:41:38
+updated: 2024.07.17 06:53
+tags: [coding-task, string]
 ---
-
-#coding-task #string
 
 # Find if string contains only unique characters
 
 Generate all the permutations of characters in a string.
 
-###### Given:
+## Given
 
 `abc`
 
-###### Return:
+## Return
 
 `true`,
 
@@ -29,4 +28,3 @@ assert not is_unique("abac")
 > [!INFO] See
 > [[Cracking the coding interview]] 1.1
 > [[Coding tasks]]
-

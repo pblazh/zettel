@@ -1,11 +1,10 @@
 ---
-created: 2022.08.17_06:57:30
-updated: 2023.07.28_09:37:11
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, CS, system-design, database]
 ---
 
-#note #CS #system-design #database
-
-# Types of  Databases
+# Types of Databases
 
 To make an informed decision, we will examine the `data types` and `read/write patterns`.
 
@@ -18,8 +17,8 @@ To make an informed decision, we will examine the `data types` and `read/write p
 Non-relational databases are grouped into four categories:
 
 - key-value stores
-    - scale horizontally well
-    - low latency to access data
+	- scale horizontally well
+	- low latency to access data
 - document stores
 - column stores
 - graph stores
@@ -51,7 +50,7 @@ When you usually need to extract data of a single row
 
 [[Spatial database]]
 
-## References:
+## References
 
 [[zettel/System Design Interview]]
 

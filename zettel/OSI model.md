@@ -1,9 +1,8 @@
 ---
-created: 2023.07.25_10:06:56
-updated: 2023.07.25_10:26:55
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:35
+tags: [note]
 ---
-
-#note
 
 # OSI model
 

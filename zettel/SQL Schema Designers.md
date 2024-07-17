@@ -1,9 +1,8 @@
 ---
 created: 2023.10.09 11:51
-updated: 2024.07.08 08:48
+updated: 2024.07.17 06:53
+tags: [note, database, tools]
 ---
-
-#note #database #tools
 
 # SQL Schema Designers
 

@@ -1,10 +1,9 @@
 ---
 created: 2024.06.06 06:53
-updated: 2024.06.06 06:55
+updated: 2024.07.17 06:53
 progress: FOLLOW
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Jump Game
 
@@ -24,7 +23,7 @@ Return `true` _if you can reach the last index, or_ `false` _otherwise_.
 **Output:** false
 **Explanation:** You will always arrive at index 3 no matter what. Its maximum jump length is 0, which makes it impossible to reach the last index.
 
-#### Solution
+## Solution
 
 The function iterates through the array from right to left, updating the last reachable index based on the current element's jump length. If the last reachable index becomes 0, it returns true; otherwise, false.
 

@@ -1,9 +1,8 @@
 ---
 created: 2023.08.25 08:54
-updated: 2024.01.08 09:25
+updated: 2024.07.17 06:53
+tags: [programming, javascript]
 ---
-
-#programming #javascript
 
 # WebSocket
 

@@ -1,9 +1,8 @@
 ---
-created: 2023.07.28_08:42:10
-updated: 2023.07.28_09:27:46
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Materialised view
 

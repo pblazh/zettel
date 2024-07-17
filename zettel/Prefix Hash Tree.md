@@ -1,14 +1,13 @@
 ---
-created: 2022.08.17_03:28:36
+created: 2023.07.28 08:32
 read: false
 rate: +
 
 author:   Sriram Ramabhadran, Joseph M. Hellerstein, Sylvia Ratnasamy, Scott Shenker
 pub_date: 0000.00.00
-updated: 2023.07.25_06:33:46
+updated: 2024.07.17 06:53
+tags: [article, CS, data-structure]
 ---
-
-#article #CS #data-structure
 
 # Prefix Hash Tree
 

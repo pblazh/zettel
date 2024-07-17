@@ -1,9 +1,8 @@
 ---
 created: 2024.06.24 12:56
-updated: 2024.06.24 01:03
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # NFC
 

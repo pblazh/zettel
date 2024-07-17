@@ -1,8 +1,7 @@
 ---
 created: 2023.11.21 03:55
-updated: 2023.11.21 04:37
+updated: 2024.07.17 06:26
 ---
-    #note #self-improvement 
 
 # Habit
 

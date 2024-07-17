@@ -1,9 +1,8 @@
 ---
 created: 2024.01.12 03:26
-updated: 2024.01.18 08:59
+updated: 2024.07.17 06:53
+tags: [note, web-development]
 ---
-
-#note #web-development
 
 # Payment Request API
 

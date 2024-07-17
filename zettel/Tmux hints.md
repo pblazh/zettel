@@ -1,9 +1,8 @@
 ---
 created: 2023.11.11 11:01
-updated: 2024.07.08 09:18
+updated: 2024.07.17 06:46
+tags: [note, hint, tools, tmux]
 ---
-
-#note #hint #tools #tmux
 
 # Tmux hints
 

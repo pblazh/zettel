@@ -1,9 +1,8 @@
 ---
-created: 2023.07.13_07:51:51
-updated: 2023.07.25_06:32:34
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, CS, system-design, system-design-bit]
 ---
-
-#note  #CS #system-design #system-design-bit
 
 # Load balancer
 
@@ -22,7 +21,7 @@ B-->C;
 C-->A;
 ```
 
-In real life you also have to handle eventual death of a nod so instead of number [[Consistent hashing]]  and [[Heartbeat service]] are used.
+In real life you also have to handle eventual death of a nod so instead of number [[Consistent hashing]] and [[Heartbeat service]] are used.
 
 ### Weighted Round Robin
 

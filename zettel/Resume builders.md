@@ -1,8 +1,8 @@
 ---
-created: 2023.10.25_13:33:33
-updated: 2023.10.25_13:33:33
+created: 2023.10.27 02:01
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-#note
 
 # Resume builders
 

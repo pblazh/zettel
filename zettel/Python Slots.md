@@ -1,12 +1,13 @@
 ---
-created: 2023.11.11_10:32:04
-updated: 2023.11.11_10:32:04
+created: 2023.11.11 11:01
+updated: 2024.07.17 06:53
+tags: [note, programming, python]
 ---
-#note #programming #python
 
 # Python Slots
 
 Python stores __dict__ in for each instance the in heap and wastes a lot of memory.
+
 With store a static amount of memory could be alocated
 
 ```python

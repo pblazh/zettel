@@ -1,9 +1,8 @@
 ---
 created: 2024.07.01 12:44
-updated: 2024.07.01 12:47
+updated: 2024.07.17 06:53
+tags: [note, management, software-lifecycle]
 ---
-
-#note #management #software-lifecycle
 
 # Pair programming
 

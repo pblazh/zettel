@@ -1,9 +1,8 @@
 ---
-created: 2023.08.03_08:39:30
-updated: 2023.08.03_08:41:22
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, programming, typescript, snippet]
 ---
-
-#note #programming #typescript #snippet
 
 # Type guard
 

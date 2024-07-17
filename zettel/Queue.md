@@ -1,16 +1,15 @@
 ---
-created: 2023.10.13_09:18:41
-updated: 2023.10.13_09:24:20
+created: 2023.10.19 06:08
+updated: 2024.07.17 06:53
 progress: PENDING
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Queue
 
 Create a FIFO queue of a given length, where items also have an assigned priority.
 
-#### Solution:
+## Solution
 
 Use a [[Minimum heap tree]] and multiply and use time multiplied on priority for ordering.
 

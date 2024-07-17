@@ -1,16 +1,15 @@
 ---
-created: 2022.08.13_08:47:27
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.25_06:32:33
+updated: 2024.07.17 06:53
+tags: [coding-task, linked-list]
 ---
-
-#coding-task #linked-list
 
 # Linked list loop detection
 
 Make a function which given a linked list with a loop returns a first element of the loop.
 
-#### Example:
+## Example
 
 ```mermaid
 flowchart LR
@@ -24,7 +23,7 @@ flowchart LR
 C
 ```
 
-#### Solution:
+## Solution
 
 ```python
 from dataclasses import dataclass
@@ -70,7 +69,7 @@ print(get_loop(head).value)
 print("\n")
 ```
 
-#### Detect a beginning of a loop:
+## Detect a beginning of a loop
 
 When standing inside the loop:
 
@@ -148,4 +147,3 @@ print('\n')
 > [!INFO] See
 > [[Cracking the coding interview]] 2.8
 > [[Coding tasks]]
-

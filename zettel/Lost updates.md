@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_12:19:02
-updated: 2023.09.20_12:37:55
+created: 2024.01.08 09:23
+updated: 2024.07.17 06:53
+tags: [note, system-design, database]
 ---
-
-#note #system-design #database
 
 # Lost updates
 

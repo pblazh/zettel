@@ -1,10 +1,9 @@
 ---
 created: 2024.06.30 12:53
-updated: 2024.07.17 11:03
+updated: 2024.07.17 06:53
 review: 1 month
+tags: [note, job-interview]
 ---
-
-#note #job-interview
 
 # List of questions to an interviewer
 

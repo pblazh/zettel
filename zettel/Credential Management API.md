@@ -1,9 +1,8 @@
 ---
 created: 2024.01.13 10:00
-updated: 2024.01.15 07:36
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Credential Management API
 

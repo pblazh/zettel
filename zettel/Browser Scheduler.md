@@ -1,9 +1,8 @@
 ---
-created: 2024.06.13_21:28:56
-updated: 2024.06.13_21:28:56
+created: 2024.06.13 09:28
+updated: 2024.07.17 06:53
+tags: [note, web-development, javascript]
 ---
-
-#note #web-development #javascript 
 
 # Browser Scheduler
 
@@ -20,4 +19,3 @@ New Web API to schedule long running task instead of Promise.resolve, setTimeout
 ```
 
 > [!INFO] See
-

@@ -1,6 +1,7 @@
 ---
 created: 2024.06.20 08:44
-updated: 2024.06.20 08:46
+updated: 2024.07.17 11:25
+tags: [note, self-improvement]
 ---
 
 #note #self-improvement

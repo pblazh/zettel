@@ -1,9 +1,8 @@
 ---
 created: 2023.11.12 07:22
-updated: 2024.06.17 09:03
+updated: 2024.07.17 06:53
+tags: [note, project]
 ---
-
-#note #project
 
 # WEB-KYC
 

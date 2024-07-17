@@ -1,9 +1,8 @@
 ---
-created: 2023.07.17_08:50:48
-updated: 2023.07.25_06:38:27
+created: 2023.07.28 08:32
+updated: 2024.07.17 11:32
+tags: [note, thinking, logical-fallacy]
 ---
-
-#note #thinking #logical-fallacy
 
 # Ad hominem
 

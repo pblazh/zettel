@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_10:51:42
-updated: 2023.09.20_10:56:52
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, database]
 ---
-
-#note #database
 
 # Secondary index
 

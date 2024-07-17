@@ -1,9 +1,8 @@
 ---
-created: 2023.07.18_06:47:12
-updated: 2023.09.20_12:45:39
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, CS, database]
 ---
-
-#note #CS #database
 
 # [[Database]] Isolation Levels
 
@@ -17,29 +16,29 @@ SET TRANSACTION ISOLATION LEVEL <level>;
 
 Where *level* is on:
 
-### Read Uncommitted
+## Read Uncommitted
 
 The lowest level. You can read uncommitted aka dirty records.
 
-### Read Committed
+## Read Committed
 
 Only allow to read committed or own uncommitted records. [[Data Anomalies#P1 Dirty read]]
 
 See [[Read committed isolation]]
 
-### Repeatable Read
+## Repeatable Read
 
 Guaranties the once read data won't change during transaction. However new rows can be inserted [[Data Anomalies#Non-Repeatable read]]
 
 See [[Repeatable read isolation]]
 
-### Serialisable
+## Serialisable
 
 Guaranties the second select will see exactly same data as a first one. Nothing can be inserted, deleted or updated so it blocks all concurrent operations. [[Data Anomalies#Non-Repeatable read]]
 
 See [[Serialisability]]
 
-### Snapshot
+## Snapshot
 
 The same as [[Database Isolation Levels#Serialisable]] but instead of locking create a copy of a DB for each transaction.
 

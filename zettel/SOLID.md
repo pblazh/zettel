@@ -1,9 +1,8 @@
 ---
-created: 2023.08.18_03:44:17
-updated: 2023.08.20_12:27:39
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, CS, programming]
 ---
-
-#note #CS #programming
 
 # SOLID
 

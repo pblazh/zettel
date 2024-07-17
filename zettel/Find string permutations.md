@@ -1,20 +1,19 @@
 ---
-created: 2022.08.18_04:08:24
+created: 2023.07.28 08:32
 progress: TODO
-updated: 2023.07.25_06:31:02
+updated: 2024.07.17 06:53
+tags: [coding-task, array, string]
 ---
-
-#coding-task #array #string
 
 # Find string permutations
 
 Given a bigger and a smaller strings find all the permutations of the smaller one in the bigger one.
 
-###### Given:
+## Given
 
 `abc` and `dabcdddcbadd`
 
-###### Find:
+## Find
 
 `d`abc`ddd`cba`dd`
 

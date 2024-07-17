@@ -1,9 +1,8 @@
 ---
 created: 2024.01.09 08:57
-updated: 2024.06.29 05:43
+updated: 2024.07.17 11:32
+tags: [note, programming, javascript]
 ---
-
-#note #programming #javascript
 
 # Abort controller
 

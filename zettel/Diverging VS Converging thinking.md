@@ -1,9 +1,8 @@
 ---
 created: 2024.01.09 08:17
-updated: 2024.07.16 10:56
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Diverging VS Converging thinking
 

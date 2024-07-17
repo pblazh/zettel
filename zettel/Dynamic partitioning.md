@@ -1,9 +1,8 @@
 ---
-created: 2023.09.20_10:58:53
-updated: 2023.09.20_11:19:57
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:13
+tags: [note]
 ---
-
-#note
 
 # Dynamic partitioning
 
@@ -17,4 +16,3 @@ Divide data by clusters, and have much more clusters then replicas. So one repli
 
 > [!INFO] See
 > [[Consistent hashing]]
-

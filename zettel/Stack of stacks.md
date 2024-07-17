@@ -1,10 +1,9 @@
 ---
-created: 2022.08.15_11:41:20
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.14_02:52:51
+updated: 2024.07.17 06:53
+tags: [coding-task, stack]
 ---
-
-#coding-task #stack
 
 # Stack of stacks
 
@@ -51,4 +50,3 @@ print("done\n")
 ```
 
 > [[Cracking the coding interview]] 3.3
-

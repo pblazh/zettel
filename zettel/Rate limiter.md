@@ -1,9 +1,8 @@
 ---
-created: 2023.07.19_09:22:14
-updated: 2023.07.25_06:34:04
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Rate limiter
 

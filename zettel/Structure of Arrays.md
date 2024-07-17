@@ -1,14 +1,13 @@
 ---
-created: 2023.07.27_06:14:53
-updated: 2023.07.29_08:05:08
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
 aliases:
     - Structure of Arrays
     - SoA
     - Array of Structures
     - AoS
+tags: [note, programming, data-structure, perfomance]
 ---
-
-#note #programming #data-structure #perfomance
 
 # Structure of Arrays
 

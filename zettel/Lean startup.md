@@ -1,9 +1,8 @@
 ---
 created: 2024.06.29 09:54
-updated: 2024.06.29 09:58
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Lean startup
 

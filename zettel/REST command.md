@@ -1,9 +1,8 @@
 ---
-created: 2023.08.04_04:24:32
-updated: 2023.08.04_04:30:25
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, programming, network]
 ---
-
-#note #programming #network
 
 # REST command
 

@@ -1,9 +1,8 @@
 ---
-created: 2022.08.05_04:02:46
-updated: 2023.07.25_06:31:47
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, system-design]
 ---
-
-#note #system-design
 
 # Gossip [[Protocol]]
 

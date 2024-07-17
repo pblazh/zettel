@@ -1,9 +1,8 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.11 10:13
+updated: 2024.07.17 06:47
+tags: [note, job-interview, javascript, programming, hint, nodejs, tools]
 ---
-
-#note #job-interview #javascript #programming #hint #nodejs #tools
 
 # What API does it implement `nodejs/undici`?
 

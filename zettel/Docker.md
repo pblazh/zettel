@@ -1,9 +1,8 @@
 ---
 created: 2023.10.27 02:01
-updated: 2024.07.08 09:43
+updated: 2024.07.17 06:53
+tags: [note, hint, docker, devops]
 ---
-
-#note #hint #docker #devops
 
 # Docker
 

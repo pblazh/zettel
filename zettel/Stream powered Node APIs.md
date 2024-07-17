@@ -1,9 +1,8 @@
 ---
 created: 2024.07.08 11:35
-updated: 2024.07.08 11:36
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Stream powered Node APIs
 

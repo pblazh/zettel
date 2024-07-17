@@ -1,9 +1,8 @@
 ---
-created: 2023.08.03_08:37:46
-updated: 2023.08.03_08:39:06
+created: 2023.08.25 08:54
+updated: 2024.07.17 03:37
+tags: [note, programming, typescript, snippet]
 ---
-
-#note #programming #typescript #snippet
 
 # Assertion function
 

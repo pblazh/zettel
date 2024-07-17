@@ -1,9 +1,8 @@
 ---
-created: 2023.08.25 1875_06:49:34
-updated: 2023.11085 .8171_07:32:24
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, CS, watching]
 ---
-
-#note #CS #watching
 
 # Watching coding interview
 

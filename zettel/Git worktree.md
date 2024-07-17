@@ -1,9 +1,8 @@
 ---
-created: 2023.-1.2- 0728_19:09:41
-updated: 2024.03.0- 12-2228_19:09:41
+created: 2023.12.28 07:09
+updated: 2024.07.17 06:25
+tags: [note, hint, git]
 ---
-
-#note #hint #git
 
 # Git worktree
 

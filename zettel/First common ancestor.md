@@ -1,18 +1,17 @@
 ---
-created: 2022.08.29_01:59:30
+created: 2023.08.25 08:54
 progress: DONE
-updated: 2023.07.29_08:11:54
+updated: 2024.07.17 06:53
+tags: [coding-task]
 ---
-
-#coding-task #tree
 
 # First common ancestor
 
 Find a common ancestor of two nodes in a [[Tree#Binary search tree]].
 
-#### Solution:
+## Solution
 
-Going to to bottom, turning left or right until the node where have to turn in opposite directions. There has to be and additional check if nodes could not belong to the same tree.
+Going to to bottom, turning left or right until the node where have to turn in opposite directions. There has to be and additional check if nodes could not belong to the same [Tree](Tree.md).
 
 ```python
 from collections import namedtuple
@@ -61,4 +60,3 @@ print('Done\n')
 ```
 
 > [[Cracking the coding interview]] 4.8
-

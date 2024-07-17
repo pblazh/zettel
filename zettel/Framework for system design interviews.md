@@ -1,9 +1,11 @@
 ---
-created: 2022.08.01_03:02:27
-updated: 2023.07.25_06:31:05
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:18
+tags:
+  - note
+  - CS
+  - system-design
 ---
-
-#note #CS#system-design
 
 # A framework for system design interviews
 
@@ -19,7 +21,7 @@ updated: 2023.07.25_06:31:05
 - narrow mindedness
 - stubbornness
 
-## Important!
+## Important
 
 1. Ask questions
 2. Propose a high level design and cooperate with an interviewer

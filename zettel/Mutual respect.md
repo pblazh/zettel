@@ -1,9 +1,8 @@
 ---
 created: 2024.07.01 12:48
-updated: 2024.07.01 12:49
+updated: 2024.07.17 06:32
+tags: [note, management, software-lifecycle]
 ---
-
-#note #management #software-lifecycle
 
 # Mutual respect
 

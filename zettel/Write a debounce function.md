@@ -1,16 +1,15 @@
 ---
 created: 2023.11.12 09:12
-updated: 2024.07.08 10:21
+updated: 2024.07.17 06:52
 progress: DONE
+tags: [coding-task, programming, javascript, snippet]
 ---
-
-#coding-task #programming #javascript #snippet
 
 # Write a debounce function
 
 Write a debounce function in JS
 
-#### Solution
+## Solution
 
 Solution description
 

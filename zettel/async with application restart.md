@@ -1,9 +1,8 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.16 10:16
+updated: 2024.07.17 03:38
+tags: [note, job-interview, javascript]
 ---
-
-#note #job-interview #javascript
 
 # How can we handle long-running async operations?
 

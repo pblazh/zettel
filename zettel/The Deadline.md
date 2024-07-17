@@ -9,14 +9,13 @@ rate: +
 author:   Tom DeMarco
 published: 2011.12.15
 ISBN:     0932633390
-updated: 2024.07.05 08:44
+updated: 2024.07.17 06:53
+tags: [book]
 ---
-
-#book
 
 # The Deadline: A Novel About Project Management
 
-> Author: Tom DeMarco
+> Author: [Tom DeMarco](DeMarco%20Tom.md)
 
 > [!INFO] See
 > [[Reading list]]

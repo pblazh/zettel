@@ -1,10 +1,9 @@
 ---
 created: 2024.07.03 09:59
-updated: 2024.07.16 12:07
+updated: 2024.07.17 06:53
 review: 3 weeks
+tags: [note, job-interview, nodejs]
 ---
-
-#note #job-interview #nodejs
 
 # How to copy a folder with attached files and folders using `node:fs`?
 

@@ -1,9 +1,8 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.08 10:16
+updated: 2024.07.17 06:53
+tags: [note, job-interview, CS]
 ---
-
-#note #job-interview #CS
 
 # What is a race condition, and how can we avoid it?
 

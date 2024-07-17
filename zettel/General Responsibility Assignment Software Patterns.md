@@ -1,17 +1,12 @@
 ---
-created: 2023.06.28_05:09:52
-updated: 2023.07.25_06:31:12
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:24
+tags: [note, CS, system-design]
 ---
-
----
-created: 2023.06.28
----
-
-#note #CS #system-design
 
 # General Responsibility Assignment Software Patterns
 
-Also known as GRASP.  Is a set of patterns from the [[Applying UML and Patterns]] book
+Also known as GRASP. Is a set of patterns from the [[Applying UML and Patterns]] book
 
 - Information expert
  figure out components with enough information

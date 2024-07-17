@@ -1,11 +1,10 @@
 ---
 created: 2024.07.05 11:04
-updated: 2024.07.05 11:07
+updated: 2024.07.17 06:53
 aliases:
   - thenable
+tags: [note]
 ---
-
-#note
 
 # Tell us about `Thenable` contract and its relation to [[Promise]]
 

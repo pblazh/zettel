@@ -1,12 +1,11 @@
 ---
 created: 2024.07.09 03:05
-updated: 2024.07.09 03:07
+updated: 2024.07.17 06:53
 aliases:
   - CSRF
   - Cross-Site Request Forgery
+tags: [note, web-development, security]
 ---
-
-#note #web-development #security
 
 # Cross-Site Request Forgery vulnerability is
 

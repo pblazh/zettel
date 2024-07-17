@@ -6,14 +6,13 @@ rate: ++
 author:   Jamie Allen
 published: 2017.02.21
 ISBN:     978-1617291807
-updated: 2024.07.05 08:32
+updated: 2024.07.17 06:38
+tags: [book, CS]
 ---
-
-#book #CS
 
 # Reactive Design Patterns
 
-> Author: Jamie Allen
+> Author: [Jamie Allen](Allen%20Jamie.md)
 
 > [!INFO] See
 > [[Reading list]]

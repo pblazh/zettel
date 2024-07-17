@@ -1,9 +1,8 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.13 09:54
+updated: 2024.07.17 06:53
+tags: [note, job-interview, javascript]
 ---
-
-#note #job-interview #javascript
 
 # What abstractions implementing the `Observable` pattern do we have in JavaScript for backend and frontend?
 

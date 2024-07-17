@@ -6,14 +6,13 @@ rate: ++++
 author:   Alex Xu
 published: 2016.05.01
 ISBN:     979-8664653403
-updated: 2024.07.05 08:43
+updated: 2024.07.17 06:53
+tags: [book, CS]
 ---
-
-#book #CS
 
 # System Design Interview – An insider's guide
 
-> Author: Alex Xu
+> Author: [Alex Xu](Xu%20Alex.md)
 
 ## Quotes
 

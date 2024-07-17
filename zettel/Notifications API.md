@@ -1,9 +1,8 @@
 ---
 created: 2024.01.13 09:23
-updated: 2024.01.17 03:00
+updated: 2024.07.17 06:53
+tags: [note, programming, javascript, web-development]
 ---
-
-#note #programming #javascript #web-development
 
 # Notification API
 

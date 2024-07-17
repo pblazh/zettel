@@ -1,9 +1,8 @@
 ---
-created: 2023.08.27_10:11:39
-updated: 2023.08.27_01:53:58
+created: 2023.10.09 11:50
+updated: 2024.07.17 06:53
+tags: [note, programming, typescript, snippet]
 ---
-
-#note #programming #typescript #snippet
 
 # Branded types
 

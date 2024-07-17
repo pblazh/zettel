@@ -1,16 +1,15 @@
 ---
-created: 2022.08.25_03:37:34
+created: 2023.08.25 08:54
 progress: DONE
-updated: 2023.07.29_08:14:13
+updated: 2024.07.17 06:53
+tags: [coding-task]
 ---
-
-#coding-task #tree
 
 # If tree is balanced
 
-Check if tree is a [[Tree#Balanced tree]] Here the tree is balanced means the depth of branches not differs in more than one
+Check if [Tree](Tree.md) is a [[Tree#Balanced tree]] Here the [Tree](Tree.md) is balanced means the depth of branches not differs in more than one
 
-#### Solution:
+## Solution
 
 Go recursively and calculate and if balanced
 

@@ -1,9 +1,8 @@
 ---
 created: 2024.07.10 10:33
-updated: 2024.07.16 12:22
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Links
 

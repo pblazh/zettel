@@ -1,27 +1,26 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.07.16 10:43
+updated: 2024.07.17 06:53
+tags: [note, CS, system-design]
 ---
-
-#note #CS #system-design
 
 # CAP theorem
 
 > Only maximum two of those properties could be provided by distributed system
 
-### [[Consistency]]
+## [[Consistency]]
 
 All clients see the same data at the same time no matter which node they are connected to
 
-### [[High availability|Availability]]
+## [[High availability|Availability]]
 
 All clients will be responded no matter if some nodes are down
 
-### [[Partition tolerance]]
+## [[Partition tolerance]]
 
 System continues to operate even if connection between some nodes is down
 
-#### Example
+### Example
 
 ```mermaid
 flowchart LR

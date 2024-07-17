@@ -1,10 +1,9 @@
 ---
-created: 2023.06.26_02:42:58
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.25_06:29:18
+updated: 2024.07.17 06:53
+tags: [coding-task, string, sorting]
 ---
-
-#coding-task #string #sorting
 
 # Biggest sum of numbers
 
@@ -12,9 +11,9 @@ Given a list of numbers. Find a biggest possible concatenated number.
 
 ie.
 
-sum of 3 from  `6, 61, 69, 5, 12` is `69 6 61 -> 69661`
+sum of 3 from `6, 61, 69, 5, 12` is `69 6 61 -> 69661`
 
-#### Solution:
+## Solution
 
 Sort numbers by comparing concatenated pairs, then take top `N`
 

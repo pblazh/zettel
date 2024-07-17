@@ -1,14 +1,13 @@
 ---
-created: 2022.08.18_04:08:24
+created: 2023.07.28 08:32
 progress: FOLLOW
-updated: 2023.07.23_10:48:49
+updated: 2024.07.17 06:53
+tags: [coding-task, linked-list, 1, 2, 3]
 ---
-
-#coding-task #linked-list
 
 # Partition a linked list
 
-#### Example
+## Example
 
 Given: a list and a value partition the list by that value
 
@@ -22,7 +21,7 @@ Result
 3 -> 1 -> 2 -> 5 -> 5 -> 8 -> 10
 ```
 
-#### Solution #1:
+## Solution #1
 
 Iterate over a given linked list and create three lists with elements which are less, more or equal to a given value. Then glue those three lists together.
 
@@ -76,15 +75,14 @@ assert to_str(patitioned) == "1->1->2->2->3->"
 print("\n")
 ```
 
-#### Solution #2:
+## Solution #2
 
 Iterate over the linked link and all the elements which are smaller than `n` prepend to the beginning of the list, and all the ones which are bigger append to the end.
 
-#### Solution #3:
+## Solution #3
 
 Solve recursively
 
 > [!INFO] See
 > [[Cracking the coding interview]] 2.4
 > [[Coding tasks]]
-

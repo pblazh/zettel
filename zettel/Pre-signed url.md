@@ -1,9 +1,8 @@
 ---
-created: 2022.09.10_09:39:21
-updated: 2023.07.29_08:15:25
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, CS, programming, security, network]
 ---
-
-#note #CS #programming  #security #network
 
 # Pre-signed url
 

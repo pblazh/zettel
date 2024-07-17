@@ -1,9 +1,8 @@
 ---
-created: 2023.07.28_04:21:07
-updated: 2023.07.28_09:33:38
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:32
+tags: [note, CS, database]
 ---
-
-#note #CS #database
 
 # Multicolumn index
 

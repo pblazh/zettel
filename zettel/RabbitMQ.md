@@ -1,20 +1,20 @@
 ---
-created: 2023.11.05_16:47:35
-updated: 2023.11.05_16:47:35
+created: 2023.11.11 11:01
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-#note
 
 # RabbitMQ
 
-### Exchange
+## Exchange
 
 Receives messages from a producer. Set rules how to route message to queues.
 
-### Queue
+## Queue
 
 Buffer messages
 
-### Bind
+## Bind
 
 Connect a specific exchange to a specific queues
 
@@ -25,7 +25,7 @@ Connect a specific exchange to a specific queues
 - **Fanout** sends every messages to every bound queue
 - **Header** analyse the header of a message to route
 
-### Direct
+## Direct
 
 ```JavaScript
 import amqplib from 'amqplib'
@@ -43,7 +43,7 @@ channel.sendToQueue(queue, Buffer.from('Hey there'))
 channel.consume(queue, (msg) => console.log(msg.content.toString()))
 ```
 
-### Workers
+## Workers
 
 One common queue and multiple workers consuming tasks. If prefetched is not set, by default RabbitMQ uses [[Round-robin scheduling|round-robin]] which only works if all the tasks processed by the same time
 
@@ -75,7 +75,7 @@ channel.consume(
 )
 ```
 
-## Routing
+# Routing
 
 Subscribe only on some messages
 
@@ -118,7 +118,7 @@ If used with `topic` instead of `direct` the more sophisticated comparison of ro
 - `a.*.c` - matches `a.b.c` and `a.z.c` , but not `a.b.z.c` etc
 - `a.#.c` matches `a.b.c` and `a.b.z.c` etc
 
-## Fanout
+# Fanout
 
 Sends every message to every bound queue
 
@@ -145,7 +145,7 @@ channel.consume(queue, (msg) => console.log(msg.conteng.toString()))
 
 ```
 
-## Request-Replay
+# Request-Replay
 
 A way to handle [[RPC]] flow. The idea is to have two queues send a request to one and get a response from another.
 

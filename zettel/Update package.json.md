@@ -1,9 +1,8 @@
 ---
 created: 2024.02.12 10:34
-updated: 2024.02.12 10:35
+updated: 2024.07.17 06:53
+tags: [note, hint, javascript]
 ---
-
-#note #hint #javascript
 
 # Update package.json
 

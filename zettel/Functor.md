@@ -1,9 +1,8 @@
 ---
-created: 2022.12.23_10:14:00
-updated: 2023.07.25_06:31:09
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note, programming]
 ---
-
-#note #programming
 
 # Functor
 

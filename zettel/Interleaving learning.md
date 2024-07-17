@@ -1,9 +1,8 @@
 ---
 created: 2023.11.18 09:21
-updated: 2023.11.18 09:32
+updated: 2024.07.17 06:53
+tags: [note, self-improvement]
 ---
-
-#note #self-improvement
 
 # Interleaving learning
 

@@ -1,16 +1,15 @@
 ---
-created: 2022.08.25_04:10:56
+created: 2023.07.28 08:32
 progress: TODO
-updated: 2023.07.14_02:52:58
+updated: 2024.07.17 06:53
+tags: [coding-task]
 ---
-
-#coding-task #tree
 
 # Random node of a binary search tree
 
 Implement a class of a BinarySearchTree where in addition to `insert`, `find` and `delete` methods there is also method `random` which returns a random node.
 
-#### Solution:
+## Solution
 
 Solution description
 
@@ -21,4 +20,3 @@ print('\n')
 ```
 
 > [[Cracking the coding interview]] 4.11
-

@@ -1,9 +1,8 @@
 ---
 created: 2024.07.02 10:40
-updated: 2024.07.12 09:06
+updated: 2024.07.17 06:53
+tags: [note, job-interview, nodejs, javascript]
 ---
-
-#note #job-interview #nodejs #javascript
 
 # Dependency injection
 

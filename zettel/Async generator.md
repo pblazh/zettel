@@ -1,9 +1,8 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.12 03:58
+updated: 2024.07.17 03:37
+tags: [note, job-interview, javascript]
 ---
-
-#note #job-interview #javascript
 
 # What are async generators and iterators, how do they work, and what are their use cases?
 

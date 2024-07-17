@@ -1,9 +1,8 @@
 ---
 created: 2023.11.12 05:01
-updated: 2024.07.06 11:27
+updated: 2024.07.17 06:53
+tags: [CS, programming, javascript]
 ---
-
-#CS #programming #javascript
 
 # Event loop
 

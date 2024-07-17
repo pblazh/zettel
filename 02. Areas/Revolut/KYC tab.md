@@ -1,9 +1,8 @@
 ---
-created: 2023.08.28_07:12:09
-updated: 2023.08.28_10:14:33
+created: 2023.10.09 11:50
+updated: 2024.07.17 11:27
+tags: [note, project]
 ---
-
-#note #project
 
 # KYC tab
 
@@ -49,7 +48,7 @@ The goal of this Epic is to following issues:
 
 ## Engineering Requirements
 
-- [[KYC tab]] is a micro-frontend  and could be deployed independently of the back-office monolith
+- [[KYC tab]] is a micro-frontend and could be deployed independently of the back-office monolith
 - It is possible to have an old and a new version simultaneously to do A/B testing
 
 ## Feature Impact Table
@@ -60,15 +59,15 @@ The goal of this Epic is to following issues:
 
 ## Glossary
 
-#### KYC portal
+### KYC portal
 
 KYC portal is a part in the back-office to process incoming KYC transactions.: <https://backoffice.revolut.codes/kyc/portal>
 
-#### KYC tab
+### KYC tab
 
-The KYC tab is a part of a user profile in the back-office, for example: <https://backoffice.revolut.codes/users/05ac45b0-9f8e-45ed-8e42-8642c8f03be8/kyc.>
+The KYC tab is a part of a user profile in the back-office, for example: <https://backoffice.revolut.codes/users/05ac45b0-9f8e-45ed-8e42-8642c8f03be8/kyc>.>
 
-#### Element
+### Element
 
 An element is a type of a check KYC transaction is used for ie. Identity, Right to remain, Address, Age etc
 
@@ -77,9 +76,9 @@ An element is a type of a check KYC transaction is used for ie. Identity, Right 
 - predefined list of reasons when change status of element manually
 - display date and **TIME** for the main case
 - when source main case is SCORIFY there are no submissions
-- METABASE 
-    - Unique account element in BO -> Mutual devices check, Duplicate account by document number, Duplicate account by personal number, Duplicate account by first_name AND last_name AND birth_date match
-    - 
+- METABASE
+	- Unique account element in BO -> Mutual devices check, Duplicate account by document number, Duplicate account by personal number, Duplicate account by first_name AND last_name AND birth_date match
+	-
 
 
 

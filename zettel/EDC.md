@@ -1,15 +1,14 @@
 ---
 created: 2024.05.16 11:28
-updated: 2024.05.19 08:17
+updated: 2024.07.17 06:53
 aliases:
   - Every Day Carry
+tags: [note]
 ---
-
-#note
 
 # EDC
 
-### Wallet
+## Wallet
 
 - List of phones
 - Cash
@@ -20,7 +19,7 @@ aliases:
 - __Sanitiser / Screen cleaner__
 - __Paperclip__
 
-### EDC
+## EDC
 
 - List of phones
 - Cash
@@ -43,7 +42,7 @@ aliases:
 - USB drive A-C with documents
 - Tape measure
 
-### Travel Kit
+## Travel Kit
 
 - Cash
 - Spare glasses
@@ -63,7 +62,7 @@ aliases:
 - Compact towel
 - Washing powder in capsules
 
-### Evacuation Kit
+## Evacuation Kit
 
 - cash
 - long lasting phone

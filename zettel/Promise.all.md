@@ -1,16 +1,15 @@
 ---
 created: 2024.01.12 12:11
-updated: 2024.07.06 11:33
+updated: 2024.07.17 06:53
 progress: DONE
+tags: [coding-task, javascript]
 ---
-
-#coding-task #javascript
 
 # Promise.all
 
 Implement a promise `all` method.
 
-#### Solution
+## Solution
 
 ```javascript
 

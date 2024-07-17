@@ -1,13 +1,8 @@
 ---
-created: 2023.07.14_01:47:34
-updated: 2023.07.25_06:34:09
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:38
+tags: [note, idea]
 ---
-
----
-created: 2023.07.14
----
-
-#note #idea
 
 # Reading tracker
 

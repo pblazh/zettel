@@ -1,9 +1,8 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.08 10:20
+updated: 2024.07.17 06:53
+tags: [note, job-interview, javascript]
 ---
-
-#note #job-interview #javascript
 
 # What are throttling and debouncing in the context of asynchronous programming?
 

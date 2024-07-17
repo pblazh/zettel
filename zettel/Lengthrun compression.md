@@ -1,16 +1,15 @@
 ---
-created: 2022.08.12_04:59:30
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.25_06:32:32
+updated: 2024.07.17 06:53
+tags: [coding-task, string]
 ---
-
-#coding-task #string
 
 # Length run compression
 
 Create a function to compress string by counting repetitions
 
-#### Example:
+## Example
 
 ```python
 def dump(counter, ch):
@@ -43,4 +42,3 @@ assert encode("") == ""
 > [!INFO] See
 > [[Cracking the coding interview]] 1.6
 > [[Coding tasks]]
-

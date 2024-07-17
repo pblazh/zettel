@@ -1,11 +1,10 @@
 ---
 created: 2024.07.17 07:41
-updated: 2024.07.17 07:46
+updated: 2024.07.17 06:53
 aliases:
   - Finite automata
+tags: [note]
 ---
-
-#note
 
 # State machine
 

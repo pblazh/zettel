@@ -1,9 +1,8 @@
 ---
-created: 2023.11072 .311_06:19:45
-updated: 2023.110.0 98:_812:55:02
+created: 2023.11.12 09:14
+updated: 2024.07.17 06:53
+tags: [note, todo]
 ---
-
-#note #todo
 
 # Programming box
 
@@ -24,7 +23,7 @@ updated: 2023.110.0 98:_812:55:02
 - [ ] [[MVC#MVVM-C]] [[MVC#VIPER]]
 - [ ] code memoize with multiple arguments, with weakMap
 	- weakMap?
-	- tree?
+	- [Tree](Tree.md)?
 - [ ] [Confusing (ts) Type ... is not assignable to type (2322)](https://stackoverflow.com/questions/54610445/confusing-ts-type-is-not-assignable-to-type-2322-errors-inside-constra)
 - [ ] [[REST vs RPC]]
 - [ ] [design-a-rate-limiter](https://medium.com/geekculture/system-design-design-a-rate-limiter-81d200c9d392)
@@ -45,7 +44,7 @@ updated: 2023.110.0 98:_812:55:02
 - [ ] [Blind 75 LeetCode Questions - LeetCode Discuss](https://leetcode.com/discuss/general-discussion/460599/blind-75-leetcode-questions)
 - [ ] [NeetCode.io](https://neetcode.io/)
 - [ ] Read about P versus NP problem
-- [ ] Read about Splay Tree
+- [ ] Read about Splay [Tree](Tree.md)
 - [ ] Read about RegExp `g` flag is introducing a global state
 - [ ] Write own implementation of a signal. (see PReact, Jotai, Solid)
 - [ ] Read about Actors model

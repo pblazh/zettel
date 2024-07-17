@@ -1,10 +1,9 @@
 ---
-created: 2022.08.27_08:36:02
+created: 2023.07.28 08:32
 progress: DONE
-updated: 2023.07.25_06:32:17
+updated: 2024.07.17 06:53
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Keyboard
 
@@ -12,7 +11,7 @@ Each day, to enter their building, employees of an e-commerce company have to ty
 
 Complete the function entryTime in the editor below.entryTime has the following parameter(s):string s: the string to type string keypad: a string of 9 digits where each group of 3 digits represents a row on the keypad of the day, in orderReturns:int : integer denoting the minimum amount of time it takes to type the string s.
 
-#### Example:
+## Example
 
 ```
 STDIN          Function Parameters
@@ -25,7 +24,7 @@ OUTPUT
 8
 ```
 
-#### Solution:
+## Solution
 
 Distance between keys is equal which is more distance over x or over y
 

@@ -1,9 +1,8 @@
 ---
 created: 2024.07.09 04:24
-updated: 2024.07.09 04:37
+updated: 2024.07.17 06:53
+tags: [note, javascript, nodejs]
 ---
-
-#note #javascript #nodejs
 
 # EventEmitter is
 
@@ -27,7 +26,7 @@ myEmitter.on('event', () => {
 myEmitter.emit('event', 'first', 'second');
 ```
 
-### Error handling
+## Error handling
 
 If an event emitter cannot perform its action, it should emit an event to signal that the action failed. In Node.js, the standard way for an event emitter to signal failure is by emitting an error event.
 
@@ -47,7 +46,7 @@ myEmitter.emit('error', new Error('Some evil));
 
 If error event was not captured the runtime capture it and display an error message
 
-## Managing listeners
+# Managing listeners
 
 ```javascript
 const EventEmitter = require('events');

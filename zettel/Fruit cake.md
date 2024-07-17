@@ -1,9 +1,8 @@
 ---
 created: 2023.11.11 11:01
-updated: 2024.04.04 08:38
+updated: 2024.07.17 06:53
+tags: [note, culinary, bakery]
 ---
-
-#note #culinary #bakery
 
 # Fruit cake
 
@@ -46,7 +45,7 @@ Spoon the mixture into the prepared cake tin and spread out evenly with the back
 
 When cool, pierce the cake at intervals with a fine skewer and 'feed' with a little splash of brandy. Once the cake is completely cold, leave the lining paper on the cake, wrap in a double layer of greaseproof paper and again in foil. Store in a cool, dry place for up to three months, feeding at intervals with more brandy.
 
-http://allrecipes.com/Recipe/Christmas-Fruitcake/Detail.aspx?evt19=1
+<http://allrecipes.com/Recipe/Christmas-Fruitcake/Detail.aspx?evt19=1>
 
 ## Рождественский кекс
 

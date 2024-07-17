@@ -1,9 +1,8 @@
 ---
-created: 2023.07.29_07:40:10
-updated: 2023.07.29_07:44:20
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, programming]
 ---
-
-#note #programming
 
 # Serialisation
 

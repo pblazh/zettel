@@ -1,10 +1,9 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.15 02:29
+updated: 2024.07.17 06:53
 review: 1 month
+tags: [note, job-interview, javascript]
 ---
-
-#note #job-interview #javascript
 
 # What is the difference between creating a `Stream` with `extends` vs. passing `read`, `write`, or `transform` function to a revealing constructor?
 

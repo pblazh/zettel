@@ -1,9 +1,8 @@
 ---
-created: 2023.07.23_07:57:02
-updated: 2023.07.25_06:37:11
+created: 2023.07.28 08:32
+updated: 2024.07.17 06:53
+tags: [note]
 ---
-
-#note
 
 # Thoughts
 

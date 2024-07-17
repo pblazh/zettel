@@ -9,14 +9,13 @@ rate: ++++
 author:   Kent Beck
 published: 2004.11.17
 ISBN:     978-0321278654
-updated: 2024.07.05 08:26
+updated: 2024.07.17 06:53
+tags: [book]
 ---
-
-#book
 
 # Extreme Programming Explained
 
-> Author: Kent Beck
+> Author: [Kent Beck](Beck%20Kent.md)
 
 > [!INFO] See
 > [[Agile]]

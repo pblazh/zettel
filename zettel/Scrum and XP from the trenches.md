@@ -1,6 +1,6 @@
 ---
 created: 2023.10.09 11:50
-updated: 2024.07.05 08:34
+updated: 2024.07.17 06:53
 read: true
 current: false
 page: 186
@@ -10,9 +10,8 @@ rate: +++
 author:   Henrik Kniberg
 published: 2007.01.01
 ISBN:     978-1-4303-2264-1
+tags: [book]
 ---
-
-#book
 
 # Scrum and XP from the trenches
 
@@ -20,11 +19,7 @@ ISBN:     978-1-4303-2264-1
 
 Brief examples of [[SCRUM]]. No theory just FAQ. A bit of usual consultants bullshit.
 
-
-
 ## Defining the sprint length
-
-
 
 Short sprints are good as they are more agile, so select the shortest term when you can demo something meaningful for the business
 
@@ -33,8 +28,6 @@ Short sprints are good as they are more agile, so select the shortest term when 
 ---
 
 ## Defining the sprint goal
-
-
 
 Do experiment with sprint lengths initially. Don’t waste too much time analyzing
 
@@ -57,12 +50,15 @@ The team decides how many stories to include in the sprint. Not the product owne
 ---
 
 How can product owner affect which stories make it to the sprint?
+
 2023-09-13 10:18  |  Page No.: 39
+
 product owner or anybody else
 
 ---
 
 How does the team decide which stories to include in the sprint?
+
 We use two techniques for this:
 
 - Gut feel
@@ -82,6 +78,7 @@ The product owner doesn’t need to be involved at this level of detail anyway
 *Page No.: 54*
 
 If you ask the team to provide an estimate, normally the person who understands the story best will be the first one to blurt one out. Unfortunately, this will strongly affect everybody else’s estimates.
+
 There is an excellent technique to avoid this – it is called planning poker
 
 ---

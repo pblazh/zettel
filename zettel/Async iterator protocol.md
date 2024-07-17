@@ -1,9 +1,8 @@
 ---
 created: 2024.07.12 03:51
-updated: 2024.07.12 03:54
+updated: 2024.07.17 03:38
+tags: [note, javascript, programming]
 ---
-
-#note #javascript #programming
 
 # Async iterator protocol
 

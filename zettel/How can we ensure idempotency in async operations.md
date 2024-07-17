@@ -1,9 +1,8 @@
 ---
 created: 2024.07.04 09:21
-updated: 2024.07.09 09:34
+updated: 2024.07.17 06:53
+tags: [note, job-interview, javascript]
 ---
-
-#note #job-interview #javascript
 
 # What is idempotence? How can we ensure idempotence in async operations in JS and when do we need it?
 

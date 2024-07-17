@@ -1,16 +1,15 @@
 ---
-created: 2023.07.29_12:21:59
-updated: 2023.09.20_10:44:4128
+created: 2023.11.12 09:11
+updated: 2024.07.17 06:53
 read: false
 rate: +
 
 author: Robbert van Renesse, Fred B. Schneider
 pub_date: 0000.00.00
+tags: [article, CS]
 ---
 
-#article #CS
-
-#  Chain Replication for Supporting High Throughput and Availability
+# Chain Replication for Supporting High Throughput and Availability
 
 > Author: Robbert van Renesse, Fred B. Schneider
 

@@ -9,14 +9,13 @@ rate: ++++++
 author:    Luca Mezzalira
 published: 2021.11.17
 ISBN:      978-1492082996
-updated: 2024.07.05 08:23
+updated: 2024.07.17 06:53
+tags: [book]
 ---
-
-#book
 
 # Building Micro-Frontends
 
-> Author: Luca Mezzalira
+> Author: [Luca Mezzalira](Mezzalira%20Luca.md)
 
 
 > See [[Reading list]]

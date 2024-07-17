@@ -1,16 +1,15 @@
 ---
 created: 2024.07.08 10:06
-updated: 2024.07.08 10:07
+updated: 2024.07.17 06:53
 progress: TODO
+tags: [coding-task]
 ---
-
-#coding-task
 
 # Write own implementation of Semaphore
 
 Implement a Semaphore class in JavaScript.
 
-#### Solution
+## Solution
 
 Solution description
 

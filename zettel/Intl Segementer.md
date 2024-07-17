@@ -1,9 +1,8 @@
 ---
 created: 2024.06.12 05:54
-updated: 2024.06.12 05:55
+updated: 2024.07.17 06:53
+tags: [note, programming, javascript, nodejs]
 ---
-
-#note #programming #javascript #nodejs
 
 # Intl Segementer
 

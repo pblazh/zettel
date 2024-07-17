@@ -1,15 +1,14 @@
 ---
-created: 2023.08.03_08:43:15
-updated: 2023.08.03_08:52:32
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, programming, typescript]
 ---
-
-#note #programming #typescript
 
 # Never type
 
 Means the execution might be interrupted and an exception thrown.
 
-### With an exception
+## With an exception
 
 ```typeScript
 function divide(a: number, b: number): number | never {
@@ -18,7 +17,7 @@ function divide(a: number, b: number): number | never {
 }
 ```
 
-### With a promise
+## With a promise
 
 ```typeScript
 const divided = (a: number, b: number) => new Promise<number | never>((resolve, reject) => {
@@ -30,7 +29,7 @@ const divided = (a: number, b: number) => new Promise<number | never>((resolve, 
 })
 ```
 
-### With a switch
+## With a switch
 
 Guarantee an exhaustive switch
 

@@ -1,9 +1,8 @@
 ---
-created: 2022.08.04_02:53:14
-updated: 2023.07.29_11:23:29
+created: 2023.08.25 08:54
+updated: 2024.07.17 06:53
+tags: [note, CS, coding-interview]
 ---
-
-#note #CS #coding-interview
 
 # Big O
 
@@ -11,11 +10,11 @@ Main values for the Big O
 
 ![Big O](../files/big-o-chart.png)
 
-### O(log n)
+## O(log n)
 
 If problem is halved on each iteration as the binary search, the Big O is usually O(log n)
 
-### Loops
+## Loops
 
 ```python
 def some(a: list[int]) -> void:
@@ -43,7 +42,7 @@ def some(a: list[int], b: list[int]) -> void:
 
 Here arrays are different so it is `$ O( n * m ) $`
 
-### Trees
+## Trees
 
 ```python
 def fib(n: int) -> int :
@@ -52,7 +51,7 @@ def fib(n: int) -> int :
 	return fib(n-1) + fib(n-2)
 ```
 
-It actually builds a binary tree of calls.
+It actually builds a [Binary tree](Tree.md) of calls.
 
 ```mermaid
 flowchart TB
@@ -65,11 +64,11 @@ flowchart TB
 	C-->G((0))
 ```
 
-The big O for a tree is usually is `$ O(branches ^ n) $`
+The big O for a [Tree](Tree.md) is usually is `$ O(branches ^ n) $`
 
 So for this it is equal `$ O(2 ^ n) $`
 
-### Amortized time
+## Amortized time
 
 **What is big O for insertion into an ArrayList?**
 
@@ -77,11 +76,11 @@ So for this it is equal `$ O(2 ^ n) $`
 - After N insertions where is a resize which is `$ O(N) $`
 The total is `$ O(1) $` because you can see it as on insertion is `$ O(1) $` of insertion itself + `$ O(1) $` of a future resize, so total is `$ O(1 + 1) $` which = `$ O(1) $`
 
-### Memoization
+## Memoization
 
 It usually transforms `$ O(n^m) $` into `$ O(n) $`
 
-### Sorting
+## Sorting
 
 It could be done at best at `$ O(n * log n) $`
 

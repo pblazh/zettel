@@ -1,12 +1,11 @@
 ---
 created: 2023.11.12 09:14
-updated: 2024.07.09 11:37
+updated: 2024.07.17 06:35
 aliases:
     - ORM
     - Object Relational Mapper
+tags: [note, programming, javascript, database]
 ---
-
-#note #programming #javascript #database
 
 # ORM
 
@@ -14,7 +13,7 @@ aliases:
 - sequelize <https://github.com/sequelize/sequelize>
 - typeorm <https://github.com/typeorm/typeorm>
 - prisma <https://github.com/prisma/prisma>
-- drizzle <https://github.com/drizzle-team/drizz…>
+- drizzle <https://github.com/drizzle-team/drizz>…>
 
 
 > [!INFO] See

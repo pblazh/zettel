@@ -1,9 +1,8 @@
 ---
 created: 2024.01.12 02:41
-updated: 2024.01.12 02:50
+updated: 2024.07.17 06:53
+tags: [note, network]
 ---
-
-#note #network
 
 # Basic authentication
 
