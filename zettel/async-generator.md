@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:51
 tags: [note, job-interview, javascript]
 ---
 
@@ -16,4 +16,4 @@ They are essential for handling asynchronous operations and enabling efficient d
 Async generator is a [[Generator function]] which returns an [[Async iterator]]
 
 > [!INFO] See
-> [[technical-interview-questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

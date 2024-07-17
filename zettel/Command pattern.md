@@ -7,7 +7,7 @@ tags: [note, CS, pattern]
 
 # Command pattern
 
-The Command pattern is a behavioural design pattern that turns a request into a stand-alone object, allowing **parameterisation** of clients with different requests, **queuing**, [[Throttling vs debouncing|throttling]] and **logging** of requests, and supporting **undoable** operations.
+The Command pattern is a behavioural design pattern that turns a request into a stand-alone object, allowing **parameterisation** of clients with different requests, **queuing**, [[throttling-vs-debouncing|throttling]] and **logging** of requests, and supporting **undoable** operations.
 
 ```TypeScript
 type Command = {

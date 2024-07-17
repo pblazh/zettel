@@ -14,12 +14,12 @@ tags: [note, job-interview, javascript]
 - Using a queue data structure to maintain the order of execution.
 - Using [[Semaphore]], [[Spinlock]] etc
 
-Another option is not to use [[Promise]] but relay on callbacks, however in such case you have to be cautious to not get [[Callback hell]] problem
+Another option is not to use [[Promise]] but relay on callbacks, however in such case you have to be cautious to not get [[callback-hell]] problem
 
 ## Please suggest cases in which we might experience problems
 
-- [[Callback hell]]
-- [[Race condition]] due to asynchronous nature.
+- [[callback-hell]]
+- [[race-condition]] due to asynchronous nature.
 - Inconsistent timing issues.
 - Memory leaks due to unresolved promises.
 - Difficulty in debugging asynchronous code.

@@ -10,4 +10,4 @@ tags: [note, CS]
 A spinlock is a synchronisation primitive that causes a thread trying to acquire it to simply wait in a loop ("spin") while repeatedly checking if the lock is available.
 
 > [!INFO] See
-> [[Semaphore vs Spinlock]]
+> [[semaphore-vs-spinlock]]

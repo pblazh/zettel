@@ -11,7 +11,7 @@ tags: [note, job-interview, javascript, nodejs]
 By implement pagination or streaming techniques.
 
 - Data chunking
-- [[Web streams]]
+- [[web-streams]]
 - [[Node streams]]
 - [[WebSocket]]
 - [[Server-sent events]]

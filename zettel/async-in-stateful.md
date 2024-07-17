@@ -1,13 +1,13 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:51
 tags: [note, job-interview, javascript]
 ---
 
 # What are the main problems of handling state in asynchronous code in a stateful application?
 
-- [[Race condition]]
+- [[race-condition]]
 - Inconsistent state
 	- [[ACID]] principles are applicable to the application as well
 - Rolling back in case errors
@@ -15,4 +15,4 @@ tags: [note, job-interview, javascript]
 - handling [[async-with-application-restart|application restart]]
 
 > [!INFO] See
-> [[technical-interview-questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

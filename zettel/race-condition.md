@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:57
 tags: [note, job-interview, CS]
 ---
 
@@ -12,4 +12,4 @@ A race condition occurs when multiple processes access and manipulate shared dat
 The best way to avoid it is to not share resources. Instead, use local copies or implement mutual exclusion. However if it is inevitable , we can use synchronisation mechanisms like [[Spinlock]] or [[Semaphore]].
 
 > [!INFO] See
-> [[technical-interview-questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

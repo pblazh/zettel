@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:57
 tags: [note, job-interview, javascript]
 ---
 
@@ -12,4 +12,4 @@ Stateful approaches maintain the state of the application on the server, while s
 Stateful application stores user client state in memory while stateless might utilise the [[Saga pattern]]
 
 > [!INFO] See
-> [[technical-interview-questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

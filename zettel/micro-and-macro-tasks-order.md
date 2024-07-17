@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:54
 tags: [note, job-interview, javascript, 1, 2]
 ---
 
@@ -78,5 +78,5 @@ myPromise(5000).then(res => console.log('p4'));
 | **p4** | console.log('p4') |           |                         |
 
 > [!INFO] See
-> [[technical-interview-questions]]
+> [Technical Interview questions](./technical-interview-questions.md)
 > [[Задачи на собеседованиях. Event loop]]

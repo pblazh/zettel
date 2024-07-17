@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.02 10:34
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:53
 tags: [note, job-interview, javascript, nodejs, programming]
 ---
 
@@ -14,4 +14,4 @@ ESM stands for ECMAScript Modules, which is a standardised way to work with modu
 Synchronous loading
 
 > [!INFO] See
-> [[technical-interview-questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

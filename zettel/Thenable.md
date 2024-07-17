@@ -1,6 +1,6 @@
 ---
 created: 2024.07.05 11:04
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:57
 aliases:
   - thenable
 tags: [note]
@@ -13,4 +13,4 @@ The `Thenable` contract defines an object that has a `then` method, similar to a
 `
 
 > [!INFO] See
-[[technical-interview-questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

@@ -1,12 +1,12 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:53
 tags: [note, job-interview, javascript]
 ---
 
 # How are contracts EventEmitter and Readable?
 
 > [!INFO] See
-> [[technical-interview-questions]]
+> [Technical Interview questions](./technical-interview-questions.md)
 > [[Node EventEmitter]]

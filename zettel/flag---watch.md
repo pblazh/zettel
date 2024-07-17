@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.03 10:17
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:54
 tags: [note, job-interview, nodejs]
 ---
 
@@ -10,4 +10,4 @@ tags: [note, job-interview, nodejs]
 It enables automatic file changes monitoring and reloading
 
 > [!INFO] See
-> [[technical-interview-questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

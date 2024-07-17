@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.06.30 01:29
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:54
 review: 3 weeks
 tags: [note, job-interview, nodejs, javascript]
 ---
@@ -26,4 +26,4 @@ For example, when additional security measures like salting or key stretching ar
 Another situation when external library is needed is when nodejs is built without crypto support
 
 > [!INFO] See
-> [[technical-interview-questions]]
+> [Technical Interview questions](./technical-interview-questions.md)

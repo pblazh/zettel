@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:58
 tags: [note, job-interview, javascript]
 ---
 
@@ -14,7 +14,7 @@ tags: [note, job-interview, javascript]
 `Promise.allSettled` is handy when we want to handle multiple promises concurrently and need to know their final state regardless of success or failure.
 
 > [!INFO] See
-> [[technical-interview-questions]]
+> [Technical Interview questions](./technical-interview-questions.md)
 > [[Promise]]
 > [[Promise.all]]
-> [[Promise.finally]]
+> [[promise.finally]]

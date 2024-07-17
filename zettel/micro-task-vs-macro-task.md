@@ -13,5 +13,5 @@ tags: [note, job-interview, javascript]
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)
 > [[Event loop]]
-> [[callback vs event vs micro-task vs task]]
-> [[micro and macro tasks order]]
+> [[callback-vs-event-vs-micro-task-vs-task]]
+> [[micro-and-macro-tasks-order]]

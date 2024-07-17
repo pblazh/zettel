@@ -196,7 +196,7 @@ tags: [note, job-interview]
 
   - [x] Magic numbers
   - [x] [[Hardcoding]]
-  - [x] [[Softcoding]]
+  - [x] [[softcoding]]
   - [x] Cryptic code
   - [ ] Improbability factor
   - [x] Accidental complexity
@@ -491,7 +491,7 @@ tags: [note, job-interview]
 - [ ] Completion ports
 - [ ] Event ports
 - [x] libuv
-- [x] [[Race condition]]
+- [x] [[race-condition]]
 - [ ] [[Dead lock]]
 - [ ] [[Live lock]]
 - [x] Concurrent programming
@@ -504,7 +504,7 @@ tags: [note, job-interview]
 
   - [x] Callbacks
   - [x] Callback-last-error-first
-  - [x] [[Thenable]]
+  - [x] [[thenable]]
   - [x] Promise
   - [x] Async/await
   - [ ] Future
@@ -555,7 +555,7 @@ tags: [note, job-interview]
   - [ ] Promise double resolve
   - [ ] Atomics
   - [ ] High resolution clock. See [[Monotonic clock]]
-  - [x] [[Callback hell]]
+  - [x] [[callback-hell]]
   - [x] Promise hell
   - [ ] ref() and unref()
   - [ ] Error handling in async code
@@ -570,7 +570,7 @@ tags: [note, job-interview]
   - [x] RxJS library
   - [x] [[Promise.all]]
   - [x] [[promise.allsettled]]
-  - [x] [[Promise.race vs Promise.all vs Promise.allSettled|Promise.race]]
+  - [x] [[promise.race-vs-promise.all-vs-promise.allsettled|Promise.race]]
   - [ ] Promise.any
   - [ ] Web Locks API
   - [ ] IPC
@@ -714,7 +714,7 @@ tags: [note, job-interview]
   - [ ] Process-based permissions
   - [x] Graceful shutdown
   - [ ] Clustering
-  - [x] [[Flag --watch|Watch filesystem changes with --watch]]
+  - [x] [[flag---watch|Watch filesystem changes with --watch]]
 
 ### Internal API
 

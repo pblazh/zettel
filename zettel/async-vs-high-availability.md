@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 09:03
+updated: 2024.07.17 09:50
 review: 3 days
 tags: [note, job-interview, javascript]
 ---

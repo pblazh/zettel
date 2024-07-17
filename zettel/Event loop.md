@@ -43,5 +43,5 @@ First executed a call stack, then if it is empty event queues are executed in or
 10. If events are empty exit the process
 
 > [!INFO] See
-> [[callback vs event vs micro-task vs task]]
-> [[micro and macro tasks order]]
+> [[callback-vs-event-vs-micro-task-vs-task]]
+> [[micro-and-macro-tasks-order]]

@@ -14,4 +14,4 @@ tags: [note, job-interview, javascript]
 
 > [!INFO] See
 [[Задачи на собеседованиях. Event loop]]
-[[micro and macro tasks order]]
+[[micro-and-macro-tasks-order]]

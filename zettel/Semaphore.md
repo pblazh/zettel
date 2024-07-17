@@ -10,5 +10,5 @@ tags: [note, CS]
 A semaphore limits access to a resource to some number of consumers. Any new requests for the resource will get stalled until later, eventually to be handled.
 
 > [!INFO] See
-[[Semaphore vs Spinlock]]
+[[semaphore-vs-spinlock]]
 > [[Write own implementation of Semaphore]]

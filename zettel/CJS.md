@@ -7,7 +7,7 @@ tags: [note, job-interview, javascript, nodejs, programming]
 
 # CJS
 
-CommonJS, a module system for JavaScript commonly used in Node.js environments. But being replaced with [[ESM]]
+CommonJS, a module system for JavaScript commonly used in Node.js environments. But being replaced with [[esm]]
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

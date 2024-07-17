@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.05 11:08
-updated: 2024.07.17 07:37
+updated: 2024.07.17 09:52
 tags: [note, job-interview]
 ---
 
@@ -10,4 +10,4 @@ tags: [note, job-interview]
 Callback hell refers to the situation where multiple nested callbacks make the code hard to read and maintain. To avoid it, we can use promises, async/await, or modularize code into smaller functions.
 
 > [!INFO] See
-[[technical-interview-questions]]
+> [Technical Interview questions](./technical-interview-questions.md)
