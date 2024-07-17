@@ -3,21 +3,21 @@ id: Home
 aliases: []
 tags: []
 created: 2023.10.27 02:01
-updated: 2024.07.17 09:00
+updated: 2024.07.17 10:04
 ---
 
 # Home
 
 ## Today on `= dateformat(date(today), "cccc, dd MMMM yyyy")`
 
-## [[Personal diet]]
+## [Personal diet](./personal-diet.md)
 
-## [[Input box]]
+## [Input Box](./input-box.md)
 
 ```dataview
 TASK
 WHERE !completed
-AND file.name = "Input box"
+AND file.name = "input-box"
 LIMIT 5
 ```
 
@@ -42,20 +42,20 @@ SORT updated DESC, file.mtime DESC
 LIMIT 3
 ```
 
-# [[Brag file]]
+# [Brag file](./brag-file.md)
 
 ## [Soft skills Job Interview questions](./soft-skills-job-interview-questions.md)
 
 ## [Technical Interview questions](./technical-interview-questions.md)
 
-## [[Self assignment technical topics]]
+## [Self assignment technical topics](./self-assignment-technical-topics.md)
 
-## [[Programming box]]
+## [Programming box](./programming-box.md)
 
 ```dataview
 TASK
 WHERE !completed
-AND file.name = "Programming box"
+AND file.name = "programming-box"
 LIMIT 5
 ```
 
@@ -70,12 +70,12 @@ AND file.name = "04 Microservices with Node JS and React"
 LIMIT 3
 ```
 
-## [[Pages inbox|Pages]]
+## [Pages Inbox](./pages-inbox.md)
 
 ```dataview
 TASK
 WHERE !completed
-AND file.name = "Pages inbox"
+AND file.name = "pages-inbox"
 LIMIT 1
 ```
 

@@ -1,11 +1,11 @@
 ---
 aliases: 
 created: 2023.11.12 07:22
-updated: 2024.07.17 07:37
+updated: 2024.07.17 10:02
 tags: [note, todo]
 ---
 
-# Pages to see
+# Pages Inbox
 
 - [ ] [Guide to setup Node for prod](https://invozone.com/blog/guide-to-setup-node-js-production-environment/)
 - [ ] [aspect.js](https://github.com/mgechev/aspect.js)
