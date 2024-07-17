@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2024.07.03 09:59
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 review: 3 weeks
 tags: [note, job-interview, nodejs]
 ---

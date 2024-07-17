@@ -1,4 +1,5 @@
 ---
+aliases: 
 created: 2023.07.28 08:32
 read: true
 rate: ++
@@ -6,7 +7,7 @@ rate: ++
 author:   Andrew Hunt
 published: 1999.10.30
 ISBN:     9780201616224
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 tags: [book, CS]
 ---
 

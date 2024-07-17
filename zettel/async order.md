@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 03:38
+updated: 2024.07.17 07:37
 tags: [note, job-interview, javascript]
 ---
 

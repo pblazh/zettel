@@ -1,10 +1,11 @@
 ---
+aliases: 
 created: 2023.07.28 08:32
 read: false
 rate: ++
 author: Roy Thomas Fielding
 pub_date: 2000.01.01
-updated: 2024.07.17 03:36
+updated: 2024.07.17 07:37
 tags:
   - article
   - system-design

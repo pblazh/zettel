@@ -1,4 +1,5 @@
 ---
+aliases: 
 created: 2023.07.28 08:32
 read: false
 rate: +
@@ -6,7 +7,7 @@ rate: +
 author:   Martin Fowler
 ISBN:     0321127420
 published: 2002.11.05
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 tags: [book, CS]
 ---
 

@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2024.06.29 10:05
-updated: 2024.07.17 07:17
+updated: 2024.07.17 07:37
 tags: [note, management, software-lifecycle]
 ---
 

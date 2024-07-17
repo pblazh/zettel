@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2024.04.01 07:35
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 tags: [note, hint, javascript, nodejs]
 ---
 

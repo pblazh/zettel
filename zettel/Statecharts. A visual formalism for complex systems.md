@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2023.11.15 07:49
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 read: false
 rate: +
 author: David Harel

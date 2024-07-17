@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2024.07.08 12:34
-updated: 2024.07.17 06:03
+updated: 2024.07.17 07:37
 read: true
 current: false
 page: 272

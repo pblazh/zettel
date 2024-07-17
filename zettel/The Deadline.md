@@ -1,4 +1,5 @@
 ---
+aliases: 
 created: 2023.07.28 08:32
 read: false
 current: false
@@ -9,7 +10,7 @@ rate: +
 author:   Tom DeMarco
 published: 2011.12.15
 ISBN:     0932633390
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 tags: [book]
 ---
 

@@ -1,6 +1,6 @@
 ---
 created: 2024.07.12 03:41
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 aliases:
   - JavaScript iterable protocol
 tags: [note, javascript, programming]

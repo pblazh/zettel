@@ -1,6 +1,6 @@
 ---
 created: 2024.07.03 10:19
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 aliases:
   - Nodejs weaknesses
 tags: [note, job-interview, nodejs]

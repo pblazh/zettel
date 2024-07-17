@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2023.11.12 08:15
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 tags: [collection, programming]
 ---
 

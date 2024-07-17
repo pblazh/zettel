@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: [note, job-interview]
 created: 2024.06.29 04:54
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 ---
 
 # Technical Interview questions

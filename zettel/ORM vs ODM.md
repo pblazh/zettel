@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2024.07.04 08:53
-updated: 2024.07.17 06:35
+updated: 2024.07.17 07:37
 review: 1 month
 tags: [note, job-interview]
 ---

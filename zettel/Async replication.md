@@ -1,6 +1,6 @@
 ---
 created: 2023.08.25 08:54
-updated: 2024.07.17 03:38
+updated: 2024.07.17 07:37
 aliases:
     - Async replication
     - Sync replication

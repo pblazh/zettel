@@ -1,6 +1,6 @@
 ---
 created: 2024.05.16 11:28
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 aliases:
   - Every Day Carry
 tags: [note]

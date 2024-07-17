@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2023.10.09 11:50
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 read: false
 rate: +
 author: Leslie Lamport

@@ -1,4 +1,5 @@
 ---
+aliases: 
 created: 2023.08.25 08:54
 read: false
 current: false
@@ -9,7 +10,7 @@ rate: ++++++
 author:    Luca Mezzalira
 published: 2021.11.17
 ISBN:      978-1492082996
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 tags: [book]
 ---
 

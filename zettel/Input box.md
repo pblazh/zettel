@@ -1,6 +1,8 @@
 ---
+aliases: 
+tags: 
 created: 2023.11.12 11:07
-updated: 2024.07.17 11:25
+updated: 2024.07.17 07:37
 ---
 
 # Input Box

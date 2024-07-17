@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2024.07.08 08:54
-updated: 2024.07.17 06:46
+updated: 2024.07.17 07:37
 tags: [note, hint, tmux]
 ---
 

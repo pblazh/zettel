@@ -1,6 +1,6 @@
 ---
 created: 2024.07.09 03:03
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 aliases:
   - XSS
   - Cross Site Scripting

@@ -1,6 +1,6 @@
 ---
 created: 2024.03.28 05:10
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 aliases:
   - Worker thread
   - Node thread

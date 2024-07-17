@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2024.07.12 03:02
-updated: 2024.07.17 03:37
+updated: 2024.07.17 07:37
 tags: [note, programming, javascript]
 ---
 

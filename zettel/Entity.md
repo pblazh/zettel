@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2023.11.12 09:12
-updated: 2024.07.17 06:13
+updated: 2024.07.17 07:37
 tags: [note, system-design, DDD]
 ---
 

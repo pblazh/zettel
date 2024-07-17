@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2024.07.15 02:54
-updated: 2024.07.17 06:31
+updated: 2024.07.17 07:37
 tags: [note, idea]
 ---
 

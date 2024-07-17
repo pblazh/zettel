@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2024.06.28 03:43
-updated: 2024.07.17 03:38
+updated: 2024.07.17 07:37
 progress: TODO
 tags: [coding-task, snippet, programming, typescript, javascript]
 ---

@@ -1,6 +1,6 @@
 ---
 created: 2024.07.09 11:37
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 aliases:
   - ODM
   - Object Document Mapper

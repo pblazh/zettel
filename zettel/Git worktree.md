@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2023.12.28 07:09
-updated: 2024.07.17 06:25
+updated: 2024.07.17 07:37
 tags: [note, hint, git]
 ---
 

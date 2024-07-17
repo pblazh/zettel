@@ -1,6 +1,8 @@
 ---
+aliases: 
+tags: 
 created: 2023.10.09 11:50
-updated: 2024.07.17 11:25
+updated: 2024.07.17 07:37
 ---
 
 # 01 AWS Certified Developer Associate

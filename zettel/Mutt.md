@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2023.11.11 11:01
-updated: 2024.07.17 06:32
+updated: 2024.07.17 07:37
 tags: [note, hint, mutt, use, to, or]
 ---
 
@@ -12,7 +13,7 @@ pipe_decode= true
 
 set alias_file="~/.muttalias"
 
-set reverse_alias #use names from my own address book, if they exist
+set reverse_alias names from my own address book, if they exist
 
 set implicit_autoview
 
@@ -20,15 +21,15 @@ auto_view text/html application/x-pgp-message
 
 set mailcap_path="~/.mailcap"
 
-bind generic L bottom-page #to the bottom,
+bind generic L bottom-page the bottom,
 
 bind generic M middle-page # middle
 
 bind generic H top-page # top of the screen
 
-bind index [ previous-unread #to the previous unread message in the list
+bind index [ previous-unread the previous unread message in the list
 
-bind index ] next-unread #or the next unread message.
+bind index ] next-unread the next unread message.
 
 macro index ,a 's=archive \r'
 

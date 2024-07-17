@@ -1,4 +1,5 @@
 ---
+aliases: 
 created: 2023.10.09 11:50
 read: true
 current: false
@@ -8,7 +9,7 @@ rate: ++++
 author: Martin Kleppmann
 ISBN: 1449373321
 published: 0000.00.00
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 tags: [book, CS]
 ---
 

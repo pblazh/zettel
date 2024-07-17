@@ -1,6 +1,6 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 aliases:
   - Observer pattern
 tags: [note, CS, system-design, messaging, pattern]

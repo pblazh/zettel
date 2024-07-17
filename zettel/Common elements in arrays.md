@@ -1,7 +1,8 @@
 ---
+aliases: 
 created: 2023.07.28 08:32
 progress: DONE
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 tags: [coding-task, array, 1, 2]
 ---
 
@@ -20,7 +21,7 @@ tags: [coding-task, array, 1, 2]
 > [!HINT]-
 > Consider sorting, binary search, [[Hash table]]
 
-# Solution #1
+# Solution
 
 Transform first array into a hash-map and then iterate through the second array checking if element is in the hash-map.
 
@@ -43,7 +44,7 @@ assert find_common(
    ) == [55, 40, 35]
 ```
 
-# Solution #2
+# Solution
 
 Sort arrays and them advance through them using two pointers, while compare elements.
 

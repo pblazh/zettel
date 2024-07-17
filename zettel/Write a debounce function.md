@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2023.11.12 09:12
-updated: 2024.07.17 06:52
+updated: 2024.07.17 07:37
 progress: DONE
 tags: [coding-task, programming, javascript, snippet]
 ---

@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2024.07.14 12:31
-updated: 2024.07.17 06:34
+updated: 2024.07.17 07:37
 tags: [note, CS, pattern]
 ---
 

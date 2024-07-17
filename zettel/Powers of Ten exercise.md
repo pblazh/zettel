@@ -1,6 +1,6 @@
 ---
 created: 2023.11.14 08:04
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 aliases:
   - Zoom in / out excercise
 tags: [note, problem-solving]

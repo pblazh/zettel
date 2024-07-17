@@ -1,4 +1,5 @@
 ---
+aliases: 
 created: 2023.07.28 08:32
 read: false
 current: false
@@ -9,7 +10,7 @@ rate: +
 author:   Unknown
 published: 2004.10.04
 ISBN:     0131489062
-updated: 2024.07.17 03:36
+updated: 2024.07.17 07:37
 tags: [book]
 ---
 

@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2023.11.24 10:31
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 tags: [note, programming, typescript, snippet]
 ---
 

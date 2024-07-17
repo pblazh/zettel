@@ -1,7 +1,8 @@
 ---
+aliases: 
 created: 2023.07.28 08:32
 progress: FOLLOW
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 tags: [coding-task, linked-list, 1, 2, 3]
 ---
 
@@ -21,7 +22,7 @@ Result
 3 -> 1 -> 2 -> 5 -> 5 -> 8 -> 10
 ```
 
-## Solution #1
+## Solution
 
 Iterate over a given linked list and create three lists with elements which are less, more or equal to a given value. Then glue those three lists together.
 
@@ -75,11 +76,11 @@ assert to_str(patitioned) == "1->1->2->2->3->"
 print("\n")
 ```
 
-## Solution #2
+## Solution
 
 Iterate over the linked link and all the elements which are smaller than `n` prepend to the beginning of the list, and all the ones which are bigger append to the end.
 
-## Solution #3
+## Solution
 
 Solve recursively
 

@@ -1,12 +1,13 @@
 ---
+aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 tags: [note, job-interview, javascript, 1, 2]
 ---
 
 # Solve the [[micro-task]] and [[macro-task]] order question
 
-## Task #1
+## Task
 
 ```javaScript
 console.log(1); 
@@ -36,7 +37,7 @@ setTimeout(() => console.log(7),0);
 | **4**  | console.log(4) |           | 7           |
 | **7**  | console.log(7) |           |             |
 
-## Task #2
+## Task
 
 ```javascript
 const myPromise = (delay) => new Promise((res, rej) => { setTimeout(res, delay) })

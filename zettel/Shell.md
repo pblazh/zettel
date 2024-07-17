@@ -1,6 +1,7 @@
 ---
+aliases: 
 created: 2023.12.25 01:09
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 tags: [note, hint, shell]
 ---
 

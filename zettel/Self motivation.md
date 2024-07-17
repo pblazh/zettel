@@ -1,10 +1,9 @@
 ---
+aliases: 
 created: 2024.06.20 08:44
-updated: 2024.07.17 11:25
+updated: 2024.07.17 07:37
 tags: [note, self-improvement]
 ---
-
-#note #self-improvement
 
 # Self motivation
 

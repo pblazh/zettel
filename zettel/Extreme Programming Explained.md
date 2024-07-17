@@ -1,4 +1,5 @@
 ---
+aliases: 
 created: 2023.07.28 08:32
 read: false
 current: false
@@ -9,7 +10,7 @@ rate: ++++
 author:   Kent Beck
 published: 2004.11.17
 ISBN:     978-0321278654
-updated: 2024.07.17 06:53
+updated: 2024.07.17 07:37
 tags: [book]
 ---
 
