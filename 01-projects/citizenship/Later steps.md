@@ -7,7 +7,7 @@ tags: [note, citizenship]
 
 # Later steps
 
-[Dowod osobisty](Dowod%20osobisty.md)
+[dowod-osobisty](dowod-osobisty.md)
 
 Szanowni państwo, дії з документами після отримання громадянства RP.
 ==========================================

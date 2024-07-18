@@ -1,6 +1,6 @@
 ---
 created: 2024.07.05 08:04
-updated: 2024.07.17 07:37
+updated: 2024.07.18 07:12
 aliases:
   - five whys
 tags: [note, management, self-improvement]

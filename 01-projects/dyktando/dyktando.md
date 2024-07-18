@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.06.17 12:19
-updated: 2024.07.17 07:37
+updated: 2024.07.18 07:10
 tags: [note, project]
 ---
 
