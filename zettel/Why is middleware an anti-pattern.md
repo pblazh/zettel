@@ -1,11 +1,11 @@
 ---
 aliases: 
 created: 2024.06.29 05:59
-updated: 2024.07.17 07:37
+updated: 2024.07.18 06:56
 tags: [note, job-interview, programming]
 ---
 
-# Why is [middleware](middleware) an anti-pattern? And how to write without it?
+# Why is [middleware](middleware-pattern.md) an anti-pattern? And how to write without it?
 
 - Could cause [Tight coupling](Tight%20coupling) as one part of application depends on how work other part
 - Leaking layers of abstraction, as value added to the `request` is visible in unrelated parts of application
@@ -15,8 +15,9 @@ tags: [note, job-interview, programming]
 
 Alternatives for the middleware pattern is
 
-- [dependency-injection](dependency-injection.md)
+- [Dependency injection](dependency-injection.md)
 - [Monad](Monad)s and Pipelines
 - [Aspect-oriented programming](Aspect-oriented%20programming)
 
 > [!INFO] See
+> [Technical interview questions](technical-interview-questions.md)

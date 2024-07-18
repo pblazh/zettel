@@ -10,5 +10,5 @@ tags: [note]
 It ensures that a class has only one instance and provides a global point of access to it.
 
 > [!INFO] See
-> [software-patterns](software-patterns.md)
+> [Software Patterns](software-patterns.md)
 > [Singleton in NodeJs](singleton-in-nodejs.md)

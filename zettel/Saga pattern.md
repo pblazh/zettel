@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.08.25 08:54
-updated: 2024.07.17 07:37
+updated: 2024.07.18 07:01
 tags: [note, system-design, pattern]
 ---
 
@@ -55,7 +55,7 @@ but it is hard do detect when saga stopped.
 > 1. Theoretically saga could run for ages as it is rather a concept and at any time you can have any parts of it stored in a [Database](Database.md) ^long-runing
 
 > [!INFO] See
-> [Pub-Sub](Pub-Sub.md)
+> [pub-sub](pub-sub.md)
 > [Messaging](Messaging.md)
 > [System Design](System%20Design.md)
-> [software-patterns](software-patterns.md)
+> [Software Patterns](software-patterns.md)

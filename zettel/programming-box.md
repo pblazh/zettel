@@ -7,7 +7,7 @@ tags: [note, todo]
 
 # Programming box
 
-- [ ] compare [SQL Schema Designers](SQL%20Schema%20Designers.md)
+- [ ] compare [sql-schema-designers](sql-schema-designers.md)
 - [ ] **infer** in TypeScript
 - [ ] learn a heap data structure
 - [ ] Vim Quick Fix list
@@ -28,7 +28,7 @@ tags: [note, todo]
 - [ ] [Confusing (ts) Type ... is not assignable to type (2322)](https://stackoverflow.com/questions/54610445/confusing-ts-type-is-not-assignable-to-type-2322-errors-inside-constra)
 - [ ] [REST vs RPC](REST%20vs%20RPC.md)
 - [ ] [design-a-rate-limiter](https://medium.com/geekculture/system-design-design-a-rate-limiter-81d200c9d392)
-- [ ] Review [Job requirements](Job%20requirements.md)
+- [ ] Review [job-requirements](job-requirements.md)
 - [ ] Describe four pillars of OOP
 - [ ] Solve Hirsch index programming task for a stream
 - [ ] Write four python implementations of the singleton pattern

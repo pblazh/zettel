@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.08.25 08:54
-updated: 2024.07.17 07:37
+updated: 2024.07.18 06:35
 tags: [note, CS, programming, pattern]
 ---
 
@@ -41,4 +41,4 @@ obj.do()
 Another application of the pattern is to decorate functions, so decorator is just a higher order function which accepts a function and return a function of the same signature.
 
 > [!INFO] See
-> [software-patterns](software-patterns.md)
+> [Software Patterns](software-patterns.md)

@@ -34,4 +34,4 @@ const iterator = {
 
 > [!INFO] See
 > [Programming](Programming.md)
-> [Iterator pattern](Iterator%20pattern.md)
+> [iterator-pattern](iterator-pattern.md)

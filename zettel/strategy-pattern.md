@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.15 09:09
-updated: 2024.07.17 07:37
+updated: 2024.07.18 06:33
 tags: [note, CS, pattern]
 ---
 
@@ -48,7 +48,7 @@ context.strategy = new ConcreteStrategy2();
 context.executeStrategy();
 ```
 
-In a some way it's close to the [State pattern](State%20pattern.md). Both of them incapsulate behaviour in an object, however intentions are different, where the [Strategy pattern](Strategy%20pattern.md) allow client to select an exact behaviour in runtime [State pattern](State%20pattern.md) do this behind the scene based on a current state.
+In a some way it's close to the [state-pattern](state-pattern.md). Both of them incapsulate behaviour in an object, however intentions are different, where the [strategy-pattern](strategy-pattern.md) allow client to select an exact behaviour in runtime [state-pattern](state-pattern.md) do this behind the scene based on a current state.
 
 > [!INFO] See
-> [software-patterns](software-patterns.md)
+> [Software Patterns](software-patterns.md)

@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.14 12:31
-updated: 2024.07.17 07:37
+updated: 2024.07.18 06:34
 tags: [note, CS, pattern]
 ---
 
@@ -22,4 +22,4 @@ button.onClick = nullObjet
 ```
 
 > [!INFO] See
-> [software-patterns](software-patterns.md)
+> [Software Patterns](software-patterns.md)

@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.07.28 08:32
-updated: 2024.07.17 07:37
+updated: 2024.07.18 06:37
 tags: [note, CS, system-design, system-design-task]
 ---
 
@@ -19,7 +19,7 @@ Combines `Controller`s
 
 ## Controller
 
-Contains a state machine which responsibility is to change states according to the hardware changes. See a [State pattern](State%20pattern.md).
+Contains a state machine which responsibility is to change states according to the hardware changes. See a [state-pattern](state-pattern.md).
 
 ## Device
 

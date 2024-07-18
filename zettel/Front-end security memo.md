@@ -198,4 +198,4 @@ The best way to make security audit regular is to make fast and cheap and the on
 [fn:3] Cross Site Scitpting
 
 > [!INFO] See
-> [Web security topics](Web%20security%20topics.md)
+> [web-security-topics](web-security-topics.md)

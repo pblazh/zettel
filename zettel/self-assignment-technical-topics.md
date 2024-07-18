@@ -343,27 +343,27 @@ tags: [note, job-interview]
 
   - [ ] [Abstract Factory pattern](Abstract%20Factory%20pattern)
   - [ ] [Active object pattern](Active%20object%20pattern)
-  - [ ] [Adapter pattern](Adapter%20pattern.md)
+  - [ ] [adapter-pattern](adapter-pattern.md)
   - [ ] [Bridge pattern](Bridge%20pattern)
   - [ ] [builder-pattern](builder-pattern.md)
-  - [ ] [Chain of Responsibility pattern](Chain%20of%20Responsibility%20pattern)
-  - [ ] [Command pattern](Command%20pattern.md)
-  - [ ] [Composite pattern](Composite%20pattern.md)
-  - [ ] [Decorator pattern](Decorator%20pattern.md)
+  - [ ] [chain-of-responsibility-pattern](chain-of-responsibility-pattern.md)
+  - [ ] [command-pattern](command-pattern.md)
+  - [ ] [composite-pattern](composite-pattern.md)
+  - [ ] [decorator-pattern](decorator-pattern.md)
   - [ ] [Delegation pattern](Delegation%20pattern)
-  - [ ] [Facade pattern](Facade%20pattern.md)
+  - [ ] [facade-pattern](facade-pattern.md)
   - [ ] [factory-method-pattern](factory-method-pattern.md)
   - [ ] [Flyweight pattern](Flyweight%20pattern)
-  - [ ] [Iterator pattern](Iterator%20pattern.md)
+  - [ ] [iterator-pattern](iterator-pattern.md)
   - [ ] [Mediator pattern](Mediator%20pattern)
   - [ ] [Memento pattern](Memento%20pattern)
   - [ ] [Observer pattern](Observer%20pattern)
   - [ ] [Prototype pattern](Prototype%20pattern)
-  - [ ] [Proxy pattern](Proxy%20pattern)
+  - [ ] [proxy-pattern](proxy-pattern.md)
   - [ ] [Reactor pattern](Reactor%20pattern)
-  - [ ] [State pattern](State%20pattern.md)
-  - [ ] [Strategy pattern](Strategy%20pattern.md)
-  - [ ] [Template Method pattern](Template%20Method%20pattern.md)
+  - [ ] [state-pattern](state-pattern.md)
+  - [ ] [strategy-pattern](strategy-pattern.md)
+  - [ ] [template-method-pattern](template-method-pattern.md)
   - [ ] [Visitor pattern](Visitor%20pattern)
   - [ ] [singleton-pattern](singleton-pattern.md)]]
 
@@ -407,7 +407,7 @@ tags: [note, job-interview]
 - [x] Dependency injection (DI)
 - [x] Clean architecture
 - [x] Domain-driven design (DDD)
-- [ ] [Pub-Sub](Pub-Sub.md)
+- [ ] [pub-sub](pub-sub.md)
 - [x] Message brocker
 - [ ] Agent
 - [x] Service locator

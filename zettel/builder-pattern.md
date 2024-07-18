@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.07.28 08:32
-updated: 2024.07.17 07:37
+updated: 2024.07.18 06:35
 tags: [note, programming, pattern, CS]
 ---
 
@@ -43,4 +43,4 @@ const john:Person = new Builder()
 ```
 
 > [!INFO] See
-> [software-patterns](software-patterns.md)
+> [Software Patterns](software-patterns.md)

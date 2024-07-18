@@ -7,7 +7,7 @@ updated: 2024.07.17 07:37
 
 # Input Box
 
-- [ ] [Web security topics](Web%20security%20topics.md)
+- [ ] [web-security-topics](web-security-topics.md)
 - [ ] [Docker at Stepic](https://stepik.org/course/1612/promo)
 - [ ] create a learning plan from the JS job requirements list
 	- [ ] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap)

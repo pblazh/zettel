@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.07.28 08:32
-updated: 2024.07.17 07:37
+updated: 2024.07.18 06:37
 tags: [note]
 ---
 
@@ -11,7 +11,7 @@ tags: [note]
 
 - [x] [OSI model](OSI%20model.md) [completion:: 2023-07-26]
 - [x] [SSL](SSL.md) / [TLS](TLS.md) [completion:: 2023-07-26]
-- [x] [Circuit Breaker pattern](Circuit%20Breaker%20pattern.md) [completion:: 2023-07-26]
+- [x] [circuit-breaker-pattern](circuit-breaker-pattern.md) [completion:: 2023-07-26]
 - [ ] OpenID
 - [ ] OAuth
 - [ ] Micro Frontend Architecture

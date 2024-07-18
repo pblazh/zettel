@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.15 08:57
-updated: 2024.07.17 07:37
+updated: 2024.07.18 06:34
 tags: [note, CS, pattern]
 ---
 
@@ -11,7 +11,7 @@ The Template Method pattern is a behavioural design pattern that defines the ske
 
 It might also define **hooks** which are points in the algorithm where subclasses can provide additional functionality, but it's optional.
 
-In a some way it is similar to the [Strategy pattern](Strategy%20pattern.md), but it uses [inheritance](inheritance) and focuses on defining the overall algorithm structure allows subclasses to override specific steps, rather than encapsulating entire algorithms as in the [Strategy pattern](Strategy%20pattern.md) which uses [delegation](delegation)
+In a some way it is similar to the [strategy-pattern](strategy-pattern.md), but it uses [inheritance](inheritance) and focuses on defining the overall algorithm structure allows subclasses to override specific steps, rather than encapsulating entire algorithms as in the [strategy-pattern](strategy-pattern.md) which uses [delegation](delegation)
 
 ```typescript
 abstract class Algorithm {
@@ -57,4 +57,4 @@ clientCode(new Variant2());
 ```
 
 > [!INFO] See
-> [software-patterns](software-patterns.md)
+> [Software Patterns](software-patterns.md)

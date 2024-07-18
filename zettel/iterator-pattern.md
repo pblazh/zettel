@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.17 07:47
-updated: 2024.07.17 07:37
+updated: 2024.07.18 06:29
 tags: [note, CS, pattern]
 ---
 
@@ -35,4 +35,4 @@ However concrete implementations might differ
 
 > [!INFO] See
 > [JavaScript Iterator protocol](iterator%20protocol.md)
-> [software-patterns](software-patterns.md)
+> [Software Patterns](software-patterns.md)

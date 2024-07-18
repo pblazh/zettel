@@ -27,4 +27,4 @@ A situation when one [Bounded context](Bounded%20context.md) is consuming a [Ubi
 
 ## Anticorruption layer
 
-A [Context mapper](Context%20mapper.md) which translates an [Ubiquitous language](Ubiquitous%20language.md) of a Supplier context into a language of Consumer. It could use [Event enriching](Event%20enriching.md) or recreate events as well.
+A [Context mapper](Context%20mapper.md) which translates an [Ubiquitous language](Ubiquitous%20language.md) of a Supplier context into a language of Consumer. It could use [event-enriching](event-enriching.md) or recreate events as well.

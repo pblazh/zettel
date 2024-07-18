@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.11 08:37
-updated: 2024.07.17 07:37
+updated: 2024.07.18 06:36
 tags: [note, CS, pattern, programming]
 ---
 
@@ -31,4 +31,4 @@ const concreteThing =  ConcreteBuilder.build()
 ```
 
 > [!INFO] See
-> [software-patterns](software-patterns.md)
+> [Software Patterns](software-patterns.md)

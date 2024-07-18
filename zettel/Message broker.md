@@ -7,7 +7,7 @@ tags: [note, CS, system-design]
 
 # Message broker
 
-A piece of software which enables applications systems and services communicate with each other using [Messaging](Messaging.md). They can based on [Point-to-Point](Point-to-Point) messaging or [Pub-Sub](Pub-Sub.md)
+A piece of software which enables applications systems and services communicate with each other using [Messaging](Messaging.md). They can based on [Point-to-Point](Point-to-Point) messaging or [pub-sub](pub-sub.md)
 
 ## Advantages
 

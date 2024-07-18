@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.12 08:58
-updated: 2024.07.18 06:11
+updated: 2024.07.18 06:36
 tags: [note, CS, pattern, programming]
 ---
 
@@ -58,4 +58,4 @@ Here `produce` is a [factory-method-pattern](factory-method-pattern.md)
 However where [factory-method-pattern](factory-method-pattern.md) based on inheritance [Factory p*attern](Factory%20p*attern) is more about composition as often a concrete factory is used in [dependency-injection](dependency-injection.md)
 
 > [!INFO] See
-> [software-patterns](software-patterns.md)
+> [Software Patterns](software-patterns.md)

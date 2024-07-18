@@ -159,4 +159,4 @@ tags: [note, security, programming]
 [fn:6] [Cross-Site Request Forgery](CSRF.md)
 
 > [!INFO] See
-> [Web security topics](Web%20security%20topics.md)
+> [web-security-topics](web-security-topics.md)

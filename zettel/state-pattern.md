@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.17 07:29
-updated: 2024.07.17 07:37
+updated: 2024.07.18 06:30
 tags: [note, CS, pattern]
 ---
 
@@ -46,7 +46,7 @@ context.request(); // Output: Switching off.
 > - Who should handle **transitions** states or context?
 > - Are **states** allowed to have any internal **context** like some internal values?
 
-In a some way [State pattern](State%20pattern.md) is very similar to the [Strategy pattern](Strategy%20pattern.md), but where **strategies** exposed to the consumer, states are internal.
+In a some way [state-pattern](state-pattern.md) is very similar to the [strategy-pattern](strategy-pattern.md), but where **strategies** exposed to the consumer, states are internal.
 
 > [!INFO] See
-> [software-patterns](software-patterns.md)
+> [Software Patterns](software-patterns.md)

@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.01 11:14
-updated: 2024.07.18 06:15
+updated: 2024.07.18 07:01
 tags: [note, job-interview, nodejs, javascript]
 ---
 
@@ -38,4 +38,4 @@ export class Singleton{
 
 
 > [!INFO] See
-> [software-patterns](software-patterns.md)
+> [Software Patterns](software-patterns.md)
