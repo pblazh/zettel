@@ -11,7 +11,7 @@ Used in full text search solutions.
 
 For example:
 
-[[LSM]] and in memory index made of [[Trie data structure]] with [[Levenshtain distance]]s
+[LSM](LSM.md) and in memory index made of [Trie data structure](Trie%20data%20structure.md) with [Levenshtain distance](Levenshtain%20distance)s
 
 > [!INFO] See
-> [[Database]]
+> [Database](Database.md)

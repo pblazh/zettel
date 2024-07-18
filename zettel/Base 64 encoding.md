@@ -13,6 +13,6 @@ Input is read in 6-bit chunks, then each chunk is mapped on 64 unique characters
 
 As 8bit data encoded using 6bit chunks, there could be a situation when there is an empty space left. In some cases it's padded with **=** character.
 
-There is also [[Base 32 encoding]] which is case incentive version of [[Base 64 encoding]]
+There is also [Base 32 encoding](Base%2032%20encoding) which is case incentive version of [Base 64 encoding](Base%2064%20encoding.md)
 
 > [!INFO] See

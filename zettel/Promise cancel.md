@@ -8,7 +8,7 @@ tags: [coding-task, javascript]
 
 # Promise cancel
 
-Cancel a running [[promise]]
+Cancel a running [promise](promise.md)
 
 ## Solution
 
@@ -49,5 +49,5 @@ cancel()
 ```
 
 > [!INFO] See
-> [[Coding tasks]]
-> [[JavaScript]]
+> [Coding tasks](Coding%20tasks.md)
+> [JavaScript](JavaScript.md)

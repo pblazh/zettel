@@ -9,6 +9,6 @@ tags: [note]
 
 is the property of certain operations in mathematics and computer science whereby they can be applied multiple times without changing the result
 
-That quality is in [[Messaging]] due to nature of it and the [[Byzantine Generals Problem]]. In the [[Database]]s to achieve a [[Fault-tolerance]] using [[Write ahead log]]
+That quality is in [Messaging](Messaging.md) due to nature of it and the [Byzantine Generals Problem](Byzantine%20Generals%20Problem.md). In the [Database](Database.md)s to achieve a [Fault-tolerance](Fault-tolerance.md) using [Write ahead log](Write%20ahead%20log.md)
 
 > [!INFO] See

@@ -8,7 +8,7 @@ tags: [note, job-interview, nodejs, javascript]
 # Dependency injection
 
 - Passing parameters into constructor manually or via framework ie. Angular
-- Using a container to manage object creation and injection. Like [[Inversify]] library
+- Using a container to manage object creation and injection. Like [Inversify](Inversify) library
 - Using import as dependencies injection
 
 

@@ -8,7 +8,7 @@ tags: [coding-task, data-structure, graph]
 
 # Bidirectional breadth first search
 
-Find a shortest path between two nodes in a graph [[Data structure]]
+Find a shortest path between two nodes in a graph [Data structure](Data%20structure.md)
 
 ## Solution
 
@@ -20,7 +20,7 @@ assert True
 print('\n')
 ```
 
-> [[Cracking the coding interview]] 4.1
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 4.1
 
 > [!INFO] See
-> [[Coding tasks]]
+> [Coding tasks](Coding%20tasks.md)

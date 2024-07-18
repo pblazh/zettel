@@ -15,7 +15,7 @@ tags: [note, CS, programming, data-structure, tree]
 
 # Tree
 
-Tree Is is a `connected` `dirrected` `acyclic` [[Graph]] data structure.
+Tree Is is a `connected` `dirrected` `acyclic` [Graph](Graph.md) data structure.
 
 ## Binary tree
 
@@ -25,13 +25,13 @@ A tree where a node could have up to 2 children
 
 A `binary tree` where a left node and all its descendants are smaller or equal the node value and right child and its descendants are bigger.
 
-See [[If tree is binary search]]
+See [If tree is binary search](If%20tree%20is%20binary%20search.md)
 
 ## Balanced tree
 
 A tree where the difference between branches is not big. What does big means is different for different purposes.
 
-See [[If tree is balanced]]
+See [If tree is balanced](If%20tree%20is%20balanced.md)
 
 ## Complete binary tree
 
@@ -49,12 +49,12 @@ Is a `binary tree` which is `complete` and `full`.
 
 Is a `complete` tree where parent is smaller than any of its descendants.
 
-See a [[Minimum heap tree]] coding task
+See a [Minimum heap tree](Minimum%20heap%20tree.md) coding task
 
 ## Prefix tree (Trie)
 
-[[Prefix tree]] is a tree where a parent stores a common prefix for its descendants.
+[Prefix tree](Prefix%20tree.md) is a tree where a parent stores a common prefix for its descendants.
 
 > [!INFO] See
-> [[Programming]]
-> [[Trie data structure]]
+> [Programming](Programming.md)
+> [Trie data structure](Trie%20data%20structure.md)

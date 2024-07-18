@@ -20,6 +20,6 @@ tags: [book, self-improvement]
 Productivity experts [Jake Knapp](Knapp%20Jake.md) and [John Zeratsky](Zeratsky%20John.md) have created a four-step framework that anyone can use, packed with more than 80 tactics to help you design your day around the things that matter.
 
 > [!INFO] See
-> [[Reading list]]
-> [[Knapp Jake]]
-> [[Zeratsky John]]
+> [Reading list](Reading%20list.md)
+> [Knapp Jake](Knapp%20Jake.md)
+> [Zeratsky John](Zeratsky%20John.md)

@@ -7,7 +7,7 @@ tags: [note, CS, database]
 
 # ACID
 
-Acid is a property of a [[Database]] and stands for
+Acid is a property of a [Database](Database.md) and stands for
 
 - **Atomicity**
 	It means that partial failure of any transaction is not possible
@@ -19,4 +19,4 @@ Acid is a property of a [[Database]] and stands for
 	  Data is safe even if system crashes right after transaction is committed
 
 > [!INFO] See
-> [[Database]]
+> [Database](Database.md)

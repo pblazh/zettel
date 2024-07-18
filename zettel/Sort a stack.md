@@ -69,4 +69,4 @@ assert out == [
     ]
 ```
 
-> [[Cracking the coding interview]] 3.5
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 3.5

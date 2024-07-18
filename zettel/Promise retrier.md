@@ -8,7 +8,7 @@ tags: [coding-task, javascript]
 
 # Promise retrier
 
-Create a function witch tries to run an executer a number of times or until is successful using [[Promise]]
+Create a function witch tries to run an executer a number of times or until is successful using [Promise](Promise.md)
 
 ## Await solution
 
@@ -84,5 +84,5 @@ tripleFetch().then(console.log).catch(console.error);
 ```
 
 > [!INFO] See
-> [[Coding tasks]]
-> [[JavaScript]]
+> [Coding tasks](Coding%20tasks.md)
+> [JavaScript](JavaScript.md)

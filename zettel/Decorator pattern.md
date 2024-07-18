@@ -7,7 +7,7 @@ tags: [note, CS, programming, pattern]
 
 # Decorator pattern
 
-The idea of the pattern is how to implement **O** from **[[SOLID]]**. It is a wrapper class which implement the same interface as a wrapped object. This way you can combine any number of wrappers in any order.
+The idea of the pattern is how to implement **O** from **[SOLID](SOLID.md)**. It is a wrapper class which implement the same interface as a wrapped object. This way you can combine any number of wrappers in any order.
 
 ```TypeScript
 interface Doable {
@@ -41,4 +41,4 @@ obj.do()
 Another application of the pattern is to decorate functions, so decorator is just a higher order function which accepts a function and return a function of the same signature.
 
 > [!INFO] See
-> [[Software patterns]]
+> [software-patterns](software-patterns.md)

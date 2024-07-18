@@ -9,7 +9,7 @@ tags: [note]
 
 ## Protocols
 
-See [[Video streaming protocol]]
+See [Video streaming protocol](Video%20streaming%20protocol.md)
 
 |Browser|DASH|HLS|
 |---|---|---|

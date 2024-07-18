@@ -10,4 +10,4 @@ tags: [note, thinking, logical-fallacy]
 To say that something is good just because it is natural.
 
 > [!INFO] See
-> [[Logical fallacy]]
+> [Logical fallacy](Logical%20fallacy.md)

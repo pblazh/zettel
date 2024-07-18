@@ -7,9 +7,9 @@ tags: [note, database]
 
 # Serialisability
 
-[[Database Isolation Levels|Database Isolation Level]] when all the transactions are executed one by one without any concurrency.
+[Database Isolation Level](Database%20Isolation%20Levels.md) when all the transactions are executed one by one without any concurrency.
 
-It is very slow. One approach to outcome is instated of writing data write [[Stored procedures]] (limited by one CPU core anyway)
+It is very slow. One approach to outcome is instated of writing data write [Stored procedures](Stored%20procedures) (limited by one CPU core anyway)
 
 > [!INFO] See
-> [[Database]]
+> [Database](Database.md)

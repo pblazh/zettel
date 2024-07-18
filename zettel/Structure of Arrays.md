@@ -11,7 +11,7 @@ tags: [note, programming, data-structure, perfomance]
 
 # Structure of Arrays
 
-The way to store multiple records in memory which is opposed to the [[Array of Structures]]. Under some circumstances **SoA** is much faster due to memory different memory layout, cache prediction etc.
+The way to store multiple records in memory which is opposed to the [Array of Structures](Array%20of%20Structures). Under some circumstances **SoA** is much faster due to memory different memory layout, cache prediction etc.
 
 ```javaScript
 const SoA = {
@@ -27,4 +27,4 @@ const AoS = [
 ```
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

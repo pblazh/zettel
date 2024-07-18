@@ -14,4 +14,4 @@ When you modify a statement if it was proved to be wrong.
 - I mean every TRUE Englishmen likes whiskey, and it means you're not a TRUE Englishman.
 
 > [!INFO] See
-> [[Logical fallacy]]
+> [Logical fallacy](Logical%20fallacy.md)

@@ -12,5 +12,5 @@ tags: [note, programming, network, security]
 **S**ecure **S**ocket **L**ayer
 
 > [!INFO] See
-> [[TLS]]
-> [[Programming]]
+> [TLS](TLS.md)
+> [Programming](Programming.md)

@@ -16,7 +16,7 @@ Availability of a system measured in percentage of the availability in time. Usu
 | 99.99%         | 7 sec            | 53 min            |
 | 99.999%        | 1 sec            | 5 min             |
 
-This is usually an important part of [[SLO]]
+This is usually an important part of [SLO](SLO.md)
 
 > [!INFO] See
-> [[System Design]]
+> [System Design](System%20Design.md)

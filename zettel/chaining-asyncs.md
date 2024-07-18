@@ -12,10 +12,10 @@ tags: [note, job-interview, javascript]
 
 - promise then
 - async/await
-- [[Generator function]]
+- [Generator function](Generator%20function.md)
 - continuation style callback
-- [[observable]]
-- [[Node streams]]
+- [observable](observable.md)
+- [Node streams](Node%20streams.md)
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

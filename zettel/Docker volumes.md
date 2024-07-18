@@ -7,7 +7,7 @@ tags: [note, docker, hint, devops]
 
 # Docker volumes
 
-You can put a *VOLUME* instruction into a [[Docker|Dockerfile]] to store data permanently
+You can put a *VOLUME* instruction into a [Dockerfile](Docker.md) to store data permanently
 
 ```Dockerfile
 VOLUME /var/lib/mysql
@@ -32,4 +32,4 @@ docker run -v /tmp/mysql-db:/var/lib/mysql mysql
 
 
 > [!INFO] See
-> [[Docker]]
+> [Docker](Docker.md)

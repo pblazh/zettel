@@ -35,14 +35,14 @@ class CatShelter extends AnimalShelter {
 Another options are *invariance* when it is a strict type and a *bievariance* when it is an any type
 
 > [!ERROR]
-> Covariance in parameters breaks the [[Liskov substitution principle]]
+> Covariance in parameters breaks the [Liskov substitution principle](Liskov%20substitution%20principle)
 >
 > ```Java
 > AnimalShelter shelter = new CatShalter()
 > shelter.putAnimal(new Animal()) // <- only cats are allowed
 > ```
 
-But it is possible to overcome that with [[Generics]]
+But it is possible to overcome that with [Generics](Generics)
 
 ```Java
 class Shelter<T extends Animal> {
@@ -63,8 +63,8 @@ class CatShelter extends Shelter<Cat> {
 
 
 >[!INFO]
-> [[Typescript]] only allowes covariance of returns in methods, but doesn't care if input parameters are covariant or contravariant
+> [Typescript](Typescript.md) only allowes covariance of returns in methods, but doesn't care if input parameters are covariant or contravariant
 
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

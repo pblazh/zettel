@@ -111,5 +111,5 @@ assert to_str(sorted_list) == "1->1->2->2->3->"
 ```
 
 > [!INFO] See
-> [[Cracking the coding interview]] 2.1
-> [[Coding tasks]]
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 2.1
+> [Coding tasks](Coding%20tasks.md)

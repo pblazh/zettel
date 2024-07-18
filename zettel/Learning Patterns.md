@@ -16,6 +16,6 @@ tags: [book, CS, react]
 > Authors: [Lydia Hallie](Hallie%20Lydia.md), Addy Osmani
 
 > [!INFO] See
-> [[Reading list]]
-> [[Hallie Lydia]]
-> [[Osmani Addy]]
+> [Reading list](Reading%20list.md)
+> [Hallie Lydia](Hallie%20Lydia.md)
+> [Osmani Addy](Osmani%20Addy.md)

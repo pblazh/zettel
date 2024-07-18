@@ -23,5 +23,5 @@ tags: [book]
 > The best way to build software that meets users' needs is to begin with "user stories": simple, clear, brief descriptions of functionality that will be valuable to real users. In User Stories Applied, [Mike Cohn](Cohn%20Mike.md) provides you with a front-to-back blueprint for writing these user stories and weaving them into your development lifecycle.
 
 > [!INFO] See
-> [[Reading list]]
-> [[Cohn Mike]]
+> [Reading list](Reading%20list.md)
+> [Cohn Mike](Cohn%20Mike.md)

@@ -54,5 +54,5 @@ try {
 ```
 
 > [!INFO] See
-> [[Web-development]]
+> [Web-development](Web-development.md)
 > [MDN](https://developer.mozilla.org/en-US/docs/Web/API/Payment_Request_API)

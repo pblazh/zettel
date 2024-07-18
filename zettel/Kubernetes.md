@@ -38,4 +38,4 @@ tags: [note, hint, kubernetes, devops]
 - **kubectl apply -f ./config.yaml** - apply config
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

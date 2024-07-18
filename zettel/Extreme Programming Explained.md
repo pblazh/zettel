@@ -19,6 +19,6 @@ tags: [book]
 > Author: [Kent Beck](Beck%20Kent.md)
 
 > [!INFO] See
-> [[Agile]]
-> [[Reading list]]
-> [[Beck Kent]]
+> [Agile](Agile.md)
+> [Reading list](Reading%20list.md)
+> [Beck Kent](Beck%20Kent.md)

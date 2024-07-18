@@ -16,5 +16,5 @@ tags: [book, CS]
 > Author: [Andrew Hunt](Hunt%20Andrew.md)
 
 > [!INFO] See
-> [[Reading list]]
-> [[Hunt Andrew]]
+> [Reading list](Reading%20list.md)
+> [Hunt Andrew](Hunt%20Andrew.md)

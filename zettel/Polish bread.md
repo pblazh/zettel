@@ -85,4 +85,4 @@ Gorący bochenek przekładam na kratkę i strzepuję nadmiar mąki. Smaruję wod
 Kroję po całkowitym (!) wystygnięciu. Smacznego ;-)
 
 > [!INFO] See
-> [[Culinary]]
+> [Culinary](Culinary.md)

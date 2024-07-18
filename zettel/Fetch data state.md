@@ -35,4 +35,4 @@ export const useData = <T extends {}, Q extends unknown[]>(
 ```
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

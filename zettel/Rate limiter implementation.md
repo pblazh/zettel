@@ -5,9 +5,9 @@ updated: 2024.07.17 07:37
 tags: [reading, CS]
 ---
 
-# [[Rate limiter]] implementation
+# [Rate limiter](Rate%20limiter.md) implementation
 
-**Problem:** Design rate limiter — A rate limiter is a tool that prevents [[DDoS]] attacks by monitors the number of requests per a window time a service agrees to allow. If the request count exceeds the number agreed by the service owner and the user (in a decided window time), the rate limiter blocks all the excess calls(say by throwing exceptions). The user can be a human or any other service(ex: in a micro service based architecture)
+**Problem:** Design rate limiter — A rate limiter is a tool that prevents [DDoS](DDoS) attacks by monitors the number of requests per a window time a service agrees to allow. If the request count exceeds the number agreed by the service owner and the user (in a decided window time), the rate limiter blocks all the excess calls(say by throwing exceptions). The user can be a human or any other service(ex: in a micro service based architecture)
 
 **Example:** A device with a specific ip address can only make 10 ticket bookings per minute to a show booking website. Or a service A can hit service B with a rate of at most 500 req/sec. All the excess requests get rejected.
 
@@ -15,10 +15,10 @@ For these use cases, using persistent memory stores like mysql is a bad idea bec
 
 **Various Levels:** There are different levels at which one can design rate limiters. Listing a few…
 
-- [[Rate limiter]] in a single machine, single threaded scenario
-- [[Rate limiter]] in a single machine, multi threaded scenario — Handling race conditions
-- [[Rate limiter]] in a distributed scenario —Distributed [[Cache]] Usage like redis
-- [[Rate limiter]] from client side —Prevent network calls from client to server for all the excess requests.
+- [Rate limiter](Rate%20limiter.md) in a single machine, single threaded scenario
+- [Rate limiter](Rate%20limiter.md) in a single machine, multi threaded scenario — Handling race conditions
+- [Rate limiter](Rate%20limiter.md) in a distributed scenario —Distributed [Cache](Cache.md) Usage like redis
+- [Rate limiter](Rate%20limiter.md) from client side —Prevent network calls from client to server for all the excess requests.
 
 There are different designs to implement rate limiters, some of which are described below…
 

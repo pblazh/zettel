@@ -10,4 +10,4 @@ tags: [note, thinking, logical-fallacy]
 The believe if an authority said something it has therefore to be truth.
 
 > [!INFO] See
-> [[Logical fallacy]]
+> [Logical fallacy](Logical%20fallacy.md)

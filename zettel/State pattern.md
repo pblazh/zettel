@@ -46,7 +46,7 @@ context.request(); // Output: Switching off.
 > - Who should handle **transitions** states or context?
 > - Are **states** allowed to have any internal **context** like some internal values?
 
-In a some way [[State pattern]] is very similar to the [[Strategy pattern]], but where **strategies** exposed to the consumer, states are internal.
+In a some way [State pattern](State%20pattern.md) is very similar to the [Strategy pattern](Strategy%20pattern.md), but where **strategies** exposed to the consumer, states are internal.
 
 > [!INFO] See
-> [[Software patterns]]
+> [software-patterns](software-patterns.md)

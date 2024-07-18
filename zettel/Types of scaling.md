@@ -16,11 +16,11 @@ tags: [note, CS, system-design]
  - - simple
  - - predictable
  - - has a hard limit
- - - has no [[Redundancy]]
+ - - has no [Redundancy](Redundancy.md)
 and
 **Horizontal (scaling out):**
 adding more instances
 
 ## References
 
-[[zettel/System Design Interview]]
+[zettel/System Design Interview](zettel/System%20Design%20Interview.md)

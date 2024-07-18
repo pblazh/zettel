@@ -16,5 +16,5 @@ tags: [book, CS]
 > Author: [Martin Fowler](Fowler%20Martin.md)
 
 > [!INFO] See
-> [[Reading list]]
-> [[Fowler Martin]]
+> [Reading list](Reading%20list.md)
+> [Fowler Martin](Fowler%20Martin.md)

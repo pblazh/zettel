@@ -7,7 +7,7 @@ tags: [note, idea]
 
 # markdown project planner
 
-Jira project planer which stores a project in markdown file ing [[Git]]
+Jira project planer which stores a project in markdown file ing [Git](Git.md)
 
 ## Downsides of existing solutions
 
@@ -26,4 +26,4 @@ Jira project planer which stores a project in markdown file ing [[Git]]
 
 > [!INFO] See
 > <https://github.com/rexgarland/markdown-plan-viewer?tab=readme-ov-file>
-> [[Ideas]]
+> [Ideas](Ideas.md)

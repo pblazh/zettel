@@ -12,4 +12,4 @@ Spawn streams the data returned by the child process
 Exec buffers the data (up to 1MB) wait for child process to finish and only then pass it back
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

@@ -5,9 +5,9 @@ updated: 2024.07.17 07:37
 tags: [note, CS, data-structure]
 ---
 
-# Trie [[Data structure]]
+# Trie [Data structure](Data%20structure.md)
 
-[[Prefix tree]]. Optimal for re`TRIE`val words matching prefix.
+[Prefix tree](Prefix%20tree.md). Optimal for re`TRIE`val words matching prefix.
 
 ```mermaid
 flowchart TB
@@ -25,4 +25,4 @@ wi-->wis
 wis-->wish
 ```
 
-See [[Radix tree]]
+See [Radix tree](Radix%20tree)

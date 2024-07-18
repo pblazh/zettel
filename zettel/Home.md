@@ -3,7 +3,7 @@ id: Home
 aliases: []
 tags: []
 created: 2023.10.27 02:01
-updated: 2024.07.17 10:04
+updated: 2024.07.18 06:20
 ---
 
 # Home
@@ -61,7 +61,7 @@ LIMIT 5
 
 ## Udemy
 
-### [[04 Microservices with Node JS and React]]
+### [04 Microservices with Node JS and React](04%20Microservices%20with%20Node%20JS%20and%20React.md)
 
 ```dataview
 TASK
@@ -79,7 +79,7 @@ AND file.name = "pages-inbox"
 LIMIT 1
 ```
 
-## [[Articles inbox|Articles]]
+## [Articles](Articles%20inbox.md)
 
 ```dataview
 TASK
@@ -88,7 +88,7 @@ AND file.name = "Articles inbox"
 LIMIT 1
 ```
 
-## [[Coding tasks]]
+## [Coding tasks](Coding%20tasks.md)
 
 ```dataview
 LIST FROM #coding-task
@@ -97,7 +97,7 @@ WHERE progress = "PENDING"
 SORT progress DESC, updated DESC, file.mtime DESC
 ```
 
-## [[Watching coding interview]]
+## [Watching coding interview](Watching%20coding%20interview.md)
 
 ```dataview
 TASK
@@ -106,7 +106,7 @@ AND file.name = "Watching coding interview"
 LIMIT 1
 ```
 
-## [[Watching lectures]]
+## [Watching lectures](Watching%20lectures.md)
 
 ```dataview
 TASK
@@ -115,7 +115,7 @@ AND file.name = "Watching lectures"
 LIMIT 1
 ```
 
-## [[Reading list|Books]]
+## [Books](Reading%20list.md)
 
 ### Now
 
@@ -135,7 +135,7 @@ SORT rate DESC
 LIMIT 3
 ```
 
-## [[Movies inbox|Watching list]]
+## [Watching list](Movies%20inbox.md)
 
 ```dataview
 TASK
@@ -144,7 +144,7 @@ AND file.name = "Movies inbox"
 LIMIT 3
 ```
 
-## [[Courses]]
+## [Courses](Courses.md)
 
 ```dataview
 TASK

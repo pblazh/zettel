@@ -10,4 +10,4 @@ tags: [note, hint, CSS]
 To make page 100% height but taking into account mobile device URL bar use `height: 100dvh`
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

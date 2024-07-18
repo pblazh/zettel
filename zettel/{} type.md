@@ -5,6 +5,6 @@ updated: 2024.07.17 07:37
 tags: [note, typescript]
 ---
 
-# {} [[Typescript]] type
+# {} [Typescript](Typescript.md) type
 
 *{}* - means everything except *null* and *undefined*

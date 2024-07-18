@@ -22,4 +22,4 @@ tags: [note]
 | 7 | Application  |  SMTP, HTTP                        |
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

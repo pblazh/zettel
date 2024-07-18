@@ -44,11 +44,11 @@ assert index == 3
 print('Done')
 ```
 
-PS. Here could be used a [[Counting sort]] because the maximum meaningful value here is a length of the list as Hirsch index can not be bigger than the length of the list. If done so complexity will be `O(n)` instead of `O(n log n)`
+PS. Here could be used a [Counting sort](Counting%20sort.md) because the maximum meaningful value here is a length of the list as Hirsch index can not be bigger than the length of the list. If done so complexity will be `O(n)` instead of `O(n log n)`
 
 # Follow up
 
 Do the same but for stream when numbers appears one by one and on each step we have to calculate index.
 
 > [!INFO] See
-> [[Coding tasks]]
+> [Coding tasks](Coding%20tasks.md)

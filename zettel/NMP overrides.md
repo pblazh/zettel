@@ -25,4 +25,4 @@ The **overrides** key in a package.json let you override dependencies of depende
 PS. In `yarn` its called `resolutions`
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

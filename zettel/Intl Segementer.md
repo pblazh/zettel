@@ -20,4 +20,4 @@ console.table(Array.from(segments));
 // ]
 ```
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

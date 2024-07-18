@@ -48,7 +48,7 @@ context.strategy = new ConcreteStrategy2();
 context.executeStrategy();
 ```
 
-In a some way it's close to the [[State pattern]]. Both of them incapsulate behaviour in an object, however intentions are different, where the [[Strategy pattern]] allow client to select an exact behaviour in runtime [[State pattern]] do this behind the scene based on a current state.
+In a some way it's close to the [State pattern](State%20pattern.md). Both of them incapsulate behaviour in an object, however intentions are different, where the [Strategy pattern](Strategy%20pattern.md) allow client to select an exact behaviour in runtime [State pattern](State%20pattern.md) do this behind the scene based on a current state.
 
 > [!INFO] See
-> [[Software patterns]]
+> [software-patterns](software-patterns.md)

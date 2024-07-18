@@ -7,9 +7,9 @@ tags: [note, system-design, system-design-bit]
 
 # Circuit Breaker pattern
 
-The **circuit breaker** is an additional mechanism to handle repeating errors and prevent a system from the [[Errors flood]]
+The **circuit breaker** is an additional mechanism to handle repeating errors and prevent a system from the [Errors flood](Errors%20flood.md)
 
-It is basically a [[State machine]] which has three states: **open**, **close** and **half open**. It keeps the state of health an underlying service.
+It is basically a [State machine](State%20machine.md) which has three states: **open**, **close** and **half open**. It keeps the state of health an underlying service.
 
 If client tries to do an operation on a service and **circuit breaker** is **closed**, the operation is permitted.
 
@@ -70,5 +70,5 @@ CircuitBreaker ->> Client: Response
 ```
 
 > [!INFO] See
-> [[System Design]]
-> [[Software patterns]]
+> [System Design](System%20Design.md)
+> [software-patterns](software-patterns.md)

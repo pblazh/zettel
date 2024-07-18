@@ -67,5 +67,5 @@ if (isMainThread) {
 ```
 
 > [!INFO] See
-[[Node workers]]
-[[Hints]]
+[Node workers](Node%20workers.md)
+[Hints](Hints.md)

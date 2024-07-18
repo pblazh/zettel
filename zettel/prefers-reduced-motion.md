@@ -7,7 +7,7 @@ tags: [note, programming, css]
 
 # prefers-reduced-motion
 
-The prefers-reduced-motion [[CSS media query]] is used to detect if a user has enabled a setting on their device to minimise the amount of non-essential motion.
+The prefers-reduced-motion [CSS media query](CSS%20media%20query) is used to detect if a user has enabled a setting on their device to minimise the amount of non-essential motion.
 
 ```css
 @media (prefers-reduced-motion) {
@@ -16,4 +16,4 @@ The prefers-reduced-motion [[CSS media query]] is used to detect if a user has e
 ```
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

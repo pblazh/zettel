@@ -93,7 +93,7 @@ Cache ->> DB: Write 1, 2
 
 ## Write around
 
-Data is written only to a main storage and cache is updated eventually by [[#Cache eviction policy]]
+Data is written only to a main storage and cache is updated eventually by [Cache eviction policy](#Cache%20eviction%20policy)
 
 ```mermaid
 sequenceDiagram
@@ -116,9 +116,9 @@ App ->> Cache: Read 2
 
 ## Cache eviction policy
 
-The policy by which values get evicted or removed from a cache. Popular cache eviction policies include [[LRU]] (least-recently used), [[FIFO]] (first in first out), and [[LFU]] (least-frequently used).
+The policy by which values get evicted or removed from a cache. Popular cache eviction policies include [LRU](LRU) (least-recently used), [FIFO](FIFO) (first in first out), and [LFU](LFU) (least-frequently used).
 
 > [!INFO] See
-> [[Write ahead log]]
-> [[System Design]]
-> [[Database]]
+> [Write ahead log](Write%20ahead%20log.md)
+> [System Design](System%20Design.md)
+> [Database](Database.md)

@@ -18,4 +18,4 @@ A function of a book reader where you can highlight some text and ask a question
 Continuation
 
 > [!INFO] See
-> [[Ideas]]
+> [Ideas](Ideas.md)

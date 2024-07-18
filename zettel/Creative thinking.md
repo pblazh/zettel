@@ -164,4 +164,4 @@ Having such a list can be simply aspirational or it can be closer to a To Do Lis
 How Making Lists Can Quell Anxiety and Breed Creativity
 
 > [!INFO] See
-> [[Self-Improvement]]
+> [Self-Improvement](Self-Improvement.md)

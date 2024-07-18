@@ -48,4 +48,4 @@ Beat butter and sugar together in a bowl until creamy. Add eggs; beat until comb
 Sift flour, baking powder, and salt together in a separate bowl. Stir flour mixture, alternating with milk, into butter mixture until well combined. Pour batter into prepared pan.Bake in the preheated oven until a toothpick inserted in the center of the bread comes out clean, 30 to 35 minutes.
 
 > [!INFO] See
-> [[Culinary]]
+> [Culinary](Culinary.md)

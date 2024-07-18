@@ -16,5 +16,5 @@ tags: [book, CS]
 > Author: [Wladston Ferreira Filho](Filho%20Wladston%20Ferreira.md)
 
 > [!INFO] See
-> [[Reading list]]
-> [[Filho Wladston Ferreira]]
+> [Reading list](Reading%20list.md)
+> [Filho Wladston Ferreira](Filho%20Wladston%20Ferreira.md)

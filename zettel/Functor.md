@@ -20,4 +20,4 @@ console.log(fString([1, 2, 3])); // ['1', '2', '3']
 ```
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

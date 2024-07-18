@@ -8,4 +8,4 @@ tags: [note, programming, javascript]
 # Promise
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

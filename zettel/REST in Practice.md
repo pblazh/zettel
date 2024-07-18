@@ -16,5 +16,5 @@ tags: [book]
 > Author: [Ian Robinson](Robinson%20Ian.md)
 
 > [!INFO] See
-> [[Reading list]]
-> [[Robinson Ian]]
+> [Reading list](Reading%20list.md)
+> [Robinson Ian](Robinson%20Ian.md)

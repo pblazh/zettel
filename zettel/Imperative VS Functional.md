@@ -10,4 +10,4 @@ tags: [note, CS, functional-programming, programming]
 Imperative style cause mixing level of abstractions in an arbitrary piece of code. You always have calls to the high level functions mixed up with the language constructions, like "for", "if" etc.
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

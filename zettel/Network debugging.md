@@ -10,4 +10,4 @@ tags: [note, programming, network]
 [NetShoot](https://github.com/bretfisher/netshoot) is a docker image with linux utilities for network debugging
 
 > [!INFO] See
-[[Programming]]
+[Programming](Programming.md)

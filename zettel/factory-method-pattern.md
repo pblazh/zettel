@@ -31,4 +31,4 @@ const concreteThing =  ConcreteBuilder.build()
 ```
 
 > [!INFO] See
-> [[Software patterns]]
+> [software-patterns](software-patterns.md)

@@ -17,5 +17,5 @@ tags: [book, CS]
 > Source: [bartoszmilewski.com](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
 
 
-> See [[Reading list]]
-> [[Milewski Bartosz]]
+> See [Reading list](Reading%20list.md)
+> [Milewski Bartosz](Milewski%20Bartosz.md)

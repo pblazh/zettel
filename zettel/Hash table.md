@@ -5,7 +5,7 @@ updated: 2024.07.17 07:37
 tags: [note, CS, programming, data-structure]
 ---
 
-# Hash table [[Data structure]]
+# Hash table [Data structure](Data%20structure.md)
 
 Collision resolution methods:
 

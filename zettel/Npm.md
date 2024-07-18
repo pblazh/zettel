@@ -11,4 +11,4 @@ tags: [note, hint, javascript]
 - **npm update -g** - update global packages
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

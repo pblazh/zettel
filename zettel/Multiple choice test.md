@@ -10,4 +10,4 @@ tags: [note, problem-solving, self-improvement]
 Cover answers first and try to answer yourself, then uncover answers and compare with your own.
 
 > [!INFO] See
-> [[Self-Improvement]]
+> [Self-Improvement](Self-Improvement.md)

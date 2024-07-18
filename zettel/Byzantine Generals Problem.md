@@ -38,8 +38,8 @@ In addition to sending a message, wait for a confirmation.
 
 It leads that of three delivery guaranties:
 
-- [[At least once delivery]]
-- [[Topmost once delivery]]
-- [[Exactly once delivery]]
+- [At least once delivery](At%20least%20once%20delivery)
+- [Topmost once delivery](Topmost%20once%20delivery)
+- [Exactly once delivery](Exactly%20once%20delivery)
 
-[[Exactly once delivery]] is not possible for [[Distributed system|distributed systems]]
+[Exactly once delivery](Exactly%20once%20delivery) is not possible for [distributed systems](Distributed%20system)

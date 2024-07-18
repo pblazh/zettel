@@ -7,12 +7,12 @@ tags: [note, management]
 
 # User story
 
-User story should follow the [[User story#INVEST|INVEST]] approach.
+User story should follow the [INVEST](User%20story#INVEST) approach.
 
 ## INVEST
 
 **I**ndependent, **N**egotiable, **V**aluable, **E**stimable, **S**mall, **T**estable
 
 > [!INFO] See
-> [[Management]]
-> [[Scrum]]
+> [Management](Management.md)
+> [Scrum](Scrum.md)

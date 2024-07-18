@@ -74,4 +74,4 @@ assert given == expected
 print("\n")
 ```
 
-> [[Cracking the coding interview]] 1.7
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 1.7

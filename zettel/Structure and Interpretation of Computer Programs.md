@@ -15,7 +15,7 @@ tags: [book, CS]
 
 > Authors: [Harold Abelson](Abelson%20Harold.md), [Gerald Jay Sussman](Sussman%20Gerald%20Jay.md), [Julie Sussman](Sussman%20Julie.md)
 
-> See [[Reading list]]
-> [[Abelson Harold]]
-> [[Sussman Gerald Jay]]
-> [[Sussman Julie]]
+> See [Reading list](Reading%20list.md)
+> [Abelson Harold](Abelson%20Harold.md)
+> [Sussman Gerald Jay](Sussman%20Gerald%20Jay.md)
+> [Sussman Julie](Sussman%20Julie.md)

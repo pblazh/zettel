@@ -11,7 +11,7 @@ The Template Method pattern is a behavioural design pattern that defines the ske
 
 It might also define **hooks** which are points in the algorithm where subclasses can provide additional functionality, but it's optional.
 
-In a some way it is similar to the [[Strategy pattern]], but it uses [[inheritance]] and focuses on defining the overall algorithm structure allows subclasses to override specific steps, rather than encapsulating entire algorithms as in the [[Strategy pattern]] which uses [[delegation]]
+In a some way it is similar to the [Strategy pattern](Strategy%20pattern.md), but it uses [inheritance](inheritance) and focuses on defining the overall algorithm structure allows subclasses to override specific steps, rather than encapsulating entire algorithms as in the [Strategy pattern](Strategy%20pattern.md) which uses [delegation](delegation)
 
 ```typescript
 abstract class Algorithm {
@@ -57,4 +57,4 @@ clientCode(new Variant2());
 ```
 
 > [!INFO] See
-> [[Software patterns]]
+> [software-patterns](software-patterns.md)

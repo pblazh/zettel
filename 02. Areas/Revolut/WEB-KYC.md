@@ -111,4 +111,4 @@ Prevent injecting or modify code by applying **CSP**
 - [Defeating Android Certificate Pinning with Frida](https://httptoolkit.com/blog/frida-certificate-pinning/)
 
 > [!INFO] See
-> [[Projects]]
+> [Projects](Projects)

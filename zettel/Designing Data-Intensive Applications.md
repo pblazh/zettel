@@ -18,5 +18,5 @@ tags: [book, CS]
 > Author: [Martin Kleppmann](Kleppmann%20Martin.md)
 
 > [!INFO] See
-> [[Reading list]]
-> [[Kleppmann Martin]]
+> [Reading list](Reading%20list.md)
+> [Kleppmann Martin](Kleppmann%20Martin.md)

@@ -14,8 +14,8 @@ tags: [article]
 
 > Author: [Ted Neward](Neward%20Ted.md)
 
-![[The-Vietnam-of-Computer-Science.pdf]]
+![](The-Vietnam-of-Computer-Science.pdf)
 
 > [!INFO] See
-> [[Reading list]]
-> [[Neward Ted]]
+> [Reading list](Reading%20list.md)
+> [Neward Ted](Neward%20Ted.md)

@@ -29,4 +29,4 @@ python -m pdb my_script.py
 
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

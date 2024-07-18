@@ -16,4 +16,4 @@ B --> A
 ```
 
 > [!INFO] See
-> [[Logical fallacy]]
+> [Logical fallacy](Logical%20fallacy.md)

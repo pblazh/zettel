@@ -7,7 +7,7 @@ tags: [note, system-design, database]
 
 # Data Anomalies
 
-The situations which can occur during [[Database]]s operations and which possibility depends on [[Database Isolation Levels]]
+The situations which can occur during [Database](Database.md)s operations and which possibility depends on [Database Isolation Levels](Database%20Isolation%20Levels.md)
 
 ## Dirty read
 
@@ -34,5 +34,5 @@ A *Read Skew* occurs when when some items have integrity constraints and during 
 A *Write Skew* occurs when when some items have integrity constraints and during write inconsistent state was read.
 
 > [!INFO] See
-> [[System Design]]
-> [[Database]]
+> [System Design](System%20Design.md)
+> [Database](Database.md)

@@ -22,4 +22,4 @@ One solution is to implement it once and have an import it with all the disadvan
 Another solution is to use Issue tracker and properly formed PRs.
 
 > [!INFO] See
-> [[DRY vs WET]]
+> [DRY vs WET](DRY%20vs%20WET.md)

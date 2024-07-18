@@ -13,7 +13,7 @@ tags: [article, CS, system-design]
 
 > Author: Leslie Lamport
 
-![[paxos.pdf]]
+![](paxos.pdf)
 
 > [!INFO] See
-> [[Reading list]]
+> [Reading list](Reading%20list.md)

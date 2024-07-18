@@ -16,9 +16,9 @@ tags: [article]
 
 [Wikipedia](https://en.wikipedia.org/wiki/4%2B1_architectural_view_model)
 
-[[4+1view-architecture.pdf]]
+[4+1view-architecture.pdf](4+1view-architecture.pdf)
 
-![[4+1view-architecture.pdf]]
+![](4+1view-architecture.pdf)
 
-> See [[Reading list]]
-> [[Kruchten Philippe]]
+> See [Reading list](Reading%20list.md)
+> [Kruchten Philippe](Kruchten%20Philippe.md)

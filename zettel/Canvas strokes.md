@@ -60,4 +60,4 @@ assert get_strokes(["aabba", "aabba", "aaacb"]) == 5
 print('Done\n')
 ```
 
-> See [[Coding tasks]]
+> See [Coding tasks](Coding%20tasks.md)

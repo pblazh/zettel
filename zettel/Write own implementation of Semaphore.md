@@ -20,5 +20,5 @@ print('Done')
 ```
 
 > [!INFO] See
-> [[Coding tasks]]
-> [[Semaphore]]
+> [Coding tasks](Coding%20tasks.md)
+> [Semaphore](Semaphore.md)

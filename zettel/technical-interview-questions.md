@@ -16,10 +16,10 @@ updated: 2024.07.17 07:37
 
 ## For application backend programmer
 
-- [?] [[node-domain-api|How to replace the node:domain API with a modern one?]]
-- [?] [[Return await|Why do you need to `return await` inside asynchronous functions instead of returning a promise?]]
+- [?] [How to replace the node:domain API with a modern one?](node-domain-api.md)
+- [?] [Why do you need to `return await` inside asynchronous functions instead of returning a promise?](Return%20await.md)
 - [ ] What can you do with `for await`the object `request: IncomingMessage`?
-- [ ] [[Async hook|What is `async hook`]]?
+- [ ] [What is `async hook`](Async%20hook)?
 - [ ] What is `npm link`?
 - [ ] What is `npm` `shrinkwrap` file?
 - [ ] Provide best practices for error handling in asynchronous code.
@@ -30,7 +30,7 @@ updated: 2024.07.17 07:37
 - [ ] What is the easiest way to implement the Strategy pattern in JavaScript (and where to use it in a node)?
 - [ ] Give an example of a pattern `Adapter`from the node's built-in libraries (there are several).
 - [ ] What design pattern does `EventEmitter`?
-- [ ] [[eventemitter-vs-readable|How are contracts EventEmitter and Readable?]]
+- [ ] [How are contracts EventEmitter and Readable?](eventemitter-vs-readable.md)
 - [ ] Why do we need the following fields `Error: error.cause, error.code, error.message, error.stack`?
 - [ ] What approaches to logging are there? Their differences, pros and cons.
 - [ ] Where to keep secrets? (api keys, tokens and database passwords)
@@ -54,32 +54,32 @@ updated: 2024.07.17 07:37
 - [ ] Is it possible in Node to deliver an application as a single executable file, how and why?
 - [ ] What are the ways to track asynchronous contexts and are they needed at all?
 - [ ] When and how should I update Node versions in projects?
-- [x] [[ArrayBuffer|What is ArrayBuffer?]]
-- [x] [[undici|What API does it implement nodejs undici?]]
-- [x] [[stateful-vs-stateless|What is the difference between stateful and stateless approaches for Node applications? How to choose?]]
-- [x] [[npm-dependencies|What if you need different versions of npm dependencies in two parts of the same application?]]
-- [x] [[Why is middleware an anti-pattern]]
-- [x] [[What is an AbortController|What is it an AbortController? Provide examples of APIs where it is used.]]
-- [x] [[pros and cons of splitting code into .js and .d.ts files|What are the pros and cons of splitting code into .js and separate .d.ts typings?]]
-- [x] [[node-prefix|Why do I need to add the node: prefix when loading built-ins?]]
-- [x] [[synchronous vs asynchronous io|When can we use synchronous versions of file operations `node:fs` instead of asynchronous ones, and what should we look for when making such a decision?]]
-- [x] [[how-does-a-node-natively-hash-passwords|How does a node natively hash passwords and in what cases are dependencies needed for this?]]
-- [x] [[Singleton in nodejs|How can you create Singleton using a modularity system in a node?]]
-- [x] [[anti-patterns|What anti-patterns (or examples of bad style) of programming for Node can you give?]]
-- [x] [[real-time apps in node|Can we make real-time applications using Node?]]
-- [x] [[real-time apps in node|Can we make real-time applications using Node?]]
-- [x] [[dependency-injection|What is DI (Dependency Injection) and how to implement it on a node?]]
-- [x] [[fat-controller|What is the problem with fat controllers? (with examples on the node)]]
-- [x] [[recursive folder copy|How to copy a folder with attached files and folders using node:fs?]]
-- [x] [[nodejs-weaknesses|What are the weaknesses of Node? What is bad or impossible to write on a node?]]
-- [x] [[LTS|What is Node LTS and what does it give us?]]
-- [x] [[flag---watch|What does the flag do `--watch`?]]
-- [x] [[Axios, Request, Node-fetch|Why we don't need Axios, Request, Node-fetch anymore?]]
+- [x] [What is ArrayBuffer?](ArrayBuffer.md)
+- [x] [What API does it implement nodejs undici?](undici.md)
+- [x] [What is the difference between stateful and stateless approaches for Node applications? How to choose?](stateful-vs-stateless.md)
+- [x] [What if you need different versions of npm dependencies in two parts of the same application?](npm-dependencies.md)
+- [x] [Why is middleware an anti-pattern](Why%20is%20middleware%20an%20anti-pattern.md)
+- [x] [What is it an AbortController? Provide examples of APIs where it is used.](What%20is%20an%20AbortController.md)
+- [x] [What are the pros and cons of splitting code into .js and separate .d.ts typings?](pros%20and%20cons%20of%20splitting%20code%20into%20.js%20and%20.d.ts%20files.md)
+- [x] [Why do I need to add the node: prefix when loading built-ins?](node-prefix.md)
+- [x] [When can we use synchronous versions of file operations `node:fs` instead of asynchronous ones, and what should we look for when making such a decision?](synchronous%20vs%20asynchronous%20io.md)
+- [x] [How does a node natively hash passwords and in what cases are dependencies needed for this?](how-does-a-node-natively-hash-passwords.md)
+- [x] [How can you create Singleton using a modularity system in a node?](singleton-in-nodejs.md)
+- [x] [What anti-patterns (or examples of bad style) of programming for Node can you give?](anti-patterns.md)
+- [x] [Can we make real-time applications using Node?](real-time%20apps%20in%20node.md)
+- [x] [Can we make real-time applications using Node?](real-time%20apps%20in%20node.md)
+- [x] [What is DI (Dependency Injection) and how to implement it on a node?](dependency-injection.md)
+- [x] [What is the problem with fat controllers? (with examples on the node)](fat-controller.md)
+- [x] [How to copy a folder with attached files and folders using node:fs?](recursive%20folder%20copy.md)
+- [x] [What are the weaknesses of Node? What is bad or impossible to write on a node?](nodejs-weaknesses.md)
+- [x] [What is Node LTS and what does it give us?](LTS.md)
+- [x] [What does the flag do `--watch`?](flag---watch.md)
+- [x] [Why we don't need Axios, Request, Node-fetch anymore?](Axios,%20Request,%20Node-fetch.md)
 
 # Asynchronous programming
 
-- [?] [[Node workers under the hood|What is worker threads under the hood of Nodejs]]
-- [!] [[Async iteration protocol|What is Async iteration protocol?]]
+- [?] [What is worker threads under the hood of Nodejs](Node%20workers%20under%20the%20hood)
+- [!] [What is Async iteration protocol?](Async%20iteration%20protocol)
 - [ ] How to detect blocked event loop. How to block even look?
 - [ ] How can we handle a blocked event loop to exit the blocking state from the same process?
 - [ ] How do we handle errors in async code?
@@ -148,40 +148,40 @@ updated: 2024.07.17 07:37
 - [ ] What are the trade-offs between using `Promise` and `async/await`?
 - [ ] What is the difference between simple async programming and the RxJS approach?
 - [ ] What are async collections and how can they improve developer experience?
-- [x] [[async-vs-high-availability|How can we handle async code in a high-availability system?]]
-- [x] [[async-generator|What are async generators and iterators, how do they work, and what are their use cases?]]
-- [x] [[Node workers|What are Worker Threads in Node, and how might we use this technique?]]
-- [x] [[handle-large-responces|How can we efficiently handle asynchronous API requests at the client side that return large amounts of data?]]
-- [x] [[handle-large-responces|How can we efficiently handle API requests at the server side that return large amounts of data asynchronously?]]
-- [x] [[observable|What abstractions implementing the Observable pattern do we have in JavaScript for backend and frontend?]]
-- [x] [[back-pressure|What is back pressure?]]
-- [x] [[creating-streams|What is the difference between creating a Stream with extends vs passing read, write, or transform function to a revealing constructor?]]
-- [x] [[promise.all-errors|How can we handle errors in `Promise.all`?]]
-- [x] [[chaining-asyncs|How can we chain async operations?]]
-- [x] [[async-with-application-restart|How can we handle long-running async operations? (Processes may exit, results may become obsolete, etc.)]]
-- [x] [[how-can-we-ensure-idempotency-in-async-operations|How can we ensure idempotency in async operations and when do we need it?]]
-- [x] [[real-time apps in node|Can we write a real-time application in JavaScript and asynchronous programming?]]
-- [x] [[async-order|How can we ensure the order of async operations? Please suggest cases in which we might experience problems.]]
-- [x] [[observable|What are observables and how can we use them in JavaScript?]]
-- [x] [[async-in-stateful|What are the main problems of handling state in asynchronous code in a stateful application?]]
-- [x] [[async-vs-message-broker|When can we use internal async queues and when do we need external queue systems?]]
-- [x] [[throttling-vs-debouncing|What are throttling and debouncing in the context of asynchronous programming?]]
-- [x] [[promise.allsettled|What is the difference between Promise.all() and Promise.allSettled()?]]
-- [x] [[catch-in-promises|What is the difference between f2 and f3 in the following expression: promiseInstance.then(f1, f2).catch(f3)?]]
-- [x] [[multiple-catch-clauses|When and why might we have multiple catch clauses: promiseInstance.catch(f1).catch(f2).catch(f3)?]]
-- [x] [[micro-and-macro-tasks-order|Solve the micro / macro tasks order question]]
-- [x] [[thenable|Tell us about Thenable contract and its relation to Promise]]
-- [x] [[Event loop blocking|How can we write code to avoid blocking the event loop?]]
-- [x] [[callback-hell|What is callback hell, and how can we avoid it?]]
-- [x] [[catch-capture-async-errors|When does try/catch capture async errors and when does it not?]]
-- [x] [[cancelling-async|How can we cancel async operations?]]
-- [x] [[callback-vs-event-vs-micro-task-vs-task|What is the difference between async contracts: callbacks, events, async/await, promises, etc.?]]
-- [x] [[async-await|How are async contracts (callbacks, events, async/await, promises) related, and is it possible to eliminate older ones?]]
-- [x] [[promise.finally|Why do we have Promise method finally, and what are its use cases?]]
-- [x] [[micro-task-vs-macro-task|Describe micro-tasks and macro-tasks and their relation to the event loop.]]
-- [x] [[promise.race-vs-promise.all-vs-promise.allsettled|Provide use cases for `Promise.race`, `Promise.all`, and `Promise.allSettled`]]
-- [x] [[semaphore-vs-spinlock|How Semaphore is different from Spinlock]]
-- [x] [[race-condition|What is a race condition, and how can we avoid it?]]
+- [x] [How can we handle async code in a high-availability system?](async-vs-high-availability.md)
+- [x] [What are async generators and iterators, how do they work, and what are their use cases?](async-generator.md)
+- [x] [What are Worker Threads in Node, and how might we use this technique?](Node%20workers.md)
+- [x] [How can we efficiently handle asynchronous API requests at the client side that return large amounts of data?](handle-large-responces.md)
+- [x] [How can we efficiently handle API requests at the server side that return large amounts of data asynchronously?](handle-large-responces.md)
+- [x] [What abstractions implementing the Observable pattern do we have in JavaScript for backend and frontend?](observable.md)
+- [x] [What is back pressure?](back-pressure.md)
+- [x] [What is the difference between creating a Stream with extends vs passing read, write, or transform function to a revealing constructor?](creating-streams.md)
+- [x] [How can we handle errors in `Promise.all`?](promise.all-errors.md)
+- [x] [How can we chain async operations?](chaining-asyncs.md)
+- [x] [How can we handle long-running async operations? (Processes may exit, results may become obsolete, etc.)](async-with-application-restart.md)
+- [x] [How can we ensure idempotency in async operations and when do we need it?](how-can-we-ensure-idempotency-in-async-operations.md)
+- [x] [Can we write a real-time application in JavaScript and asynchronous programming?](real-time%20apps%20in%20node.md)
+- [x] [How can we ensure the order of async operations? Please suggest cases in which we might experience problems.](async-order.md)
+- [x] [What are observables and how can we use them in JavaScript?](observable.md)
+- [x] [What are the main problems of handling state in asynchronous code in a stateful application?](async-in-stateful.md)
+- [x] [When can we use internal async queues and when do we need external queue systems?](async-vs-message-broker.md)
+- [x] [What are throttling and debouncing in the context of asynchronous programming?](throttling-vs-debouncing.md)
+- [x] [What is the difference between Promise.all() and Promise.allSettled()?](promise.allsettled.md)
+- [x] [What is the difference between f2 and f3 in the following expression: promiseInstance.then(f1, f2).catch(f3)?](catch-in-promises.md)
+- [x] [When and why might we have multiple catch clauses: promiseInstance.catch(f1).catch(f2).catch(f3)?](multiple-catch-clauses.md)
+- [x] [Solve the micro / macro tasks order question](micro-and-macro-tasks-order.md)
+- [x] [Tell us about Thenable contract and its relation to Promise](thenable.md)
+- [x] [How can we write code to avoid blocking the event loop?](Event%20loop%20blocking.md)
+- [x] [What is callback hell, and how can we avoid it?](callback-hell.md)
+- [x] [When does try/catch capture async errors and when does it not?](catch-capture-async-errors.md)
+- [x] [How can we cancel async operations?](cancelling-async.md)
+- [x] [What is the difference between async contracts: callbacks, events, async/await, promises, etc.?](callback-vs-event-vs-micro-task-vs-task.md)
+- [x] [How are async contracts (callbacks, events, async/await, promises) related, and is it possible to eliminate older ones?](async-await.md)
+- [x] [Why do we have Promise method finally, and what are its use cases?](promise.finally.md)
+- [x] [Describe micro-tasks and macro-tasks and their relation to the event loop.](micro-task-vs-macro-task.md)
+- [x] [Provide use cases for `Promise.race`, `Promise.all`, and `Promise.allSettled`](promise.race-vs-promise.all-vs-promise.allsettled.md)
+- [x] [How Semaphore is different from Spinlock](semaphore-vs-spinlock.md)
+- [x] [What is a race condition, and how can we avoid it?](race-condition.md)
 
 ## For a Node system programmer
 
@@ -230,10 +230,10 @@ updated: 2024.07.17 07:37
 - [ ] How to build a flame graph?
 - [ ] Tell us about ALPN and SNI and their support in the node.
 - [ ] How to implement automatic process reboot using native tools when the code changes?
-- [x] [[module-module|Why do we need a module called a module, namely node:module?]]
+- [x] [Why do we need a module called a module, namely node:module?](module-module.md)
 - [ ] How to work with self-signed [SSL](SSL.md) certificates? And what are the limitations of their use?
 - [ ] Why is there a Web Crypto API in Node and what is the difference with `node:crypto`?
-- [x] [[web-streams|Why does Node have a Web Streams API and what is the difference with node:stream?]]
+- [x] [Why does Node have a Web Streams API and what is the difference with node:stream?](web-streams.md)
 - [ ] What are classes for `Blob`and `File`from `node:buffer`?
 - [ ] What is the difference between the access rights models `module-based`and `process-based`the ?
 - [ ] What and why was deprecated in `node:async_hooks`?
@@ -242,14 +242,14 @@ updated: 2024.07.17 07:37
 - [ ] How to work with dependencies in single executable?
 - [ ] Are you aware of problems with the native test runner in Node?
 - [ ] What new JavaScript features did you get in Node when you upgraded to versions 18 and 20?
-- [x] [[micro-task-vs-macro-task|What is the difference between micro-tasks and macro-tasks?]]
-- [x] [[esm|What is missing in ESM that is (supported) in CJS?]]
-- [x] [[cpu-ram-io-intensive|What is the difference between cpu-intensive, ram-intensive and io-intensive tasks? Give examples.]]
+- [x] [What is the difference between micro-tasks and macro-tasks?](micro-task-vs-macro-task.md)
+- [x] [What is missing in ESM that is (supported) in CJS?](esm.md)
+- [x] [What is the difference between cpu-intensive, ram-intensive and io-intensive tasks? Give examples.](cpu-ram-io-intensive.md)
 
 # Databases
 
-- [ ] [[Prepared statement|What is Prepared statement?]]
-- [x] [[ORM vs ODM|What is ORM and ODM?]]
+- [ ] [What is Prepared statement?](Prepared%20statement)
+- [x] [What is ORM and ODM?](ORM%20vs%20ODM.md)
 
 > [!INFO] See
 > [NodeJS-Interview-Questions](https://github.com/tshemsedinov/NodeJS-Interview-Questions)

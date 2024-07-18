@@ -7,9 +7,9 @@ tags: [note, job-interview, javascript]
 
 # How are async contracts (callbacks, events, async/await, promises) related, and is it possible to eliminate older ones?
 
-Async/await is just a [[syntax sugar]] for [[Promise|promises]]. Not everything is possible with async ie `Promis.all`
+Async/await is just a [syntax sugar](syntax%20sugar) for [promises](Promise.md). Not everything is possible with async ie `Promis.all`
 
-[[Promise|Promises]] on the other hand represent a return value, while callbacks are used for control flow, making it necessary to keep both in certain scenarios.
+[Promises](Promise.md) on the other hand represent a return value, while callbacks are used for control flow, making it necessary to keep both in certain scenarios.
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

@@ -34,5 +34,5 @@ while (iter.hasNext()) {
 However concrete implementations might differ
 
 > [!INFO] See
-> [[iterator protocol|JavaScript Iterator protocol]]
-> [[Software patterns]]
+> [JavaScript Iterator protocol](iterator%20protocol.md)
+> [software-patterns](software-patterns.md)

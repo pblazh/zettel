@@ -5,7 +5,7 @@ updated: 2024.07.17 07:37
 tags: [note, management]
 ---
 
-# N reasons to hate [[Scrum]]
+# N reasons to hate [Scrum](Scrum.md)
 
 1. PO is visiting daily stand-ups
 	People are not feeling safe talking true
@@ -20,10 +20,10 @@ tags: [note, management]
 6. No clear acceptance criteria
 7. Burn-down chart is used for blaming. Comparing delivered story-point to compare team members
 	- Keep burn-down chart to be an internal instrument
-8. [[Agile]] is all about quick feedback loop with a consumer and [[Scrum]] is not pay much attention to that
+8. [Agile](Agile.md) is all about quick feedback loop with a consumer and [Scrum](Scrum.md) is not pay much attention to that
 9. Why do you need a PO when you have a real customer
 
 
 > [!INFO] See
-> [[Management]]
-> [[Agile]]
+> [Management](Management.md)
+> [Agile](Agile.md)

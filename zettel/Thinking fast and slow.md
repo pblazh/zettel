@@ -27,4 +27,4 @@ If doing in parallel some other task which require 2nd system the probability of
 For example forcing yourself to concentrate is voluntary act which involves 2nd system so decision made at that time quite often wrong. It's better to make a pause.
 
 > [!INFO] See
-> [[Self-Improvement]]
+> [Self-Improvement](Self-Improvement.md)

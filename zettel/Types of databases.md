@@ -9,7 +9,7 @@ tags: [note, CS, system-design, database]
 
 To make an informed decision, we will examine the `data types` and `read/write patterns`.
 
-[[Database]]s could be:
+[Database](Database.md)s could be:
 
 ## By query
 
@@ -26,7 +26,7 @@ Non-relational databases are grouped into four categories:
 
 ### Relational
 
-Those usually use [[SQL]] for requests.
+Those usually use [SQL](SQL.md) for requests.
 
 - Do not handle long tail of data well `need some examples`
 - When indexes grow large random access is expensive
@@ -41,20 +41,20 @@ When you usually need to extract data of a single row
 
 ### Column oriented
 
-- [[Column database]]
-- [[Materialised view]]
-- [[Warehouse]]
+- [Column database](Column%20database.md)
+- [Materialised view](Materialised%20view.md)
+- [Warehouse](Warehouse.md)
 
 ### Spatial
 
-[[Quadtree]]
+[Quadtree](Quadtree.md)
 
-[[Spatial database]]
+[Spatial database](Spatial%20database.md)
 
 ## References
 
-[[zettel/System Design Interview]]
+[zettel/System Design Interview](zettel/System%20Design%20Interview.md)
 
 > [!INFO] See
-> [[System Design]]
-> [[Database]]
+> [System Design](System%20Design.md)
+> [Database](Database.md)

@@ -14,9 +14,9 @@ tags: [note, programming, security]
 - TODO CORS (Cross-Origin Resource Sharing),
 - TODO libraries (jQuery, React…)
 
-[[security/frontend_security_memo.org][Crucial security related things to remember when developing a frontend]]
+[security/frontend_security_memo.org][Crucial security related things to remember when developing a frontend](security/frontend_security_memo.org][Crucial%20security%20related%20things%20to%20remember%20when%20developing%20a%20frontend)
 
-[[security/candidates_need_to_know.org][Need-to-know list to test candidates on the frontend dev positions]]
+[security/candidates_need_to_know.org][Need-to-know list to test candidates on the frontend dev positions](security/candidates_need_to_know.org][Need-to-know%20list%20to%20test%20candidates%20on%20the%20frontend%20dev%20positions)
 
 - Testing for DOM based [Cross Site Scripting](XSS.md)
 - Testing for JavaScript Execution

@@ -28,4 +28,4 @@ Na patelni, na maleńkim ogniu, rozpuścić masło. Bułki pokroić w kostkę na
 Nalać gorące piwo do naczyń, dodać do każdej porcji grzanki i wkruszyć twaróg.
 
 > [!INFO] See
-> [[Culinary]]
+> [Culinary](Culinary.md)

@@ -10,4 +10,4 @@ tags: [note, thinking, logical-fallacy]
 When appeal to emotion instead of proving you statement with facts.
 
 > [!INFO] See
-> [[Logical fallacy]]
+> [Logical fallacy](Logical%20fallacy.md)

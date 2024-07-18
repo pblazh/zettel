@@ -7,7 +7,7 @@ tags: [note, citizenship]
 
 # List of documents
 
-- [ ] wniosek [[Formularz wniosku o uznanie za obywatela polskiego.pdf]]
+- [ ] wniosek [Formularz wniosku o uznanie za obywatela polskiego.pdf](Formularz%20wniosku%20o%20uznanie%20za%20obywatela%20polskiego.pdf)
 - [ ] uwierzytelniona kopia wszystkich zapisanych stron paszportu
 - [ ] uwierzytelniona kopia karty pobytu (oryginał do wglądu)
 - [ ] uwierzytelnioną kopię decyzji zezwalającej na pobyt w Polsce
@@ -25,7 +25,7 @@ tags: [note, citizenship]
 - w przypadku pozostawania w związku małżeńskim -
 	- [ ] kopia dokumentu tożsamości małżonka.
 	- [ ] pisemne oświadczenie twojego małżonka o wyrażeniu zgody na udostępnienie kopii ważnego dokumentu tożsamości małżonka na potrzeby postępowania w sprawie nadania tobie obywatelstwa polskiego;
-- [ ] analiza przerw w pobycie [[analiza przerw w pobycie.pdf]]
+- [ ] analiza przerw w pobycie [analiza przerw w pobycie.pdf](analiza%20przerw%20w%20pobycie.pdf)
 
 
 **Dokumenty można składać osobiście:**

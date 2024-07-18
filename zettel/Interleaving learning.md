@@ -7,6 +7,6 @@ tags: [note, self-improvement]
 
 # Interleaving learning
 
-When learning try to use different technics and approaches, even during one session. As when you attack the same problem from the different sides it roots deeper in memory and helps to overcome an [[Einstellung]]
+When learning try to use different technics and approaches, even during one session. As when you attack the same problem from the different sides it roots deeper in memory and helps to overcome an [Einstellung](Einstellung.md)
 
 > [!INFO] See

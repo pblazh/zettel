@@ -9,11 +9,11 @@ tags: [note, project]
 
 ## Introduction
 
-The goal of this epic is to improve the existing [[KYC tab#KYC tab#KYC tab|KYC tab]], which is an important part of a back-office and heavily used by KYC and QC agents, but in a quite bad shape.
+The goal of this epic is to improve the existing [KYC tab](KYC%20tab#KYC%20tab#KYC%20tab), which is an important part of a back-office and heavily used by KYC and QC agents, but in a quite bad shape.
 
 ### Background
 
-[[KYC tab#KYC tab#KYC tab|KYC tab]] is used by KYC an QC agents to analyse the full KYC background of a customer, however they have different goals.
+[KYC tab](KYC%20tab#KYC%20tab#KYC%20tab) is used by KYC an QC agents to analyse the full KYC background of a customer, however they have different goals.
 
 For the KYC agent it is important to be able to get a piece of information missed in the KYC portal, to make a decision is a transaction being processed correct.
 
@@ -42,14 +42,14 @@ The goal of this Epic is to following issues:
 
 ## Design Requirements
 
-- [[KYC tab]] uses a most recent version of UI-kit
-- Element entities has to display data in most informative way depending on [[Element]] and data available
+- [KYC tab](KYC%20tab.md) uses a most recent version of UI-kit
+- Element entities has to display data in most informative way depending on [Element](Element) and data available
 - Every transaction has to be displayed only once. If no, it is to be clear where are different transactions, and there is a duplicate.
 - There has to be a bird eye view on a full history of KYC of a user.
 
 ## Engineering Requirements
 
-- [[KYC tab]] is a micro-frontend and could be deployed independently of the back-office monolith
+- [KYC tab](KYC%20tab.md) is a micro-frontend and could be deployed independently of the back-office monolith
 - It is possible to have an old and a new version simultaneously to do A/B testing
 
 ## Feature Impact Table
@@ -85,4 +85,4 @@ An element is a type of a check KYC transaction is used for ie. Identity, Right 
 
 
 > [!INFO] See
-> [[Projects]]
+> [Projects](Projects)

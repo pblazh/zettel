@@ -12,5 +12,5 @@ Coupling when one part is waiting for another part to complete.
 For example a sync requests to a backend
 
 >[!INFO] See
->[[Code coupling]]
->[[Platform coupling]]
+>[Code coupling](Code%20coupling.md)
+>[Platform coupling](Platform%20coupling.md)

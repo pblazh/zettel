@@ -19,4 +19,4 @@ tags: [note, react, programming, javascript]
 |`findAllBy…`|Throw error|Return array|Return array|Yes|
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

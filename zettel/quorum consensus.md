@@ -26,4 +26,4 @@ Introduce a read and write quorum. Only after successful write on **N** replicas
 | Rq+Wq > N     | system has a strong consistency       |
 
 > [!INFO] See
-> [[System Design]]
+> [System Design](System%20Design.md)

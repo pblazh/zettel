@@ -9,11 +9,11 @@ tags: [note, job-interview, javascript]
 
 **Processes may exit, results may become obsolete, etc**
 
-One way is by utilising [[Write ahead log]] for requested operations to resurrect them after restart. In such case you have to ensure [[Idempotence]] of operations.
+One way is by utilising [Write ahead log](Write%20ahead%20log.md) for requested operations to resurrect them after restart. In such case you have to ensure [Idempotence](Idempotence.md) of operations.
 
-Another way is to spin off a separate [[Process]] for such tasks and use some kind of [[IPC]] to handle data
+Another way is to spin off a separate [Process](Process) for such tasks and use some kind of [IPC](IPC) to handle data
 
-However in real life the best approach is to to store job requests into a [[Database]] or better a [[Message broker]] system like [[RabbitMQ]] and then let a dedicated worker process to pick up and execute these requests asynchronously.
+However in real life the best approach is to to store job requests into a [Database](Database.md) or better a [Message broker](Message%20broker.md) system like [RabbitMQ](RabbitMQ.md) and then let a dedicated worker process to pick up and execute these requests asynchronously.
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

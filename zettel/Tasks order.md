@@ -18,4 +18,4 @@ tags: [note, problem-solving]
 This way you brain continue to work on the hard task in a defuse mode while you doing an easy task
 
 > [!INFO] See
-> [[Self-Improvement]]
+> [Self-Improvement](Self-Improvement.md)

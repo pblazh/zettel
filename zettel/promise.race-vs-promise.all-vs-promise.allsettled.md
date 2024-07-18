@@ -15,6 +15,6 @@ tags: [note, job-interview, javascript]
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)
-> [[Promise]]
-> [[Promise.all]]
-> [[promise.finally]]
+> [Promise](Promise.md)
+> [Promise.all](Promise.all.md)
+> [promise.finally](promise.finally.md)

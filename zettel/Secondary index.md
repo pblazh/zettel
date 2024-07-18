@@ -7,7 +7,7 @@ tags: [note, database]
 
 # Secondary index
 
-[[Database sharding]]
+[Database sharding](Database%20sharding.md)
 
 ## Local index
 
@@ -18,4 +18,4 @@ Index only contains addresses of records stored on that shard. Downside client h
 It contains data for all the shards, but then it has to be updated on every shard on write. Another approach is to have an only copy of it but then you need replication for reliability
 
 > [!INFO] See
-> [[Database]]
+> [Database](Database.md)

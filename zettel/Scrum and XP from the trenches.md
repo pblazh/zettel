@@ -18,7 +18,7 @@ tags: [book]
 
 > Author: Henrik Kniberg
 
-Brief examples of [[SCRUM]]. No theory just FAQ. A bit of usual consultants bullshit.
+Brief examples of [SCRUM](SCRUM.md). No theory just FAQ. A bit of usual consultants bullshit.
 
 ## Defining the sprint length
 
@@ -104,7 +104,7 @@ If you can’t have frank conversations with the product owner about things like
 ---
 
 > [!INFO] See
-> [[Scrum]]
-> [[Essential Scrum]]
-> [[Reading list]]
-> [[Kniberg Henrik]]
+> [Scrum](Scrum.md)
+> [Essential Scrum](Essential%20Scrum.md)
+> [Reading list](Reading%20list.md)
+> [Kniberg Henrik](Kniberg%20Henrik.md)

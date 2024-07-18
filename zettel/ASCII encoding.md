@@ -33,4 +33,4 @@ delete = 1111111
 ```
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

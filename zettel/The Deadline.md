@@ -19,5 +19,5 @@ tags: [book]
 > Author: [Tom DeMarco](DeMarco%20Tom.md)
 
 > [!INFO] See
-> [[Reading list]]
-> [[DeMarco Tom]]
+> [Reading list](Reading%20list.md)
+> [DeMarco Tom](DeMarco%20Tom.md)

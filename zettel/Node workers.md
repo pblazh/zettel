@@ -9,7 +9,7 @@ tags: [note, hint, javascript, nodejs]
 
 # Node workers
 
-Even though technically [[Node workers|worker threads]] are [[Thread|threads]] they do not share common [[javascript]] [[heap]] .
+Even though technically [worker threads](Node%20workers.md) are [threads](Thread) they do not share common [javascript](javascript.md) [heap](heap) .
 
 ```js
 const {
@@ -51,5 +51,5 @@ worker.getEnvironmentData(key)
 ```
 
 > [!INFO] See
-[[Node messaging]]
- [[Hints]]
+[Node messaging](Node%20messaging.md)
+ [Hints](Hints.md)

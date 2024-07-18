@@ -7,7 +7,7 @@ tags: [note, programming, javascript]
 
 # Async iterator
 
-[[Async iterator]] in an object which conforms to the [[Async iterator protocol]].
+[Async iterator](Async%20iterator.md) in an object which conforms to the [Async iterator protocol](Async%20iterator%20protocol.md).
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

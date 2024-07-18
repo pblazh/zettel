@@ -12,4 +12,4 @@ A Class which implement a piece of work to be done. The purpose could be to batc
 Often used in combination with a database. So you could create some business entity and then call a commit method. At that point multiple tables are updated using a transaction mechanism and rolled back in case of error.
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

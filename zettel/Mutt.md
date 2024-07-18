@@ -52,4 +52,4 @@ set query_command="lbdb' '%s'"
 
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

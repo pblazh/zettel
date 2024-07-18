@@ -10,4 +10,4 @@ tags: [note, thinking, logical-fallacy]
 When language double meanings used to misinterpret the truth.
 
 > [!INFO] See
-> [[Logical fallacy]]
+> [Logical fallacy](Logical%20fallacy.md)

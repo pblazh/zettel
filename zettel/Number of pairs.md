@@ -55,4 +55,4 @@ print('\n')
 
 ```
 
-> See [[Coding tasks]]
+> See [Coding tasks](Coding%20tasks.md)

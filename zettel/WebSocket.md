@@ -10,5 +10,5 @@ tags: [programming, javascript]
 WebSocket connections generally work even if a firewall is in place. This is because they use port 80 or 443 which are also used by HTTP/HTTPS connections.
 
 > [!INFO] See
-> [[Programming]]
-> [[JavaScript]]
+> [Programming](Programming.md)
+> [JavaScript](JavaScript.md)

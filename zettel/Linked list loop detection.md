@@ -146,5 +146,5 @@ print('\n')
 ```
 
 > [!INFO] See
-> [[Cracking the coding interview]] 2.8
-> [[Coding tasks]]
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 2.8
+> [Coding tasks](Coding%20tasks.md)

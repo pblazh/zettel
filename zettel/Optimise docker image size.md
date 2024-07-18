@@ -7,11 +7,11 @@ tags: [note, hint, docker, devops]
 
 # Optimise docker image size
 
-To be sure that [[docker]] image contains only needed files detect big files not excluded by `.dockerignore`
+To be sure that [docker](docker.md) image contains only needed files detect big files not excluded by `.dockerignore`
 
 ```sh
 rg -uuu --ignore-file .dockerignore --files --sort path . | xargs ls -lh | awk '{print $5,$9}' | sort -hrk 1 | head -n 20
 ```
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

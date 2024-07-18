@@ -7,9 +7,9 @@ tags: [note]
 
 # Process vs Thread
 
-The main difference [[Thread]] from [[Process]] is that threads share the same memory space, while processes have separate memory spaces.
+The main difference [Thread](Thread) from [Process](Process) is that threads share the same memory space, while processes have separate memory spaces.
 
 >[!INFO]
->Not applicable to the [[Node workers]] as they have a separate [[javascript]] [[heap]]
+>Not applicable to the [Node workers](Node%20workers.md) as they have a separate [javascript](javascript.md) [heap](heap)
 
 > [!INFO] See

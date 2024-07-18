@@ -14,7 +14,7 @@ tags: [article]
 
 > Author: Unknown
 
-![[differential-synchronization.pdf]]
+![](differential-synchronization.pdf)
 
 > [!INFO] See
-> [[Reading list]]
+> [Reading list](Reading%20list.md)

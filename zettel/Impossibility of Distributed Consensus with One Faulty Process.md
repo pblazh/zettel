@@ -12,7 +12,7 @@ tags: [article, CS]
 
 # Impossibility of Distributed Consensus with One Faulty Process
 
-![[Impossibility of Distributed Consensus with One Faulty Process.pdf]]
+![](Impossibility%20of%20Distributed%20Consensus%20with%20One%20Faulty%20Process.pdf)
 
 > [!INFO] See
-> [[Reading list]]
+> [Reading list](Reading%20list.md)

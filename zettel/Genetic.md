@@ -10,4 +10,4 @@ tags: [note, thinking, logical-fallacy]
 If you judge something as good or bad depending where it came from.
 
 > [!INFO] See
-> [[Logical fallacy]]
+> [Logical fallacy](Logical%20fallacy.md)

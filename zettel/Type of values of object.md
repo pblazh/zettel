@@ -19,4 +19,4 @@ type Values = (typeof store)[keyof typeof store]
 ```
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

@@ -19,7 +19,7 @@ tags: [coding-task, array, 1, 2]
 `35, 40, 55`,
 
 > [!HINT]-
-> Consider sorting, binary search, [[Hash table]]
+> Consider sorting, binary search, [Hash table](Hash%20table.md)
 
 # Solution
 
@@ -75,4 +75,4 @@ assert find_common(
 ```
 
 > [!INFO] See
-> [[Coding tasks]]
+> [Coding tasks](Coding%20tasks.md)

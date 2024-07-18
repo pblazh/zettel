@@ -13,4 +13,4 @@ There is some data that
 
 **Dynamically** typed languages works better for a small highly experienced teams with lover distribution of a level of expertise
 
-> See [[Programming]]
+> See [Programming](Programming.md)

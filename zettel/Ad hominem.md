@@ -10,4 +10,4 @@ tags: [note, thinking, logical-fallacy]
 When you believe that the statement is wrong just because a bad person made it.
 
 > [!INFO] See
-> [[Logical fallacy]]
+> [Logical fallacy](Logical%20fallacy.md)

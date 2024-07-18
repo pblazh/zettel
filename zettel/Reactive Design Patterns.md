@@ -16,5 +16,5 @@ tags: [book, CS]
 > Author: [Jamie Allen](Allen%20Jamie.md)
 
 > [!INFO] See
-> [[Reading list]]
-> [[Allen Jamie]]
+> [Reading list](Reading%20list.md)
+> [Allen Jamie](Allen%20Jamie.md)

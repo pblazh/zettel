@@ -323,4 +323,4 @@ Before heating oven, place shallow roasting pan on lowest rack; fill half-full w
 Place foil loosely over cakes after about 1 hour of baking.
 
 > [!INFO] See
-> [[Culinary]]
+> [Culinary](Culinary.md)

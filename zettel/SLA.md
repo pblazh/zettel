@@ -19,4 +19,4 @@ Typically is web application the uptime is used. People say about a number of ni
 - *99.999%* is *5 minutes*
 
 
-> Do not mix with the [[SLO]]
+> Do not mix with the [SLO](SLO.md)

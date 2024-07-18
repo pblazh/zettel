@@ -22,6 +22,6 @@ A file structure used to store database data on a disk.
 - a process in background joins pairs of files keeping them sorted and compact.
 
 > [!INFO] See
-> [[LSM vs B-Tree]]
-> [[Programming]]
-> [[Bigtable. A Distributed Storage System for Structured Data]]
+> [LSM vs B-Tree](LSM%20vs%20B-Tree.md)
+> [Programming](Programming.md)
+> [Bigtable. A Distributed Storage System for Structured Data](Bigtable.%20A%20Distributed%20Storage%20System%20for%20Structured%20Data.md)

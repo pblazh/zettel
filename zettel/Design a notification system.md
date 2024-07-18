@@ -14,6 +14,6 @@ tags: [note, CS, system-design, system-design-task]
 - Log opening messages on user devices to track health
 - Should delivery being guaranteed?
 
-See [[Impossibility of Distributed Consensus with One Faulty Process]]
+See [Impossibility of Distributed Consensus with One Faulty Process](Impossibility%20of%20Distributed%20Consensus%20with%20One%20Faulty%20Process.md)
 
-> See [[System Design]]
+> See [System Design](System%20Design.md)

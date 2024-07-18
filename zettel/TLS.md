@@ -9,7 +9,7 @@ tags: [note]
 
 - **T**ransport **L**ayer **S**ecurity
 
-[[HTTP]] over [[TLS]] also known as [[HTTPS]]
+[HTTP](HTTP) over [TLS](TLS.md) also known as [HTTPS](HTTPS)
 
 ## TLS handshake
 
@@ -47,16 +47,16 @@ end
 	- *client random*: random string of bytes
 - **Server hello**:
 	- *selected cipher*
-	- *[[SSL]] certificate*
+	- *[SSL](SSL.md) certificate*
 	- *server random*: signed random string of bytes
 - **Pre master secret**:
-	- random string of bytes encrypted by [[SSL]] public key
+	- random string of bytes encrypted by [SSL](SSL.md) public key
 - **Session keys**:
 	Created on a client and a server as *client random* + *master random* + *premaster secret*
 - **is ready**:
 	"finished" message encrypted with a session key
 
 > [!INFO] See
-> [[SSL]]
-> [[Diffie-Hellman]]
-> [[Programming]]
+> [SSL](SSL.md)
+> [Diffie-Hellman](Diffie-Hellman)
+> [Programming](Programming.md)

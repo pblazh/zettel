@@ -14,8 +14,8 @@ tags: [article, CS]
 
 > Author: [Jim Weirich](Weirich%20Jim.md)
 
-![[files/coffee.pdf]]
+![](files/coffee.pdf)
 
 > [!INFO] See
 > [[Reading list]
-> [[ Weirich Jim]]
+> [Weirich Jim](Weirich%20Jim.md)

@@ -20,4 +20,4 @@ assert is_rotation("waterbottle", "erbottlewat")
 assert not is_rotation("watterbottle", "milkbottle")
 ```
 
-> [[Cracking the coding interview]] 1.9
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 1.9

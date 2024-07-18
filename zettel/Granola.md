@@ -34,4 +34,4 @@ Combine the oats, wheat germ, oat bran, sunflower seeds, almonds, pecans, and wa
 Bake in the preheated oven until crispy and toasted, about 20 minutes. Stir once halfway through. Cool, then stir in the raisins or cranberries before storing in an airtight container.
 
 > [!INFO] See
-> [[Culinary]]
+> [Culinary](Culinary.md)

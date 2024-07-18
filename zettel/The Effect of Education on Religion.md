@@ -14,7 +14,7 @@ tags: [article]
 
 > Author: Daniel M. Hungerman
 
-![[files/The Effect of Education on Religion.pdf]]
+![](files/The%20Effect%20of%20Education%20on%20Religion.pdf)
 
 > [!INFO] See
-> [[Reading list]]
+> [Reading list](Reading%20list.md)

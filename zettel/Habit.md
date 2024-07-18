@@ -23,4 +23,4 @@ To form a habit there are **three** things needed
 >
 
 > [!INFO] See
-> [[Self-Improvement]]
+> [Self-Improvement](Self-Improvement.md)

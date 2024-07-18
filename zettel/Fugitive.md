@@ -26,4 +26,4 @@ tags: [note, hint, git, vim]
 
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

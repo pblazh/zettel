@@ -9,7 +9,7 @@ tags: [note, javascript, nodejs]
 
 a class in Node.js that allows to listen for events and trigger actions based on those events.
 
-Could be used for the [[Pub-Sub]], or [[Observer pattern]] or [[Mediator pattern]]
+Could be used for the [Pub-Sub](Pub-Sub.md), or [Observer pattern](Observer%20pattern) or [Mediator pattern](Mediator%20pattern)
 
 ```javascript
 const EventEmitter = require('events');
@@ -64,4 +64,4 @@ myEmitter.off('event', listener);
 ```
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

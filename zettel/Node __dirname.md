@@ -17,4 +17,4 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 ```
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

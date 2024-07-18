@@ -42,17 +42,17 @@ Service_2 <|-- UI_2
 
 ## Liskov Substitution Principle
 
-You have to be able to use sub-type whenever a super-type is used. But actually it is much complicated. See method parameters and return types in [[Covariance and contravariance]]
+You have to be able to use sub-type whenever a super-type is used. But actually it is much complicated. See method parameters and return types in [Covariance and contravariance](Covariance%20and%20contravariance.md)
 
 ## Interface Segregation Principle
 
-Interface has to be concise and follow a [[#Single Responsibility Principle]]
+Interface has to be concise and follow a [Single Responsibility Principle](#Single%20Responsibility%20Principle)
 
-Another thing that [[Structural typing]] give a better results here then a nominative typing.
+Another thing that [Structural typing](Structural%20typing) give a better results here then a nominative typing.
 
 ## Dependency Inversion
 
-Classical advice is to use *interfaces* instead of *Classes*. Think about [[Structural typing]]!
+Classical advice is to use *interfaces* instead of *Classes*. Think about [Structural typing](Structural%20typing)!
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

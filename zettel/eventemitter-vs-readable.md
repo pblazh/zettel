@@ -9,4 +9,4 @@ tags: [note, job-interview, javascript]
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)
-> [[Node EventEmitter]]
+> [Node EventEmitter](Node%20EventEmitter.md)

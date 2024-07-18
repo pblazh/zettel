@@ -82,4 +82,4 @@ tags: [note, hint, git]
 - **git bisect reset**
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

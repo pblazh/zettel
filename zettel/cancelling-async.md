@@ -7,7 +7,7 @@ tags: [note, job-interview, javascript]
 
 # How can we cancel async operations?
 
-By using the [[Abort controller]] and [[AbortSignal]] objects.
+By using the [Abort controller](Abort%20controller.md) and [AbortSignal](AbortSignal) objects.
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

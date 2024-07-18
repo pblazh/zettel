@@ -20,7 +20,7 @@ tags: [book]
 Secure by Design teaches developers how to use design to drive security in software development. This book is full of patterns, best practices, and mindsets that you can directly apply to your real world development. You'll also learn to spot weaknesses in legacy code and how to address them.
 
 > [!INFO] See
-> [[Reading list]]
-> [[Deogun Daniel]]
-> [[Johnsson Dan Bergh]]
-> [[Sawano Daniel]]
+> [Reading list](Reading%20list.md)
+> [Deogun Daniel](Deogun%20Daniel.md)
+> [Johnsson Dan Bergh](Johnsson%20Dan%20Bergh.md)
+> [Sawano Daniel](Sawano%20Daniel.md)

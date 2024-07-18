@@ -13,7 +13,7 @@ Critical -- is passive let's check something, "Is it even possible?", etc
 
 In a same way they have an opposite direction and have to be in balance.
 
-PS. I have to improve my [[Creative thinking]] to make in balance with critical
+PS. I have to improve my [Creative thinking](Creative%20thinking.md) to make in balance with critical
 
 > [!INFO] See
-> [[Self-Improvement]]
+> [Self-Improvement](Self-Improvement.md)

@@ -5,9 +5,9 @@ updated: 2024.07.17 07:37
 tags: [note, job-interview, programming]
 ---
 
-# Why is [[middleware]] an anti-pattern? And how to write without it?
+# Why is [middleware](middleware) an anti-pattern? And how to write without it?
 
-- Could cause [[Tight coupling]] as one part of application depends on how work other part
+- Could cause [Tight coupling](Tight%20coupling) as one part of application depends on how work other part
 - Leaking layers of abstraction, as value added to the `request` is visible in unrelated parts of application
 - Deteriorate error handling as next middleware knows nothing about previous middlewares.
 - Obscurity. It's difficult to figure out how those layers of middlewares work together
@@ -15,8 +15,8 @@ tags: [note, job-interview, programming]
 
 Alternatives for the middleware pattern is
 
-- [[dependency-injection]]
-- [[Monad]]s and Pipelines
-- [[Aspect-oriented programming]]
+- [dependency-injection](dependency-injection.md)
+- [Monad](Monad)s and Pipelines
+- [Aspect-oriented programming](Aspect-oriented%20programming)
 
 > [!INFO] See

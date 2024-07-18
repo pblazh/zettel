@@ -14,7 +14,7 @@ tags: [article]
 
 > Author: Jeffrey Dean, Sanjay Ghemawat
 
-![[mapreduce.pdf]]
+![](mapreduce.pdf)
 
 ## Internals
 
@@ -104,4 +104,4 @@ reduced_c -.-> result
 ```
 
 > [!INFO] See
-> [[Reading list]]
+> [Reading list](Reading%20list.md)

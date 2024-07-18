@@ -9,7 +9,7 @@ tags: [note, job-interview, javascript, nodejs, programming]
 
 ESM stands for ECMAScript Modules, which is a standardised way to work with modules in JavaScript.
 
-## What is missing in ESM that is (supported) in [[CJS]]?
+## What is missing in ESM that is (supported) in [CJS](CJS.md)?
 
 Synchronous loading
 

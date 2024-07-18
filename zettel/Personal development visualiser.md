@@ -19,7 +19,7 @@ Like if you doing more exercises you body become bulkier, if learning a french l
 
 Wander if that is possible to make it generic and automatic.
 
-What about a more specific app like [[Study progress visualiser]]
+What about a more specific app like [Study progress visualiser](Study%20progress%20visualiser)
 
 > [!INFO] See
-> [[Ideas]]
+> [Ideas](Ideas.md)

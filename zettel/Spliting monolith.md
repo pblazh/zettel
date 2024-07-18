@@ -11,7 +11,7 @@ Splitting monolith logically and splitting it physically shouldn't necessary be 
 
 Splitting logically intended to facilitate managing and understanding a system.
 
-Splitting physically intended to boost a performance, availability, improve [[Fault-tolerance]], etc
+Splitting physically intended to boost a performance, availability, improve [Fault-tolerance](Fault-tolerance.md), etc
 
 > [!INFO] See
-> [[System Design]]
+> [System Design](System%20Design.md)

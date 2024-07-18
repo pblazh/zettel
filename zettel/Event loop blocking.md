@@ -5,13 +5,13 @@ updated: 2024.07.17 07:37
 tags: [note, job-interview, javascript]
 ---
 
-# How can we write code to avoid blocking the [[Event loop]]?
+# How can we write code to avoid blocking the [Event loop](Event%20loop.md)?
 
-- By using asynchronous functions ie `fs.read` instead off `fs.readSync`. See [[synchronous vs asynchronous io]]
+- By using asynchronous functions ie `fs.read` instead off `fs.readSync`. See [synchronous vs asynchronous io](synchronous%20vs%20asynchronous%20io.md)
 - By utilising setTimeout setImmediate
 - By utilising threads
 
 
 > [!INFO] See
-[[Задачи на собеседованиях. Event loop]]
-[[micro-and-macro-tasks-order]]
+[Задачи на собеседованиях. Event loop](Задачи%20на%20собеседованиях.%20Event%20loop)
+[micro-and-macro-tasks-order](micro-and-macro-tasks-order.md)

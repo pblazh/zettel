@@ -17,10 +17,10 @@ tags: [book, CS]
 
 ## Quotes
 
-- [[Types of databases]]
-- [[Types of scaling]]
+- [Types of databases](Types%20of%20databases.md)
+- [Types of scaling](Types%20of%20scaling.md)
 
 > [!INFO] See
-> [[System Design]]
-> [[Reading list]]
-> [[Xu Alex]]
+> [System Design](System%20Design.md)
+> [Reading list](Reading%20list.md)
+> [Xu Alex](Xu%20Alex.md)

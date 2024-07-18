@@ -89,4 +89,4 @@ assertEquals(Money.dollar(1), result);
 -------------------
 
 > [!INFO] See
-> [[Beck Kent]]
+> [Beck Kent](Beck%20Kent.md)

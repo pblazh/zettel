@@ -21,5 +21,5 @@ print('\n')
 ```
 
 > [!INFO] See
-> [[Cracking the coding interview]] 4.7
-> [[Coding tasks]]
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 4.7
+> [Coding tasks](Coding%20tasks.md)

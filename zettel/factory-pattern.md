@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.12 08:58
-updated: 2024.07.17 07:37
+updated: 2024.07.18 06:11
 tags: [note, CS, pattern, programming]
 ---
 
@@ -53,9 +53,9 @@ firstProduct.operation();
 secondProduct.operation();
 ```
 
-Here `produce` is a [[Factory method pattern]]
+Here `produce` is a [factory-method-pattern](factory-method-pattern.md)
 
-However where [[Factory method pattern]] based on inheritance [[Factory p*attern]] is more about composition as often a concrete factory is used in [[dependency-injection]]
+However where [factory-method-pattern](factory-method-pattern.md) based on inheritance [Factory p*attern](Factory%20p*attern) is more about composition as often a concrete factory is used in [dependency-injection](dependency-injection.md)
 
 > [!INFO] See
-> [[Software patterns]]
+> [software-patterns](software-patterns.md)

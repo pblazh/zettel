@@ -20,4 +20,4 @@ Would like to have a way to track reading progress sync highlights etc.
 Continuation
 
 > [!INFO] See
-> [[Ideas]]
+> [Ideas](Ideas.md)

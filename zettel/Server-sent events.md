@@ -78,12 +78,12 @@ app.listen(PORT, () => {
 });
 ```
 
-### Advantages and Disadvantages of Server-sent events (SSE) if compare with [[WebSocket]]
+### Advantages and Disadvantages of Server-sent events (SSE) if compare with [WebSocket](WebSocket.md)
 
 #### Advantages
 
 - Easier to implement
-- [[https]] by default
+- [https](https) by default
 - Reconnect and retry are implemented out of the box
 
 #### Disadvantages
@@ -93,6 +93,6 @@ app.listen(PORT, () => {
 - Supports a limited number of connections per browser (**six**)
 
 > [!INFO] See
-> [[Web-development]]
-> [[Programming]]
+> [Web-development](Web-development.md)
+> [Programming](Programming.md)
 > [MDN](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events)

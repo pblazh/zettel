@@ -57,4 +57,4 @@ int canCompleteCircuit(int* gas, int gasSize, int* cost, int costSize) {
 ```
 
 > [!INFO] See
-> [[Coding tasks]]
+> [Coding tasks](Coding%20tasks.md)

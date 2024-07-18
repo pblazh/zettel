@@ -25,4 +25,4 @@ tags: [note, culinary]
 Получается такая густая, почти сухая, замазка.
 
 > [!INFO] See
-> [[Culinary]]
+> [Culinary](Culinary.md)

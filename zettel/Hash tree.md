@@ -7,9 +7,9 @@ tags: [note, programming, data-structure, algorithm]
 
 # Hash tree
 
-- # Hash [Tree](Tree.md) [[Data structure]]
+- # Hash [Tree](Tree.md) [Data structure](Data%20structure.md)
 
-  > Another name is [[Merkle tree]]
+  > Another name is [Merkle tree](Merkle%20tree)
 
   Hash [Tree](Tree.md) is a [Tree](Tree.md) where each node contains a hash of its content if it is a leaf or a hash of a sum of hashes of its children
 
@@ -56,4 +56,4 @@ classDiagram
   [Hash tree](https://en.wikipedia.org/wiki/Merkle_tree)
 
   > [!INFO] See
-  > [[Tree]]s
+  > [Tree](Tree.md)s

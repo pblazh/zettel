@@ -8,7 +8,7 @@ tags: [coding-task, sorting, array]
 
 # Quick sort
 
-Implement the quick sort [[Algorithm]]
+Implement the quick sort [Algorithm](Algorithm.md)
 
 ## Solution
 

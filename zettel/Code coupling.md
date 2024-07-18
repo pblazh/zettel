@@ -72,7 +72,7 @@ It means that `A` efferent coupling is 5 as `B` violates the single responsibili
 However it means that `B` afferent coupling is still 1. As if `B` changes it'll break one module `A` which depends on it.
 
 > [!INFO] See
-> [[Platform coupling]]
-> [[Temporal coupling]]
-> [[Spatial coupling]]
-> [[System Design]]
+> [Platform coupling](Platform%20coupling.md)
+> [Temporal coupling](Temporal%20coupling.md)
+> [Spatial coupling](Spatial%20coupling.md)
+> [System Design](System%20Design.md)

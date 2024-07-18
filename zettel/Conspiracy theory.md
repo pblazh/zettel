@@ -14,4 +14,4 @@ People believe into conspiracy theories when they have *not enough information*.
 - etc
 
 > [!INFO] See
-> [[Thoughts]]
+> [Thoughts](Thoughts.md)

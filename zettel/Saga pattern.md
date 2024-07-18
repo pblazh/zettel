@@ -37,13 +37,13 @@ Runner ->> Order: Cancel
 Order ->> Runner: Confirmed
 ```
 
-Rollback transaction has to be [[Idempotence|Idempotent]] as they potentially run multiple times.
+Rollback transaction has to be [Idempotent](Idempotence.md) as they potentially run multiple times.
 
-The whole saga framework could be built in to manners with an [[Orchestration VS Choreography|Orchestrator]] or with a [[Orchestration VS Choreography|Choreography]].
+The whole saga framework could be built in to manners with an [Orchestrator](Orchestration%20VS%20Choreography.md) or with a [Choreography](Orchestration%20VS%20Choreography.md).
 
-An [[Orchestration VS Choreography|Orchestrator]] approach is easier to grasp, but harder to scale.
+An [Orchestrator](Orchestration%20VS%20Choreography.md) approach is easier to grasp, but harder to scale.
 
-A [[Orchestration VS Choreography|Choreography]] with a [[Message broker]] makes it easier to implement [[Saga pattern#^long-runing|long running sagas]],
+A [Choreography](Orchestration%20VS%20Choreography.md) with a [Message broker](Message%20broker.md) makes it easier to implement [long running sagas](Saga%20pattern#^long-runing),
 
 but it is hard do detect when saga stopped.
 
@@ -52,10 +52,10 @@ but it is hard do detect when saga stopped.
 - Nobody consumed a published event
 
 > [!INFO]
-> 1. Theoretically saga could run for ages as it is rather a concept and at any time you can have any parts of it stored in a [[Database]] ^long-runing
+> 1. Theoretically saga could run for ages as it is rather a concept and at any time you can have any parts of it stored in a [Database](Database.md) ^long-runing
 
 > [!INFO] See
-> [[Pub-Sub]]
-> [[Messaging]]
-> [[System Design]]
-> [[Software patterns]]
+> [Pub-Sub](Pub-Sub.md)
+> [Messaging](Messaging.md)
+> [System Design](System%20Design.md)
+> [software-patterns](software-patterns.md)

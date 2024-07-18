@@ -37,4 +37,4 @@ tags: [note, culinary, bakery]
 Густо посыпьте сахарной пудрой, пока штрудель горячий.
 
 > [!INFO] See
-> [[Culinary]]
+> [Culinary](Culinary.md)

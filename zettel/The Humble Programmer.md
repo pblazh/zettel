@@ -96,5 +96,5 @@ Let me conclude. Automatic computers have now been with us for a quarter of a ce
 It has already taught us a few lessons, and the one I have chosen to stress in this talk is the following. **We shall do a much better programming job, provided that we approach the task with a full appreciation of its tremendous difficulty, provided that we stick to modest and elegant programming languages, provided that we respect the intrinsic limitations of the human mind and approach the task as Very Humble Programmers.**
 
 > [!INFO] See
-> [[Reading list]]
-> [[Dijkstra Edsger W.]]
+> [Reading list](Reading%20list.md)
+> [Dijkstra Edsger W.](Dijkstra%20Edsger%20W..md)

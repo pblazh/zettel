@@ -91,5 +91,5 @@ M-1 to M-5 Arrange panes in one of the five preset layouts: even-horizontal, eve
 ```
 
 > [!INFO] See
-> [[Hints]]
-> [[Tmux hints]]
+> [Hints](Hints.md)
+> [Tmux hints](Tmux%20hints.md)

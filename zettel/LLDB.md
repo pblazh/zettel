@@ -15,4 +15,4 @@ tags: [note, hint, C]
 - **print x** - output value of variable *x*
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

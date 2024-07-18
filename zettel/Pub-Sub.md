@@ -14,7 +14,7 @@ One source of truth is applicable to the pub/sub pattern as well. There has to b
 
 - Do not use commands as events. Never publish events like `saveCustomer`. An event is something what happened but not necessarily consumed where a command is telling somebody to do something.
 - Do not construct messages in a way that you need to look into a payload inside to decide where to route that message
-  See [[Event enriching]]
+  See [Event enriching](Event%20enriching.md)
 
 ## DO's
 
@@ -23,4 +23,4 @@ One source of truth is applicable to the pub/sub pattern as well. There has to b
 
 
 > [!INFO] See
-> [[Software patterns]]
+> [software-patterns](software-patterns.md)

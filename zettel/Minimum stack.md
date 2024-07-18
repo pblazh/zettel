@@ -6,7 +6,7 @@ updated: 2024.07.17 07:37
 tags: [coding-task, data-structure]
 ---
 
-# Create a minimum stack [[Data structure]]
+# Create a minimum stack [Data structure](Data%20structure.md)
 
 Create a stack which in addition to pop has `min` which returns a minimum element.
 
@@ -61,5 +61,5 @@ assert out == [
 ```
 
 > [!INFO] See
-> [[Cracking the coding interview]] 3.2
-> [[Coding tasks]]
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 3.2
+> [Coding tasks](Coding%20tasks.md)

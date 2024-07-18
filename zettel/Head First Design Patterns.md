@@ -18,8 +18,8 @@ tags: [book]
 > Author: [Eric Freeman](Freeman%20Eric.md), [Elisabeth Robson](Robson%20Elisabeth.md), [Bert Bates](Bates%20Bert.md), [Kathy Sierra](Sierra%20Kathy.md)
 
 > [!INFO] See
-> [[Reading list]]
-> [[Freeman Eric]]
-> [[Robson Elisabeth]]
-> [[Bates Bert]]
-> [[Sierra Kathy]]
+> [Reading list](Reading%20list.md)
+> [Freeman Eric](Freeman%20Eric.md)
+> [Robson Elisabeth](Robson%20Elisabeth.md)
+> [Bates Bert](Bates%20Bert.md)
+> [Sierra Kathy](Sierra%20Kathy.md)

@@ -7,7 +7,7 @@ tags: [note, system-design, database]
 
 # Warehouse
 
-A separate [[Database]] for [[Types of databases#By purpose#Analitical]]. It is read only and filled occasionally with background jobs.
+A separate [Database](Database.md) for [Types of databases > By purpose > Analitical](Types%20of%20databases#By%20purpose#Analitical). It is read only and filled occasionally with background jobs.
 
 > [!INFO] See
-> [[Database]]
+> [Database](Database.md)

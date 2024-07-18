@@ -19,5 +19,5 @@ tags: [book]
 > Author: [Luca Mezzalira](Mezzalira%20Luca.md)
 
 
-> See [[Reading list]]
-> [[Mezzalira Luca]]
+> See [Reading list](Reading%20list.md)
+> [Mezzalira Luca](Mezzalira%20Luca.md)

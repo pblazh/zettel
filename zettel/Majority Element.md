@@ -29,11 +29,11 @@ assert majority([1, 2, 3, 2, 2, 1, 2]) == 2
 print('Done')
 ```
 
-Time complexity is `$ O(n * log n) $` because of sorting and space complexity depends on the sorting [[Algorithm]]
+Time complexity is `$ O(n * log n) $` because of sorting and space complexity depends on the sorting [Algorithm](Algorithm.md)
 
 ### Smart
 
-Use [[Greedy algorithm]]. Start with the subarray of the first element. It has a majority element by default, then extend subarray by one, if the same element is added the majority remains, but if different elements wore added more then previous majority, it means that subarray has no majority.
+Use [Greedy algorithm](Greedy%20algorithm). Start with the subarray of the first element. It has a majority element by default, then extend subarray by one, if the same element is added the majority remains, but if different elements wore added more then previous majority, it means that subarray has no majority.
 
 At this step we could ignore the subarray as even if there was a final majority element in this subarray it is still a majority in the rest of it.
 
@@ -83,4 +83,4 @@ print('Done')
 ```
 
 > [!INFO] See
-> [[Coding tasks]]
+> [Coding tasks](Coding%20tasks.md)

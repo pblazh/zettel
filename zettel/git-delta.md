@@ -7,8 +7,8 @@ tags: [note, tools, git]
 
 # git-delta
 
-Better console diff for [[git]]
+Better console diff for [git](git.md)
 
 > [!INFO] See
-> [[Tools]]
+> [Tools](Tools.md)
 <https://github.com/dandavison/delta?tab=readme-ov-file>

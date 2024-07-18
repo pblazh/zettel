@@ -7,9 +7,9 @@ tags: [note, system-design]
 
 # RabbitMQ vs Kafka
 
-Both are popular [[Message broker]]s
+Both are popular [Message broker](Message%20broker.md)s
 
-## [[RabbitMQ]]
+## [RabbitMQ](RabbitMQ.md)
 
 - lightweight
 - easier
@@ -19,5 +19,5 @@ Both are popular [[Message broker]]s
 ## Kafka
 
 - more performant
-- support higher throughput. [[Latency Vs Throughput]]
+- support higher throughput. [Latency Vs Throughput](Latency%20Vs%20Throughput.md)
 - possible bigger size of a message

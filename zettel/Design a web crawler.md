@@ -34,4 +34,4 @@ Some component which getting the url compute its priority. Might have an inner s
 
 
 > [!INFO] See
-> [[System Design]]
+> [System Design](System%20Design.md)

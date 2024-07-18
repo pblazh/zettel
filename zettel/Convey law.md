@@ -13,5 +13,5 @@ According to Convey's law the architecture of software project mimics the struct
 > Instead structure the organisation according to the desired architecture
 
 > [!INFO] See
-> [[Management]]
-> [[Agile]]
+> [Management](Management.md)
+> [Agile](Agile.md)

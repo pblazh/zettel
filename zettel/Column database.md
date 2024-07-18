@@ -10,4 +10,4 @@ tags: [note, system-design, database]
 When you need to extract data of single column for analysis. Because column data is stored nearby on a disk it is faster to read and better compressed.
 
 > [!INFO] See
-> [[Database]]
+> [Database](Database.md)

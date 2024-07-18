@@ -11,9 +11,9 @@ tags: [note]
 
 - Ensure you start and finish your projects in a
 consistent way, making use of past work.
-- Do [[Premortem]]
-- Do [[Preflight checklist]]
-- Do [[Postmortem]]
+- Do [Premortem](Premortem.md)
+- Do [Preflight checklist](Preflight%20checklist)
+- Do [Postmortem](Postmortem.md)
 
 > [!INFO] See
-> [[Product VS Project]]
+> [Product VS Project](Product%20VS%20Project.md)

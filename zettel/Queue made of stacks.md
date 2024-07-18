@@ -46,4 +46,4 @@ assert q.dequeue() == 3
 print("success\n")
 ```
 
-> [[Cracking the coding interview]] 3.4
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 3.4

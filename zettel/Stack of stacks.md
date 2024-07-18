@@ -50,4 +50,4 @@ assert s.pop() == 0
 print("done\n")
 ```
 
-> [[Cracking the coding interview]] 3.3
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 3.3

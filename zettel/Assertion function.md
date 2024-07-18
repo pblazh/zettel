@@ -7,7 +7,7 @@ tags: [note, programming, typescript, snippet]
 
 # Assertion function
 
-The variant of a [[Type guard]]
+The variant of a [Type guard](Type%20guard.md)
 
 ```typeScript
 let unknownValue: unknown
@@ -24,4 +24,4 @@ unknownValue.toFixed()
 ```
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

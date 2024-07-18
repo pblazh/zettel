@@ -22,4 +22,4 @@ button.onClick = nullObjet
 ```
 
 > [!INFO] See
-> [[Software patterns]]
+> [software-patterns](software-patterns.md)

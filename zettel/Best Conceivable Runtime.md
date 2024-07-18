@@ -11,7 +11,7 @@ The time needed to conceive all the input. **Best Case runtime** could never be 
 
 For example if you have a task calculate squares of all numbers is in array.
 
-**Best Conceivable runtime** is `O(n)` as you have to touch every number in an array. So the complexity of the [[Algorithm]] couldn't be less than `O(n)`
+**Best Conceivable runtime** is `O(n)` as you have to touch every number in an array. So the complexity of the [Algorithm](Algorithm.md) couldn't be less than `O(n)`
 
 > [!INFO] See
-> [[Big O]]
+> [Big O](Big%20O.md)

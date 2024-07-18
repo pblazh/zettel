@@ -37,4 +37,4 @@ If you think about **DRY** as do not repeat logic (not code) then **WET** sounds
 > (C) [Vernon Vaughn](Vaughn%20Vernon.md)
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

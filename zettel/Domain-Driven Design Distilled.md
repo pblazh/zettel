@@ -17,7 +17,7 @@ tags: [book, CS]
 
 ## Quotes
 
-[[highlights/Domain-Driven Design Distilled]]
+[highlights/Domain-Driven Design Distilled](highlights/Domain-Driven%20Design%20Distilled.md)
 
 > [!INFO] See
-> [[Reading list]]
+> [Reading list](Reading%20list.md)

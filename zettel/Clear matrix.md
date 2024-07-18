@@ -8,7 +8,7 @@ tags: [coding-task, array]
 
 # Clear matrix
 
-[[Rotate matrix]] in place.
+[Rotate matrix](Rotate%20matrix.md) in place.
 
 ## Example
 
@@ -37,5 +37,5 @@ print("\n")
 ```
 
 > [!INFO] See
-> [[Cracking the coding interview]] 1.8
-> [[Coding tasks]]
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 1.8
+> [Coding tasks](Coding%20tasks.md)

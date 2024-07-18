@@ -7,7 +7,7 @@ tags: [note, system-design]
 
 # Concurrent write
 
-A situation when data is [[Concurrency|concurrently]] sent on multiple replicas.
+A situation when data is [concurrently](Concurrency.md) sent on multiple replicas.
 
 ```mermaid
 sequenceDiagram
@@ -25,4 +25,4 @@ Client_2 -->> DB_1 : Record N2
 Here on the **database N1** the **record N2** overwrites record N1 where on **database N2** the **record N1** win
 
 > [!INFO] See
-[[Multileader replication]]
+[Multileader replication](Multileader%20replication.md)

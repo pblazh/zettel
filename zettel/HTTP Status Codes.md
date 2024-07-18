@@ -35,5 +35,5 @@ tags: [note, programming, network]
 
 
 > [!INFO] See
-> [[HTTP]]
-> [[Programming]]
+> [HTTP](HTTP)
+> [Programming](Programming.md)

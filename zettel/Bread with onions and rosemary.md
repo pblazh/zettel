@@ -64,4 +64,4 @@ A spoonful of butter, a spoonful of olive oil. Fry the onion until golden, then 
 	- knead better
 
 > [!INFO] See
-> [[Culinary]]
+> [Culinary](Culinary.md)

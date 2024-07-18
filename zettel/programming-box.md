@@ -7,7 +7,7 @@ tags: [note, todo]
 
 # Programming box
 
-- [ ] compare [[SQL Schema Designers]]
+- [ ] compare [SQL Schema Designers](SQL%20Schema%20Designers.md)
 - [ ] **infer** in TypeScript
 - [ ] learn a heap data structure
 - [ ] Vim Quick Fix list
@@ -21,14 +21,14 @@ tags: [note, todo]
 - [ ] [PostgreSQL Exercises](https://pgexercises.com/)
 - [ ] [Learn MongoDB](https://learn.mongodb.com/)
 - [x] improve the Revolut job interview task
-- [ ] [[MVC#MVVM-C]] [[MVC#VIPER]]
+- [ ] [MVC > MVVM-C](MVC#MVVM-C) [MVC > VIPER](MVC#VIPER)
 - [ ] code memoize with multiple arguments, with weakMap
 	- weakMap?
 	- [Tree](Tree.md)?
 - [ ] [Confusing (ts) Type ... is not assignable to type (2322)](https://stackoverflow.com/questions/54610445/confusing-ts-type-is-not-assignable-to-type-2322-errors-inside-constra)
-- [ ] [[REST vs RPC]]
+- [ ] [REST vs RPC](REST%20vs%20RPC.md)
 - [ ] [design-a-rate-limiter](https://medium.com/geekculture/system-design-design-a-rate-limiter-81d200c9d392)
-- [ ] Review [[Job requirements]]
+- [ ] Review [Job requirements](Job%20requirements.md)
 - [ ] Describe four pillars of OOP
 - [ ] Solve Hirsch index programming task for a stream
 - [ ] Write four python implementations of the singleton pattern
@@ -38,9 +38,9 @@ tags: [note, todo]
 	- …
 - [ ] [Python Basics](https://github.com/learning-zone/python-basics)
 - [ ] [Why doesn't TypeScript properly type Object.keys?](https://alexharri.com/blog/typescript-structural-typing)
-- [ ] [[Levenstain distance]]
-- [ ] [[Diffie-Hellman algorithm]]
-- [ ] Read [[System design by ByteByteGo.pdf]]
+- [ ] [Levenstain distance](Levenstain%20distance.md)
+- [ ] [Diffie-Hellman algorithm](Diffie-Hellman%20algorithm)
+- [ ] Read [System design by ByteByteGo.pdf](System%20design%20by%20ByteByteGo.pdf)
 - [ ] [Bytebytego on Twitter](https://twitter.com/bytebytego/status/1685164186681413632?t=O2ZYvWZh71wbqy4jWwIF7Q&s=19)
 - [ ] [Blind 75 LeetCode Questions - LeetCode Discuss](https://leetcode.com/discuss/general-discussion/460599/blind-75-leetcode-questions)
 - [ ] [NeetCode.io](https://neetcode.io/)
@@ -56,8 +56,8 @@ tags: [note, todo]
 
 # Archived
 
-- [x] Branding types in TypeScript [completion:: 2023-08-27] 🔒 [[2023-11-15]] 🕸️ Programming box
-- [x] [[Multi-version concurrency control]] aka MVCC [completion:: 2023-10-09] 🔒 [[2023-11-15]] 🕸️ Programming box
-- [x] Write about [[SOLID]] 🔒 [[2023-11-15]] 🕸️ Programming box
-- [x] [Open / Close principle](https://www.youtube.com/watch?v=mD9uNzM1FA4) [completion:: 2023-08-09] 🔒 [[2023-11-15]] 🕸️ Programming box
-- [x] code debounce 🔒 [[2023-11-15]] 🕸️ Programming box
+- [x] Branding types in TypeScript [completion:: 2023-08-27] 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box
+- [x] [Multi-version concurrency control](Multi-version%20concurrency%20control.md) aka MVCC [completion:: 2023-10-09] 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box
+- [x] Write about [SOLID](SOLID.md) 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box
+- [x] [Open / Close principle](https://www.youtube.com/watch?v=mD9uNzM1FA4) [completion:: 2023-08-09] 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box
+- [x] code debounce 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box

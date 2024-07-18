@@ -8,7 +8,7 @@ tags: [coding-task, array]
 
 # Unroll a binary search tree
 
-Given a [[Tree#Binary search tree]] built by traversing an array from left to right and inserting nodes return all possible arrays that could have led to this [Tree](Tree.md).
+Given a [Tree > Binary search tree](Tree#Binary%20search%20tree) built by traversing an array from left to right and inserting nodes return all possible arrays that could have led to this [Tree](Tree.md).
 
 ## Solution
 
@@ -21,5 +21,5 @@ print('\n')
 ```
 
 > [!INFO] See
-> [[Cracking the coding interview]] 4.9
-> [[Coding tasks]]
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 4.9
+> [Coding tasks](Coding%20tasks.md)

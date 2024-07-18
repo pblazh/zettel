@@ -19,7 +19,7 @@ Buffer messages
 
 Connect a specific exchange to a specific queues
 
-![[Excalidraw/RabbitMQ.excalidraw]]
+![](Excalidraw/RabbitMQ.excalidraw)
 
 - **Direct** exchange send all messages to an exact queue
 - **Topic** exchange send to queues based on topic, where `a.*.c` means `a.ANYTHING.c` and `a.#.c` means `a.anything.something.another.c`
@@ -46,7 +46,7 @@ channel.consume(queue, (msg) => console.log(msg.content.toString()))
 
 ## Workers
 
-One common queue and multiple workers consuming tasks. If prefetched is not set, by default RabbitMQ uses [[Round-robin scheduling|round-robin]] which only works if all the tasks processed by the same time
+One common queue and multiple workers consuming tasks. If prefetched is not set, by default RabbitMQ uses [round-robin](Round-robin%20scheduling.md) which only works if all the tasks processed by the same time
 
 ```JavaScript
 import amqplib from 'amqplib'
@@ -80,7 +80,7 @@ channel.consume(
 
 Subscribe only on some messages
 
-![[FilteredDirectExchangeRabbitMQ.excalidraw]]
+![](FilteredDirectExchangeRabbitMQ.excalidraw)
 
 ```JavaScript
 import amqplib from 'amqplib'
@@ -148,9 +148,9 @@ channel.consume(queue, (msg) => console.log(msg.conteng.toString()))
 
 # Request-Replay
 
-A way to handle [[RPC]] flow. The idea is to have two queues send a request to one and get a response from another.
+A way to handle [RPC](RPC.md) flow. The idea is to have two queues send a request to one and get a response from another.
 
-![[RabbitMQ_RPC.excalidraw]]
+![](RabbitMQ_RPC.excalidraw)
 
 ```JavaScript
 import amqplib from 'amqplib'

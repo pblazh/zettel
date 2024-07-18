@@ -14,10 +14,10 @@ tags: [article]
 
 > Author: [Darij Grinberg](Grinberg%20Darij.md)
 
-![[An introduction to graph theory.pdf]]
+![](An%20introduction%20to%20graph%20theory.pdf)
 
 Content
 
 > [!INFO] See
-> [[Reading list]]
-> [[Grinberg Darij]]
+> [Reading list](Reading%20list.md)
+> [Grinberg Darij](Grinberg%20Darij.md)

@@ -7,11 +7,11 @@ tags: [note, programming]
 
 # Serialisation
 
-The process when you convert data stored in [[RAM]] to be able to write it on a disk as a series of bytes.
+The process when you convert data stored in [RAM](RAM) to be able to write it on a disk as a series of bytes.
 
 ## Language provided
 
-like *pickle* module in [[Python]] have a lot of disadvantages:
+like *pickle* module in [Python](Python) have a lot of disadvantages:
 
 - tied to a specific language
 - unsecure
@@ -19,9 +19,9 @@ like *pickle* module in [[Python]] have a lot of disadvantages:
 
 ## Alternatives
 
-- [[XML]]
-- [[JSON]]
+- [XML](XML)
+- [JSON](JSON)
 - etc
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

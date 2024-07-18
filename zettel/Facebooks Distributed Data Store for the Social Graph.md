@@ -12,7 +12,7 @@ tags: [article]
 
 # Facebooks Distributed Data Store for the Social Graph
 
-![[tao-facebook-distributed-datastore.pdf]]
+![](tao-facebook-distributed-datastore.pdf)
 
 > [!INFO] See
-> [[Reading list]]
+> [Reading list](Reading%20list.md)

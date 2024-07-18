@@ -15,4 +15,4 @@ Make an application to create and materialise a nice looking genealogical [Tree]
 - The existing ones are not visually appealing
 
 > [!INFO] See
-> [[Ideas]]
+> [Ideas](Ideas.md)

@@ -43,4 +43,4 @@ const john:Person = new Builder()
 ```
 
 > [!INFO] See
-> [[Software patterns]]
+> [software-patterns](software-patterns.md)

@@ -17,7 +17,7 @@ tags: [note, system-design, system-design-task]
 - On the server
 	- Coupled
 
-## [[Algorithm]]s
+## [Algorithm](Algorithm.md)s
 
 - **Token bucket**
 >	To a bucket tokens are are added at some rate
@@ -43,5 +43,5 @@ tags: [note, system-design, system-design-task]
 
 
 > [!INFO] See
-> [[Rate limiter implementation]]
-> [[System Design]]
+> [Rate limiter implementation](Rate%20limiter%20implementation.md)
+> [System Design](System%20Design.md)

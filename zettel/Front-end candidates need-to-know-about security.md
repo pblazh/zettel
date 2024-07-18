@@ -95,7 +95,7 @@ tags: [note, security, programming]
   *Referrer-Policy* governs which referrer information should be included in
   the request.
 
-#### [[CORS]]
+#### [CORS](CORS)
 
    is a mechanism that uses additional HTTP headers to let a user agent gain
 
@@ -121,8 +121,8 @@ tags: [note, security, programming]
 
   forbiden but one method with one method but open with another.
 
-- [[XSS]]
-- [[CSRF]]
+- [XSS](XSS.md)
+- [CSRF](CSRF.md)
 
   Is an attack that forces an end user to execute unwanted actions on a
 
@@ -159,4 +159,4 @@ tags: [note, security, programming]
 [fn:6] [Cross-Site Request Forgery](CSRF.md)
 
 > [!INFO] See
-> [[Web security topics]]
+> [Web security topics](Web%20security%20topics.md)

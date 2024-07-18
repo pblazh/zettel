@@ -27,4 +27,4 @@ Shape the batter into small pancakes with oiled hands. Dust with flour.
 Fry them in a pan until golden brown on both sides.
 
 > [!INFO] See
-> [[Culinary]]
+> [Culinary](Culinary.md)

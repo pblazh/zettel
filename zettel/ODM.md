@@ -9,7 +9,7 @@ tags: [note]
 
 # Object Document Mapper
 
-- [[Mongoose]]
+- [Mongoose](Mongoose)
 
 > [!INFO] See
-> [[ORM vs ODM]]
+> [ORM vs ODM](ORM%20vs%20ODM.md)

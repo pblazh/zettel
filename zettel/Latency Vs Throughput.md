@@ -14,4 +14,4 @@ tags: [note, CS, system-design]
 Quite often those things are connected but they are not the same
 
 > [!INFO] See
-> [[System Design]]
+> [System Design](System%20Design.md)

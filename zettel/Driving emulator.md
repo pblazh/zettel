@@ -18,4 +18,4 @@ Driving emulator application to practice road situations using google maps.
 Continuation
 
 > [!INFO] See
-> [[Ideas]]
+> [Ideas](Ideas.md)

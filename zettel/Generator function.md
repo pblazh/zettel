@@ -7,7 +7,7 @@ tags: [note, programming, javascript]
 
 # Generator function
 
-Generator function returns a Generator object which conforms to both the [[Iterable protocol]] and the [[Iterator protocol]].
+Generator function returns a Generator object which conforms to both the [Iterable protocol](Iterable%20protocol.md) and the [Iterator protocol](Iterator%20protocol.md).
 
 ```javaScript
 function* letters() {

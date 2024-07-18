@@ -9,9 +9,9 @@ tags: [programming, quote]
 
 In theory there is no difference between theory and practice but in practice it is.
 
-(C) [[Dahan Udi]]
+(C) [Dahan Udi](Dahan%20Udi.md)
 
 ## References
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

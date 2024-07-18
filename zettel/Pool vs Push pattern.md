@@ -22,4 +22,4 @@ while(true){
 }
 ```
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

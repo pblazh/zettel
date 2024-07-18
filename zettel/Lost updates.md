@@ -34,7 +34,7 @@ To prevent this:
 update account set val=val+50 where key=6;
 ```
 
-- [[SQL Explicit lock]]
+- [SQL Explicit lock](SQL%20Explicit%20lock.md)
 - `compare and set` operation
 
 ```SQL
@@ -43,9 +43,9 @@ update account set val=550 where key=6 AND value = 500;
 SELECT value FROM account WHERE key=6 AND value = 550;
 ```
 
-- [[Versioning clock]]
+- [Versioning clock](Versioning%20clock.md)
 
 
 
 > [!INFO] See
-> [[Database]]
+> [Database](Database.md)

@@ -9,8 +9,8 @@ tags: [note, thought, management]
 
 The bigger your team the more important you are in a company. Every manager's goal is not to build a product but build an empire.
 
-Compare with [[Scrum]] where you have no managers at all.
+Compare with [Scrum](Scrum.md) where you have no managers at all.
 
 > [!INFO] See
-> [[Management]]
-> [[Thoughts]]
+> [Management](Management.md)
+> [Thoughts](Thoughts.md)

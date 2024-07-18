@@ -77,4 +77,4 @@ assert to_str(add(one, two)) == ('->'.join(list(str(716 + 592))) + '->')
 print("\n")
 ```
 
-> [[Cracking the coding interview]] 2.5
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 2.5

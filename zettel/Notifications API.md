@@ -31,5 +31,5 @@ function notifyMe() {
 ```
 
 > [!INFO] See
-> [[Web-development]]
+> [Web-development](Web-development.md)
 > [MDN](https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API)

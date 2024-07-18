@@ -28,5 +28,5 @@ Safely automate your testing process to save time and money
 Spot which tests need refactoring, and which need to be deleted entirely
 
 > [!INFO] See
-> [[Reading list]]
-> [[Khorikov Vladimir]]
+> [Reading list](Reading%20list.md)
+> [Khorikov Vladimir](Khorikov%20Vladimir.md)

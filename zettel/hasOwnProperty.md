@@ -37,4 +37,4 @@ try{
 ```
 
 > [!INFO] See
-> [[JavaScript]]
+> [JavaScript](JavaScript.md)

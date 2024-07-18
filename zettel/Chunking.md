@@ -15,7 +15,7 @@ Chunking helps to overcome a limited amount of working memory by replacing multi
 
 Then you repeat the process to join smaller chunks into bigger chunks, so basically it is bottom up approach in learning.
 
-Do not forget to combine it with top-down approach to understand how to join those chunks together. Apply [[Powers of Ten exercise]]
+Do not forget to combine it with top-down approach to understand how to join those chunks together. Apply [Powers of Ten exercise](Powers%20of%20Ten%20exercise.md)
 
 Basically any process should start from the top-down analysis first
 

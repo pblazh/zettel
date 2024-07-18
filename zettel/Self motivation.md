@@ -14,4 +14,4 @@ Bad news and scaring works badly on motivation. Instead
 - Monitoring progresss
 
 > [!INFO] See
-> [[Self-Improvement]]
+> [Self-Improvement](Self-Improvement.md)

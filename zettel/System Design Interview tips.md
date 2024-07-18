@@ -15,19 +15,19 @@ tags: [note, system-design]
 
 ## Plan
 
-Instead of jumping immediately into designing plan the process itself. Like: I have to plan client part for a buyer, client part for a seller, API, [[Database]] etc.
+Instead of jumping immediately into designing plan the process itself. Like: I have to plan client part for a buyer, client part for a seller, API, [Database](Database.md) etc.
 
 Write it down to **not forget** about some important part later.
 
 ## Estimate
 
-- Is it **possible** to make that thing. For example: You're planing to store cache in [[RAM]], calculate if you data can fit it.
-- Is it **worth** it. Your planing to do [[Database sharding]]. Calculate if you can not put everything on one computer first.
+- Is it **possible** to make that thing. For example: You're planing to store cache in [RAM](RAM), calculate if you data can fit it.
+- Is it **worth** it. Your planing to do [Database sharding](Database%20sharding.md). Calculate if you can not put everything on one computer first.
 - **Simplify** Use international system 1000 bytes = 1 kB. Round up all the values, ie:
 	- Item profile --> 1kB
 	- Thumbnail --> 1mB
 	- …
-- Remember about [[Order of magnitude]] of [[Latency of computer operations]]
+- Remember about [Order of magnitude](Order%20of%20magnitude.md) of [Latency of computer operations](Latency%20of%20computer%20operations.md)
 
 ## Talk
 
@@ -39,11 +39,11 @@ Write it down to **not forget** about some important part later.
 
 Draw **professionally**, make it **easy to understand**
 
-- [[BPMN]]
-- [[UML]]
+- [BPMN](BPMN)
+- [UML](UML)
 
 Always have a notebook to write things down
 
 > [!INFO] See
-> [[System Design]]
-> [[board/System Design Interview|System Design Interview board]]
+> [System Design](System%20Design.md)
+> [System Design Interview board](board/System%20Design%20Interview.md)

@@ -76,7 +76,7 @@ tags: [note, job-interview]
   - [x] Kebab case
   - [x] Trailing commas
   - [x] Return early
-  - [x] [[Fail-fast|Circuit Breaker pattern]]
+  - [x] [Circuit Breaker pattern](Fail-fast)
 
 ### Types
 
@@ -92,7 +92,7 @@ tags: [note, job-interview]
   - [x] Structural typing
   - [x] Explicit typing
   - [x] Type inference
-  - [x] [[Covariance and contravariance]]
+  - [x] [Covariance and contravariance](Covariance%20and%20contravariance.md)
 
 ### Functions
 
@@ -153,13 +153,13 @@ tags: [note, job-interview]
 
   - [x] DNS
   - [x] CDN
-  - [x] [[CORS]]
+  - [x] [CORS](CORS)
   - [x] IPv4
   - [x] IPv6
   - [x] NAT
-  - [ ] [[URL]]
-  - [ ] [[URN]]
-  - [ ] [[URI]]
+  - [ ] [URL](URL)
+  - [ ] [URN](URN)
+  - [ ] [URI](URI)
 
 ### Process and tools
 
@@ -195,8 +195,8 @@ tags: [note, job-interview]
 ### Antipatterns
 
   - [x] Magic numbers
-  - [x] [[Hardcoding]]
-  - [x] [[softcoding]]
+  - [x] [Hardcoding](Hardcoding)
+  - [x] [softcoding](softcoding.md)
   - [x] Cryptic code
   - [ ] Improbability factor
   - [x] Accidental complexity
@@ -341,31 +341,31 @@ tags: [note, job-interview]
 
 ### Patterns
 
-  - [ ] [[Abstract Factory pattern]]
-  - [ ] [[Active object pattern]]
-  - [ ] [[Adapter pattern]]
-  - [ ] [[Bridge pattern]]
-  - [ ] [[Builder pattern]]
-  - [ ] [[Chain of Responsibility pattern]]
-  - [ ] [[Command pattern]]
-  - [ ] [[Composite pattern]]
-  - [ ] [[Decorator pattern]]
-  - [ ] [[Delegation pattern]]
-  - [ ] [[Facade pattern]]
-  - [ ] [[Factory method pattern]]
-  - [ ] [[Flyweight pattern]]
-  - [ ] [[Iterator pattern]]
-  - [ ] [[Mediator pattern]]
-  - [ ] [[Memento pattern]]
-  - [ ] [[Observer pattern]]
-  - [ ] [[Prototype pattern]]
-  - [ ] [[Proxy pattern]]
-  - [ ] [[Reactor pattern]]
-  - [ ] [[State pattern]]
-  - [ ] [[Strategy pattern]]
-  - [ ] [[Template Method pattern]]
-  - [ ] [[Visitor pattern]]
-  - [ ] [[Singleton pattern]]]]
+  - [ ] [Abstract Factory pattern](Abstract%20Factory%20pattern)
+  - [ ] [Active object pattern](Active%20object%20pattern)
+  - [ ] [Adapter pattern](Adapter%20pattern.md)
+  - [ ] [Bridge pattern](Bridge%20pattern)
+  - [ ] [builder-pattern](builder-pattern.md)
+  - [ ] [Chain of Responsibility pattern](Chain%20of%20Responsibility%20pattern)
+  - [ ] [Command pattern](Command%20pattern.md)
+  - [ ] [Composite pattern](Composite%20pattern.md)
+  - [ ] [Decorator pattern](Decorator%20pattern.md)
+  - [ ] [Delegation pattern](Delegation%20pattern)
+  - [ ] [Facade pattern](Facade%20pattern.md)
+  - [ ] [factory-method-pattern](factory-method-pattern.md)
+  - [ ] [Flyweight pattern](Flyweight%20pattern)
+  - [ ] [Iterator pattern](Iterator%20pattern.md)
+  - [ ] [Mediator pattern](Mediator%20pattern)
+  - [ ] [Memento pattern](Memento%20pattern)
+  - [ ] [Observer pattern](Observer%20pattern)
+  - [ ] [Prototype pattern](Prototype%20pattern)
+  - [ ] [Proxy pattern](Proxy%20pattern)
+  - [ ] [Reactor pattern](Reactor%20pattern)
+  - [ ] [State pattern](State%20pattern.md)
+  - [ ] [Strategy pattern](Strategy%20pattern.md)
+  - [ ] [Template Method pattern](Template%20Method%20pattern.md)
+  - [ ] [Visitor pattern](Visitor%20pattern)
+  - [ ] [singleton-pattern](singleton-pattern.md)]]
 
 ## Architecture
 
@@ -392,7 +392,7 @@ tags: [note, job-interview]
 - [x] Quality
 - [x] Availability
 - [x] Flexibility
-- [x] [[Law of Demeter]]
+- [x] [Law of Demeter](Law%20of%20Demeter.md)
 
 ### Application architecture
 
@@ -407,7 +407,7 @@ tags: [note, job-interview]
 - [x] Dependency injection (DI)
 - [x] Clean architecture
 - [x] Domain-driven design (DDD)
-- [ ] [[Pub-Sub]]
+- [ ] [Pub-Sub](Pub-Sub.md)
 - [x] Message brocker
 - [ ] Agent
 - [x] Service locator
@@ -450,8 +450,8 @@ tags: [note, job-interview]
 - [x] No-code
 - [ ] Metric
 - [ ] Metric abuse
-- [x] [[ACID]]
-- [x] [[CAP theorem]]
+- [x] [ACID](ACID.md)
+- [x] [CAP theorem](CAP%20theorem.md)
 - [x] Single source of truth (SSOT)
 
 ### Enterprise architecture
@@ -465,9 +465,9 @@ tags: [note, job-interview]
 - [ ] Enterprise service bus
 - [x] Service-oriented architecture
 - [x] Microservices
-- [x] Process choreography [[Orchestration VS Choreography]]
+- [x] Process choreography [Orchestration VS Choreography](Orchestration%20VS%20Choreography.md)
 - [x] Service orchestration
-- [x] Data [[Warehouse]]
+- [x] Data [Warehouse](Warehouse.md)
 - [ ] Business Intelligence
 - [ ] OLAP
 - [ ] OLTP
@@ -491,9 +491,9 @@ tags: [note, job-interview]
 - [ ] Completion ports
 - [ ] Event ports
 - [x] libuv
-- [x] [[race-condition]]
-- [ ] [[Dead lock]]
-- [ ] [[Live lock]]
+- [x] [race-condition](race-condition.md)
+- [ ] [Dead lock](Dead%20lock)
+- [ ] [Live lock](Live%20lock)
 - [x] Concurrent programming
 - [x] Parallel programming
 - [ ] Actor Model
@@ -504,7 +504,7 @@ tags: [note, job-interview]
 
   - [x] Callbacks
   - [x] Callback-last-error-first
-  - [x] [[thenable]]
+  - [x] [thenable](thenable.md)
   - [x] Promise
   - [x] Async/await
   - [ ] Future
@@ -531,17 +531,17 @@ tags: [note, job-interview]
 
 ### Async abstractions interfaces
 
-  - [x] [[EventEmitter]]
-  - [ ] [[Observer|Observable/Observer]]
-  - [x] Readable. See [[Node streams]]
-  - [x] Writable.See [[Node streams]]
-  - [x] Transform. See [[Node streams]]
+  - [x] [EventEmitter](EventEmitter.md)
+  - [ ] [Observable/Observer](Observer)
+  - [x] Readable. See [Node streams](Node%20streams.md)
+  - [x] Writable.See [Node streams](Node%20streams.md)
+  - [x] Transform. See [Node streams](Node%20streams.md)
   - [ ] Async Pool
   - [ ] Async Queue
   - [ ] Async Collector
-  - [ ] [[Semaphore]]
+  - [ ] [Semaphore](Semaphore.md)
   - [ ] Mutex
-  - [ ] [[Spinlock]]
+  - [ ] [Spinlock](Spinlock.md)
 
 ### JavaScript & Node.js specific
 
@@ -549,13 +549,13 @@ tags: [note, job-interview]
   - [x] Timers
   - [x] `setImmediate`
   - [x] `nextTick`
-  - [x] [[Abort controller]]t
-  - [x] [[Abort controller|AbortSignal]]
+  - [x] [Abort controller](Abort%20controller.md)t
+  - [x] [AbortSignal](Abort%20controller.md)
   - [x] Promise unhandled rejection
   - [ ] Promise double resolve
   - [ ] Atomics
-  - [ ] High resolution clock. See [[Monotonic clock]]
-  - [x] [[callback-hell]]
+  - [ ] High resolution clock. See [Monotonic clock](Monotonic%20clock.md)
+  - [x] [callback-hell](callback-hell.md)
   - [x] Promise hell
   - [ ] ref() and unref()
   - [ ] Error handling in async code
@@ -568,9 +568,9 @@ tags: [note, job-interview]
 
   - [ ] Async.js library
   - [x] RxJS library
-  - [x] [[Promise.all]]
-  - [x] [[promise.allsettled]]
-  - [x] [[promise.race-vs-promise.all-vs-promise.allsettled|Promise.race]]
+  - [x] [Promise.all](Promise.all.md)
+  - [x] [promise.allsettled](promise.allsettled.md)
+  - [x] [Promise.race](promise.race-vs-promise.all-vs-promise.allsettled.md)
   - [ ] Promise.any
   - [ ] Web Locks API
   - [ ] IPC
@@ -684,10 +684,10 @@ tags: [note, job-interview]
   - [x] Stateful and stateless servers
   - [x] Nonblocking I/O and blocking code
   - [ ] Event loop phases
-  - [x] [[micro-task-vs-macro-task|Event loop microtasks and macrotasks]]
+  - [x] [Event loop microtasks and macrotasks](micro-task-vs-macro-task.md)
   - [x] Garbage collection
   - [ ] Node.js [LTS](LTS.md) schedule
-  - [x] [[cpu-ram-io-intensive|I/O-bound, CPU-bound, memory-bound tasks]]
+  - [x] [I/O-bound, CPU-bound, memory-bound tasks](cpu-ram-io-intensive.md)
   - [x] Interactive applications (close to real-time)
 
 ### Modularity, layers and dependencies
@@ -696,7 +696,7 @@ tags: [note, job-interview]
   - [x] ECMAScript modules
   - [ ] Module `node:module`
   - [ ] Caching in CJS and ESM
-  - [x] [[Singleton in nodejs|Modules as singletons]]
+  - [x] [Modules as singletons](singleton-in-nodejs.md)
   - [ ] Contexts and scripts module `node:vm`
   - [x] Dependencies: `npm`, `node_modules`
   - [x] Files `package.json`, `package-lock.json`
@@ -714,7 +714,7 @@ tags: [note, job-interview]
   - [ ] Process-based permissions
   - [x] Graceful shutdown
   - [ ] Clustering
-  - [x] [[flag---watch|Watch filesystem changes with --watch]]
+  - [x] [Watch filesystem changes with --watch](flag---watch.md)
 
 ### Internal API
 
@@ -759,17 +759,17 @@ tags: [note, job-interview]
   - [ ] UDP
   - [ ] TLS
   - [ ] Websocket
-  - [x] [[Server-sent events]]
+  - [x] [Server-sent events](Server-sent%20events.md)
   - [ ] HTTP/3 (QUIC)
   - [ ] Long polling
   - [ ] REST
   - [ ] RPC
   - [ ] Routing
-  - [ ] [[DoS]]
-  - [ ] [[DDoS]]
-  - [ ] [[XSS]]
+  - [ ] [DoS](DoS)
+  - [ ] [DDoS](DDoS)
+  - [ ] [XSS](XSS.md)
   - [ ] Path traversal
-  - [ ] [[CSRF]]
+  - [ ] [CSRF](CSRF.md)
   - [ ] DNS
   - [ ] SQL injection
   - [ ] noDelay
@@ -793,14 +793,14 @@ tags: [note, job-interview]
 
 ### Data access
 
-  - [ ] [[Data access layer]]
-  - [ ] [[Repository Pattern]]
+  - [ ] [Data access layer](Data%20access%20layer)
+  - [ ] [Repository Pattern](Repository%20Pattern)
   - [ ] Active record
-  - [x] [[Query builder]]
-  - [x] [[ORM|Object-Relational Mapping]]
-  - [x] [[ODM|Object-Document Mapping]]
-  - [x] [[CRUD]]
-  - [x] [[DTO]]
+  - [x] [Query builder](Query%20builder.md)
+  - [x] [Object-Relational Mapping](ORM.md)
+  - [x] [Object-Document Mapping](ODM.md)
+  - [x] [CRUD](CRUD)
+  - [x] [DTO](DTO)
 
 ### Error handling and debugging
 
@@ -934,7 +934,7 @@ tags: [note, job-interview]
 
 ### Data engineering
 
-  - [x] [[Warehouse|Data warehousing]]
+  - [x] [Data warehousing](Warehouse.md)
   - [ ] Business intelligence
   - [x] Big data
   - [ ] Data analysis

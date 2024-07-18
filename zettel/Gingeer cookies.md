@@ -36,4 +36,4 @@ tags: [note, culinary, bakery]
 выпекаем в разогретой до 170 градусов духовке 12-14 минут
 
 > [!INFO] See
-> [[Culinary]]
+> [Culinary](Culinary.md)

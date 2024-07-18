@@ -8,7 +8,7 @@ tags: [coding-task]
 
 # If tree is binary search
 
-Check if a [Tree](Tree.md) is a [[Tree#Binary search tree]]
+Check if a [Tree](Tree.md) is a [Tree > Binary search tree](Tree#Binary%20search%20tree)
 
 ## Solution
 
@@ -88,5 +88,5 @@ print('Done\n')
 ```
 
 > [!INFO] See
-> [[Cracking the coding interview]] 4.5
-> [[Coding tasks]]
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 4.5
+> [Coding tasks](Coding%20tasks.md)

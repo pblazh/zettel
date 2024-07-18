@@ -7,7 +7,7 @@ tags: [note]
 
 # Event storming
 
-A technique used in [[DDD]] for initial design of a project.
+A technique used in [DDD](DDD.md) for initial design of a project.
 
 It's kind of a meeting with developers and domain experts where while processing concrete busines scenarios invented in this order
 
@@ -15,9 +15,9 @@ It's kind of a meeting with developers and domain experts where while processing
 - Commands causing the changes which produce those events
 - Roles of Actors which can run those commands
 - Processes which are started by those commands
-- [[Aggregate]]s
-- [[Entity]]s
-- Combine [[Aggregate]]s into models
+- [Aggregate](Aggregate.md)s
+- [Entity](Entity.md)s
+- Combine [Aggregate](Aggregate.md)s into models
 
 > [! IMPORTANT ]
 > Notice that entities are considered last opposite to the popular practice of starting by constructing a UML diagram of entities. Business processes comes first as they existed in reality even before design process started.

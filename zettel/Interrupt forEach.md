@@ -7,10 +7,10 @@ tags: [note, javascript, snippet]
 
 # Interrupt forEach
 
-Is there any way to interrupt [[javascript]] `forEach`?
+Is there any way to interrupt [javascript](javascript.md) `forEach`?
 
 - Throw an exception
 - Mutate an underlying array
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

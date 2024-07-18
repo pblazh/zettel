@@ -14,8 +14,8 @@ tags: [article, CS, data-structure]
 
 > Author: Sriram Ramabhadran, Joseph M. Hellerstein, Sylvia Ratnasamy, Scott Shenker
 
-![[prefix_hash_tree.pdf]]
+![](prefix_hash_tree.pdf)
 
 > [!INFO] See
-> [[Data structure]]
-> [[Reading list]]
+> [Data structure](Data%20structure.md)
+> [Reading list](Reading%20list.md)

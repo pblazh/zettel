@@ -7,7 +7,7 @@ tags: [note, problem-solving]
 
 # IDEAL problem solving strategy
 
-IDEAL is a [[Problem solving]] strategy
+IDEAL is a [Problem solving](Problem%20solving.md) strategy
 
 - **I** - Identify the problem
 - **D** - Define a problem
@@ -15,7 +15,7 @@ IDEAL is a [[Problem solving]] strategy
 - **A** - Act on a best found approach
 - **L** - Look back and learn
 
-While doing this you have to go back and force from [[Diverging VS Converging thinking|diverging to converging thinking]]
+While doing this you have to go back and force from [diverging to converging thinking](Diverging%20VS%20Converging%20thinking.md)
 
 > [!INFO] See
-> [[Problem solving]]
+> [Problem solving](Problem%20solving.md)

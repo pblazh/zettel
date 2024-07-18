@@ -19,7 +19,7 @@ cp(source_folder, destination_folder, { recursive: true }, (err) => {
 });
 ```
 
-You can also use the `fs-extra` library in [[Node]], which provides additional file system methods including `copy` and`copySync` for recursively copying folders with files and subfolders.
+You can also use the `fs-extra` library in [Node](Node), which provides additional file system methods including `copy` and`copySync` for recursively copying folders with files and subfolders.
 
 Another option is by utilising `child_process` `exec`. Here is an example
 
@@ -29,6 +29,6 @@ import {exec} from 'node:child_process'
 exec('cp -r source_folder destination_folder')
 ```
 
-Yet another option is to manually by [[recursively walk through directory]]
+Yet another option is to manually by [recursively walk through directory](recursively%20walk%20through%20directory.md)
 
 > [!INFO] See

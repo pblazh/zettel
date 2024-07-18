@@ -7,6 +7,6 @@ tags: [note, self-improvement]
 
 # Do not change what you want to achieve change you who you are
 
-Because [[goal vs system|system is more important then goal]]
+Because [system is more important then goal](goal%20vs%20system.md)
 
 > [!INFO] See

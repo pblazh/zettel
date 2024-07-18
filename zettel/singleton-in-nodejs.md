@@ -1,11 +1,11 @@
 ---
 aliases: 
 created: 2024.07.01 11:14
-updated: 2024.07.17 07:37
+updated: 2024.07.18 06:15
 tags: [note, job-interview, nodejs, javascript]
 ---
 
-# How can you create [[Singleton pattern|Singleton]] using a module system in a node?
+# How can you create [Singleton](./singleton-pattern.md) using a module system in a node?
 
 By storing an instance in a module scope variable and export an accessor function
 
@@ -38,4 +38,4 @@ export class Singleton{
 
 
 > [!INFO] See
-> [[Software patterns]]
+> [software-patterns](software-patterns.md)

@@ -7,7 +7,7 @@ tags: [note, programming, typescript, snippet]
 
 # Branded types
 
-Gives a possibility to distinguish the origin of a value. And overcome some permissiveness of a [[Structural typing]].
+Gives a possibility to distinguish the origin of a value. And overcome some permissiveness of a [Structural typing](Structural%20typing).
 
 ```typeScript
 const brand = Symbol('brand')
@@ -54,4 +54,4 @@ printAgeAndWeightImproved(weight, age)
 ```
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

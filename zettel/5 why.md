@@ -8,7 +8,7 @@ tags: [note, management, self-improvement]
 
 # 5 Why
 
-A problem-solving technique used to identify the root cause of an issue by asking "why" multiple times. To uncover the underlying reasons for a problem. First described by Sakichi Toyoda in [[Lean manufacturing]]
+A problem-solving technique used to identify the root cause of an issue by asking "why" multiple times. To uncover the underlying reasons for a problem. First described by Sakichi Toyoda in [Lean manufacturing](Lean%20manufacturing.md)
 
 Ask **why** until you identify the root cause of a problem. Which preferably has to human related and solvable
 
@@ -25,4 +25,4 @@ Pay attention to not have **5 blames** instead of 5 whys. To avoid this:
 	- and a person who is making decisions
 
 > [!INFO] See
-> [[Kanban]]
+> [Kanban](Kanban.md)

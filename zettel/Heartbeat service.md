@@ -14,4 +14,4 @@ Naive approach is to send status update, like "disconnected" but it works badly 
 The better approach for client is to send heartbeat message with some interval to a dedicated service. And that service decides is a client online or not depending on when the last heartbeat message was received.
 
 > [!INFO] See
-> [[System Design]]
+> [System Design](System%20Design.md)

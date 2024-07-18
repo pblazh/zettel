@@ -17,4 +17,4 @@ tags: [note, culinary, bakery]
 - 3 ст. ложки растительного масла
 
 > [!INFO] See
-> [[Culinary]]
+> [Culinary](Culinary.md)

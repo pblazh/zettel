@@ -36,4 +36,4 @@ for(let found of foundAll){
 
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

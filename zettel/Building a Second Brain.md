@@ -20,5 +20,5 @@ tags: [book, management, self-improvement]
 A revolutionary approach to enhancing productivity, creating flow, and vastly increasing your ability to capture, remember, and benefit from the unprecedented amount of information all around us.
 
 > [!INFO] See
-> [[Reading list]]
-> [[Forte Tiago|Tiago Forte]]
+> [Reading list](Reading%20list.md)
+> [Tiago Forte](Forte%20Tiago.md)

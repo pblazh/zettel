@@ -11,4 +11,4 @@ tags: [note]
 - **Converging** -- selecting a choice and reducing number of paths
 
 > [!INFO] See
-> [[Creative thinking]]
+> [Creative thinking](Creative%20thinking.md)

@@ -25,4 +25,4 @@ Also:
 - **git worktree remove** - remove a worktree
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

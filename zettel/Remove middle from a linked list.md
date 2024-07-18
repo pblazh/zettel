@@ -117,5 +117,5 @@ print("Done")
 ```
 
 > [!INFO] See
-> [[Coding tasks]]
-> [[Cracking the coding interview]] 2.3
+> [Coding tasks](Coding%20tasks.md)
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 2.3

@@ -12,4 +12,4 @@ When you make a question in a way that it had a presumption built in.
 > Have you stopped beating your wife?
 
 > [!INFO] See
-> [[Logical fallacy]]
+> [Logical fallacy](Logical%20fallacy.md)

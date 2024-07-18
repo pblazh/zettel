@@ -7,7 +7,7 @@ tags: [note, programming, javascript, snippet]
 
 # Promise.withResolvers
 
-The [[javascript]] proposal (currently at stage III) which solves the necessity of creating a [[Promise]] without immediate running a side effect inside.
+The [javascript](javascript.md) proposal (currently at stage III) which solves the necessity of creating a [Promise](Promise.md) without immediate running a side effect inside.
 
 ```TypeScript
 export interface Deferred<T> {
@@ -37,4 +37,4 @@ const { promise, resolve, reject } = Promise.withResolvers();
 
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

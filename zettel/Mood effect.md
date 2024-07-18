@@ -7,9 +7,9 @@ tags: [note]
 
 # Mood effect
 
-Good mood often cause [[Thinking fast and slow| 2nd system]] to give up control over situation as environment seems to be safe and there is no reason to spend energy.
+Good mood often cause [2nd system](Thinking%20fast%20and%20slow.md) to give up control over situation as environment seems to be safe and there is no reason to spend energy.
 
 > [!INFO] See
-> [[Self-Improvement]]
-> [[Thinking fast and slow]]
+> [Self-Improvement](Self-Improvement.md)
+> [Thinking fast and slow](Thinking%20fast%20and%20slow.md)
 >

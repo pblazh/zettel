@@ -17,5 +17,5 @@ console.log(`Your lucky numbers are ${ array }`);
 ```
 
 > [!INFO] See
-> [[Programming]]
-> [[JavaScript]]
+> [Programming](Programming.md)
+> [JavaScript](JavaScript.md)

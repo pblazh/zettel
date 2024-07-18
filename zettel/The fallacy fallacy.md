@@ -10,4 +10,4 @@ tags: [note, thinking, logical-fallacy]
 If statement poorly argued it doesn't mean it is wrong.
 
 > [!INFO] See
-> [[Logical fallacy]]
+> [Logical fallacy](Logical%20fallacy.md)

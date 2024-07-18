@@ -12,4 +12,4 @@ When you believe that the compromise between two extreme statements has to be tr
 Like "Let's kill all the Jews" + "Let's kill no Jews" = "Let's kill half of the Jews"
 
 > [!INFO] See
-> [[Logical fallacy]]
+> [Logical fallacy](Logical%20fallacy.md)

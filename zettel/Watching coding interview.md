@@ -45,4 +45,4 @@ tags: [note, CS, watching]
 
 # Archived
 
-- [x] [How I Failed the Google Coding Interview](https://www.youtube.com/watch?v=4SUJt3dP2Jc) 🔒 [[2023-11-15]] 🕸️ Watching coding interview
+- [x] [How I Failed the Google Coding Interview](https://www.youtube.com/watch?v=4SUJt3dP2Jc) 🔒 [2023-11-15](2023-11-15) 🕸️ Watching coding interview

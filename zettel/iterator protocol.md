@@ -8,7 +8,7 @@ tags: [note, javascript, programming]
 
 # JavaScript iterator protocol is
 
-[[iterable protocol|JavaScript iterable protocol]] is an object with a method `[Symbol.iterator]` which returns an object conforming an [[iterator protocol]]
+[JavaScript iterable protocol](iterable%20protocol.md) is an object with a method `[Symbol.iterator]` which returns an object conforming an [iterator protocol](iterator%20protocol.md)
 
 It gives a way to define a sequence and potentially iterate over it.
 
@@ -33,5 +33,5 @@ const iterator = {
 ```
 
 > [!INFO] See
-> [[Programming]]
-> [[Iterator pattern]]
+> [Programming](Programming.md)
+> [Iterator pattern](Iterator%20pattern.md)

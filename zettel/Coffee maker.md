@@ -7,7 +7,7 @@ tags: [note, CS, system-design, system-design-task]
 
 # Coffee maker
 
-The software design problem from [[Coffee]] article which in case is borrowed from the [[First Principles of OOD and UML"]] book.
+The software design problem from [Coffee](Coffee.md) article which in case is borrowed from the [First Principles of OOD and UML"](First%20Principles%20of%20OOD%20and%20UML") book.
 
 The proposed solution contains of
 
@@ -19,7 +19,7 @@ Combines `Controller`s
 
 ## Controller
 
-Contains a state machine which responsibility is to change states according to the hardware changes. See a [[State pattern]].
+Contains a state machine which responsibility is to change states according to the hardware changes. See a [State pattern](State%20pattern.md).
 
 ## Device
 
@@ -34,4 +34,4 @@ Observe the changes of the devices and notifies the controller.
 Defines in which way a monitory request the devices. It can be a timer or a hardware interruptions handler
 
 > [!INFO] See
-> [[System Design]]
+> [System Design](System%20Design.md)

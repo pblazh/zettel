@@ -24,4 +24,4 @@ The Scrum artefacts and the progress toward agreed goals must be inspected frequ
 
 
 > [!INFO] See
-> [[Scrum Guide - Scrum Guides]]
+> [Scrum Guide - Scrum Guides](Scrum%20Guide%20-%20Scrum%20Guides)

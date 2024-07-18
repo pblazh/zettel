@@ -19,5 +19,5 @@ tags: [book]
 > Author: [Craig Larman](Larman%20Craig.md)
 
 > [!INFO] See
-> [[Reading list]]
-> [[Larman Craig]]
+> [Reading list](Reading%20list.md)
+> [Larman Craig](Larman%20Craig.md)

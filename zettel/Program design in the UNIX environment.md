@@ -13,9 +13,9 @@ tags: [article]
 
 > Author: [Rob Pike](Pike%20Rob.md), [Brian W. Kernighan](Kernighan%20Brian%20W..md)
 
-![[unix_prog_design.pdf]]
+![](unix_prog_design.pdf)
 
 > [!INFO] See
-> [[Reading list]]
-> [[Pike Rob]]
-> [[Kernighan Brian W.]]
+> [Reading list](Reading%20list.md)
+> [Pike Rob](Pike%20Rob.md)
+> [Kernighan Brian W.](Kernighan%20Brian%20W..md)

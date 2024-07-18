@@ -7,7 +7,7 @@ tags: [note, programming, network]
 
 # REST command
 
- A way to make a [[REST]]full [[RPC]]
+ A way to make a [REST](REST)full [RPC](RPC.md)
 
 ```http
 POST api/user/<id>/commands
@@ -15,4 +15,4 @@ body { "command": "disable" }
 ```
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

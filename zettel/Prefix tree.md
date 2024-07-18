@@ -8,7 +8,7 @@ tags: [coding-task, tree]
 
 # Prefix tree
 
-Implement a [[Trie data structure]]
+Implement a [Trie data structure](Trie%20data%20structure.md)
 
 ## Solution
 
@@ -117,4 +117,4 @@ print('\n')
 ```
 
 > [!INFO] See
-> [[Coding tasks]]
+> [Coding tasks](Coding%20tasks.md)

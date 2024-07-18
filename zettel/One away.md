@@ -54,4 +54,4 @@ assert not is_one_away('pale', 'bake')
 print('\n')
 ```
 
-> [[Cracking the coding interview]] 1.5
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 1.5

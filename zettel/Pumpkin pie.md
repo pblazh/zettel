@@ -55,4 +55,4 @@ Scoop out the pulp from the roasted pumpkin and puree in a food processor until 
 Pour the filling into the crust and bake until the filling is set in the center, about 1 hour. Transfer the pie to a rack and cool for 30 minutes. Serve at room temperature or chilled.
 
 > [!INFO] See
-> [[Culinary]]
+> [Culinary](Culinary.md)

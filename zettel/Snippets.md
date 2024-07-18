@@ -36,4 +36,4 @@ SORT file.name
 ```
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

@@ -5,7 +5,7 @@ updated: 2024.07.17 07:37
 tags: [note, javascript, typescript]
 ---
 
-# [[Typescript]] Using
+# [Typescript](Typescript.md) Using
 
 TypeScript introduce a new keyword `using`. It is an analog to `let` and `const`. It is intended to be used to release acquired resources, you have to use it with any object which has a method `[Symbol.dispose]`. This method will be called as soon as the object went out of scope.
 
@@ -56,5 +56,5 @@ const getConnection = async () => {
 ```
 
 > [!INFO] See
-> [[Programming]]
-> [[JavaScript]]
+> [Programming](Programming.md)
+> [JavaScript](JavaScript.md)

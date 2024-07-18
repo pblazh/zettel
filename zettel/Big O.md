@@ -86,5 +86,5 @@ It usually transforms `$ O(n^m) $` into `$ O(n) $`
 It could be done at best at `$ O(n * log n) $`
 
 > [!INFO] See:
-> [[Best Case Runtime]]
-> [[Best Conceivable Runtime]]
+> [Best Case Runtime](Best%20Case%20Runtime)
+> [Best Conceivable Runtime](Best%20Conceivable%20Runtime.md)

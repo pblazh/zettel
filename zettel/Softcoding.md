@@ -7,7 +7,7 @@ tags: [note, job-interview, javascript]
 
 # Softcoding antypattern
 
-Softcoding is the opposite of [[Hardcoding]] which leads to overcomplicated convoluted code
+Softcoding is the opposite of [Hardcoding](Hardcoding) which leads to overcomplicated convoluted code
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

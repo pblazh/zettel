@@ -5,7 +5,7 @@ updated: 2024.07.17 07:37
 tags: [note, CS, database]
 ---
 
-# [[Database]] Isolation Levels
+# [Database](Database.md) Isolation Levels
 
 Level of isolation in databases means when lock on a record is released.
 
@@ -23,25 +23,25 @@ The lowest level. You can read uncommitted aka dirty records.
 
 ## Read Committed
 
-Only allow to read committed or own uncommitted records. [[Data Anomalies#P1 Dirty read]]
+Only allow to read committed or own uncommitted records. [Data Anomalies > P1 Dirty read](Data%20Anomalies#P1%20Dirty%20read)
 
-See [[Read committed isolation]]
+See [Read committed isolation](Read%20committed%20isolation.md)
 
 ## Repeatable Read
 
-Guaranties the once read data won't change during transaction. However new rows can be inserted [[Data Anomalies#Non-Repeatable read]]
+Guaranties the once read data won't change during transaction. However new rows can be inserted [Data Anomalies > Non-Repeatable read](Data%20Anomalies#Non-Repeatable%20read)
 
-See [[Repeatable read isolation]]
+See [Repeatable read isolation](Repeatable%20read%20isolation.md)
 
 ## Serialisable
 
-Guaranties the second select will see exactly same data as a first one. Nothing can be inserted, deleted or updated so it blocks all concurrent operations. [[Data Anomalies#Non-Repeatable read]]
+Guaranties the second select will see exactly same data as a first one. Nothing can be inserted, deleted or updated so it blocks all concurrent operations. [Data Anomalies > Non-Repeatable read](Data%20Anomalies#Non-Repeatable%20read)
 
-See [[Serialisability]]
+See [Serialisability](Serialisability.md)
 
 ## Snapshot
 
-The same as [[Database Isolation Levels#Serialisable]] but instead of locking create a copy of a DB for each transaction.
+The same as [Database Isolation Levels > Serialisable](Database%20Isolation%20Levels#Serialisable) but instead of locking create a copy of a DB for each transaction.
 
 > [!INFO] See
-> [[Database]]
+> [Database](Database.md)

@@ -7,7 +7,7 @@ tags: [note, javascript, programming]
 
 # queueMicrotask
 
-queues a [[micro-task]] to be executed at a safe time prior to control returning to the browser's event loop.
+queues a [micro-task](micro-task.md) to be executed at a safe time prior to control returning to the browser's event loop.
 
 ```javaScript
 window.queueMicrotask(() => {
@@ -25,4 +25,4 @@ Promise.resolve().then(() => {
 ```
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

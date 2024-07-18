@@ -11,6 +11,6 @@ Everybody might have a goal, but this is not enough the reals thing is to set a 
 
 If it was the opposite and only goal set matters then everybody who want to be rich will be rich.
 
-In personal improvements it means [[change who you are]]
+In personal improvements it means [change who you are](change%20who%20you%20are.md)
 
 > [!INFO] See

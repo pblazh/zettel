@@ -8,7 +8,7 @@ tags: [coding-task]
 
 # Is a binary search subtree
 
-Given two [[Tree#Binary search tree]]s where the first one is very big. Determine if the second one is a subtree of the first.
+Given two [Tree > Binary search tree](Tree#Binary%20search%20tree)s where the first one is very big. Determine if the second one is a subtree of the first.
 
 ## Solution
 
@@ -57,5 +57,5 @@ print('Done\n')
 ```
 
 > [!INFO] See
-> [[Cracking the coding interview]] 4.10
-> [[Coding tasks]]
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 4.10
+> [Coding tasks](Coding%20tasks.md)

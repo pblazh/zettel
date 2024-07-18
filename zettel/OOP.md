@@ -7,6 +7,6 @@ tags: [note]
 
 # OOP
 
-- In [[OOP]] a Class should encapsulate a process not an object as it usually in tutorials
+- In [OOP](OOP.md) a Class should encapsulate a process not an object as it usually in tutorials
 
 > [!INFO] See

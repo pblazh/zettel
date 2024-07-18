@@ -16,7 +16,7 @@ C --> A
 
 ```
 
-When each node follows it's own leader and you have a [[Chain Replication]]
+When each node follows it's own leader and you have a [Chain Replication](Chain%20Replication.md)
 
 > [!INFO] See
-> [[Replication]]
+> [Replication](Replication.md)

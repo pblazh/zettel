@@ -7,4 +7,4 @@ tags: [note]
 
 # Domain service
 
-In [[DDD]] there is a concept of Domain Service. Domain Services hold logic which are not related with any particular [[Entity]]，but has an Internal cohesion of business logic
+In [DDD](DDD.md) there is a concept of Domain Service. Domain Services hold logic which are not related with any particular [Entity](Entity.md)，but has an Internal cohesion of business logic

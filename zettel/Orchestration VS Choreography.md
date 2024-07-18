@@ -18,6 +18,6 @@ There is one entity to rule other services. It is responsible for calling other 
  There is an event broker and all the entities react on dedicated messages and broadcast success and failure messages themselves. Each service is responsible for rollback itself as a reaction on a certain message.
 
 > [!INFO] See
-> [[Domain events]]
-> [[Reactive Design Patterns]]
-> [[System Design]]
+> [Domain events](Domain%20events.md)
+> [Reactive Design Patterns](Reactive%20Design%20Patterns.md)
+> [System Design](System%20Design.md)

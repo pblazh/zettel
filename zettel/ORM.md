@@ -17,5 +17,5 @@ tags: [note, programming, javascript, database]
 
 
 > [!INFO] See
-> [[JavaScript]]
-> [[ORM vs ODM]]
+> [JavaScript](JavaScript.md)
+> [ORM vs ODM](ORM%20vs%20ODM.md)

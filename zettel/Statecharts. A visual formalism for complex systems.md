@@ -13,7 +13,7 @@ tags: [article]
 
 > Author: David Harel
 
-![[statecharts.pdf]]
+![](statecharts.pdf)
 
 > [!INFO] See
-> [[Reading list]]
+> [Reading list](Reading%20list.md)

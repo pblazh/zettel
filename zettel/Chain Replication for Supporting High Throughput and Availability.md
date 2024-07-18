@@ -14,7 +14,7 @@ tags: [article, CS]
 
 > Author: Robbert van Renesse, Fred B. Schneider
 
-![[Chain Replication.pdf]]
+![](Chain%20Replication.pdf)
 
 > [!INFO] See
-> [[Reading list]]
+> [Reading list](Reading%20list.md)

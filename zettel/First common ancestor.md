@@ -8,7 +8,7 @@ tags: [coding-task]
 
 # First common ancestor
 
-Find a common ancestor of two nodes in a [[Tree#Binary search tree]].
+Find a common ancestor of two nodes in a [Tree > Binary search tree](Tree#Binary%20search%20tree).
 
 ## Solution
 
@@ -60,4 +60,4 @@ assert first_common_ancestor(BST, zero, twelve).value == 8
 print('Done\n')
 ```
 
-> [[Cracking the coding interview]] 4.8
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 4.8

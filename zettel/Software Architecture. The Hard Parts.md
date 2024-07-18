@@ -19,8 +19,8 @@ tags: [book]
 > Author: [Neal Ford](Ford%20Neal.md), [Mark Richards](Richards%20Mark.md), [Pramod Sadalage](Sadalage%20Pramod.md), [Zhamak Dehghani](Dehghani%20Zhamak.md)
 
 > [!INFO] See
-> [[Reading list]]
-> [[Ford Neal]]
-> [[Richards Mark]]
-> [[Sadalage Pramod]]
-> [[Dehghani Zhamak]]
+> [Reading list](Reading%20list.md)
+> [Ford Neal](Ford%20Neal.md)
+> [Richards Mark](Richards%20Mark.md)
+> [Sadalage Pramod](Sadalage%20Pramod.md)
+> [Dehghani Zhamak](Dehghani%20Zhamak.md)

@@ -19,7 +19,7 @@ tags: [note, todo]
 - [ ] [Algorithms you should know before you take system design interviews](https://blog.bytebytego.com/p/algorithms-you-should-know-before)
 - [ ] [Architectural principles](https://docs.particular.net/nservicebus/architecture/principles)
 - [ ] [Architecture decision records (ADRs)](https://icepanel.medium.com/architecture-decision-records-adrs-5c66888d8723)
-- [ ] [Articles](https://udidahan.com/articles/) by [[Dahan Udi]]
+- [ ] [Articles](https://udidahan.com/articles/) by [Dahan Udi](Dahan%20Udi.md)
 - [ ] [Aspect-Oriented Programming in JavaScript](https://blog.bitsrc.io/aspect-oriented-programming-in-javascript-c4cb43f6bfcc)
 - [ ] [Aspect-oriented programming | Wikipedia](https://en.m.wikipedia.org/wiki/Aspect-oriented_programming)
 - [ ] [Asynchronous iteration • JavaScript for impatient programmers](https://exploringjs.com/impatient-js/ch_async-iteration.html)
@@ -97,20 +97,20 @@ tags: [note, todo]
 
 
 > [!INFO] See
-> [[Reading list]]
+> [Reading list](Reading%20list.md)
 
 # Archived
 
-- [x] [Базовые алгоритмы на графах](https://habr.com/ru/companies/timeweb/articles/751762/) [completion:: 2023-08-08] 🔒 [[2023-11-15]] 🕸️ Pages to see
-- [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI) [completion:: 2023-07-31] 🔒 [[2023-11-15]] 🕸️ Pages to see
-- [x] [FAANG-Coding-Interview-Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions) [completion:: 2023-08-02] 🔒 [[2023-11-15]] 🕸️ Pages to see
-- [x] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) [completion:: 2023-08-03] 🔒 [[2023-11-15]] 🕸️ Pages to see
-- [x] [Мастерство решения типовых задач на собеседованиях | Хабр](https://habr.com/ru/articles/741108/) [completion:: 2023-08-04] 🔒 [[2023-11-15]] 🕸️ Pages to see
-- [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI) 🔒 [[2023-11-15]] 🕸️ Pages to see
-- [x] [Шина между Веб-воркерами и основным потоком. Ускоряем работу JavaScript](https://habr.com/ru/articles/752526/) [completion:: 2023.11.15] 🔒 [[2023-11-15]] 🕸️ Pages to see
-- [x] [Statecharts](https://statecharts.dev/) 🔒 [[2023-11-27]] 🕸️ Pages to see
-- [x] [Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter) 🔒 [[2024-01-26]] 🕸️ Pages to see
-- [x] [Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter) 🔒 [[2024-01-26]] 🕸️ Pages to see
-- [x] [Built-in React Hooks – React](https://react.dev/reference/react) 🔒 [[2024-01-26]] 🕸️ Pages to see
-- [x] [React useImperativeHandler](https://reactjs.org/docs/hooks-reference.html#usedeferredvalue) 🔒 [[2024-01-26]] 🕸️ Pages to see
-- [x] [React. useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition) 🔒 [[2024-01-26]] 🕸️ Pages to see
+- [x] [Базовые алгоритмы на графах](https://habr.com/ru/companies/timeweb/articles/751762/) [completion:: 2023-08-08] 🔒 [2023-11-15](2023-11-15) 🕸️ Pages to see
+- [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI) [completion:: 2023-07-31] 🔒 [2023-11-15](2023-11-15) 🕸️ Pages to see
+- [x] [FAANG-Coding-Interview-Questions](https://github.com/ombharatiya/FAANG-Coding-Interview-Questions) [completion:: 2023-08-02] 🔒 [2023-11-15](2023-11-15) 🕸️ Pages to see
+- [x] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) [completion:: 2023-08-03] 🔒 [2023-11-15](2023-11-15) 🕸️ Pages to see
+- [x] [Мастерство решения типовых задач на собеседованиях | Хабр](https://habr.com/ru/articles/741108/) [completion:: 2023-08-04] 🔒 [2023-11-15](2023-11-15) 🕸️ Pages to see
+- [x] [Ukraińscy pracownicy a polska emerytura | Instytut Praw Migrantów](https://www.instytutpm.eu/ukrainscy-pracownicy-a-polska-emerytura/?fbclid=IwAR29wkQwRGvHXFw5wPLuEMatto1oAevBk1-9Pd3HBT3w8MVpNYOhFHmzXXI) 🔒 [2023-11-15](2023-11-15) 🕸️ Pages to see
+- [x] [Шина между Веб-воркерами и основным потоком. Ускоряем работу JavaScript](https://habr.com/ru/articles/752526/) [completion:: 2023.11.15] 🔒 [2023-11-15](2023-11-15) 🕸️ Pages to see
+- [x] [Statecharts](https://statecharts.dev/) 🔒 [2023-11-27](2023-11-27) 🕸️ Pages to see
+- [x] [Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter) 🔒 [2024-01-26](2024-01-26) 🕸️ Pages to see
+- [x] [Bloom filter](https://en.wikipedia.org/wiki/Bloom_filter) 🔒 [2024-01-26](2024-01-26) 🕸️ Pages to see
+- [x] [Built-in React Hooks – React](https://react.dev/reference/react) 🔒 [2024-01-26](2024-01-26) 🕸️ Pages to see
+- [x] [React useImperativeHandler](https://reactjs.org/docs/hooks-reference.html#usedeferredvalue) 🔒 [2024-01-26](2024-01-26) 🕸️ Pages to see
+- [x] [React. useTransition](https://reactjs.org/docs/hooks-reference.html#usetransition) 🔒 [2024-01-26](2024-01-26) 🕸️ Pages to see

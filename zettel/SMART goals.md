@@ -16,5 +16,5 @@ tags: [note, management, thought]
 - **T**ime-bound
 
 > [!INFO] See
-> [[Management]]
-> [[Thoughts]]
+> [Management](Management.md)
+> [Thoughts](Thoughts.md)

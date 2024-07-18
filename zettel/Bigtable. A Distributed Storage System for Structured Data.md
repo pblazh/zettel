@@ -12,7 +12,7 @@ tags: [article]
 
 # Bigtable. A Distributed Storage System for Structured Data
 
-![[bigtable.pdf]]
+![](bigtable.pdf)
 
 > [!INFO] See
-> [[Reading list]]
+> [Reading list](Reading%20list.md)

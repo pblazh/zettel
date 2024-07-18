@@ -34,4 +34,4 @@ Create an application which let you train your literacy without any need to find
 ## Key Questions & Decisions
 
 > [!INFO] See
-> [[Projects]]
+> [Projects](Projects)

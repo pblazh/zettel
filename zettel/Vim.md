@@ -180,4 +180,4 @@ g; jump back to last edited position.
 
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

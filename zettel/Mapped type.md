@@ -46,4 +46,4 @@ type Unnamed = WithoutNames<Person>
 ```
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

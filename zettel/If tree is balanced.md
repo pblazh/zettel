@@ -8,7 +8,7 @@ tags: [coding-task]
 
 # If tree is balanced
 
-Check if [Tree](Tree.md) is a [[Tree#Balanced tree]] Here the [Tree](Tree.md) is balanced means the depth of branches not differs in more than one
+Check if [Tree](Tree.md) is a [Tree > Balanced tree](Tree#Balanced%20tree) Here the [Tree](Tree.md) is balanced means the depth of branches not differs in more than one
 
 ## Solution
 
@@ -83,5 +83,5 @@ print('Done\n')
 ```
 
 > [!INFO] See
-> [[Cracking the coding interview]] 4.4
-> [[Coding tasks]]
+> [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 4.4
+> [Coding tasks](Coding%20tasks.md)

@@ -16,5 +16,5 @@ tags: [book, CS]
 > Author: [Neal Ford](Ford%20Neal.md)
 
 > [!INFO] See
-> [[Reading list]]
-> [[Ford Neal]]
+> [Reading list](Reading%20list.md)
+> [Ford Neal](Ford%20Neal.md)

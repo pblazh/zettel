@@ -7,12 +7,12 @@ tags: [note, job-interview, javascript]
 
 # What are the main problems of handling state in asynchronous code in a stateful application?
 
-- [[race-condition]]
+- [race-condition](race-condition.md)
 - Inconsistent state
-	- [[ACID]] principles are applicable to the application as well
+	- [ACID](ACID.md) principles are applicable to the application as well
 - Rolling back in case errors
-	- [[Saga pattern]]
-- handling [[async-with-application-restart|application restart]]
+	- [Saga pattern](Saga%20pattern.md)
+- handling [application restart](async-with-application-restart.md)
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

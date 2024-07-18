@@ -17,4 +17,4 @@ SORT title
 ```
 
 > [!INFO] See
-> [[Thoughts]]
+> [Thoughts](Thoughts.md)

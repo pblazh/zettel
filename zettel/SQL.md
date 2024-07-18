@@ -19,5 +19,5 @@ tags: [note]
 8. TOP or LIMIT
 
 > [!INFO] See
-> [[Database]]
-> [[Programming]]
+> [Database](Database.md)
+> [Programming](Programming.md)

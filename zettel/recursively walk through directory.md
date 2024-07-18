@@ -7,7 +7,7 @@ tags: [note, programming, javascript, nodejs]
 
 # Recursively walk trough directory
 
-Walk over entries by using a [[Generator function]] and a [[async for loop]]
+Walk over entries by using a [Generator function](Generator%20function.md) and a [async for loop](async%20for%20loop)
 
 ```javaScript
 
@@ -31,4 +31,4 @@ async function main() {
 ```
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

@@ -22,4 +22,4 @@ jest.mock('../common/messagging/MessageBus', () => {
 ```
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

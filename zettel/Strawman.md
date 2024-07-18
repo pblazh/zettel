@@ -10,4 +10,4 @@ tags: [note, thinking, logical-fallacy]
 A logical fallacy when you invent or modify a statement of your opponent, to make it easier to attack.
 
 > [!INFO] See
-> [[Logical fallacy]]
+> [Logical fallacy](Logical%20fallacy.md)

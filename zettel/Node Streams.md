@@ -27,7 +27,7 @@ readableStream.push('ping!')
 readableStream.push('pong!')
 ```
 
-The preferred way to read a stream is an [[Async iteration protocol]]
+The preferred way to read a stream is an [Async iteration protocol](Async%20iteration%20protocol)
 
 ```javaScript
 import * as fs from 'fs';
@@ -166,7 +166,7 @@ pipeline(
 
 ## Observable
 
-In some way they are close to the [[Observable pattern]] as readable streams support: **flatMap**, **take**, **drop** , **map**, **filter**, **reduce**, **every**, **tee**
+In some way they are close to the [Observable pattern](Observable%20pattern) as readable streams support: **flatMap**, **take**, **drop** , **map**, **filter**, **reduce**, **every**, **tee**
 
 > [!INFO] See
-> [[Stream powered Node APIs]]
+> [Stream powered Node APIs](Stream%20powered%20Node%20APIs.md)

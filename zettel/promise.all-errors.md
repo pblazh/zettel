@@ -7,7 +7,7 @@ tags: [note, job-interview, javascript]
 
 # How can we handle errors in `Promise.all`?
 
-Best option is to replace with [[promise.allsettled]]
+Best option is to replace with [promise.allsettled](promise.allsettled.md)
 
 If now, then implement the same behaviour by yourself by wrapping each promise with a `.catch()` to ensure all promises are settled regardless of success or failure.
 

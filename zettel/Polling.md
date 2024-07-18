@@ -24,11 +24,11 @@ As soon as connection closed the client open it again.
 ### Cons
 
 - There is no way to detect if client is disconnected
-- Does not work with [[Round-robin scheduling]]
+- Does not work with [Round-robin scheduling](Round-robin%20scheduling.md)
 
 ## SSE
 
-[[Glossary#SSE]]
+[Glossary > SSE](Glossary#SSE)
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

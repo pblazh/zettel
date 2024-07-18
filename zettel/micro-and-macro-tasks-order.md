@@ -5,7 +5,7 @@ updated: 2024.07.17 09:54
 tags: [note, job-interview, javascript, 1, 2]
 ---
 
-# Solve the [[micro-task]] and [[macro-task]] order question
+# Solve the [micro-task](micro-task.md) and [macro-task](macro-task.md) order question
 
 ## Task
 
@@ -79,4 +79,4 @@ myPromise(5000).then(res => console.log('p4'));
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)
-> [[Задачи на собеседованиях. Event loop]]
+> [Задачи на собеседованиях. Event loop](Задачи%20на%20собеседованиях.%20Event%20loop)

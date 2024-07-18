@@ -22,9 +22,9 @@ UPDATE account SET value=666  WHERE id = 7;
 COMMIT;
 ```
 
-Downside it could easily lead to a [[Dead lock]]
+Downside it could easily lead to a [Dead lock](Dead%20lock)
 
 > [!INFO] See
-> [[Database]]
-> [[Lost updates]]
-> [[Repeatable read isolation]]
+> [Database](Database.md)
+> [Lost updates](Lost%20updates.md)
+> [Repeatable read isolation](Repeatable%20read%20isolation.md)

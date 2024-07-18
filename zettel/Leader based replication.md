@@ -10,7 +10,7 @@ tags: [note, system-design, database]
 
 # Leader based replication
 
-Read is allowed from anywhere writes are allowed only on a *Leader*. See [[SQRS]]
+Read is allowed from anywhere writes are allowed only on a *Leader*. See [SQRS](SQRS)
 
 ```mermaid
 flowchart
@@ -21,7 +21,7 @@ A[Leader] --> D[Replica d]
 
 
 > [!INFO] See
-> [[Replication]]
-> [[Multileader replication]]
-> [[System Design]]
-> [[Database]]
+> [Replication](Replication.md)
+> [Multileader replication](Multileader%20replication.md)
+> [System Design](System%20Design.md)
+> [Database](Database.md)

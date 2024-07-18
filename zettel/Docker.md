@@ -41,4 +41,4 @@ tags: [note, hint, docker, devops]
 	- **docker compose logs**
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

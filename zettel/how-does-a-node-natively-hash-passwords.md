@@ -8,7 +8,7 @@ tags: [note, job-interview, nodejs, javascript]
 
 # How does a node natively hash passwords and in what cases are dependencies needed for this?
 
-[[Node]] natively hashes passwords using the `node:crypto` module.
+[Node](Node) natively hashes passwords using the `node:crypto` module.
 
 ```javaScript
 const { createHash } = require('node:crypto');

@@ -14,4 +14,4 @@ npm update
 ```
 
 > [!INFO] See
-> [[Hints]]
+> [Hints](Hints.md)

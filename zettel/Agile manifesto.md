@@ -5,7 +5,7 @@ updated: 2024.07.17 07:37
 tags: [note]
 ---
 
-# [[Agile]] manifesto
+# [Agile](Agile.md) manifesto
 
 - Individuals and interactions over processes and tools
 - Working software over comprehensive documentation

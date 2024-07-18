@@ -9,7 +9,7 @@ tags: [note, CS, pattern]
 
 The Adapter pattern allows incompatible interfaces to work together. So basically it wraps some object to make it compatible with the consumer.
 
-In some way similar to [[Facade pattern]] , but the [[Adapter pattern]] focuses on making incompatible interfaces work together, while the Facade pattern simplifies usage by providing a unified interface to a set of interfaces in a subsystem.
+In some way similar to [Facade pattern](Facade%20pattern.md) , but the [Adapter pattern](Adapter%20pattern.md) focuses on making incompatible interfaces work together, while the Facade pattern simplifies usage by providing a unified interface to a set of interfaces in a subsystem.
 
 ```typeScript
 
@@ -40,4 +40,4 @@ const consumer = new Consumer(adapted)
 ```
 
 > [!INFO] See
-> [[Software patterns]]
+> [software-patterns](software-patterns.md)

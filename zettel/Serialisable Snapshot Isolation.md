@@ -9,8 +9,8 @@ tags: [note]
 
 Aka **SSI**
 
-An algorithm for [[Serialisability]] using the [[Snapshot isolation]].
+An algorithm for [Serialisability](Serialisability.md) using the [Snapshot isolation](Snapshot%20isolation.md).
 
-The idea is instead of locking try to update data concurrently and then compare snapshots to detect if any [[Data Anomalies#Write Skew|write skew]] happened. If so -> abort.
+The idea is instead of locking try to update data concurrently and then compare snapshots to detect if any [write skew](Data%20Anomalies#Write%20Skew) happened. If so -> abort.
 
 > [!INFO] See

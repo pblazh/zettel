@@ -14,7 +14,7 @@ tags: [note, job-interview, nodejs]
 - **Mixing synchronous and asynchronous code indiscriminately**: putting to much logic into event handlers
 - **Not handling errors properly**: Not *errors first* approach
 - **Not utilising streaming** for handling large data efficiently.
-- **Managing dependencies and versions wrong**: Not following [[semantic verioning|semver]]. Not fixing exact dependences versions. Not utilising *peer* dependencies
+- **Managing dependencies and versions wrong**: Not following [semver](semantic%20verioning). Not fixing exact dependences versions. Not utilising *peer* dependencies
 - **Open/Close principle** is violated.
 - **Overusing enums**: Using *enum*s instead of *union*s in TS
 - **Overusing await**: multiple *await*s instead of *Promise.all*

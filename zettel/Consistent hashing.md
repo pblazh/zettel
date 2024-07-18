@@ -7,7 +7,7 @@ tags: [note, CS, system-design]
 
 # Consistent hashing
 
-Consistent hashing in an [[Algorithm]] such as if you have to rehash the minimum number of entries has to be replaced into another bucket
+Consistent hashing in an [Algorithm](Algorithm.md) such as if you have to rehash the minimum number of entries has to be replaced into another bucket
 
 ## Main idea
 
@@ -51,4 +51,4 @@ flowchart LR
 > Bucket with a bigger capacity could have more nodes put in the hash ring
 
 
->[!INFO] Another way is [[Rendezvous hashing]]
+>[!INFO] Another way is [Rendezvous hashing](Rendezvous%20hashing.md)

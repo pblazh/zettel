@@ -52,4 +52,4 @@ switch(ab){
 ```
 
 > [!INFO] See
-> [[Programming]]
+> [Programming](Programming.md)

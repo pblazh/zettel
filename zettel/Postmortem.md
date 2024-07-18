@@ -10,7 +10,7 @@ tags: [note, self-improvement, management]
 > [!ATTENTION]
 >   Always spend time on reflecting on the finished project and write postmortem file down.
 
-- Review the [[Premortem]] file
+- Review the [Premortem](Premortem.md) file
 - Review collected information and move to the place where it could be used in future
 - Explicitly mark project as closed
 
@@ -28,6 +28,6 @@ tags: [note, self-improvement, management]
 - What was the return on investment?
 
 > [!INFO] See
-> [[Premortem]]
-> [[Self-Improvement]]
-> [[Management]]
+> [Premortem](Premortem.md)
+> [Self-Improvement](Self-Improvement.md)
+> [Management](Management.md)

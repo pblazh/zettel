@@ -86,5 +86,5 @@ Comments <.. Comments_likes
 ```
 
 > [!INFO] See
-> [[Programming]]
-> [[Database]]
+> [Programming](Programming.md)
+> [Database](Database.md)

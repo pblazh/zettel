@@ -10,7 +10,7 @@ tags: [note]
 
 A **state machine** also know as **finite automata** is a mathematical model used to describe the behaviour of a system through a finite number of states and transitions between them.
 
-See [[State pattern]] for concrete implementation.
+See [State pattern](State%20pattern.md) for concrete implementation.
 
 > [!INFO] See
-> [[Software patterns]]
+> [software-patterns](software-patterns.md)
