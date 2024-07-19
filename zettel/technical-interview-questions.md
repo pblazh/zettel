@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: [note, job-interview]
 created: 2024.06.29 04:54
-updated: 2024.07.17 07:37
+updated: 2024.07.18 11:28
 ---
 
 # Technical Interview questions
@@ -44,8 +44,8 @@ updated: 2024.07.17 07:37
 - [ ] JSON serialisation and deserialisation can take a long time and block the stream, what should I do about it?
 - [ ] How can all connections from the connection pool to the database leak and how to prevent this?
 - [ ] How do you organise the data access layer?
-- [ ] What is the advantage `async/await`of promises over callbacks in a node? Where is it impossible to do without callback?
-- [ ] What Web APIs have appeared in the node recently and why are they being pulled there?
+- [x] [What is the advantage of async/await over callbacks in a node? What is not possible to achieve without callback?](asyncs-over-callbacks.md)
+- [ ] [What Web APIs have appeared in the node recently and why are they being pulled there?](recent-web-api-in-node.md)
 - [ ] How to make business logic independent of the framework and the protocol through which requests come?
 - [ ] Why might we need queues inside the application and external MQ systems?
 - [ ] How can it be dangerous if a dependency patches global objects, classes and prototypes?
