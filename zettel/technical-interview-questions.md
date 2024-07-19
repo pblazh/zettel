@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: [note, job-interview]
 created: 2024.06.29 04:54
-updated: 2024.07.18 11:28
+updated: 2024.07.19 08:58
 ---
 
 # Technical Interview questions
@@ -54,6 +54,8 @@ updated: 2024.07.18 11:28
 - [ ] Is it possible in Node to deliver an application as a single executable file, how and why?
 - [ ] What are the ways to track asynchronous contexts and are they needed at all?
 - [ ] When and how should I update Node versions in projects?
+- [x] [What does promise.then(value) do?](promise-then-value.md)
+- [ ] [What is an execution context in JavaScript?](execution-context.md)
 - [x] [What is ArrayBuffer?](ArrayBuffer.md)
 - [x] [What API does it implement nodejs undici?](undici.md)
 - [x] [What is the difference between stateful and stateless approaches for Node applications? How to choose?](stateful-vs-stateless.md)

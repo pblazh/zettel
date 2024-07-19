@@ -10,7 +10,7 @@ tags: [note, job-interview, javascript]
 **Please suggest cases in which we might experience problems.**
 
 - Await syntax allows to write async operations as they are synchronous.
-- Using [Promise.then](Promise.then), [Promise.all](Promise.all.md), [promise.allsettled](promise.allsettled.md) etc
+- Using [promise-then-value](promise-then-value.md), [Promise.all](Promise.all.md), [promise.allsettled](promise.allsettled.md) etc
 - Using a queue data structure to maintain the order of execution.
 - Using [Semaphore](Semaphore.md), [Spinlock](Spinlock.md) etc
 
