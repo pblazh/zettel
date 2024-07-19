@@ -2,11 +2,12 @@
 aliases:
   - Software patterns
 created: 2023.07.28 08:32
-updated: 2024.07.18 06:59
+updated: 2024.07.19 09:13
 tags:
   - note
   - programming
   - pattern
+  - "collection"
 ---
 
 # Software patterns
@@ -17,7 +18,7 @@ tags:
 - [Factory method pattern](./factory-method-pattern.md)
 - [Builder pattern](./builder-pattern.md)
 - [Singleton](./singleton-pattern.md)
-- Prototype
+- [Prototype pattern](prototype-pattern.md)
 
 ## Structural
 
@@ -27,7 +28,7 @@ tags:
 - [Composite pattern](composite-pattern.md)
 - [Proxy pattern](proxy-pattern.md)
 - Bridge pattern
-- Flyweight pattern
+- [[Flyweight pattern]]
 
 ## Behavioural
 

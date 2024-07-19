@@ -1,11 +1,15 @@
 ---
 aliases: 
 created: 2023.08.25 08:54
-updated: 2024.07.17 07:37
-tags: [note, programming, javascript]
+updated: 2024.07.19 09:03
+tags:
+  - note
+  - programming
+  - javascript
+  - collection
 ---
 
-# javascript
+# JavaScript
 
 ```dataview
 LIST FROM #javascript 

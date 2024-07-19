@@ -44,7 +44,6 @@ updated: 2024.07.19 08:58
 - [ ] JSON serialisation and deserialisation can take a long time and block the stream, what should I do about it?
 - [ ] How can all connections from the connection pool to the database leak and how to prevent this?
 - [ ] How do you organise the data access layer?
-- [x] [What is the advantage of async/await over callbacks in a node? What is not possible to achieve without callback?](asyncs-over-callbacks.md)
 - [ ] [What Web APIs have appeared in the node recently and why are they being pulled there?](recent-web-api-in-node.md)
 - [ ] How to make business logic independent of the framework and the protocol through which requests come?
 - [ ] Why might we need queues inside the application and external MQ systems?
@@ -54,8 +53,9 @@ updated: 2024.07.19 08:58
 - [ ] Is it possible in Node to deliver an application as a single executable file, how and why?
 - [ ] What are the ways to track asynchronous contexts and are they needed at all?
 - [ ] When and how should I update Node versions in projects?
+- [x] [What is the advantage of async/await over callbacks in a node? What is not possible to achieve without callback?](asyncs-over-callbacks.md)
 - [x] [What does promise.then(value) do?](promise-then-value.md)
-- [ ] [What is an execution context in JavaScript?](execution-context.md)
+- [x] [What is an execution context in JavaScript?](execution-context.md)
 - [x] [What is ArrayBuffer?](ArrayBuffer.md)
 - [x] [What API does it implement nodejs undici?](undici.md)
 - [x] [What is the difference between stateful and stateless approaches for Node applications? How to choose?](stateful-vs-stateless.md)
