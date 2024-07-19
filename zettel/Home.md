@@ -29,7 +29,7 @@ LIMIT 5
 
 ```dataview
 LIST
-FROM "zettel" or "01. Projects" OR "02. Areas"
+FROM "zettel" or "01-projects" OR "02-areas"
 WHERE (review  AND (date(updated,"yyyy.MM.dd hh:mm") + review <= date(today))
 OR (review_at AND date(review_at,"yyyy.MM.dd") <= date(today)))
 SORT updated DESC, file.mtime DESC
