@@ -3,17 +3,7 @@ id: Home
 aliases: []
 tags: []
 created: 2023.10.27 02:01
-updated: 2024.07.18 02:28
----
----
-
-created: 2024.07.18 08:11
-
-updated: 2024.07.18 08:11
-
-tags:
-
-  - note
+updated: 2024.07.19 08:15
 ---
 
 # Home
