@@ -12,7 +12,7 @@ tags:
   - idea
 ---
 
-# {{title}}
+# <% tp.file.title %>
 Brief description
 
 

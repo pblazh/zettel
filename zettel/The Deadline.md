@@ -16,8 +16,8 @@ tags: [book]
 
 # The Deadline: A Novel About Project Management
 
-> Author: [Tom DeMarco](DeMarco%20Tom.md)
+> Author: [Tom DeMarco](demarco-tom.md)
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [DeMarco Tom](DeMarco%20Tom.md)
+> [demarco-tom](demarco-tom.md)

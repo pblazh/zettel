@@ -14,7 +14,7 @@ pub_date: 0000.00.00
 tags:
   - article
 ---
-# {{title}}
+# <% tp.file.title %>
 > Author: Unknown
 
 Content

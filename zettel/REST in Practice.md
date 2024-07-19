@@ -13,8 +13,8 @@ tags: [book]
 
 # REST in Practice: Hypermedia and Systems Architecture
 
-> Author: [Ian Robinson](Robinson%20Ian.md)
+> Author: [Ian Robinson](robinson-ian.md)
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Robinson Ian](Robinson%20Ian.md)
+> [robinson-ian](robinson-ian.md)

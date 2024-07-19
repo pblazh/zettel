@@ -12,7 +12,7 @@ tags: [article]
 
 # The 4+1 ViewModel of Software Architecture
 
-> Author: [Philippe Kruchten](Kruchten%20Philippe.md)
+> Author: [Philippe Kruchten](kruchten-philippe.md)
 
 [Wikipedia](https://en.wikipedia.org/wiki/4%2B1_architectural_view_model)
 
@@ -21,4 +21,4 @@ tags: [article]
 ![](4+1view-architecture.pdf)
 
 > See [Reading list](Reading%20list.md)
-> [Kruchten Philippe](Kruchten%20Philippe.md)
+> [kruchten-philippe](kruchten-philippe.md)

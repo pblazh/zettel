@@ -13,9 +13,9 @@ tags: [book]
 
 # Essential Scrum: A Practical Guide to the Most Popular [Agile](Agile.md) Process
 
-> Author: [Kenneth S. Rubin](Rubin%20Kenneth%20S..md)
+> Author: [Kenneth S. Rubin](rubin-kenneth-s.md)
 
 > [!INFO] See
 > [Scrum](Scrum.md)
 > [Reading list](Reading%20list.md)
-> [Rubin Kenneth S.](Rubin%20Kenneth%20S..md)
+> [rubin-kenneth-s](rubin-kenneth-s.md)

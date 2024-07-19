@@ -15,10 +15,10 @@ tags: [book]
 
 # Grokking Algorithms
 
-> Author: [Aditya Bhargava](Bhargava%20Aditya.md)
+> Author: [Aditya Bhargava](bhargava-aditya.md)
 
 Grokking Algorithms is a fully illustrated, friendly guide that teaches you how to apply common algorithms to the practical problems you face every day as a programmer.
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Bhargava Aditya](Bhargava%20Aditya.md)
+> [bhargava-aditya](bhargava-aditya.md)

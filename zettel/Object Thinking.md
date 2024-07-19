@@ -16,10 +16,10 @@ tags: [book]
 
 # Object Thinking
 
-> Author: [David West](West%20David.md)
+> Author: [David West](west-david.md)
 
 Delving into the history, philosophy, and even politics of object-oriented programming, West reveals how the best programmers rely on analysis and conceptualization—on thinking—rather than formal process and methods.
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [West David](West%20David.md)
+> [west-david](west-david.md)

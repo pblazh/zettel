@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.07.28 08:32
-updated: 2024.07.17 07:37
+updated: 2024.07.19 09:29
 tags: [note, CS, system-design]
 ---
 
@@ -23,4 +23,4 @@ adding more instances
 
 ## References
 
-[zettel/System Design Interview](zettel/System%20Design%20Interview.md)
+[System design interview](system-design-interview.md)

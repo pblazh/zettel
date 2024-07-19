@@ -12,10 +12,10 @@ tags: [article, CS]
 
 # Coffee
 
-> Author: [Jim Weirich](Weirich%20Jim.md)
+> Author: [Jim Weirich](weirich-jim.md)
 
 ![](files/coffee.pdf)
 
 > [!INFO] See
 > [[Reading list]
-> [Weirich Jim](Weirich%20Jim.md)
+> [weirich-jim](weirich-jim.md)

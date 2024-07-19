@@ -107,4 +107,4 @@ If you can’t have frank conversations with the product owner about things like
 > [Scrum](Scrum.md)
 > [Essential Scrum](Essential%20Scrum.md)
 > [Reading list](Reading%20list.md)
-> [Kniberg Henrik](Kniberg%20Henrik.md)
+> [kniberg-henrik](kniberg-henrik.md)

@@ -11,7 +11,7 @@ tags: [article]
 
 # The Humble Programmer
 
-> Author: [Edsger W. Dijkstra](Dijkstra%20Edsger%20W..md)
+> Author: [Edsger W. Dijkstra](dijkstra-edsger-w..md)
 
 As a result of a long sequence of coincidences I entered the programming profession officially on the first spring morning of 1952 and as far as I have been able to trace, I was the first Dutchman to do so in my country. In retrospect the most amazing thing was the slowness with which, at least in my part of the world, the programming profession emerged, a slowness which is now hard to believe. But I am grateful for two vivid recollections from that period that establish that slowness beyond any doubt.
 
@@ -97,4 +97,4 @@ It has already taught us a few lessons, and the one I have chosen to stress in t
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Dijkstra Edsger W.](Dijkstra%20Edsger%20W..md)
+> [dijkstra-edsger-w.](dijkstra-edsger-w..md)

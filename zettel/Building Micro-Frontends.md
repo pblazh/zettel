@@ -16,8 +16,8 @@ tags: [book]
 
 # Building Micro-Frontends
 
-> Author: [Luca Mezzalira](Mezzalira%20Luca.md)
+> Author: [Luca Mezzalira](mezzalira-luca.md)
 
 
 > See [Reading list](Reading%20list.md)
-> [Mezzalira Luca](Mezzalira%20Luca.md)
+> [mezzalira-luca](mezzalira-luca.md)

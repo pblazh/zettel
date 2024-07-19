@@ -15,8 +15,8 @@ tags: [book, CS]
 
 # Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems
 
-> Author: [Martin Kleppmann](Kleppmann%20Martin.md)
+> Author: [Martin Kleppmann](kleppmann-martin.md)
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Kleppmann Martin](Kleppmann%20Martin.md)
+> [kleppmann-martin](kleppmann-martin.md)

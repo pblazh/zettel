@@ -12,10 +12,10 @@ tags: [article]
 
 # The Vietnam of Computer Science
 
-> Author: [Ted Neward](Neward%20Ted.md)
+> Author: [Ted Neward](neward-ted.md)
 
 ![](The-Vietnam-of-Computer-Science.pdf)
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Neward Ted](Neward%20Ted.md)
+> [neward-ted](neward-ted.md)

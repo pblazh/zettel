@@ -15,7 +15,7 @@ tags: [book]
 
 # Unit Testing Principles, Practices, and Patterns: Effective testing styles, patterns, and reliable automation for unit testing, mocking, and integration testing with examples in C#
 
-> Author: [Vladimir Khorikov](Khorikov%20Vladimir.md)
+> Author: [Vladimir Khorikov](khorikov-vladimir.md)
 
 A practical and results-driven approach to unit testing
 
@@ -29,4 +29,4 @@ Spot which tests need refactoring, and which need to be deleted entirely
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Khorikov Vladimir](Khorikov%20Vladimir.md)
+> [khorikov-vladimir](khorikov-vladimir.md)

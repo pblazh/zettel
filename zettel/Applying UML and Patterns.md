@@ -16,8 +16,8 @@ tags: [book]
 
 # Applying UML and Patterns
 
-> Author: [Craig Larman](Larman%20Craig.md)
+> Author: [Craig Larman](larman-craig.md)
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Larman Craig](Larman%20Craig.md)
+> [larman-craig](larman-craig.md)

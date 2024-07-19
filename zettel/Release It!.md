@@ -16,10 +16,10 @@ tags: [book]
 
 # Release It! Design and Deploy Production-Ready Software
 
-> Author: [Michael T. Nygard](Nygard%20Michael%20T..md)
+> Author: [Michael T. Nygard](nygard-michael-t.md)
 
 > A single dramatic software failure can cost a company millions of dollars - but can be avoided with simple changes to design and architecture. This new edition of the best-selling industry standard shows you how to create systems that run longer, with fewer failures, and recover better when bad things happen.
 
 > [!INFO] See
  [Reading list](Reading%20list.md)
-> [Nygard Michael T.](Nygard%20Michael%20T..md)
+> [nygard-michael-t](nygard-michael-t.md)

@@ -13,9 +13,9 @@ tags: [book, CS, react]
 
 # Learning Patterns
 
-> Authors: [Lydia Hallie](Hallie%20Lydia.md), Addy Osmani
+> Authors: [Lydia Hallie](hallie-lydia.md), Addy Osmani
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Hallie Lydia](Hallie%20Lydia.md)
-> [Osmani Addy](Osmani%20Addy.md)
+> [hallie-lydia](hallie-lydia.md)
+> [osmani-addy](osmani-addy.md)

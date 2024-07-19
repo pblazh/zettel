@@ -21,4 +21,4 @@ A revolutionary approach to enhancing productivity, creating flow, and vastly in
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Tiago Forte](Forte%20Tiago.md)
+> [Tiago Forte](forte-tiago.md)

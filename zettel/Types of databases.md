@@ -53,7 +53,7 @@ When you usually need to extract data of a single row
 
 ## References
 
-[zettel/System Design Interview](zettel/System%20Design%20Interview.md)
+[system-design-interview](system-design-interview.md)
 
 > [!INFO] See
 > [System Design](System%20Design.md)

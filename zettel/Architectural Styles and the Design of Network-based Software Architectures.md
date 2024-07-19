@@ -14,11 +14,11 @@ tags:
 
 # Architectural Styles and the Design of Network-based Software Architectures
 
-> Author: [Roy Thomas Fielding](Fielding%20Roy%20Thomas.md)
+> Author: [Roy Thomas Fielding](fielding-roy-thomas.md)
 
 [Architectural Styles and the Design of Network-based Software Architectures](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)
 
 > [!INFO] See
 > [System Design](System%20Design.md)
 > [Reading list](Reading%20list.md)
-> [Fielding Roy Thomas](Fielding%20Roy%20Thomas.md)
+> [fielding-roy-thomas](fielding-roy-thomas.md)

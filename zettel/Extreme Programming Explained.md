@@ -16,9 +16,9 @@ tags: [book]
 
 # Extreme Programming Explained
 
-> Author: [Kent Beck](Beck%20Kent.md)
+> Author: [Kent Beck](beck-kent.md)
 
 > [!INFO] See
 > [Agile](Agile.md)
 > [Reading list](Reading%20list.md)
-> [Beck Kent](Beck%20Kent.md)
+> [beck-kent](beck-kent.md)

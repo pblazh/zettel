@@ -11,6 +11,6 @@ tags:
   - quote
 ---
 
-# {{title}}
+# <% tp.file.title %>
 
 ## References:

@@ -11,4 +11,7 @@ tags:
   - author
 ---
 
-# {{title}}
+# <% tp.file.title %>
+
+> [!INFO] See
+> [Authors](authors.md)

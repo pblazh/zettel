@@ -8,12 +8,12 @@ _%>
 created: <% tp.date.now("YYYY.MM.DD HH:mm") %>
 updated: <% tp.date.now("YYYY.MM.DD HH:mm") %>
 tags:
-  - "#note"
+  - note
   - project
 ---
 #note #project
 
-# {{title}}
+# <% tp.file.title %>
 
 ## Introduction
 

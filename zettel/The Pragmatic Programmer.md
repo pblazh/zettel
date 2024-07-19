@@ -13,8 +13,8 @@ tags: [book, CS]
 
 # The Pragmatic Programmer: From Journeyman to Master
 
-> Author: [Andrew Hunt](Hunt%20Andrew.md)
+> Author: [Andrew Hunt](hunt-andrew.md)
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Hunt Andrew](Hunt%20Andrew.md)
+> [hunt-andrew](hunt-andrew.md)

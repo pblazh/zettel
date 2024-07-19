@@ -9,7 +9,7 @@ tags: [programming, quote]
 
 Design for scaling out in advance, or you just may and up being stuck with scale up.
 
-(C) [Dahan Udi](Dahan%20Udi.md)
+(C) [dahan-udi](dahan-udi.md)
 
 ## References
 

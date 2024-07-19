@@ -15,11 +15,11 @@ tags: [book, self-improvement]
 
 # Make Time. How to Focus on What Matters Every Day
 
-> Author: [Jake Knapp](Knapp%20Jake.md), [John Zeratsky](Zeratsky%20John.md)
+> Author: [Jake Knapp](knapp-jake.md), [John Zeratsky](zeratsky-john.md)
 
-Productivity experts [Jake Knapp](Knapp%20Jake.md) and [John Zeratsky](Zeratsky%20John.md) have created a four-step framework that anyone can use, packed with more than 80 tactics to help you design your day around the things that matter.
+Productivity experts [Jake Knapp](knapp-jake.md) and [John Zeratsky](zeratsky-john.md) have created a four-step framework that anyone can use, packed with more than 80 tactics to help you design your day around the things that matter.
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Knapp Jake](Knapp%20Jake.md)
-> [Zeratsky John](Zeratsky%20John.md)
+> [knapp-jake](knapp-jake.md)
+> [zeratsky-john](zeratsky-john.md)

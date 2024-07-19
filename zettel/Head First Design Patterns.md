@@ -16,14 +16,14 @@ tags:
 
 # Head First Design Patterns
 
-> Author: [Eric Freeman](Freeman%20Eric.md), [Elisabeth Robson](Robson%20Elisabeth.md), [Bert Bates](Bates%20Bert.md), [Kathy Sierra](Sierra%20Kathy.md)
+> Author: [Eric Freeman](freeman-eric.md), [Elisabeth Robson](robson-elisabeth.md), [Bert Bates](bates-bert.md), [Kathy Sierra](sierra-kathy.md)
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Freeman Eric](Freeman%20Eric.md)
-> [Robson Elisabeth](Robson%20Elisabeth.md)
-> [Bates Bert](Bates%20Bert.md)
-> [Sierra Kathy](Sierra%20Kathy.md)
+> [freeman-eric](freeman-eric.md)
+> [robson-elisabeth](robson-elisabeth.md)
+> [bates-bert](bates-bert.md)
+> [sierra-kathy](sierra-kathy.md)
 
 ## Highlights
 

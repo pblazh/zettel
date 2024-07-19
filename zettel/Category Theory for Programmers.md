@@ -13,9 +13,9 @@ tags: [book, CS]
 
 # Category Theory for Programmers
 
-> Author: [Bartosz Milewski](Milewski%20Bartosz.md)
+> Author: [Bartosz Milewski](milewski-bartosz.md)
 > Source: [bartoszmilewski.com](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/)
 
 
 > See [Reading list](Reading%20list.md)
-> [Milewski Bartosz](Milewski%20Bartosz.md)
+> [milewski-bartosz](milewski-bartosz.md)

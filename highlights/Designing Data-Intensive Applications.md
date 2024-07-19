@@ -400,4 +400,4 @@ behind linearizability [6] (also known as atomic consistency [7], strong consist
 ---
 
 > [!INFO] See
-> [[Kleppmann Martin]]
+> [[../zettel/kleppmann-martin]]

@@ -13,8 +13,8 @@ tags: [book, CS]
 
 # Reactive Design Patterns
 
-> Author: [Jamie Allen](Allen%20Jamie.md)
+> Author: [Jamie Allen](allen-jamie.md)
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Allen Jamie](Allen%20Jamie.md)
+> [allen-jamie](allen-jamie.md)

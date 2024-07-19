@@ -12,7 +12,7 @@ tags:
   - job-interview
 ---
 
-# {{title}}
+# <% tp.file.title %>
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

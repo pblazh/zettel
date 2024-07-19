@@ -13,8 +13,8 @@ tags: [book, CS]
 
 # Patterns of enterprise application architecture
 
-> Author: [Martin Fowler](Fowler%20Martin.md)
+> Author: [Martin Fowler](fowler-martin.md)
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Fowler Martin](Fowler%20Martin.md)
+> [fowler-martin](fowler-martin.md)

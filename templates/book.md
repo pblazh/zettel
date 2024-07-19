@@ -19,7 +19,7 @@ tags:
   - book
 ---
 
-# {{title}}
+# <% tp.file.title %>
 > Author: Unknown
 
 > [!INFO] See

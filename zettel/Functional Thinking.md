@@ -13,8 +13,8 @@ tags: [book, CS]
 
 # Functional Thinking: Paradigm Over Syntax
 
-> Author: [Neal Ford](Ford%20Neal.md)
+> Author: [Neal Ford](ford-neal.md)
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Ford Neal](Ford%20Neal.md)
+> [ford-neal](ford-neal.md)

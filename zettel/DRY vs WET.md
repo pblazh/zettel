@@ -34,7 +34,7 @@ If you think about **DRY** as do not repeat logic (not code) then **WET** sounds
 > - Every piece of knowledge must have a single, unambiguous, authoritative representation within a system.
 > - What you’re trying to do is foster an environment where it’s easier to find and reuse existing stuff than to write it yourself. If it isn’t easy, people won’t do it. And if you fail to reuse, you risk duplicating knowledge.
 >
-> (C) [Vernon Vaughn](Vaughn%20Vernon.md)
+> (C) [Vernon Vaughn](vaughn-vernon.md)
 
 > [!INFO] See
 > [Programming](Programming.md)

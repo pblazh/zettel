@@ -60,4 +60,4 @@ f you intend to timebox your modeling efforts as tasks on a task board, expect t
 
 ---
 > [!INFO] See
-> [[Vaughn Vernon]]
+> [[../zettel/vaughn-vernon]]

@@ -16,11 +16,11 @@ tags: [book]
 
 # Software Architecture: The Hard Parts: Modern Trade-Off Analyses for Distributed Architectures
 
-> Author: [Neal Ford](Ford%20Neal.md), [Mark Richards](Richards%20Mark.md), [Pramod Sadalage](Sadalage%20Pramod.md), [Zhamak Dehghani](Dehghani%20Zhamak.md)
+> Author: [Neal Ford](ford-neal.md), [Mark Richards](richards-mark.md), [Pramod Sadalage](sadalage-pramod.md), [Zhamak Dehghani](dehghani-zhamak.md)
 
 > [!INFO] See
 > [Reading list](Reading%20list.md)
-> [Ford Neal](Ford%20Neal.md)
-> [Richards Mark](Richards%20Mark.md)
-> [Sadalage Pramod](Sadalage%20Pramod.md)
-> [Dehghani Zhamak](Dehghani%20Zhamak.md)
+> [ford-neal](ford-neal.md)
+> [richards-mark](richards-mark.md)
+> [sadalage-pramod](sadalage-pramod.md)
+> [dehghani-zhamak](dehghani-zhamak.md)
