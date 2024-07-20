@@ -10,7 +10,7 @@ rate: +
 author: Neal Ford, Mark Richards,  Pramod Sadalage, Zhamak Dehghani 
 published: 2021.11.30
 ISBN: 1492086894
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:49
 tags: [book]
 ---
 
@@ -19,8 +19,4 @@ tags: [book]
 > Author: [Neal Ford](ford-neal.md), [Mark Richards](richards-mark.md), [Pramod Sadalage](sadalage-pramod.md), [Zhamak Dehghani](dehghani-zhamak.md)
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
-> [ford-neal](ford-neal.md)
-> [richards-mark](richards-mark.md)
-> [sadalage-pramod](sadalage-pramod.md)
-> [dehghani-zhamak](dehghani-zhamak.md)
+> [Reading list](reading-list.md)

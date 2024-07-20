@@ -23,4 +23,4 @@ tags:
 > Author: Unknown
 
 > [!INFO] See
-> [[Reading list]]
+> [Reading list](reading-list.md)

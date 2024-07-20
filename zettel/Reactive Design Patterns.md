@@ -7,7 +7,7 @@ rate: ++
 author:   Jamie Allen
 published: 2017.02.21
 ISBN:     978-1617291807
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:47
 tags: [book, CS]
 ---
 
@@ -16,5 +16,4 @@ tags: [book, CS]
 > Author: [Jamie Allen](allen-jamie.md)
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
-> [allen-jamie](allen-jamie.md)
+> [Reading list](reading-list.md)

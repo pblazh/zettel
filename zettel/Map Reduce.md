@@ -104,4 +104,4 @@ reduced_c -.-> result
 ```
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
+> [reading-list](reading-list.md)

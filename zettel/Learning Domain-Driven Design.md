@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.11.11 11:01
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:46
 read: false
 current: false
 page: 0
@@ -20,5 +20,4 @@ tags: [book]
 Building software is harder than ever. As a developer, you not only have to chase ever-changing technological trends but also need to understand the business domains behind the software. This practical book provides you with a set of core patterns, principles, and practices for analyzing business domains, understanding business strategy, and, most importantly, aligning software design with its business needs.
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
-> [khononov-vlad](khononov-vlad.md)
+> [Reading list](reading-list.md)

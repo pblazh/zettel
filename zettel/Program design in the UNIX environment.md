@@ -16,6 +16,6 @@ tags: [article]
 ![](unix_prog_design.pdf)
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
+> [reading-list](reading-list.md)
 > [pike-rob](pike-rob.md)
 > [kernighan-brian-w](kernighan-brian-w.md)

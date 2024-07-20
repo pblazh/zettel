@@ -19,5 +19,5 @@ tags: [article]
 Content
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
+> [reading-list](reading-list.md)
 > [grinberg-darij](grinberg-darij.md)

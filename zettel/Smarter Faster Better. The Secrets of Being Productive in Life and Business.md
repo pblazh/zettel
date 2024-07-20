@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.06.24 01:14
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:48
 read: false
 current: false
 page: 0
@@ -20,5 +20,4 @@ tags: [book]
 At the core of Smarter Faster Better are eight key concepts—from motivation and goal setting to focus and decision making—that explain why some people and companies get so much done. Drawing on the latest findings in neuroscience, psychology, and behavioral economics—as well as the experiences of CEOs, educational reformers, four-star generals, FBI agents, airplane pilots, and Broadway songwriters—this book reveals that the most productive people, companies, and organizations don’t merely act differently. They view the world, and their choices, in profoundly different ways.
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
-> [duhigg-charles](duhigg-charles.md)
+> [Reading list](reading-list.md)

@@ -9,7 +9,7 @@ rate: ++++
 author: Martin Kleppmann
 ISBN: 1449373321
 published: 0000.00.00
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:44
 tags: [book, CS]
 ---
 
@@ -18,5 +18,4 @@ tags: [book, CS]
 > Author: [Martin Kleppmann](kleppmann-martin.md)
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
-> [kleppmann-martin](kleppmann-martin.md)
+> [Reading list](reading-list.md)

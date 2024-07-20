@@ -18,4 +18,4 @@ tags: [article, CS, data-structure]
 
 > [!INFO] See
 > [Data structure](Data%20structure.md)
-> [Reading list](Reading%20list.md)
+> [reading-list](reading-list.md)

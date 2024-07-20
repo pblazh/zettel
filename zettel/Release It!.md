@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.07.28 08:32
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:52
 read: false
 current: false
 page: 0
@@ -21,5 +21,4 @@ tags: [book]
 > A single dramatic software failure can cost a company millions of dollars - but can be avoided with simple changes to design and architecture. This new edition of the best-selling industry standard shows you how to create systems that run longer, with fewer failures, and recover better when bad things happen.
 
 > [!INFO] See
- [Reading list](Reading%20list.md)
-> [nygard-michael-t](nygard-michael-t.md)
+> [Reading list](reading-list.md)

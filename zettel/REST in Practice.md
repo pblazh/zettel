@@ -7,7 +7,7 @@ rate: +
 author:   Ian Robinson
 published: 2010.09.15
 ISBN:     9781449397128
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:47
 tags: [book]
 ---
 
@@ -16,5 +16,4 @@ tags: [book]
 > Author: [Ian Robinson](robinson-ian.md)
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
-> [robinson-ian](robinson-ian.md)
+> [Reading list](reading-list.md)

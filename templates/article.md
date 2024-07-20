@@ -20,4 +20,4 @@ tags:
 Content
 
 > [!INFO] See
-> [[Reading list]]
+> [[../zettel/reading-list]]

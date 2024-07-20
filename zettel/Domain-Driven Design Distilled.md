@@ -7,7 +7,7 @@ rate: +++
 author:   Vaughn Vernon
 published: 2016.05.01
 ISBN:     9780134434964
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:44
 tags: [book, CS]
 ---
 
@@ -20,4 +20,4 @@ tags: [book, CS]
 [highlights/Domain-Driven Design Distilled](highlights/Domain-Driven%20Design%20Distilled.md)
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
+> [Reading list](reading-list.md)

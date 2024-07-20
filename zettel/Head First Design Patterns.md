@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.07.28 08:32
-updated: 2024.07.19 08:14
+updated: 2024.07.20 07:50
 read: true
 current: false
 page: 692
@@ -17,13 +17,6 @@ tags:
 # Head First Design Patterns
 
 > Author: [Eric Freeman](freeman-eric.md), [Elisabeth Robson](robson-elisabeth.md), [Bert Bates](bates-bert.md), [Kathy Sierra](sierra-kathy.md)
-
-> [!INFO] See
-> [Reading list](Reading%20list.md)
-> [freeman-eric](freeman-eric.md)
-> [robson-elisabeth](robson-elisabeth.md)
-> [bates-bert](bates-bert.md)
-> [sierra-kathy](sierra-kathy.md)
 
 ## Highlights
 
@@ -97,3 +90,6 @@ the controller implements behavior for the view. It is the smarts that translate
 like how the State and Strategy Patterns differ?
 
 ---
+
+> [!INFO] See
+> [Reading list](reading-list.md)

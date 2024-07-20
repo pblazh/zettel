@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.11.12 07:22
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:49
 read: false
 current: false
 page: 0
@@ -28,5 +28,4 @@ Safely automate your testing process to save time and money
 Spot which tests need refactoring, and which need to be deleted entirely
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
-> [khorikov-vladimir](khorikov-vladimir.md)
+> [Reading list](reading-list.md)

@@ -7,7 +7,7 @@ rate: ++
 author:   Andrew Hunt
 published: 1999.10.30
 ISBN:     9780201616224
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:54
 tags: [book, CS]
 ---
 
@@ -16,5 +16,4 @@ tags: [book, CS]
 > Author: [Andrew Hunt](hunt-andrew.md)
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
-> [hunt-andrew](hunt-andrew.md)
+> [Reading list](reading-list.md)

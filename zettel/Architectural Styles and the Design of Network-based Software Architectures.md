@@ -20,5 +20,5 @@ tags:
 
 > [!INFO] See
 > [System Design](System%20Design.md)
-> [Reading list](Reading%20list.md)
+> [reading-list](reading-list.md)
 > [fielding-roy-thomas](fielding-roy-thomas.md)

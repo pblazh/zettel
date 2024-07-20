@@ -15,4 +15,4 @@ tags: [article, CS]
 ![](Impossibility%20of%20Distributed%20Consensus%20with%20One%20Faulty%20Process.pdf)
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
+> [reading-list](reading-list.md)

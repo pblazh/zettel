@@ -119,7 +119,7 @@ AND file.name = "Watching lectures"
 LIMIT 1
 ```
 
-## [Books](Reading%20list.md)
+## [Books](reading-list.md)
 
 ### Now
 

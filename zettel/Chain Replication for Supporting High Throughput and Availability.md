@@ -17,4 +17,4 @@ tags: [article, CS]
 ![](Chain%20Replication.pdf)
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
+> [reading-list](reading-list.md)

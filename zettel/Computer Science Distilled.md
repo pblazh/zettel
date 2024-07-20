@@ -7,7 +7,7 @@ rate: ++
 author:   Wladston Ferreira Filho
 published: 2017.01.17
 ISBN:     0997316020
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:50
 tags: [book, CS]
 ---
 
@@ -16,5 +16,4 @@ tags: [book, CS]
 > Author: [Wladston Ferreira Filho](filho-wladston-ferreira.md)
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
-> [filho-wladston-ferreira](filho-wladston-ferreira.md)
+> [Reading list](reading-list.md)

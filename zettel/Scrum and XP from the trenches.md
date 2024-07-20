@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.10.09 11:50
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:52
 read: true
 current: false
 page: 186
@@ -102,9 +102,7 @@ The “how to demo” description of a story can (and should) be very brief! Oth
 If you can’t have frank conversations with the product owner about things like tech stories, quality, and technical debt, then you have a deeper problem that really needs to be addressed! A symptom of this is if you catch yourself deliberately hiding information from the product owner. You don’t have to involve the product owner in every conversation, but the relationship should really be based on trust and respect; without that, you are unlikely to succeed with whatever you are building.
 
 ---
-
 > [!INFO] See
+> [Reading list](reading-list.md)
 > [Scrum](Scrum.md)
 > [Essential Scrum](Essential%20Scrum.md)
-> [Reading list](Reading%20list.md)
-> [kniberg-henrik](kniberg-henrik.md)

@@ -20,5 +20,5 @@ tags: [article]
 
 ![](4+1view-architecture.pdf)
 
-> See [Reading list](Reading%20list.md)
+> See [reading-list](reading-list.md)
 > [kruchten-philippe](kruchten-philippe.md)

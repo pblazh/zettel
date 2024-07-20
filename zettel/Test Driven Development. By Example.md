@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.10.09 11:50
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:54
 read: true
 current: false
 page: 240
@@ -28,14 +28,14 @@ Bank
 
 ```java
 Money reduce(Expression source, String to) {
-if (source instanceof Money)
-return (Money) source.reduce(to);
-Sum sum = (Sum) source;
-return sum.reduce(to);
+    if (source instanceof Money)
+        return (Money) source.reduce(to);
+    Sum sum = (Sum) source;
+    return sum.reduce(to);
 }
-Money
-public Money reduce(String to) {
-return this
+
+Money public Money reduce(String to) {
+    return this
 }
 ```
 
@@ -48,7 +48,7 @@ return this
 
 ```java
 Money reduce(Expression source, String to) {
-return source.reduce(to);
+    return source.reduce(to);
 }
 ```
 
@@ -63,10 +63,10 @@ return source.reduce(to);
 
 ```java
 public void testReduceMoneyDifferentCurrency() {
-Bank bank = new Bank();
-bank.addRate("CHF", "USD", 2);
-Money result = bank.reduce(Money.franc(2), "USD");
-assertEquals(Money.dollar(1), result);
+    Bank bank = new Bank();
+    bank.addRate("CHF", "USD", 2);
+    Money result = bank.reduce(Money.franc(2), "USD");
+    assertEquals(Money.dollar(1), result);
 }
 ```
 
@@ -87,6 +87,5 @@ assertEquals(Money.dollar(1), result);
 > so you don't need to remember where you left yesterday
 
 -------------------
-
 > [!INFO] See
-> [beck-kent](beck-kent.md)
+> [Reading list](reading-list.md)

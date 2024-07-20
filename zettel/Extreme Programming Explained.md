@@ -10,7 +10,7 @@ rate: ++++
 author:   Kent Beck
 published: 2004.11.17
 ISBN:     978-0321278654
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:45
 tags: [book]
 ---
 
@@ -20,5 +20,4 @@ tags: [book]
 
 > [!INFO] See
 > [Agile](Agile.md)
-> [Reading list](Reading%20list.md)
-> [beck-kent](beck-kent.md)
+> [Reading list](reading-list.md)

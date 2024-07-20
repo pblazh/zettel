@@ -17,5 +17,5 @@ tags: [article]
 ![](The-Vietnam-of-Computer-Science.pdf)
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
+> [reading-list](reading-list.md)
 > [neward-ted](neward-ted.md)

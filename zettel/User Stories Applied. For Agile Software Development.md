@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.10.09 11:50
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:54
 read: false
 current: false
 page: 0
@@ -23,5 +23,4 @@ tags: [book]
 > The best way to build software that meets users' needs is to begin with "user stories": simple, clear, brief descriptions of functionality that will be valuable to real users. In User Stories Applied, [Mike Cohn](Cohn%20Mike.md) provides you with a front-to-back blueprint for writing these user stories and weaving them into your development lifecycle.
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
-> [Cohn Mike](Cohn%20Mike.md)
+> [Reading list](reading-list.md)

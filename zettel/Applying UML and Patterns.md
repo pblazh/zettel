@@ -10,7 +10,7 @@ rate: +
 author:   Unknown
 published: 2004.10.04
 ISBN:     0131489062
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:41
 tags: [book]
 ---
 
@@ -19,5 +19,4 @@ tags: [book]
 > Author: [Craig Larman](larman-craig.md)
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
-> [larman-craig](larman-craig.md)
+> [Reading list](reading-list.md)

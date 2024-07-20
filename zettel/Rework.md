@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.10.09 11:50
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:47
 read: false
 current: false
 page: 0
@@ -21,6 +21,4 @@ tags: [book]
 > From the founders of the trailblazing software company 37signals, here is a different kind of business book - one that explores a new reality. Today, anyone can be in business. Tools that used to be out of reach are now easily accessible. Technology that cost thousands is now just a few pounds or even free. Stuff that was impossible just a few years ago is now simple. That means anyone can start a business.
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
-> [fried-jason](fried-jason.md)
-> [hansson-david](hansson-david.md)
+> [Reading list](reading-list.md)

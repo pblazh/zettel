@@ -7,7 +7,7 @@ rate: ++++
 author:   Alex Xu
 published: 2016.05.01
 ISBN:     979-8664653403
-updated: 2024.07.19 09:29
+updated: 2024.07.20 07:49
 tags: [book, CS]
 ---
 
@@ -21,6 +21,4 @@ tags: [book, CS]
 - [Types of scaling](Types%20of%20scaling.md)
 
 > [!INFO] See
-> [System Design](System%20Design.md)
-> [Reading list](Reading%20list.md)
-> [xu-alex](xu-alex.md)
+> [Reading list](reading-list.md)

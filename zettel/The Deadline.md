@@ -10,7 +10,7 @@ rate: +
 author:   Tom DeMarco
 published: 2011.12.15
 ISBN:     0932633390
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:54
 tags: [book]
 ---
 
@@ -19,5 +19,4 @@ tags: [book]
 > Author: [Tom DeMarco](demarco-tom.md)
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
-> [demarco-tom](demarco-tom.md)
+> [Reading list](reading-list.md)

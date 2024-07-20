@@ -10,7 +10,7 @@ rate: ++++++
 author:    Luca Mezzalira
 published: 2021.11.17
 ISBN:      978-1492082996
-updated: 2024.07.17 07:37
+updated: 2024.07.20 07:43
 tags: [book]
 ---
 
@@ -19,5 +19,5 @@ tags: [book]
 > Author: [Luca Mezzalira](mezzalira-luca.md)
 
 
-> See [Reading list](Reading%20list.md)
-> [mezzalira-luca](mezzalira-luca.md)
+> [!INFO] See
+> [Reading list](reading-list.md)

@@ -15,4 +15,4 @@ tags: [article]
 ![](tao-facebook-distributed-datastore.pdf)
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
+> [reading-list](reading-list.md)

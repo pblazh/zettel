@@ -19,5 +19,5 @@ tags: [book]
 > Author: Dawkins Richard
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
+> [reading-list](reading-list.md)
 > [Dawkins Richard](Dawkins%20Richard.md)

@@ -17,4 +17,4 @@ tags: [article]
 ![](files/The%20Effect%20of%20Education%20on%20Religion.pdf)
 
 > [!INFO] See
-> [Reading list](Reading%20list.md)
+> [reading-list](reading-list.md)
