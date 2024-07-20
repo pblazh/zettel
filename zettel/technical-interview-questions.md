@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: [note, job-interview]
 created: 2024.06.29 04:54
-updated: 2024.07.19 08:58
+updated: 2024.07.20 02:20
 ---
 
 # Technical Interview questions
@@ -232,10 +232,8 @@ updated: 2024.07.19 08:58
 - [ ] How to build a flame graph?
 - [ ] Tell us about ALPN and SNI and their support in the node.
 - [ ] How to implement automatic process reboot using native tools when the code changes?
-- [x] [Why do we need a module called a module, namely node:module?](module-module.md)
 - [ ] How to work with self-signed [SSL](SSL.md) certificates? And what are the limitations of their use?
 - [ ] Why is there a Web Crypto API in Node and what is the difference with `node:crypto`?
-- [x] [Why does Node have a Web Streams API and what is the difference with node:stream?](web-streams.md)
 - [ ] What are classes for `Blob`and `File`from `node:buffer`?
 - [ ] What is the difference between the access rights models `module-based`and `process-based`the ?
 - [ ] What and why was deprecated in `node:async_hooks`?
@@ -244,6 +242,8 @@ updated: 2024.07.19 08:58
 - [ ] How to work with dependencies in single executable?
 - [ ] Are you aware of problems with the native test runner in Node?
 - [ ] What new JavaScript features did you get in Node when you upgraded to versions 18 and 20?
+- [x] [Why do we need a module called a module, namely node:module?](module-module.md)
+- [x] [Why does Node have a Web Streams API and what is the difference with node:stream?](web-streams.md)
 - [x] [What is the difference between micro-tasks and macro-tasks?](micro-task-vs-macro-task.md)
 - [x] [What is missing in ESM that is (supported) in CJS?](esm.md)
 - [x] [What is the difference between cpu-intensive, ram-intensive and io-intensive tasks? Give examples.](cpu-ram-io-intensive.md)
@@ -252,6 +252,13 @@ updated: 2024.07.19 08:58
 
 - [ ] [What is Prepared statement?](Prepared%20statement)
 - [x] [What is ORM and ODM?](ORM%20vs%20ODM.md)
+- [ ] How DELETE is different TRUNCATE
+- [ ] What is self join
+- [ ] What are isolation levels of transactions
+- [ ] Could PRIMARY KEY be NULL?
+- [ ] Could PRIMARY KEY be compound?
+- [ ] Name Database optimisation techniques?
+- [ ] What is PG bouncer?
 
 > [!INFO] See
 > [NodeJS-Interview-Questions](https://github.com/tshemsedinov/NodeJS-Interview-Questions)
