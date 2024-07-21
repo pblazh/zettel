@@ -6,7 +6,7 @@ tags:
   - job-interview
   - collection
 created: 2024.06.29 04:54
-updated: 2024.07.21 08:23
+updated: 2024.07.21 09:27
 ---
 
 # Technical Interview questions
@@ -56,6 +56,7 @@ updated: 2024.07.21 08:23
 - [ ] Is it possible in Node to deliver an application as a single executable file, how and why?
 - [ ] What are the ways to track asynchronous contexts and are they needed at all?
 - [ ] When and how should I update Node versions in projects?
+- [x] [Why it is considered insecure to pass sensitive information in query params?](insecure-query-params.ms)
 - [x] [What is the advantage of async/await over callbacks in a node? What is not possible to achieve without callback?](asyncs-over-callbacks.md)
 - [x] [What does promise.then(value) do?](promise-then-value.md)
 - [x] [What is an execution context in JavaScript?](execution-context.md)
@@ -254,7 +255,6 @@ updated: 2024.07.21 08:23
 # Databases
 
 - [ ] [What is Prepared statement?](Prepared%20statement)
-- [x] [What is ORM and ODM?](ORM%20vs%20ODM.md)
 - [ ] How DELETE is different TRUNCATE
 - [ ] What is self join
 - [ ] What are isolation levels of transactions
@@ -262,8 +262,9 @@ updated: 2024.07.21 08:23
 - [ ] Could PRIMARY KEY be compound?
 - [ ] Name Database optimisation techniques?
 - [ ] What is PG bouncer?
-- [ ] [How do do you improve request filtering not indexed field?](request-not-indexed-filtering.md)
-- [ ] [How do you optimise database storage?](database-storage-optimisation.md)
+- [x] [What is ORM and ODM?](orm-vs-odm.md)
+- [x] [How do do you improve request filtering not indexed field?](request-not-indexed-filtering.md)
+- [x] [How do you optimise database storage?](database-storage-optimisation.md)
 
 > [!INFO] See
 > [NodeJS-Interview-Questions](https://github.com/tshemsedinov/NodeJS-Interview-Questions)

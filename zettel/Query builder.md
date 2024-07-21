@@ -14,4 +14,4 @@ A query builder is a tool that helps construct database queries using a fluent i
 
 > [!INFO] See
 > [ORM](ORM.md)
-> [ORM vs ODM](ORM%20vs%20ODM.md)
+> [orm-vs-odm](orm-vs-odm.md)

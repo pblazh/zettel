@@ -12,4 +12,4 @@ tags: [note]
 - [Mongoose](Mongoose)
 
 > [!INFO] See
-> [ORM vs ODM](ORM%20vs%20ODM.md)
+> [orm-vs-odm](orm-vs-odm.md)

@@ -18,4 +18,4 @@ tags: [note, programming, javascript, database]
 
 > [!INFO] See
 > [JavaScript](JavaScript.md)
-> [ORM vs ODM](ORM%20vs%20ODM.md)
+> [orm-vs-odm](orm-vs-odm.md)
