@@ -24,4 +24,4 @@ A[Leader] --> D[Replica d]
 > [Replication](Replication.md)
 > [Multileader replication](Multileader%20replication.md)
 > [System Design](System%20Design.md)
-> [Database](Database.md)
+> [database](database.md)

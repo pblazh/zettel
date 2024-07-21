@@ -7,7 +7,7 @@ tags: [note, system-design, database]
 
 # Data Anomalies
 
-The situations which can occur during [Database](Database.md)s operations and which possibility depends on [Database Isolation Levels](Database%20Isolation%20Levels.md)
+The situations which can occur during [database](database.md)s operations and which possibility depends on [Database Isolation Levels](Database%20Isolation%20Levels.md)
 
 ## Dirty read
 
@@ -35,4 +35,4 @@ A *Write Skew* occurs when when some items have integrity constraints and during
 
 > [!INFO] See
 > [System Design](System%20Design.md)
-> [Database](Database.md)
+> [database](database.md)

@@ -43,7 +43,7 @@ Send [Write ahead log](Write%20ahead%20log.md) to replicas. [SStable](LSM.md)
 
 ### Disadvantages
 
-- too low level and might break if [Database](Database.md) versions are inconsistent.
+- too low level and might break if [database](database.md) versions are inconsistent.
 
 ## Logical log based
 
@@ -51,7 +51,7 @@ Write a log in form dedicated to replication and send it to replicas
 
 ## Logical log based
 
-Add triggers on [Database](Database.md) to send data to replicas immediately
+Add triggers on [database](database.md) to send data to replicas immediately
 
 ### Disadvantages
 
@@ -61,5 +61,5 @@ Add triggers on [Database](Database.md) to send data to replicas immediately
 > [Leader based replication](Leader%20based%20replication.md)
 > [Chain Replication for Supporting High Throughput and Availability](Chain%20Replication%20for%20Supporting%20High%20Throughput%20and%20Availability.md)
 > [Snowflake architecture](Snowflake%20architecture.md)
-> [Database](Database.md)
+> [database](database.md)
 > [System Design](System%20Design.md)

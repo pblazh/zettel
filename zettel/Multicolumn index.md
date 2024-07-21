@@ -18,4 +18,4 @@ Downside you can sort only by first column
 Just have multiple indexes, which is expensive
 
 > [!INFO] See
-> [Database](Database.md)
+> [database](database.md)

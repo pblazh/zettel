@@ -15,5 +15,5 @@ select * from books WHERE author = "John Dow";
 
 > [!INFO] See
 > [SQL Explicit lock](SQL%20Explicit%20lock.md)
-> [Database](Database.md)
+> [database](database.md)
 > [System Design](System%20Design.md)

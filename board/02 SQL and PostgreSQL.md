@@ -11,8 +11,8 @@ updated: 2024.07.17 07:37
 	- [x] 1: Join Our Community! [completion:: 2023-10-09]
 	- [x] 2: Course Resources [completion:: 2023-10-09]
 	- [x] 3: What is PostgreSQL All About? [completion:: 2023-10-09]
-	- [x] 4: [[Database]] Design [completion:: 2023-10-09]
-	- [x] Quiz 1: [[Database]] Terminology [completion:: 2023-10-09]
+	- [x] 4: [[../zettel/database]] Design [completion:: 2023-10-09]
+	- [x] Quiz 1: [[../zettel/database]] Terminology [completion:: 2023-10-09]
 	- [x] 5: Creating Tables [completion:: 2023-10-09]
 	- [x] 6: Analyzing CREATE TABLE [completion:: 2023-10-09]
 	- [x] 7: Inserting Data Into a Table [completion:: 2023-10-09]
@@ -46,7 +46,7 @@ updated: 2024.07.17 07:37
 
 - [x] Section 3: Working with Tables [completion:: 2023-10-09]
 	- [x] 26: The Plan Moving Forward [completion:: 2023-10-09]
-	- [x] 27: Approaching [[Database]] Design [completion:: 2023-10-09]
+	- [x] 27: Approaching [[../zettel/database]] Design [completion:: 2023-10-09]
 	- [x] Quiz 2: Let's Design Some Schema [completion:: 2023-10-09]
 	- [x] 28: One-to-Many and Many-to-One Relationships [completion:: 2023-10-09]
 	- [x] Quiz 3: A 'Has One' or 'Has Many'? [completion:: 2023-10-09]
@@ -201,7 +201,7 @@ updated: 2024.07.17 07:37
 	- [x] 133: Times, Dates, and Timestamps [completion:: 2023-10-09]
 	- [x] 134: Really Awesome Intervals [completion:: 2023-10-09]
 
-- [x] Section 14: [[Database]]-Side Validation and Constraints [completion:: 2023-10-09]
+- [x] Section 14: [[../zettel/database]]-Side Validation and Constraints [completion:: 2023-10-09]
 	- [x] 135: Thinking About Validation [completion:: 2023-10-09]
 	- [x] 136: Creating and Viewing Tables in PGAdmin [completion:: 2023-10-09]
 	- [x] 137: Applying a Null Constraint [completion:: 2023-10-09]
@@ -216,7 +216,7 @@ updated: 2024.07.17 07:37
 	- [x] Quiz 13: Does It Pass a Check? [completion:: 2023-10-09]
 	- [x] 144: So Where Are We Applying Validation? [completion:: 2023-10-09]
 
-- [x] Section 15: [[Database]] Structure Design Patterns [completion:: 2023-10-09]
+- [x] Section 15: [[../zettel/database]] Structure Design Patterns [completion:: 2023-10-09]
 	- [x] 145: Approaching More Complicated Designs [completion:: 2023-10-09]
 	- [x] 146: Using a [[SQL]] Design Tool [completion:: 2023-10-09]
 	- [x] 147: A Config-based Schema Designer [completion:: 2023-10-09]
@@ -252,7 +252,7 @@ updated: 2024.07.17 07:37
 - [x] Section 19: How to Design a 'Follower' System [completion:: 2023-10-09]
 	- [x] 168: Designing a Follower System [completion:: 2023-10-09]
 
-- [x] Section 20: Implementing [[Database]] Design Patterns [completion:: 2023-10-10]
+- [x] Section 20: Implementing [[../zettel/database]] Design Patterns [completion:: 2023-10-10]
 	- [x] 169: Back to Postgres [completion:: 2023-10-10]
 	- [x] 170: Creating Tables with Checks [completion:: 2023-10-10]
 	- [x] 171: Posts Creation [completion:: 2023-10-10]
@@ -341,7 +341,7 @@ updated: 2024.07.17 07:37
 	- [x] 229: Transaction Cleanup on Crash [completion:: 2023-10-19]
 	- [x] 230: Closing Aborted Transactions [completion:: 2023-10-19]
 
-- [x] Section 31: Managing [[Database]] Design with Schema Migrations [completion:: 2023-10-20]
+- [x] Section 31: Managing [[../zettel/database]] Design with Schema Migrations [completion:: 2023-10-20]
 	- [x] 231: A Story on Migrations [completion:: 2023-10-20]
 	- [x] 232: Migration Files [completion:: 2023-10-20]
 	- [x] 233: Issues Solved by Migrations [completion:: 2023-10-20]

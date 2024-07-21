@@ -12,4 +12,4 @@ tags: [note, database]
 It is very slow. One approach to outcome is instated of writing data write [Stored procedures](Stored%20procedures) (limited by one CPU core anyway)
 
 > [!INFO] See
-> [Database](Database.md)
+> [database](database.md)

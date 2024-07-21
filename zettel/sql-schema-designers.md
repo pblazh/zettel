@@ -15,4 +15,4 @@ tags: [note, database, tools]
 
 > [!INFO] See
 > [Tools](Tools.md)
-> [Database](Database.md)
+> [database](database.md)

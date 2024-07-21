@@ -15,7 +15,7 @@ tags: [note, system-design]
 
 ## Plan
 
-Instead of jumping immediately into designing plan the process itself. Like: I have to plan client part for a buyer, client part for a seller, API, [Database](Database.md) etc.
+Instead of jumping immediately into designing plan the process itself. Like: I have to plan client part for a buyer, client part for a seller, API, [database](database.md) etc.
 
 Write it down to **not forget** about some important part later.
 

@@ -25,6 +25,6 @@ COMMIT;
 Downside it could easily lead to a [Dead lock](Dead%20lock)
 
 > [!INFO] See
-> [Database](Database.md)
+> [database](database.md)
 > [Lost updates](Lost%20updates.md)
 > [Repeatable read isolation](Repeatable%20read%20isolation.md)

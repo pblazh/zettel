@@ -5,7 +5,7 @@ updated: 2024.07.17 07:37
 tags: [note, CS, database]
 ---
 
-# [Database](Database.md) Isolation Levels
+# [database](database.md) Isolation Levels
 
 Level of isolation in databases means when lock on a record is released.
 
@@ -44,4 +44,4 @@ See [Serialisability](Serialisability.md)
 The same as [Database Isolation Levels > Serialisable](Database%20Isolation%20Levels#Serialisable) but instead of locking create a copy of a DB for each transaction.
 
 > [!INFO] See
-> [Database](Database.md)
+> [database](database.md)

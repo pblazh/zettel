@@ -9,7 +9,7 @@ tags: [note, CS, system-design, database]
 
 To make an informed decision, we will examine the `data types` and `read/write patterns`.
 
-[Database](Database.md)s could be:
+[database](database.md)s could be:
 
 ## By query
 
@@ -57,4 +57,4 @@ When you usually need to extract data of a single row
 
 > [!INFO] See
 > [System Design](System%20Design.md)
-> [Database](Database.md)
+> [database](database.md)

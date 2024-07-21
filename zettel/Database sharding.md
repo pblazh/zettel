@@ -15,4 +15,4 @@ Another thing is how to get a shard of a [Secondary index](Secondary%20index.md)
 
 > [!INFO] See
 > [System Design](System%20Design.md)
-> [Database](Database.md)
+> [database](database.md)

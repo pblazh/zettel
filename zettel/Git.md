@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.12.20 06:47
-updated: 2024.07.17 07:37
+updated: 2024.07.21 07:56
 tags: [note, hint, git]
 ---
 
@@ -80,6 +80,12 @@ tags: [note, hint, git]
 - **git bisect good**
 - **git bisect bad**
 - **git bisect reset**
+
+## Worktree
+
+- **git worktree add ../folder main** Create a work-tree copy of the current repo in the **folder** pointing to the **main** branch
+- **git worktree remove ../folder main** Remove a work-tree folder
+- **git worktree list** List all work trees
 
 > [!INFO] See
 > [Hints](Hints.md)

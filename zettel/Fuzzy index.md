@@ -14,4 +14,4 @@ For example:
 [LSM](LSM.md) and in memory index made of [Trie data structure](Trie%20data%20structure.md) with [Levenshtain distance](Levenshtain%20distance)s
 
 > [!INFO] See
-> [Database](Database.md)
+> [database](database.md)

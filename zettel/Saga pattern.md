@@ -52,7 +52,7 @@ but it is hard do detect when saga stopped.
 - Nobody consumed a published event
 
 > [!INFO]
-> 1. Theoretically saga could run for ages as it is rather a concept and at any time you can have any parts of it stored in a [Database](Database.md) ^long-runing
+> 1. Theoretically saga could run for ages as it is rather a concept and at any time you can have any parts of it stored in a [database](database.md) ^long-runing
 
 > [!INFO] See
 > [pub-sub](pub-sub.md)

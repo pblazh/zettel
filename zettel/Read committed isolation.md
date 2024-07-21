@@ -13,4 +13,4 @@ Achieved using a [Snapshot isolation](Snapshot%20isolation.md)
 
 > [!INFO] See
 > [Data Anomalies](Data%20Anomalies.md)
-> [Database](Database.md)
+> [database](database.md)

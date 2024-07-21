@@ -10,4 +10,4 @@ tags: [note, CS, database]
 When you save in index also some data to make reading faster
 
 > [!INFO] See
-> [Database](Database.md)
+> [database](database.md)

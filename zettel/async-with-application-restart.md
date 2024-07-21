@@ -13,7 +13,7 @@ One way is by utilising [Write ahead log](Write%20ahead%20log.md) for requested 
 
 Another way is to spin off a separate [Process](Process) for such tasks and use some kind of [IPC](IPC) to handle data
 
-However in real life the best approach is to to store job requests into a [Database](Database.md) or better a [Message broker](Message%20broker.md) system like [RabbitMQ](RabbitMQ.md) and then let a dedicated worker process to pick up and execute these requests asynchronously.
+However in real life the best approach is to to store job requests into a [database](database.md) or better a [Message broker](Message%20broker.md) system like [RabbitMQ](RabbitMQ.md) and then let a dedicated worker process to pick up and execute these requests asynchronously.
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

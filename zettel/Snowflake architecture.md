@@ -7,7 +7,7 @@ tags: [note, system-design, database]
 
 # Snowflake architecture
 
-Data base architecture approach where a central event [Database](Database.md) is a source for multiple [Materialised view](Materialised%20view.md) datases which represent different aspect of data.
+Data base architecture approach where a central event [database](database.md) is a source for multiple [Materialised view](Materialised%20view.md) datases which represent different aspect of data.
 
 ```mermaid
 flowchart
@@ -19,4 +19,4 @@ A[Event database] --> D[Materialised view d]
 To achieve a higher [Throughput](Latency%20Vs%20Throughput.md) a [Chain Replication](Chain%20Replication.md) can be used.
 
 > [!INFO] See
-> [Database](Database.md)
+> [database](database.md)

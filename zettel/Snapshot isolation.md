@@ -12,4 +12,4 @@ The most popular way to achieve [Multi-version concurrency control](Multi-versio
 To distinguish different snapshot an incrementing transactions ID are used.
 
 > [!INFO] See
-> [Database](Database.md)
+> [database](database.md)

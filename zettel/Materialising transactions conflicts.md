@@ -10,4 +10,4 @@ tags: [note, database]
 Create a separate table not for data but to perform an [SQL Explicit lock](SQL%20Explicit%20lock.md) on it
 
 > [!INFO] See
-> [Database](Database.md)
+> [database](database.md)

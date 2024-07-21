@@ -5,7 +5,7 @@ updated: 2024.07.17 07:37
 tags: [note, CS, database]
 ---
 
-# Spatial [Database](Database.md)
+# Spatial [database](database.md)
 
 The database intended to store spatial coordinates like the Google map. It could be imitated by [SQL](SQL.md)
 
@@ -18,5 +18,5 @@ WHERE latitude  > 10 AND latitude  < 20
 But in such case data might not be located in a continues block of drive which is bad for performance.
 
 > [!INFO] See
-> [Database](Database.md)
+> [database](database.md)
 > [Quadtree](Quadtree.md)

@@ -38,4 +38,4 @@ Could be solved by [Snapshot isolation](Snapshot%20isolation.md) but lead to [Lo
 
 > [!INFO] See
 > [Database Isolation Levels](Database%20Isolation%20Levels.md)
-> [Database](Database.md)
+> [database](database.md)

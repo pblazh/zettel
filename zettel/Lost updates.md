@@ -48,4 +48,4 @@ SELECT value FROM account WHERE key=6 AND value = 550;
 
 
 > [!INFO] See
-> [Database](Database.md)
+> [database](database.md)

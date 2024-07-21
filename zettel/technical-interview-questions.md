@@ -3,7 +3,7 @@ id: Technical Interview questions
 aliases: []
 tags: [note, job-interview]
 created: 2024.06.29 04:54
-updated: 2024.07.20 02:20
+updated: 2024.07.21 08:10
 ---
 
 # Technical Interview questions
@@ -259,6 +259,8 @@ updated: 2024.07.20 02:20
 - [ ] Could PRIMARY KEY be compound?
 - [ ] Name Database optimisation techniques?
 - [ ] What is PG bouncer?
+- [ ] [How do do you improve request filtering not indexed field?](request-not-indexed-filtering.md)
+- [ ] [How do you optimise database storage?](database-storage-optimisation.md)
 
 > [!INFO] See
 > [NodeJS-Interview-Questions](https://github.com/tshemsedinov/NodeJS-Interview-Questions)
