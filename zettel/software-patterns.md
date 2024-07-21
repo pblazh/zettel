@@ -27,7 +27,7 @@ tags:
 - [Null Object pattern](null-object-pattern.md)
 - [Composite pattern](composite-pattern.md)
 - [Proxy pattern](proxy-pattern.md)
-- Bridge pattern
+- [Bridge pattern](bridge-pattern.md)
 - [[Flyweight pattern]]
 
 ## Behavioural
