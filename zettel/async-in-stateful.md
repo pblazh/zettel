@@ -13,7 +13,7 @@ review: 1 day
 
 - [race-condition](race-condition.md)
 - Inconsistent state
-	- [ACID](ACID.md) principles are applicable to the application as well
+	- [acid](acid.md) principles are applicable to the application as well
 - Rolling back in case errors
 	- [Saga pattern](Saga%20pattern.md)
 - handling [application restart](async-with-application-restart.md)

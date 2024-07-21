@@ -28,4 +28,4 @@ A piece of software which enables applications systems and services communicate 
 - [Amazon SQS](Amazon%20SQS)
 > [!INFO] See
 > [System Design](System%20Design.md)
-> [Byzantine Generals Problem](Byzantine%20Generals%20Problem.md)
+> [byzantine-generals-problem](byzantine-generals-problem.md)

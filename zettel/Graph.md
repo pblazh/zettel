@@ -17,4 +17,4 @@ tags: [note, CS, data-structure, graph]
 
 - [Depth first traversal](Depth%20first%20traversal)
 - [Breadth first traversal](Breadth%20first%20traversal)
-- [Bidirectional breadth first search](Bidirectional%20breadth%20first%20search.md)
+- [bidirectional-breadth-first-search](bidirectional-breadth-first-search.md)

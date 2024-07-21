@@ -19,5 +19,5 @@ tags: [book]
 > Author: [Kent Beck](beck-kent.md)
 
 > [!INFO] See
-> [Agile](Agile.md)
+> [agile](agile.md)
 > [Reading list](reading-list.md)

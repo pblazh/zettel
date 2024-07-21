@@ -54,7 +54,7 @@ class Node{
 ## Read path
 
 1. Read from memory
-2. If it was not found in the memory read from the disk [Bloom filter](Bloom%20filter.md)
+2. If it was not found in the memory read from the disk [bloom-filter](bloom-filter.md)
 
 # Key features
 

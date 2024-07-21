@@ -5,7 +5,7 @@ updated: 2024.07.17 07:37
 tags: [note, system-design, database, data-structure]
 ---
 
-# [LSM](LSM.md) vs [B-Tree](B-Tree.md)
+# [LSM](LSM.md) vs [b-tree](b-tree.md)
 
 [LSM](LSM.md) is faster on write but slower on read
 
@@ -15,5 +15,5 @@ tags: [note, system-design, database, data-structure]
 
 > [!INFO] See
 > [LSM](LSM.md)
-> [B-Tree](B-Tree.md)
+> [b-tree](b-tree.md)
 > [System Design](System%20Design.md)

@@ -16,7 +16,7 @@ All the **P** problems are also **NP** problems so `$ P in NP $`
 
 So **P vs NP** question is "Are also all the **nP** problems are **P** problems". `$ P in NP -= NP in P $`. In other words if there is a way to fast check a result of a problem, does it mean that a fast solution for that problem necessary exists.
 
-In some way **P** problem is [Big O](Big%20O.md) `$ O(n) $` and **NP** is `$ O(n ^ 2) $`
+In some way **P** problem is [big-o](big-o.md) `$ O(n) $` and **NP** is `$ O(n ^ 2) $`
 
 > [!INFO] See
 > [NP complete](NP%20complete)

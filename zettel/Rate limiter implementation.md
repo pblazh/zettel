@@ -17,7 +17,7 @@ For these use cases, using persistent memory stores like mysql is a bad idea bec
 
 - [Rate limiter](Rate%20limiter.md) in a single machine, single threaded scenario
 - [Rate limiter](Rate%20limiter.md) in a single machine, multi threaded scenario — Handling race conditions
-- [Rate limiter](Rate%20limiter.md) in a distributed scenario —Distributed [Cache](Cache.md) Usage like redis
+- [Rate limiter](Rate%20limiter.md) in a distributed scenario —Distributed [cache](cache.md) Usage like redis
 - [Rate limiter](Rate%20limiter.md) from client side —Prevent network calls from client to server for all the excess requests.
 
 There are different designs to implement rate limiters, some of which are described below…

@@ -20,13 +20,13 @@ To create a replica you:
 - [Leader based replication](Leader%20based%20replication.md)
 - [Multileader replication](Multileader%20replication.md)
 - [Leader Follower replication](Leader%20Follower%20replication.md)
-- [Chain Replication for Supporting High Throughput and Availability](Chain%20Replication%20for%20Supporting%20High%20Throughput%20and%20Availability.md)
+- [chain-replication-for-supporting-high-throughput-and-availability](chain-replication-for-supporting-high-throughput-and-availability.md)
 
 ### [Consistency](Consistency)
 
 - [Eventual consistency](Eventual%20consistency.md)
 - [Read after write consistency](Read%20after%20write%20consistency.md)
-- [Causal consistency](Causal%20consistency.md)
+- [causal-consistency](causal-consistency.md)
 
 ## Statement based
 
@@ -55,11 +55,11 @@ Add triggers on [database](database.md) to send data to replicas immediately
 
 ### Disadvantages
 
-- hard to use for [Async replication](Async%20replication.md)
+- hard to use for [async-replication](async-replication.md)
 
 > [!INFO] See
 > [Leader based replication](Leader%20based%20replication.md)
-> [Chain Replication for Supporting High Throughput and Availability](Chain%20Replication%20for%20Supporting%20High%20Throughput%20and%20Availability.md)
+> [chain-replication-for-supporting-high-throughput-and-availability](chain-replication-for-supporting-high-throughput-and-availability.md)
 > [Snowflake architecture](Snowflake%20architecture.md)
 > [database](database.md)
 > [System Design](System%20Design.md)

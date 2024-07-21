@@ -52,7 +52,7 @@ Different regions are handled by different servers.
 
 ### IP based balancing
 
-Same client alway goes to the same server, which is good for [Cache](Cache.md).
+Same client alway goes to the same server, which is good for [cache](cache.md).
 
 ### Path based balancing
 

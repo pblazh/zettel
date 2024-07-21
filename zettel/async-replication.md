@@ -1,0 +1,20 @@
+---
+created: 2023.08.25 08:54
+updated: 2024.07.21 09:30
+aliases:
+    - Async replication
+    - Sync replication
+tags: [note, system-design, database]
+---
+
+# Async replication
+
+Approach when [Leader based replication](Leader%20based%20replication.md) a leader [database](database.md) replicated on replicas not immediately after write but later in a batch. Widely used to replicate [Materialised view](Materialised%20view.md)s onto [Warehouse](Warehouse.md)s
+
+In contrast the [Sync replication](async-replication.md) means that updated data is sent immediately to replicas.
+
+What to chose what type of consistency required [eventual](Eventual%20consistency.md) or [Strict consistency](Strict%20consistency). See [cap-theorem](cap-theorem.md).
+
+> [!INFO] See
+> [database](database.md)
+> [System Design](System%20Design.md)

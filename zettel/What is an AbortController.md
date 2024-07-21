@@ -12,7 +12,7 @@ review: 2 weeks
 
 # What is it an `AbortController`? Provide examples of APIs where it is used
 
-[Abort controller](Abort%20controller.md) gives a way to pass a possibility to abort a long process to some consumer.
+[abort-controller](abort-controller.md) gives a way to pass a possibility to abort a long process to some consumer.
 
 For instance, it can be used to cancel a file upload process when a user clicks on a stop button.
 

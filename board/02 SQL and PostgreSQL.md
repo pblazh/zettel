@@ -97,7 +97,7 @@ updated: 2024.07.17 07:37
 	- [x] 61: Aggregating and Grouping [completion:: 2023-10-09]
 	- [x] 62: Picturing Group By [completion:: 2023-10-09]
 	- [x] Quiz 8: Selecting Columns After Grouping [completion:: 2023-10-09]
-	- [x] 63: [[Aggregate]] Functions [completion:: 2023-10-09]
+	- [x] 63: [[../zettel/aggregate]] Functions [completion:: 2023-10-09]
 	- [x] 64: Combining Group By and Aggregates [completion:: 2023-10-09]
 	- [x] 65: A Gotcha with Count [completion:: 2023-10-09]
 	- [x] 66: Visualizing More Grouping [completion:: 2023-10-09]

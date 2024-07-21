@@ -7,7 +7,7 @@ tags: [note, system-design, DDD, management]
 
 # Ubiquitous language
 
-In [DDD](DDD.md) one of the key properties of a [Bounded context](Bounded%20context.md). This language is applicable to one context only. Meaning of a term of the language of specific context is not necessarily overlaps with the meanings from the another domain.
+In [DDD](DDD.md) one of the key properties of a [bounded-context](bounded-context.md). This language is applicable to one context only. Meaning of a term of the language of specific context is not necessarily overlaps with the meanings from the another domain.
 
 Ubiquitous language is built in a communication between developers and `domain experts`.
 

@@ -60,7 +60,7 @@ updated: 2024.07.21 09:27
 - [x] [What is the advantage of async/await over callbacks in a node? What is not possible to achieve without callback?](asyncs-over-callbacks.md)
 - [x] [What does promise.then(value) do?](promise-then-value.md)
 - [x] [What is an execution context in JavaScript?](execution-context.md)
-- [x] [What is ArrayBuffer?](ArrayBuffer.md)
+- [x] [What is ArrayBuffer?](arraybuffer.md)
 - [x] [What API does it implement nodejs undici?](undici.md)
 - [x] [What is the difference between stateful and stateless approaches for Node applications? How to choose?](stateful-vs-stateless.md)
 - [x] [What if you need different versions of npm dependencies in two parts of the same application?](npm-dependencies.md)
@@ -80,7 +80,7 @@ updated: 2024.07.21 09:27
 - [x] [What are the weaknesses of Node? What is bad or impossible to write on a node?](nodejs-weaknesses.md)
 - [x] [What is Node LTS and what does it give us?](LTS.md)
 - [x] [What does the flag do `--watch`?](flag---watch.md)
-- [x] [Why we don't need Axios, Request, Node-fetch anymore?](Axios,%20Request,%20Node-fetch.md)
+- [x] [Why we don't need Axios, Request, Node-fetch anymore?](axios,-request,-node-fetch.md)
 
 # Asynchronous programming
 

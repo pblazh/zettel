@@ -7,7 +7,7 @@ tags: [note, programming, data-structure]
 
 # Vector Vs Linked list [Data structure](Data%20structure.md)
 
-In practice Vector is always faster than a linked list, even [Big O](Big%20O.md) analysis say differently. It is because a vector is placed in a continues memory which is cached by a processor where in a linked list pointers to a different addresses in a heap cause a lot of cache misses.
+In practice Vector is always faster than a linked list, even [big-o](big-o.md) analysis say differently. It is because a vector is placed in a continues memory which is cached by a processor where in a linked list pointers to a different addresses in a heap cause a lot of cache misses.
 
 (C) Bjarne Stroustrup
 

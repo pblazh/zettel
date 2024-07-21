@@ -17,7 +17,7 @@ tags: [note, system-design, system-design-task]
 - On the server
 	- Coupled
 
-## [Algorithm](Algorithm.md)s
+## [algorithm](algorithm.md)s
 
 - **Token bucket**
 >	To a bucket tokens are are added at some rate

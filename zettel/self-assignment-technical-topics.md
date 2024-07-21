@@ -450,8 +450,8 @@ tags: [note, job-interview]
 - [x] No-code
 - [ ] Metric
 - [ ] Metric abuse
-- [x] [ACID](ACID.md)
-- [x] [CAP theorem](CAP%20theorem.md)
+- [x] [acid](acid.md)
+- [x] [cap-theorem](cap-theorem.md)
 - [x] Single source of truth (SSOT)
 
 ### Enterprise architecture
@@ -549,8 +549,8 @@ tags: [note, job-interview]
   - [x] Timers
   - [x] `setImmediate`
   - [x] `nextTick`
-  - [x] [Abort controller](Abort%20controller.md)t
-  - [x] [AbortSignal](Abort%20controller.md)
+  - [x] [abort-controller](abort-controller.md)t
+  - [x] [AbortSignal](abort-controller.md)
   - [x] Promise unhandled rejection
   - [ ] Promise double resolve
   - [ ] Atomics

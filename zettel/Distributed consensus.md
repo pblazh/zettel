@@ -7,7 +7,7 @@ tags: [note, CS]
 
 # Distributed consensus
 
-[Byzantine Generals Problem](Byzantine%20Generals%20Problem.md) for computers but with `N` generals.
+[byzantine-generals-problem](byzantine-generals-problem.md) for computers but with `N` generals.
 
 ## Two-Phase Commit. 2-PC
 
@@ -81,4 +81,4 @@ It helps with possible dead locks from the 3-PC
 
 [Protocol](Protocol.md)s like Raft, [Paxos](../files/paxos.pdf), and Zab are popular and widely used solutions to the problem of distributed consensus. These implement state replication or primary-backup using leaders, quorums, and replicas of operation logs or incremental delta states.
 
-Those solutions can survive partitioning [CAP theorem](CAP%20theorem.md) as they could select a new Coordinator for a partition.
+Those solutions can survive partitioning [cap-theorem](cap-theorem.md) as they could select a new Coordinator for a partition.

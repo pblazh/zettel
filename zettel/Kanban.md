@@ -7,7 +7,7 @@ tags: [note, management, software-lifecycle]
 
 # Kanban
 
-Kanban is a [Agile](Agile.md) management approach based on [Lean manufacturing](Lean%20manufacturing.md) ideas that visualises work processes using cards or signals.
+Kanban is a [agile](agile.md) management approach based on [Lean manufacturing](Lean%20manufacturing.md) ideas that visualises work processes using cards or signals.
 
 - Kanban has a more granular pull model than [scrum](scrum.md)
 - Kanban is similar to [TDD](TDD). Short iterations, each should end with a confirmation of approach, otherwise rollback and adjust.

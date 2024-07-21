@@ -15,9 +15,9 @@ Async generators and iterators are used in JavaScript to work with asynchronous 
 
 They are essential for handling asynchronous operations and enabling efficient data processing in JavaScript applications.
 
-[Async iterator](Async%20iterator.md) in an object which conforms to the [Async iterator protocol](Async%20iterator%20protocol.md).
+[async-iterator](async-iterator.md) in an object which conforms to the [async-iterator-protocol](async-iterator-protocol.md).
 
-Async generator is a [Generator function](Generator%20function.md) which returns an [Async iterator](Async%20iterator.md)
+Async generator is a [Generator function](Generator%20function.md) which returns an [async-iterator](async-iterator.md)
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

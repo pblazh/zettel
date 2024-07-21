@@ -29,7 +29,7 @@ tags: [board, CS, system-design, algorithm]
 ## DONE
 
 **Complete**
-- [x] [[Big O]]
+- [x] [[../zettel/big-o]]
 
 %% kanban:settings
 

@@ -26,6 +26,6 @@ Is a manufactory strategy originated in Toyota. The goal was to to eliminate was
 - **perfection** Continuously improve processes and systems.
 - **minimal batching** do work in small batches to get faster feedback loop
 
-The **lean manufacturing** heavily influenced [Kanban](Kanban.md) and other [Agile](Agile.md) software approaches.
+The **lean manufacturing** heavily influenced [Kanban](Kanban.md) and other [agile](agile.md) software approaches.
 
 > [!INFO] See

@@ -16,7 +16,7 @@ A[Event database] --> C[Materialised view c]
 A[Event database] --> D[Materialised view d]
 ```
 
-To achieve a higher [Throughput](Latency%20Vs%20Throughput.md) a [Chain Replication](Chain%20Replication.md) can be used.
+To achieve a higher [Throughput](Latency%20Vs%20Throughput.md) a [chain-replication](chain-replication.md) can be used.
 
 > [!INFO] See
 > [database](database.md)

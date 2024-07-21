@@ -9,7 +9,7 @@ tags: [note, thinking, logical-fallacy]
 
 When you believe that one thing is necessary a cause of another where they might be unrelated events
 
-It is close to the [Causal attribution](Causal%20attribution.md)
+It is close to the [causal-attribution](causal-attribution.md)
 
 > [!INFO] See
 > [Logical fallacy](Logical%20fallacy.md)

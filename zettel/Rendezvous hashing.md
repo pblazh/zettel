@@ -7,7 +7,7 @@ tags: [note, system-design, system-design-bit, algorithm]
 
 # Rendezvous hashing
 
-Rendezvous hashing is an [Algorithm](Algorithm.md) consistently assign servers to clients.
+Rendezvous hashing is an [algorithm](algorithm.md) consistently assign servers to clients.
 
 ## Main idea
 

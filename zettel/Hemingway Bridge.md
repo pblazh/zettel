@@ -12,4 +12,4 @@ Besides his prolific works, Hemingway was known for a particular writing strateg
 In software development you could stop on *red* test, so next day it's obvious where to continue.
 
 > [!INFO] See
-> [Building a Second Brain](Building%20a%20Second%20Brain.md) Page No.: 148
+> [building-a-second-brain](building-a-second-brain.md) Page No.: 148

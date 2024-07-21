@@ -79,7 +79,7 @@ AND file.name = "pages-inbox"
 LIMIT 1
 ```
 
-## [Articles](Articles%20inbox.md)
+## [Articles](articles-inbox.md)
 
 ```dataview
 TASK

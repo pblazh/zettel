@@ -204,8 +204,8 @@ updated: 2024.07.17 07:37
 	- [ ] 155: CloudFront - Overview
 	- [ ] 156: CloudFront Hands On
 	- [ ] 157: CloudFront - Caching & Caching Policies
-	- [ ] 158: CloudFront - [[Cache]] Invalidations
-	- [ ] 159: CloudFront - [[Cache]] Behaviors
+	- [ ] 158: CloudFront - [[../zettel/cache]] Invalidations
+	- [ ] 159: CloudFront - [[../zettel/cache]] Behaviors
 	- [ ] 160: CloudFront - Caching & Caching Invalidations - Hands On
 	- [ ] 161: CloudFront - ALB as an Origin
 	- [ ] 162: CloudFront - Geo Restriction

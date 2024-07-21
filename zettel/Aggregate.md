@@ -1,13 +1,13 @@
 ---
 aliases: 
 created: 2023.07.28 08:32
-updated: 2024.07.17 07:37
+updated: 2024.07.21 09:28
 tags: [note]
 ---
 
 # Aggregate
 
-An aggregate consists from [Entity](Entity.md)s and [Value object](Value%20object.md)s and itself a building block for a [Bounded context](Bounded%20context.md). One entity has to be an aggregate root.
+An aggregate consists from [Entity](Entity.md)s and [Value object](Value%20object.md)s and itself a building block for a [bounded-context](bounded-context.md). One entity has to be an aggregate root.
 
 The main property of an Aggregate is a [Transactional transparency](Transactional%20transparency.md) and it be considered to decide what [Entity](Entity.md)s are combined into one aggregate, so it's main reason is to keep entities consistent.
 

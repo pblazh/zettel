@@ -25,4 +25,4 @@ if(isNumber(unknownValue)){
 
 > [!INFO] See
 > [Programming](Programming.md)
-> [Assertion function](Assertion%20function.md)
+> [assertion-function](assertion-function.md)

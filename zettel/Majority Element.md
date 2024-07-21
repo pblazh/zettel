@@ -29,7 +29,7 @@ assert majority([1, 2, 3, 2, 2, 1, 2]) == 2
 print('Done')
 ```
 
-Time complexity is `$ O(n * log n) $` because of sorting and space complexity depends on the sorting [Algorithm](Algorithm.md)
+Time complexity is `$ O(n * log n) $` because of sorting and space complexity depends on the sorting [algorithm](algorithm.md)
 
 ### Smart
 

@@ -9,6 +9,6 @@ tags: [note, system-design]
 
 ## Strategic design
 
-Ind [DDD](DDD.md) is done first to understand a big picture. What is strategically important for the business. How to divide project by importance and how to integrate parts. At that point main [Bounded context](Bounded%20context.md)s are established.
+Ind [DDD](DDD.md) is done first to understand a big picture. What is strategically important for the business. How to divide project by importance and how to integrate parts. At that point main [bounded-context](bounded-context.md)s are established.
 
 > See [System Design](System%20Design.md)

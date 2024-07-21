@@ -15,4 +15,4 @@ In the kitchen, this means small habits like always putting the mixing spoon in 
 >It's easier to do constant efforts to keep codebase clean then later spend a dedicated time to clean it up
 
 > [!INFO] See
-> [Building a Second Brain](Building%20a%20Second%20Brain.md) Page No.: 160
+> [building-a-second-brain](building-a-second-brain.md) Page No.: 160

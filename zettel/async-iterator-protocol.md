@@ -1,0 +1,36 @@
+---
+aliases: 
+created: 2024.07.12 03:51
+updated: 2024.07.21 09:30
+tags: [note, javascript, programming]
+---
+
+# Async iterator protocol
+
+Is very similar on [iterator protocol](iterator%20protocol.md) but instead of object it returns a [Promise](Promise.md) of an object.
+
+```javaScript
+(async function () {
+  const iterator = {
+    value: 0,
+
+    async next() {
+      this.value = Math.min(this.value + 1, 4);
+      return { done: this.value > 3, value: this.value };
+    },
+
+    [Symbol.asyncIterator]() {
+      return this;
+    },
+  };
+
+  for await (const item of iterator) {
+    console.log(item);
+  }
+})();
+
+```
+
+
+> [!INFO] See
+> [Programming](Programming.md)

@@ -7,7 +7,7 @@ tags: [note, system-design, database]
 
 # Multileader replication
 
-There are different approaches of more then one leader replication to achieve high throughput over regions. But it makes much more difficult to resolve conflicts. So it is good for availability but bad for consistency. See [CAP theorem](CAP%20theorem.md)
+There are different approaches of more then one leader replication to achieve high throughput over regions. But it makes much more difficult to resolve conflicts. So it is good for availability but bad for consistency. See [cap-theorem](cap-theorem.md)
 
 ## Leaderless read repair
 

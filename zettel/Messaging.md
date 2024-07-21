@@ -18,4 +18,4 @@ Messaging is parallelising easing so throughput in real life usually better
 
 > [!INFO] See
 > [System Design](System%20Design.md)
-> [Byzantine Generals Problem](Byzantine%20Generals%20Problem.md)
+> [byzantine-generals-problem](byzantine-generals-problem.md)

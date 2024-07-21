@@ -56,7 +56,7 @@ Introduce a database table
 
 ### When asked for a long URL
 
-1. Look up the database for that hash. See [Bloom filter](Bloom%20filter.md)
+1. Look up the database for that hash. See [bloom-filter](bloom-filter.md)
 2. Return a found long URL
 
 ### Pros

@@ -7,7 +7,7 @@ tags: [note, CS, system-design]
 
 # Consistent hashing
 
-Consistent hashing in an [Algorithm](Algorithm.md) such as if you have to rehash the minimum number of entries has to be replaced into another bucket
+Consistent hashing in an [algorithm](algorithm.md) such as if you have to rehash the minimum number of entries has to be replaced into another bucket
 
 ## Main idea
 

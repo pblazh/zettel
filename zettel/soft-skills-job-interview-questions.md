@@ -16,7 +16,7 @@ tags: [note, job-interview]
 	- [x] How do you ensure clear and effective communication within your development team?
 		- Standups
 		- Retros
-		- All the decisions are made together and written down to [ADR](Architecture%20Decision%20Record.md) file
+		- All the decisions are made together and written down to [ADR](architecture-decision-record.md) file
 
 - Teamwork and Collaboration:
 	- [ ] Describe a time when you had to work closely with a team to achieve a common goal. How did you contribute to the team's success?

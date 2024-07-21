@@ -24,4 +24,4 @@ A file structure used to store database data on a disk.
 > [!INFO] See
 > [LSM vs B-Tree](LSM%20vs%20B-Tree.md)
 > [Programming](Programming.md)
-> [Bigtable. A Distributed Storage System for Structured Data](Bigtable.%20A%20Distributed%20Storage%20System%20for%20Structured%20Data.md)
+> [bigtable.-a-distributed-storage-system-for-structured-data](bigtable.-a-distributed-storage-system-for-structured-data.md)

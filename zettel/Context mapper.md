@@ -7,7 +7,7 @@ tags: [note]
 
 # Context mapper
 
-It's a way to connect different [Bounded context](Bounded%20context.md)s
+It's a way to connect different [bounded-context](bounded-context.md)s
 
 ## Partnership
 
@@ -19,11 +19,11 @@ When one context is consuming data or behaviour of the another context. In such 
 
 ## Shared kernel
 
-A scenario when two independent [Bounded context](Bounded%20context.md)s share some part of an [Ubiquitous language](Ubiquitous%20language.md) or [Aggregate](Aggregate.md)s. It's a sign of a danger evolving into a [Big Ball of Mud](Big%20Ball%20of%20Mud.md)
+A scenario when two independent [bounded-context](bounded-context.md)s share some part of an [Ubiquitous language](Ubiquitous%20language.md) or [aggregate](aggregate.md)s. It's a sign of a danger evolving into a [big-ball-of-mud](big-ball-of-mud.md)
 
 ## Conformist
 
-A situation when one [Bounded context](Bounded%20context.md) is consuming a [Ubiquitous language](Ubiquitous%20language.md) or [Aggregate](Aggregate.md)s from anoher context as is. A Consumer is under high risk to be affected by changes in the Supplier context. Consider using an [Context mapper > Anticorruption layer](Context%20mapper#Anticorruption%20layer)
+A situation when one [bounded-context](bounded-context.md) is consuming a [Ubiquitous language](Ubiquitous%20language.md) or [aggregate](aggregate.md)s from anoher context as is. A Consumer is under high risk to be affected by changes in the Supplier context. Consider using an [Context mapper > Anticorruption layer](Context%20mapper#Anticorruption%20layer)
 
 ## Anticorruption layer
 

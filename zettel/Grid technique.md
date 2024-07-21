@@ -15,7 +15,7 @@ Each grid and row represents a different categories or properties of the topic. 
 
 It is recommended to use different colours or markers for each person filling in the cells to easily distinguish their contributions.
 
-In a way it is very similar to the [Brain-writing technique](Brain-writing%20technique.md) with the exception there is now predifined order of passing cards and ideas are tend to be related to other on the same card.
+In a way it is very similar to the [brain-writing-technique](brain-writing-technique.md) with the exception there is now predifined order of passing cards and ideas are tend to be related to other on the same card.
 
 > [!INFO] See
 > [Self-Improvement](Self-Improvement.md)
