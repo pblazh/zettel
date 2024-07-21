@@ -1,8 +1,12 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 09:44
-tags: [note, job-interview, javascript]
+updated: 2024.07.21 08:21
+tags:
+  - note
+  - job-interview
+  - javascript
+review: 3 days
 ---
 
 # What if you need different versions of `npm` dependencies in two parts of the same application?

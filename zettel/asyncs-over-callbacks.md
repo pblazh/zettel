@@ -5,6 +5,7 @@ updated: 2024.07.18 11:26
 tags:
   - note
   - job-interview
+review: 1 week
 ---
 
 # What is the advantage async/await over callbacks in Node? What is not possible to achieve without callbacks?

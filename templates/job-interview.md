@@ -7,6 +7,7 @@ _%>
 ---
 created: <% tp.date.now("YYYY.MM.DD HH:mm") %>
 updated: <% tp.date.now("YYYY.MM.DD HH:mm") %>
+review: 1 day
 tags:
   - note
   - job-interview

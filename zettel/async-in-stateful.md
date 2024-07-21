@@ -2,7 +2,11 @@
 aliases: 
 created: 2024.07.04 09:21
 updated: 2024.07.17 09:51
-tags: [note, job-interview, javascript]
+tags:
+  - note
+  - job-interview
+  - javascript
+review: 1 day
 ---
 
 # What are the main problems of handling state in asynchronous code in a stateful application?

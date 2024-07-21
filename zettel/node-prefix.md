@@ -1,8 +1,12 @@
 ---
 aliases: 
 created: 2024.06.30 01:21
-updated: 2024.07.17 09:44
-tags: [note, job-interview, nodejs]
+updated: 2024.07.21 08:21
+tags:
+  - note
+  - job-interview
+  - nodejs
+review: 2 months
 ---
 
 # Why do I need to add the `node:` prefix when loading built-ins?

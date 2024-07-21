@@ -1,8 +1,13 @@
 ---
 aliases: 
 created: 2024.06.29 05:39
-updated: 2024.07.17 07:37
-tags: [note, job-interview, nodejs, javascript]
+updated: 2024.07.21 08:26
+tags:
+  - note
+  - job-interview
+  - nodejs
+  - javascript
+review: 2 weeks
 ---
 
 # What is it an `AbortController`? Provide examples of APIs where it is used

@@ -1,8 +1,12 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 09:54
-tags: [note, job-interview, javascript, 1, 2]
+updated: 2024.07.21 08:21
+tags:
+  - note
+  - job-interview
+  - javascript
+review: 1 week
 ---
 
 # Solve the [micro-task](micro-task.md) and [macro-task](macro-task.md) order question

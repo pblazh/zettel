@@ -2,7 +2,12 @@
 aliases: 
 created: 2024.07.01 11:14
 updated: 2024.07.18 07:01
-tags: [note, job-interview, nodejs, javascript]
+tags:
+  - note
+  - job-interview
+  - nodejs
+  - javascript
+review: 2 months
 ---
 
 # How can you create [Singleton](./singleton-pattern.md) using a module system in a node?

@@ -1,8 +1,12 @@
 ---
 aliases: 
 created: 2024.07.05 10:17
-updated: 2024.07.17 07:37
-tags: [note, job-interview, javascript]
+updated: 2024.07.21 08:24
+tags:
+  - note
+  - job-interview
+  - javascript
+review: 4 days
 ---
 
 # How can we write code to avoid blocking the [Event loop](Event%20loop.md)?

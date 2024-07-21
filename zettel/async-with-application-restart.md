@@ -2,7 +2,11 @@
 aliases: 
 created: 2024.07.04 09:21
 updated: 2024.07.17 09:04
-tags: [note, job-interview, javascript]
+tags:
+  - note
+  - job-interview
+  - javascript
+review: 1 day
 ---
 
 # How can we handle long-running async operations?

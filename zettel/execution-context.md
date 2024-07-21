@@ -1,11 +1,12 @@
 ---
 aliases: 
 created: 2024.07.19 08:41
-updated: 2024.07.19 08:50
+updated: 2024.07.21 08:22
 tags:
   - note
   - job-interview
   - javascript
+review: 3 days
 ---
 
 # What is an execution context in JavaScript?

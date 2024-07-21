@@ -1,8 +1,12 @@
 ---
 aliases: 
 created: 2024.07.04 09:20
-updated: 2024.07.17 09:45
-tags: [note, job-interview, javascript]
+updated: 2024.07.21 08:20
+tags:
+  - note
+  - job-interview
+  - javascript
+review: 2 months
 ---
 
 # What is the difference between `Promise.all()` and `Promise.allSettled()`?

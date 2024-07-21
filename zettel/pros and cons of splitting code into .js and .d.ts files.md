@@ -1,8 +1,13 @@
 ---
 aliases: 
 created: 2024.06.30 01:12
-updated: 2024.07.17 07:37
-tags: [note, job-interview, javascript, typescript]
+updated: 2024.07.21 08:20
+tags:
+  - note
+  - job-interview
+  - javascript
+  - typescript
+review: 1 month
 ---
 
 # What are the pros and cons of splitting code into .js and separate .d.ts typings?

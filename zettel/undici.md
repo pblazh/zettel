@@ -1,8 +1,16 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 09:56
-tags: [note, job-interview, javascript, programming, hint, nodejs, tools]
+updated: 2024.07.21 08:18
+tags:
+  - note
+  - job-interview
+  - javascript
+  - programming
+  - hint
+  - nodejs
+  - tools
+review: 2 weeks
 ---
 
 # What API does it implement `nodejs/undici`?

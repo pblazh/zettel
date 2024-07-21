@@ -1,9 +1,12 @@
 ---
 id: Technical Interview questions
-aliases: []
-tags: [note, job-interview]
+aliases: 
+tags:
+  - note
+  - job-interview
+  - collection
 created: 2024.06.29 04:54
-updated: 2024.07.21 08:10
+updated: 2024.07.21 08:23
 ---
 
 # Technical Interview questions

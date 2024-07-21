@@ -1,14 +1,10 @@
 ---
 id: Home
-aliases: []
-tags: []
+aliases: 
+tags: 
 created: 2023.10.27 02:01
-updated: 2024.07.19 08:15
+updated: 2024.07.21 08:26
 ---
-
-# Home
-
-> [!INFO] See
 
 # Home
 

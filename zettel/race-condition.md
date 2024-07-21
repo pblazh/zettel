@@ -1,8 +1,12 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 09:57
-tags: [note, job-interview, CS]
+updated: 2024.07.21 08:19
+tags:
+  - note
+  - job-interview
+  - CS
+review: 1 day
 ---
 
 # What is a race condition, and how can we avoid it?

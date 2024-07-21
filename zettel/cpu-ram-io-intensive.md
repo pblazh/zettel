@@ -1,8 +1,12 @@
 ---
 aliases: 
 created: 2024.07.03 10:26
-updated: 2024.07.17 09:07
-tags: [note, job-interview, system-design]
+updated: 2024.07.21 08:25
+tags:
+  - note
+  - job-interview
+  - system-design
+review: 2 months
 ---
 
 # What is the difference between CPU-intensive, RAM-intensive and IO-intensive tasks? Give examples

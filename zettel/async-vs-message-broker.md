@@ -2,7 +2,11 @@
 aliases: 
 created: 2024.07.04 09:21
 updated: 2024.07.17 09:04
-tags: [note, job-interview, CS]
+tags:
+  - note
+  - job-interview
+  - CS
+review: 1 week
 ---
 
 # When can we use internal async queues and when do we need external queue systems?

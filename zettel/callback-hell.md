@@ -2,7 +2,10 @@
 aliases: 
 created: 2024.07.05 11:08
 updated: 2024.07.17 09:52
-tags: [note, job-interview]
+tags:
+  - note
+  - job-interview
+review: 1 month
 ---
 
 # What is callback hell, and how can we avoid it?

@@ -1,8 +1,11 @@
 ---
 aliases: 
 created: 2024.07.03 09:56
-updated: 2024.07.17 09:42
-tags: [note, job-interview]
+updated: 2024.07.21 08:22
+tags:
+  - note
+  - job-interview
+review: 3 weeks
 ---
 
 # What is the problem with fat controllers?

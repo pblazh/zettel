@@ -2,7 +2,11 @@
 aliases: 
 created: 2024.07.04 09:21
 updated: 2024.07.17 09:45
-tags: [note, job-interview, javascript]
+tags:
+  - note
+  - job-interview
+  - javascript
+review: 1 week
 ---
 
 # What abstractions implementing the `Observable` pattern do we have in JavaScript for backend and frontend?

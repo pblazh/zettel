@@ -2,7 +2,11 @@
 aliases: 
 created: 2024.07.04 09:21
 updated: 2024.07.17 09:03
-tags: [note, job-interview, javascript]
+tags:
+  - note
+  - job-interview
+  - javascript
+review: 1 week
 ---
 
 # How can we ensure the order of async operations in JavaScript?

@@ -1,8 +1,14 @@
 ---
 aliases: 
 created: 2024.07.02 10:36
-updated: 2024.07.17 09:06
-tags: [note, job-interview, javascript, nodejs, programming]
+updated: 2024.07.21 08:24
+tags:
+  - note
+  - job-interview
+  - javascript
+  - nodejs
+  - programming
+review: 2 months
 ---
 
 # CJS
