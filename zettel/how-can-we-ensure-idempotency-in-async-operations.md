@@ -11,7 +11,7 @@ review: 3 days
 
 # What is idempotence? How can we ensure idempotence in async operations in JS and when do we need it?
 
-[Idempotence](Idempotence.md) refers to the property where an operation can be applied multiple times without changing the result beyond the initial application.
+[idempotence](idempotence.md) refers to the property where an operation can be applied multiple times without changing the result beyond the initial application.
 
 It can be ensured by utilising:
 

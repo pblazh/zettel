@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.07.28 08:32
-updated: 2024.07.17 07:37
+updated: 2024.07.22 12:49
 tags: [note, system-design, pattern]
 ---
 
@@ -69,7 +69,7 @@ Coordinator --control--> ViewModel
 
 ## VIPER
 
-> View, Interactor, Presenter, [Entity](Entity.md), Router
+> View, Interactor, Presenter, [entity](entity.md), Router
 
 ```mermaid
 flowchart LR

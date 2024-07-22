@@ -37,13 +37,13 @@ Runner ->> Order: Cancel
 Order ->> Runner: Confirmed
 ```
 
-Rollback transaction has to be [Idempotent](Idempotence.md) as they potentially run multiple times.
+Rollback transaction has to be [Idempotent](idempotence.md) as they potentially run multiple times.
 
-The whole saga framework could be built in to manners with an [Orchestrator](Orchestration%20VS%20Choreography.md) or with a [Choreography](Orchestration%20VS%20Choreography.md).
+The whole saga framework could be built in to manners with an [Orchestrator](orchestration-vs-choreography.md) or with a [Choreography](orchestration-vs-choreography.md).
 
-An [Orchestrator](Orchestration%20VS%20Choreography.md) approach is easier to grasp, but harder to scale.
+An [Orchestrator](orchestration-vs-choreography.md) approach is easier to grasp, but harder to scale.
 
-A [Choreography](Orchestration%20VS%20Choreography.md) with a [Message broker](Message%20broker.md) makes it easier to implement [long running sagas](Saga%20pattern#^long-runing),
+A [Choreography](orchestration-vs-choreography.md) with a [message-broker](message-broker.md) makes it easier to implement [long running sagas](Saga%20pattern#^long-runing),
 
 but it is hard do detect when saga stopped.
 
@@ -56,6 +56,6 @@ but it is hard do detect when saga stopped.
 
 > [!INFO] See
 > [pub-sub](pub-sub.md)
-> [Messaging](Messaging.md)
+> [messaging](messaging.md)
 > [System Design](System%20Design.md)
 > [Software Patterns](software-patterns.md)

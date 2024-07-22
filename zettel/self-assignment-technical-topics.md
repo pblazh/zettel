@@ -92,7 +92,7 @@ tags: [note, job-interview]
   - [x] Structural typing
   - [x] Explicit typing
   - [x] Type inference
-  - [x] [Covariance and contravariance](Covariance%20and%20contravariance.md)
+  - [x] [covariance-and-contravariance](covariance-and-contravariance.md)
 
 ### Functions
 
@@ -392,7 +392,7 @@ tags: [note, job-interview]
 - [x] Quality
 - [x] Availability
 - [x] Flexibility
-- [x] [Law of Demeter](Law%20of%20Demeter.md)
+- [x] [law-of-demeter](law-of-demeter.md)
 
 ### Application architecture
 
@@ -465,7 +465,7 @@ tags: [note, job-interview]
 - [ ] Enterprise service bus
 - [x] Service-oriented architecture
 - [x] Microservices
-- [x] Process choreography [Orchestration VS Choreography](Orchestration%20VS%20Choreography.md)
+- [x] Process choreography [orchestration-vs-choreography](orchestration-vs-choreography.md)
 - [x] Service orchestration
 - [x] Data [Warehouse](Warehouse.md)
 - [ ] Business Intelligence
@@ -531,11 +531,11 @@ tags: [note, job-interview]
 
 ### Async abstractions interfaces
 
-  - [x] [EventEmitter](EventEmitter.md)
+  - [x] [eventemitter](eventemitter.md)
   - [ ] [Observable/Observer](Observer)
-  - [x] Readable. See [Node streams](Node%20streams.md)
-  - [x] Writable.See [Node streams](Node%20streams.md)
-  - [x] Transform. See [Node streams](Node%20streams.md)
+  - [x] Readable. See [node-streams](node-streams.md)
+  - [x] Writable.See [node-streams](node-streams.md)
+  - [x] Transform. See [node-streams](node-streams.md)
   - [ ] Async Pool
   - [ ] Async Queue
   - [ ] Async Collector
@@ -554,7 +554,7 @@ tags: [note, job-interview]
   - [x] Promise unhandled rejection
   - [ ] Promise double resolve
   - [ ] Atomics
-  - [ ] High resolution clock. See [Monotonic clock](Monotonic%20clock.md)
+  - [ ] High resolution clock. See [monotonic-clock](monotonic-clock.md)
   - [x] [callback-hell](callback-hell.md)
   - [x] Promise hell
   - [ ] ref() and unref()
@@ -686,7 +686,7 @@ tags: [note, job-interview]
   - [ ] Event loop phases
   - [x] [Event loop microtasks and macrotasks](micro-task-vs-macro-task.md)
   - [x] Garbage collection
-  - [ ] Node.js [LTS](LTS.md) schedule
+  - [ ] Node.js [lts](lts.md) schedule
   - [x] [I/O-bound, CPU-bound, memory-bound tasks](cpu-ram-io-intensive.md)
   - [x] Interactive applications (close to real-time)
 
@@ -769,7 +769,7 @@ tags: [note, job-interview]
   - [ ] [DDoS](DDoS)
   - [ ] [XSS](XSS.md)
   - [ ] Path traversal
-  - [ ] [CSRF](CSRF.md)
+  - [ ] [csrf](csrf.md)
   - [ ] DNS
   - [ ] SQL injection
   - [ ] noDelay
@@ -796,9 +796,9 @@ tags: [note, job-interview]
   - [ ] [Data access layer](Data%20access%20layer)
   - [ ] [Repository Pattern](Repository%20Pattern)
   - [ ] Active record
-  - [x] [Query builder](Query%20builder.md)
+  - [x] [query-builder](query-builder.md)
   - [x] [Object-Relational Mapping](ORM.md)
-  - [x] [Object-Document Mapping](ODM.md)
+  - [x] [Object-Document Mapping](odm.md)
   - [x] [CRUD](CRUD)
   - [x] [DTO](DTO)
 

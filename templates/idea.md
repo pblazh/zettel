@@ -23,4 +23,4 @@ Brief description
 Continuation
 
 > [!INFO] See
-> [[Ideas]]
+> [[../zettel/ideas]]

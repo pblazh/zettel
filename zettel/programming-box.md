@@ -21,7 +21,7 @@ tags: [note, todo]
 - [ ] [PostgreSQL Exercises](https://pgexercises.com/)
 - [ ] [Learn MongoDB](https://learn.mongodb.com/)
 - [x] improve the Revolut job interview task
-- [ ] [MVC > MVVM-C](MVC#MVVM-C) [MVC > VIPER](MVC#VIPER)
+- [ ] [MVC > MVVM-C](mvc.md#MVVM-C) [MVC > VIPER](mvc.md#VIPER)
 - [ ] code memoize with multiple arguments, with weakMap
 	- weakMap?
 	- [Tree](Tree.md)?
@@ -38,7 +38,7 @@ tags: [note, todo]
 	- …
 - [ ] [Python Basics](https://github.com/learning-zone/python-basics)
 - [ ] [Why doesn't TypeScript properly type Object.keys?](https://alexharri.com/blog/typescript-structural-typing)
-- [ ] [Levenstain distance](Levenstain%20distance.md)
+- [ ] [levenstain-distance](levenstain-distance.md)
 - [ ] [Diffie-Hellman algorithm](Diffie-Hellman%20algorithm)
 - [ ] Read [System design by ByteByteGo.pdf](System%20design%20by%20ByteByteGo.pdf)
 - [ ] [Bytebytego on Twitter](https://twitter.com/bytebytego/status/1685164186681413632?t=O2ZYvWZh71wbqy4jWwIF7Q&s=19)
@@ -57,7 +57,7 @@ tags: [note, todo]
 # Archived
 
 - [x] Branding types in TypeScript [completion:: 2023-08-27] 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box
-- [x] [Multi-version concurrency control](Multi-version%20concurrency%20control.md) aka MVCC [completion:: 2023-10-09] 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box
+- [x] [multi-version-concurrency-control](multi-version-concurrency-control.md) aka MVCC [completion:: 2023-10-09] 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box
 - [x] Write about [SOLID](SOLID.md) 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box
 - [x] [Open / Close principle](https://www.youtube.com/watch?v=mD9uNzM1FA4) [completion:: 2023-08-09] 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box
 - [x] code debounce 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box

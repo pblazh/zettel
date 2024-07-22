@@ -1,8 +1,8 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 09:50
-review: 3 days
+updated: 2024.07.22 12:24
+review: 2 months
 tags:
   - note
   - job-interview
@@ -13,7 +13,7 @@ tags:
 
  [High availability](High%20availability) means the message is handled even if we have to sacrificing consistency due to [cap-theorem](cap-theorem.md)
 
- So we need a [Message broker](Message%20broker.md) with [At least once delivery](At%20least%20once%20delivery) guarantee
+ So we need a [message-broker](message-broker.md) with [At least once delivery](At%20least%20once%20delivery) guarantee
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

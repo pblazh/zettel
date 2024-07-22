@@ -12,4 +12,4 @@ tags: [note, programming, hint]
 - **Look ahead group** ` /(?=[A-Z])/`
 
 > [!INFO] See
-> [Hints](Hints.md)
+> [hints](hints.md)

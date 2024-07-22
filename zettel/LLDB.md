@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.12.11 08:23
-updated: 2024.07.17 07:37
+updated: 2024.07.22 12:45
 tags: [note, hint, C]
 ---
 
@@ -15,4 +15,4 @@ tags: [note, hint, C]
 - **print x** - output value of variable *x*
 
 > [!INFO] See
-> [Hints](Hints.md)
+> [hints](hints.md)

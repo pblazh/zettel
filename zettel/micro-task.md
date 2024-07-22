@@ -8,4 +8,4 @@ tags: [note, javascript]
 # Micro-task
 
 > [!INFO] See
-> [Event loop](Event%20loop.md)
+> [event-loop](event-loop.md)

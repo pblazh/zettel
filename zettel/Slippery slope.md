@@ -12,4 +12,4 @@ When you say if A then B will necessary happen and then inevitably C. So we shou
 And not taking into consideration that you could do A and then some B' to prevent a real B happen.
 
 > [!INFO] See
-> [Logical fallacy](Logical%20fallacy.md)
+> [logical-fallacy](logical-fallacy.md)

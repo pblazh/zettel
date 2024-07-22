@@ -17,5 +17,5 @@ tags: [article, CS, data-structure]
 ![](prefix_hash_tree.pdf)
 
 > [!INFO] See
-> [Data structure](Data%20structure.md)
+> [data-structure](data-structure.md)
 > [reading-list](reading-list.md)

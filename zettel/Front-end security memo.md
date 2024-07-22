@@ -116,7 +116,7 @@ To successfully withstand the danger of an outer world the absolute necessity is
 	  - sensitive information shouldn't be stored in localStorage and sessionStorage
 	- Authentication
 	- Forms
-	  - check if [CSRF](CSRF.md) protection techniques are used
+	  - check if [csrf](csrf.md) protection techniques are used
 	  - for password used <input type=password />
 	  - autocomplete disabled if necessary
 	- User generated content!!!
@@ -179,7 +179,7 @@ The best way to make security audit regular is to make fast and cheap and the on
 
   [clickjacking Defense Cheat Sheet|<https://www.owasp.org/index.php/Clickjacking_Defense_Cheat_Sheet>]
 
-  [[Cross-Site Request Forgery](CSRF.md) ([CSRF](CSRF.md)) Prevention Cheat Sheet|<https://www.owasp.org/index.php/Cross-Site_Request_Forgery_(CSRF)>_Prevention_Cheat_Sheet]
+  [[Cross-Site Request Forgery](csrf.md) ([csrf](csrf.md)) Prevention Cheat Sheet|<https://www.owasp.org/index.php/Cross-Site_Request_Forgery_(CSRF)>_Prevention_Cheat_Sheet]
 
   [hTML5 Security Cheat Sheet|<https://www.owasp.org/index.php/HTML5_Security_Cheat_Sheet>]
 

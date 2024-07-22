@@ -19,7 +19,7 @@ tags: [coding-task, array, 1, 2]
 `35, 40, 55`,
 
 > [!HINT]-
-> Consider sorting, binary search, [Hash table](Hash%20table.md)
+> Consider sorting, binary search, [hash-table](hash-table.md)
 
 # Solution
 

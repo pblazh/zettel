@@ -14,4 +14,4 @@ tags: [note, thinking, logical-fallacy]
 When instead of providing an argument to defend your statement you point on fallacy in statements of an opponent in a different statement.
 
 > [!INFO] See
-> [Logical fallacy](Logical%20fallacy.md)
+> [logical-fallacy](logical-fallacy.md)

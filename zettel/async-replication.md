@@ -9,7 +9,7 @@ tags: [note, system-design, database]
 
 # Async replication
 
-Approach when [Leader based replication](Leader%20based%20replication.md) a leader [database](database.md) replicated on replicas not immediately after write but later in a batch. Widely used to replicate [Materialised view](Materialised%20view.md)s onto [Warehouse](Warehouse.md)s
+Approach when [leader-based-replication](leader-based-replication.md) a leader [database](database.md) replicated on replicas not immediately after write but later in a batch. Widely used to replicate [materialised-view](materialised-view.md)s onto [Warehouse](Warehouse.md)s
 
 In contrast the [Sync replication](async-replication.md) means that updated data is sent immediately to replicas.
 

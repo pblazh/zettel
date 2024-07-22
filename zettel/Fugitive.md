@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.11.11 11:01
-updated: 2024.07.17 07:37
+updated: 2024.07.22 12:30
 tags: [note, hint, git, vim]
 ---
 
@@ -26,4 +26,4 @@ tags: [note, hint, git, vim]
 
 
 > [!INFO] See
-> [Hints](Hints.md)
+> [hints](hints.md)

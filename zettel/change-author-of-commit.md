@@ -11,4 +11,4 @@ tags: [note, hint, git]
 git commit --amend --author="Author Name <email@address.com>" --no-edit
 ```
 > [!INFO] See
-> [Hints](Hints.md)
+> [hints](hints.md)

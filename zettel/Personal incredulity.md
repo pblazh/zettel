@@ -10,4 +10,4 @@ tags: [note, thinking, logical-fallacy]
 Just because you don't understand something it doesn't mean it is not true. It might be as well just your lack of knowledge.
 
 > [!INFO] See
-> [Logical fallacy](Logical%20fallacy.md)
+> [logical-fallacy](logical-fallacy.md)

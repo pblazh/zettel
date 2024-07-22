@@ -55,4 +55,4 @@ beat until blended.Ladle the batter into a preheated waffle iron.
 Cook the waffles until golden and crisp. Serve immediately.
 
 > [!INFO] See
-> [Culinary](Culinary.md)
+> [culinary](culinary.md)

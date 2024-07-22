@@ -17,4 +17,4 @@ For example, video rendering is CPU-intensive, running large databases is RAM-in
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)
- [Data-intensive VS Compute-intensive](Data-intensive%20VS%20Compute-intensive.md)
+ [data-intensive-vs-compute-intensive](data-intensive-vs-compute-intensive.md)

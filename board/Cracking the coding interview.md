@@ -24,7 +24,7 @@ tags: [board, CS, system-design, algorithm]
 
 ## IN PROGRESS
 
-- [ ] Technical questions<br>- [x] Linked list<br>- [x] Trie<br>- [ ] Heap<br>- [ ] Vector<br>- [ ] Merge sort<br>- [ ] [[Quick sort]]
+- [ ] Technical questions<br>- [x] Linked list<br>- [x] Trie<br>- [ ] Heap<br>- [ ] Vector<br>- [ ] Merge sort<br>- [ ] [[../zettel/quick-sort]]
 
 ## DONE
 

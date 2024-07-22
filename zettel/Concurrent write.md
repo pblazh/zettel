@@ -25,4 +25,4 @@ Client_2 -->> DB_1 : Record N2
 Here on the **database N1** the **record N2** overwrites record N1 where on **database N2** the **record N1** win
 
 > [!INFO] See
-[Multileader replication](Multileader%20replication.md)
+[multileader-replication](multileader-replication.md)

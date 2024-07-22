@@ -22,4 +22,4 @@ Wander if that is possible to make it generic and automatic.
 What about a more specific app like [Study progress visualiser](Study%20progress%20visualiser)
 
 > [!INFO] See
-> [Ideas](Ideas.md)
+> [ideas](ideas.md)

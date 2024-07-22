@@ -55,4 +55,4 @@ wieprzowina bez kości (łopatka, karkówka, itp. –najlepiej zmielić w maszyn
 1 łyżeczka cukru (ew. można pominąć)
 
 > [!INFO] See
-> [Culinary](Culinary.md)
+> [culinary](culinary.md)

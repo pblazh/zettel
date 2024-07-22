@@ -1,13 +1,13 @@
 ---
 aliases: 
 created: 2023.08.25 08:54
-updated: 2024.07.17 07:37
+updated: 2024.07.22 12:53
 tags: [note, CS, system-design, programming, data-structure]
 ---
 
 # Quadtree
 
-A [Data structure](Data%20structure.md) often used to store and search for a spacial locations.
+A [data-structure](data-structure.md) often used to store and search for a spacial locations.
 
 It is similar to a [Tree > Binary search tree](Tree#Binary%20search%20tree) but each node instead of 2 or 0 nodes have 4 or 0.
 

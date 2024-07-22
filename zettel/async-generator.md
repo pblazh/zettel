@@ -17,7 +17,7 @@ They are essential for handling asynchronous operations and enabling efficient d
 
 [async-iterator](async-iterator.md) in an object which conforms to the [async-iterator-protocol](async-iterator-protocol.md).
 
-Async generator is a [Generator function](Generator%20function.md) which returns an [async-iterator](async-iterator.md)
+Async generator is a [generator-function](generator-function.md) which returns an [async-iterator](async-iterator.md)
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

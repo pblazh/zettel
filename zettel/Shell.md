@@ -56,4 +56,4 @@ set -e
 ```
 
 > [!INFO] See
-> [Hints](Hints.md)
+> [hints](hints.md)

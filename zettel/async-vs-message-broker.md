@@ -11,7 +11,7 @@ review: 1 week
 
 # When can we use internal async queues and when do we need external queue systems?
 
-Internal async queues are suitable for managing asynchronous operations within the application when restarting mid async is not crucial, while external [queue systems](Message%20broker.md) are preferred for handling distributed systems or when scalability and reliability are important
+Internal async queues are suitable for managing asynchronous operations within the application when restarting mid async is not crucial, while external [queue systems](message-broker.md) are preferred for handling distributed systems or when scalability and reliability are important
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

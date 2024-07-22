@@ -10,4 +10,4 @@ tags: [note, thinking, logical-fallacy]
 When you believe that there are fewer variants then there are really. Like if disagree with Republicans then you have to agree with Democrats.
 
 > [!INFO] See
-> [Logical fallacy](Logical%20fallacy.md)
+> [logical-fallacy](logical-fallacy.md)

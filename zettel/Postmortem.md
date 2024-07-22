@@ -30,4 +30,4 @@ tags: [note, self-improvement, management]
 > [!INFO] See
 > [Premortem](Premortem.md)
 > [Self-Improvement](Self-Improvement.md)
-> [Management](Management.md)
+> [management](management.md)

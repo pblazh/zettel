@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.07.28 08:32
-updated: 2024.07.17 07:37
+updated: 2024.07.22 12:31
 tags: [note, thinking, logical-fallacy]
 ---
 
@@ -10,4 +10,4 @@ tags: [note, thinking, logical-fallacy]
 If you judge something as good or bad depending where it came from.
 
 > [!INFO] See
-> [Logical fallacy](Logical%20fallacy.md)
+> [logical-fallacy](logical-fallacy.md)

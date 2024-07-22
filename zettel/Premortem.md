@@ -18,5 +18,5 @@ Answer premortemI questions:
 - What are the minimum results you need to achieve?
 
 > [!INFO] See
- [Let's try and see fallacy](Let's%20try%20and%20see%20fallacy.md)
+ [lets-try-and-see-fallacy](lets-try-and-see-fallacy.md)
  > [Postmortem](Postmortem.md)

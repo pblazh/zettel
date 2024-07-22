@@ -12,7 +12,7 @@ tags:
 
 Query parameters are visible in URLs, stored in browser history, and server logs, making them vulnerable to unauthorised access.
 
-Another reason is that body is encrypted with [HTTPS](HTTPS)
+Another reason is that body is encrypted with [https](https.md)
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

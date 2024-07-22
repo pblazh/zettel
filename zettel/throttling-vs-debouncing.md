@@ -15,6 +15,6 @@ Throttling limits the number of times a function can be called over time, while 
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)
-> [Latency Vs Throughput](Latency%20Vs%20Throughput.md)
+> [latency-vs-throughput](latency-vs-throughput.md)
 > [Write a debounce function](Write%20a%20debounce%20function.md)
 > [Write a throttle function](Write%20a%20throttle%20function.md)

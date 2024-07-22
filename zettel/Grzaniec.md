@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.11.11 11:01
-updated: 2024.07.17 07:37
+updated: 2024.07.22 12:32
 tags: [note, culinary]
 ---
 
@@ -28,4 +28,4 @@ Na patelni, na maleńkim ogniu, rozpuścić masło. Bułki pokroić w kostkę na
 Nalać gorące piwo do naczyń, dodać do każdej porcji grzanki i wkruszyć twaróg.
 
 > [!INFO] See
-> [Culinary](Culinary.md)
+> [culinary](culinary.md)

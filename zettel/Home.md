@@ -135,7 +135,7 @@ SORT rate DESC
 LIMIT 3
 ```
 
-## [Watching list](Movies%20inbox.md)
+## [Watching list](movies-inbox.md)
 
 ```dataview
 TASK
@@ -144,7 +144,7 @@ AND file.name = "Movies inbox"
 LIMIT 3
 ```
 
-## [Courses](Courses.md)
+## [courses](courses.md)
 
 ```dataview
 TASK

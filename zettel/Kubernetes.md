@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.11.03 06:06
-updated: 2024.07.17 07:37
+updated: 2024.07.22 12:44
 tags: [note, hint, kubernetes, devops]
 ---
 
@@ -38,4 +38,4 @@ tags: [note, hint, kubernetes, devops]
 - **kubectl apply -f ./config.yaml** - apply config
 
 > [!INFO] See
-> [Hints](Hints.md)
+> [hints](hints.md)

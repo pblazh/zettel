@@ -42,7 +42,7 @@ Service_2 <|-- UI_2
 
 ## Liskov Substitution Principle
 
-You have to be able to use sub-type whenever a super-type is used. But actually it is much complicated. See method parameters and return types in [Covariance and contravariance](Covariance%20and%20contravariance.md)
+You have to be able to use sub-type whenever a super-type is used. But actually it is much complicated. See method parameters and return types in [covariance-and-contravariance](covariance-and-contravariance.md)
 
 ## Interface Segregation Principle
 

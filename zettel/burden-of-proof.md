@@ -10,4 +10,4 @@ tags: [note, thinking, logical-fallacy]
 When you say that not the person who made a statement has to prove it, but an opponent has to prove it to be wrong.
 
 > [!INFO] See
-> [Logical fallacy](Logical%20fallacy.md)
+> [logical-fallacy](logical-fallacy.md)

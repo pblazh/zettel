@@ -19,4 +19,4 @@ But in such case data might not be located in a continues block of drive which i
 
 > [!INFO] See
 > [database](database.md)
-> [Quadtree](Quadtree.md)
+> [quadtree](quadtree.md)

@@ -5,7 +5,7 @@ updated: 2024.07.17 07:37
 tags: [note, CS, data-structure]
 ---
 
-# Trie [Data structure](Data%20structure.md)
+# Trie [data-structure](data-structure.md)
 
 [Prefix tree](Prefix%20tree.md). Optimal for re`TRIE`val words matching prefix.
 

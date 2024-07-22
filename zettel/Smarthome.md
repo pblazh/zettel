@@ -30,4 +30,4 @@ Flow : + string step
 ```
 
 > [!INFO] See
-> [Ideas](Ideas.md)
+> [ideas](ideas.md)

@@ -20,4 +20,4 @@ tags: [book]
 
 > [!INFO] See
 > [reading-list](reading-list.md)
-> [Dawkins Richard](Dawkins%20Richard.md)
+> [dawkins-richard](dawkins-richard.md)

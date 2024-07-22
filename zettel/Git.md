@@ -88,4 +88,4 @@ tags: [note, hint, git]
 - **git worktree list** List all work trees
 
 > [!INFO] See
-> [Hints](Hints.md)
+> [hints](hints.md)

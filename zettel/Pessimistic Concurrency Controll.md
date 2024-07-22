@@ -16,5 +16,5 @@ UPDATE users SET user_name ='Chameera' WHERE user_id =1;
 COMMIT;
 ```
 > [!INFO] See
-> [Multi-version concurrency control](Multi-version%20concurrency%20control.md)
-> [Optimistic Concurrency Control](Optimistic%20Concurrency%20Control.md)
+> [multi-version-concurrency-control](multi-version-concurrency-control.md)
+> [optimistic-concurrency-control](optimistic-concurrency-control.md)

@@ -10,7 +10,7 @@ tags: [note, job-interview, javascript]
 
 The Web Streams API in Node provides a standardised way to handle streams in web environments, while `node:stream` is specific to [Node](Node) and offers stream functionality within the Node runtime.
 
-The [WHATWG Streams Standard](https://streams.spec.whatwg.org/) (or "web streams") defines an API for handling streaming data. It is similar to the [Node streams](Node%20streams.md)  API but emerged later and has become the "standard" API for streaming data across many JavaScript environments.
+The [WHATWG Streams Standard](https://streams.spec.whatwg.org/) (or "web streams") defines an API for handling streaming data. It is similar to the [node-streams](node-streams.md)  API but emerged later and has become the "standard" API for streaming data across many JavaScript environments.
 
 ```js
 const {

@@ -10,4 +10,4 @@ tags: [note, thinking, logical-fallacy, flashcards]
 Bandwagon::The believe that if a lot of people believe in something then it has to be truth.
 
 > [!INFO] See
-> [Logical fallacy](Logical%20fallacy.md)
+> [logical-fallacy](logical-fallacy.md)

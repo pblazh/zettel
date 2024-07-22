@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.10.19 06:08
-updated: 2024.07.17 07:37
+updated: 2024.07.22 12:53
 progress: PENDING
 tags: [coding-task]
 ---
@@ -12,7 +12,7 @@ Create a FIFO queue of a given length, where items also have an assigned priorit
 
 ## Solution
 
-Use a [Minimum heap tree](Minimum%20heap%20tree.md) and multiply and use time multiplied on priority for ordering.
+Use a [minimum-heap-tree](minimum-heap-tree.md) and multiply and use time multiplied on priority for ordering.
 
 ```python
 assert True

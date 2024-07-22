@@ -12,4 +12,4 @@ tags: [note, thinking, logical-fallacy]
 When you first select a statement and then cherry-pick facts to prove it.
 
 > [!INFO] See
-> [Logical fallacy](Logical%20fallacy.md)
+> [logical-fallacy](logical-fallacy.md)

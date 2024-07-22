@@ -10,4 +10,4 @@ tags: [note, thinking, logical-fallacy]
 Causal attributions refer to the retrospective explanation of outcomes of behaviour by internal factors such as effort or ability and external factors such as task difficulty and luck.
 
 > [!INFO] See
-> [Logical fallacy](Logical%20fallacy.md)
+> [logical-fallacy](logical-fallacy.md)

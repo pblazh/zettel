@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.12.11 08:21
-updated: 2024.07.17 07:37
+updated: 2024.07.22 12:52
 tags: [note, hint, javascript]
 ---
 
@@ -11,4 +11,4 @@ tags: [note, hint, javascript]
 - **npm update -g** - update global packages
 
 > [!INFO] See
-> [Hints](Hints.md)
+> [hints](hints.md)

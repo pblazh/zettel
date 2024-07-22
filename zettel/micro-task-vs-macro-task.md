@@ -12,6 +12,6 @@ tags: [note, job-interview, javascript]
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)
-> [Event loop](Event%20loop.md)
+> [event-loop](event-loop.md)
 > [callback-vs-event-vs-micro-task-vs-task](callback-vs-event-vs-micro-task-vs-task.md)
 > [micro-and-macro-tasks-order](micro-and-macro-tasks-order.md)

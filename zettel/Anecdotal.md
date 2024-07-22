@@ -10,4 +10,4 @@ tags: [note, thinking, logical-fallacy]
 When you use a personal experience or an isolated example as a prove of a statement.
 
 > [!INFO] See
-> [Logical fallacy](Logical%20fallacy.md)
+> [logical-fallacy](logical-fallacy.md)

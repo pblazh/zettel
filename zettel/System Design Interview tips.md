@@ -27,7 +27,7 @@ Write it down to **not forget** about some important part later.
 	- Item profile --> 1kB
 	- Thumbnail --> 1mB
 	- …
-- Remember about [Order of magnitude](Order%20of%20magnitude.md) of [Latency of computer operations](Latency%20of%20computer%20operations.md)
+- Remember about [Order of magnitude](Order%20of%20magnitude.md) of [latency-of-computer-operations](latency-of-computer-operations.md)
 
 ## Talk
 

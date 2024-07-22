@@ -10,9 +10,9 @@ tags: [note]
 Discover an address of a node.
 
 - Have a separate router ie. [Zookeeper](Zookeeper)
-- Use a [Gossip protocol](Gossip%20protocol.md)
+- Use a [gossip-protocol](gossip-protocol.md)
 
 > [!INFO] See
 > [Database sharding](Database%20sharding.md)
-> [Load balancer](Load%20balancer.md)
-> [Dynamic partitioning](Dynamic%20partitioning.md)
+> [load-balancer](load-balancer.md)
+> [dynamic-partitioning](dynamic-partitioning.md)

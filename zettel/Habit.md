@@ -2,7 +2,7 @@
 aliases: 
 tags: 
 created: 2023.11.21 03:55
-updated: 2024.07.17 07:37
+updated: 2024.07.22 12:32
 ---
 
 # Habit

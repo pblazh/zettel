@@ -103,7 +103,7 @@ encapsulates everything the server needs to serve the request.
 
 However, cookies are vulnerable to a different type of attack: cross-site
 
-request forgery ([CSRF](CSRF.md)). A [CSRF](CSRF.md) attack is a type of attack that occurs when a
+request forgery ([csrf](csrf.md)). A [csrf](csrf.md) attack is a type of attack that occurs when a
 
 malicious web site, email, or blog causes a user’s web browser to perform an
 
@@ -121,7 +121,7 @@ hahagonnahackyou.com.
 
 ## Prevention
 
-[CSRF](CSRF.md) can be prevented by using synchronized token patterns. This sounds
+[csrf](csrf.md) can be prevented by using synchronized token patterns. This sounds
 
 complicated, but all modern web frameworks have support for this.
 
@@ -137,7 +137,7 @@ only JavaScript that runs on your domain can read the cookie, your server can
 
 be assured that the XHR came from JavaScript running on your domain. You can
 
-make this [CSRF](CSRF.md) protection stateless by including a xsrfToken JWT claim:
+make this [csrf](csrf.md) protection stateless by including a xsrfToken JWT claim:
 
 { "iss": "http://galaxies.com", "exp": 1300819380, "scopes": ["explorer",
 
@@ -145,11 +145,11 @@ make this [CSRF](CSRF.md) protection stateless by including a xsrfToken JWT clai
 
 "d9b9714c-7ac0-42e0-8696-2dae95dbc33e" } Leveraging your web app framework’s
 
-[CSRF](CSRF.md) protection makes cookies rock solid for storing a JWT. [CSRF](CSRF.md) can also be
+[csrf](csrf.md) protection makes cookies rock solid for storing a JWT. [csrf](csrf.md) can also be
 
 partially prevented by checking the HTTP Referer and Origin header from your
 
-API. [CSRF](CSRF.md) attacks will have Referer and Origin headers that are unrelated to
+API. [csrf](csrf.md) attacks will have Referer and Origin headers that are unrelated to
 
 your application.
 

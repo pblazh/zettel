@@ -90,5 +90,5 @@ bind -r K resize-pane -U 5
 bind -r L resize-pane -R 5
 
 > [!INFO] See
-> [Hints](Hints.md)
+> [hints](hints.md)
 > [Tools](Tools.md)

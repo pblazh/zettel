@@ -28,4 +28,4 @@ tags: [note, culinary, bakery]
 - Let the bread cool before slicing and serving.
 
 > [!INFO] See
-> [Culinary](Culinary.md)
+> [culinary](culinary.md)

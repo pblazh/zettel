@@ -215,9 +215,9 @@ updated: 2024.07.17 07:37
 	- [ ] 166: CloudFront - Real Time Logs
 	- [ ] Quiz 12: CloudFront Quiz
 
-- [ ] Section 16: ECS, ECR & Fargate - [[Docker]] in AWS
+- [ ] Section 16: ECS, ECR & Fargate - [[../zettel/docker]] in AWS
 
-	- [ ] 167: [[Docker]] Introduction
+	- [ ] 167: [[../zettel/docker]] Introduction
 	- [ ] 168: Amazon ECS
 	- [ ] 169: IMPORTANT: ECS UI CHANGES
 	- [ ] 170: Creating ECS Cluster - Hands On
@@ -270,12 +270,12 @@ updated: 2024.07.17 07:37
 	- [ ] 211: CloudFormation Stack Policies
 	- [ ] Quiz 15: CloudFormation Quiz
 
-- [ ] Section 19: AWS Integration & [[Messaging]]: SQS, SNS & Kinesis
-	- [ ] 212: AWS Integration & [[Messaging]] - Section Introduction
-	- [ ] 213: Introduction to [[Messaging]]
+- [ ] Section 19: AWS Integration & [[../zettel/messaging]]: SQS, SNS & Kinesis
+	- [ ] 212: AWS Integration & [[../zettel/messaging]] - Section Introduction
+	- [ ] 213: Introduction to [[../zettel/messaging]]
 	- [ ] 214: Amazon SQS - Standard Queues Overview
-	- [ ] 215: SQS - Standard [[Queue]] Hands On
-	- [ ] 216: SQS [[Queue]] Access Policy
+	- [ ] 215: SQS - Standard [[../zettel/queue]] Hands On
+	- [ ] 216: SQS [[../zettel/queue]] Access Policy
 	- [ ] 217: SQS - Message Visibility Timeout
 	- [ ] 218: SQS - Dead Letter Queues
 	- [ ] 219: SQS - Dead Letter Queues - Hands On
@@ -298,7 +298,7 @@ updated: 2024.07.17 07:37
 	- [ ] 236: Kinesis Data Analytics
 	- [ ] 237: Data Ordering for Kinesis vs SQS FIFO
 	- [ ] 238: SQS vs SNS vs Kinesis
-	- [ ] Quiz 16: [[Messaging]] & Integration Quiz
+	- [ ] Quiz 16: [[../zettel/messaging]] & Integration Quiz
 
 - [ ] Section 20: AWS Monitoring & Audit: CloudWatch, X-Ray and CloudTrail
 	- [ ] 239: AWS Monitoring - Section Introduction

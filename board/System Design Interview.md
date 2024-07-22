@@ -20,18 +20,18 @@ tags: [board, CS, system-design]
 **Complete**
 - [x] From zero to millions of users
 - [x] Back to the envelope estimation
-- [x] [[Framework for system design interviews]]
-- [x] [[Design a rate limiter]]
+- [x] [[../zettel/framework-for-system-design-interviews]]
+- [x] [[../zettel/design-a-rate-limiter]]
 - [x] [[Consistent hashing]]
-- [x] [[Design a key-value store]]
-- [x] [[Design a unique id generator in distributed systems]]
-- [x] [[Design a url shortener]]
-- [x] [[Design a web crawler]]
-- [x] [[Design a notification system]]
+- [x] [[../zettel/design-a-key-value-store]]
+- [x] [[../zettel/design-a-unique-id-generator-in-distributed-systems]]
+- [x] [[../zettel/design-a-url-shortener]]
+- [x] [[../zettel/design-a-web-crawler]]
+- [x] [[../zettel/design-a-notification-system]]
 - [x] Design a news feed system
 - [x] Design a chat system
-- [x] [[Design a search autocomplete system]]
-- [x] [[Design youtube]]
+- [x] [[../zettel/design-a-search-autocomplete-system]]
+- [x] [[../zettel/design-youtube]]
 - [x] Design google drive
 - [x] The learning continues
 

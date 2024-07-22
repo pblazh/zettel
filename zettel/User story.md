@@ -14,5 +14,5 @@ User story should follow the [INVEST](User%20story#INVEST) approach.
 **I**ndependent, **N**egotiable, **V**aluable, **E**stimable, **S**mall, **T**estable
 
 > [!INFO] See
-> [Management](Management.md)
+> [management](management.md)
 > [Scrum](Scrum.md)

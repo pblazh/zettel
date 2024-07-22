@@ -14,4 +14,4 @@ tags: [note, management]
 >[!IMPORTANT] Software is usually a **product** and extremely rarely is a **project** and should be treated so.
 
 > [!INFO] See
-> [Management](Management.md)
+> [management](management.md)

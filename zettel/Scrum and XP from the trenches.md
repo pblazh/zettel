@@ -105,4 +105,4 @@ If you can’t have frank conversations with the product owner about things like
 > [!INFO] See
 > [Reading list](reading-list.md)
 > [Scrum](Scrum.md)
-> [Essential Scrum](Essential%20Scrum.md)
+> [essential-scrum](essential-scrum.md)

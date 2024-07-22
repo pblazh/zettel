@@ -2,7 +2,7 @@
 aliases: 
 created: 2023.07.28 08:32
 progress: DONE
-updated: 2024.07.17 07:37
+updated: 2024.07.22 12:44
 tags: [coding-task]
 ---
 

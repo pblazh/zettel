@@ -43,7 +43,7 @@ tags: [note]
 ## Tools
 
 - [ ] CircleCI
-- [ ] [Docker](Docker.md)
+- [ ] [docker](docker.md)
 - [ ] Sentry
 - [ ] NewRelic
 - [ ] Swagger
@@ -64,11 +64,11 @@ tags: [note]
 - [ ] Redis
 - [ ] Kafka
 - [ ] [RabbitMQ](RabbitMQ.md)
-- [ ] Celery (Distributed Task [Queue](Queue.md))
+- [ ] Celery (Distributed Task [queue](queue.md))
 
 ## Cloud
 
-- [ ] [Kubernetes](Kubernetes.md)
+- [ ] [kubernetes](kubernetes.md)
 - [ ] Terraform
 - [ ] AWS
 	- Lambda
@@ -107,7 +107,7 @@ tags: [note]
 - you have experience in building secure and efficient APIs using frameworks like **Express.js**, **Nest.js**, or similar
 - you can apply design patterns and principles to deliver high-quality, maintainable, and testable code
 - You have experience in debugging performance issues to optimise application performance
-- you are proficient in using **[Docker](Docker.md)** and docker-compose for conteinerisation
+- you are proficient in using **[docker](docker.md)** and docker-compose for conteinerisation
 - you have strong experience in writing unit, integration, and end-to-end tests for robust code coverage (Jest)
 - you are familiar with Linux operating systems and **Amazon Web Services** and/or Google Cloud and/or Microsoft Azure Cloud
 - you have practical knowledge of various **CI/CD** tools for continuous integration and deployment
@@ -119,7 +119,7 @@ tags: [note]
 
 ### Optional
 
-- familiarity with **TDD** (Test-Driven Development) and **[DDD](DDD.md)** (Domain-Driven Development) approaches
+- familiarity with **TDD** (Test-Driven Development) and **[ddd](ddd.md)** (Domain-Driven Development) approaches
 - practical experience in **container orchestration**
 - previous experience in leading projects as a lead developer
 - excellent communication skills, both verbal and written

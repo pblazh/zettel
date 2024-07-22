@@ -55,4 +55,4 @@ To get the total size of selected files change %s to %E in `vifmrc`, like so:
 `set statusline=" %t%= %A %10u:%-7g %15E %20d "`
 
 > [!INFO] See
-> [Hints](Hints.md)
+> [hints](hints.md)

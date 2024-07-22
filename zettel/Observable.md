@@ -11,7 +11,7 @@ review: 1 week
 
 # What abstractions implementing the `Observable` pattern do we have in JavaScript for backend and frontend?
 
-[Node streams](Node%20streams#Observable) in some way is very close to observables
+[node-streams](node-streams.md#Observable) in some way is very close to observables
 
 There is a TC39 proposal in stage 1 forever.
 

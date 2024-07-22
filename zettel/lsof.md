@@ -10,4 +10,4 @@ tags: [note, hint, unix]
 - **lsof -nP -i4TCP:$PORT | grep LISTEN** - who is using port
 
 > [!INFO] See
-> [Hints](Hints.md)
+> [hints](hints.md)

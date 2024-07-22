@@ -53,4 +53,4 @@ console.log(json)
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)
-> [Hints](Hints.md)
+> [hints](hints.md)

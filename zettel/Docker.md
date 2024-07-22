@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.10.27 02:01
-updated: 2024.07.17 07:37
+updated: 2024.07.22 12:27
 tags: [note, hint, docker, devops]
 ---
 
@@ -41,4 +41,4 @@ tags: [note, hint, docker, devops]
 	- **docker compose logs**
 
 > [!INFO] See
-> [Hints](Hints.md)
+> [hints](hints.md)

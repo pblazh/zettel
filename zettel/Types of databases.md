@@ -42,12 +42,12 @@ When you usually need to extract data of a single row
 ### Column oriented
 
 - [column-database](column-database.md)
-- [Materialised view](Materialised%20view.md)
+- [materialised-view](materialised-view.md)
 - [Warehouse](Warehouse.md)
 
 ### Spatial
 
-[Quadtree](Quadtree.md)
+[quadtree](quadtree.md)
 
 [Spatial database](Spatial%20database.md)
 

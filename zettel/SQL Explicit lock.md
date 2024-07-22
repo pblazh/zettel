@@ -26,5 +26,5 @@ Downside it could easily lead to a [Dead lock](Dead%20lock)
 
 > [!INFO] See
 > [database](database.md)
-> [Lost updates](Lost%20updates.md)
+> [lost-updates](lost-updates.md)
 > [Repeatable read isolation](Repeatable%20read%20isolation.md)

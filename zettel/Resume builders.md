@@ -19,4 +19,4 @@ tags: [note]
 - indeed. com/create-resume
 
 > [!INFO] See
-> [CV.en](CV.en.md)
+> [cv.en](cv.en.md)

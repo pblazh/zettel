@@ -12,4 +12,4 @@ tags: [note, hint, bash]
 - **Ctrl-a** - move to the beginning of the line
 
 > [!INFO] See
-> [Hints](Hints.md)
+> [hints](hints.md)

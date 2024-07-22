@@ -9,5 +9,5 @@ tags: [note]
 
  Agile is a project management approach that emphasizes flexibility, collaboration, and iterative development.
 
-- [Kanban](Kanban.md)
+- [kanban](kanban.md)
 - [Scrum](Scrum.md)

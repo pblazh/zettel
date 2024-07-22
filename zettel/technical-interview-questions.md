@@ -26,7 +26,7 @@ updated: 2024.07.21 09:27
 - [ ] What is `npm link`?
 - [ ] What is `npm` `shrinkwrap` file?
 - [ ] Provide best practices for error handling in asynchronous code.
-- [ ] How can vulnerabilities appear in node projects? Explain the choice of [XSS](XSS.md), Path traversal, SQL injection, [CSRF](CSRF.md)? How to protect yourself from them?
+- [ ] How can vulnerabilities appear in node projects? Explain the choice of [XSS](XSS.md), Path traversal, SQL injection, [csrf](csrf.md)? How to protect yourself from them?
 - [ ] How is a race condition possible in asynchronous programming? And how to protect yourself from this?
 - [ ] Give several typical design patterns for Node (based on GoF and not only) with examples.
 - [ ] Give examples of the flow of abstractions (typical for a node).
@@ -78,7 +78,7 @@ updated: 2024.07.21 09:27
 - [x] [What is the problem with fat controllers? (with examples on the node)](fat-controller.md)
 - [x] [How to copy a folder with attached files and folders using node:fs?](recursive%20folder%20copy.md)
 - [x] [What are the weaknesses of Node? What is bad or impossible to write on a node?](nodejs-weaknesses.md)
-- [x] [What is Node LTS and what does it give us?](LTS.md)
+- [x] [What is Node LTS and what does it give us?](lts.md)
 - [x] [What does the flag do `--watch`?](flag---watch.md)
 - [x] [Why we don't need Axios, Request, Node-fetch anymore?](axios,-request,-node-fetch.md)
 
@@ -156,7 +156,7 @@ updated: 2024.07.21 09:27
 - [ ] What are async collections and how can they improve developer experience?
 - [x] [How can we handle async code in a high-availability system?](async-vs-high-availability.md)
 - [x] [What are async generators and iterators, how do they work, and what are their use cases?](async-generator.md)
-- [x] [What are Worker Threads in Node, and how might we use this technique?](Node%20workers.md)
+- [x] [What are Worker Threads in Node, and how might we use this technique?](node-workers.md)
 - [x] [How can we efficiently handle asynchronous API requests at the client side that return large amounts of data?](handle-large-responces.md)
 - [x] [How can we efficiently handle API requests at the server side that return large amounts of data asynchronously?](handle-large-responces.md)
 - [x] [What abstractions implementing the Observable pattern do we have in JavaScript for backend and frontend?](observable.md)
@@ -177,7 +177,7 @@ updated: 2024.07.21 09:27
 - [x] [When and why might we have multiple catch clauses: promiseInstance.catch(f1).catch(f2).catch(f3)?](multiple-catch-clauses.md)
 - [x] [Solve the micro / macro tasks order question](micro-and-macro-tasks-order.md)
 - [x] [Tell us about Thenable contract and its relation to Promise](thenable.md)
-- [x] [How can we write code to avoid blocking the event loop?](Event%20loop%20blocking.md)
+- [x] [How can we write code to avoid blocking the event loop?](event-loop-blocking.md)
 - [x] [What is callback hell, and how can we avoid it?](callback-hell.md)
 - [x] [When does try/catch capture async errors and when does it not?](catch-capture-async-errors.md)
 - [x] [How can we cancel async operations?](cancelling-async.md)

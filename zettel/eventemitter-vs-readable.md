@@ -13,4 +13,4 @@ review: 1 day
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)
-> [Node EventEmitter](Node%20EventEmitter.md)
+> [node-eventemitter](node-eventemitter.md)

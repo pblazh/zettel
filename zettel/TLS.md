@@ -9,7 +9,7 @@ tags: [note]
 
 - **T**ransport **L**ayer **S**ecurity
 
-[HTTP](HTTP) over [TLS](TLS.md) also known as [HTTPS](HTTPS)
+[HTTP](HTTP) over [TLS](TLS.md) also known as [https](https.md)
 
 ## TLS handshake
 

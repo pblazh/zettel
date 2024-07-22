@@ -1,6 +1,6 @@
 ---
 created: 2023.08.25 08:54
-updated: 2024.07.17 07:37
+updated: 2024.07.22 12:46
 aliases:
     - LSM
     - Log Structrured Merge Tree
@@ -22,6 +22,6 @@ A file structure used to store database data on a disk.
 - a process in background joins pairs of files keeping them sorted and compact.
 
 > [!INFO] See
-> [LSM vs B-Tree](LSM%20vs%20B-Tree.md)
+> [lsm-vs-b-tree](lsm-vs-b-tree.md)
 > [Programming](Programming.md)
 > [bigtable.-a-distributed-storage-system-for-structured-data](bigtable.-a-distributed-storage-system-for-structured-data.md)

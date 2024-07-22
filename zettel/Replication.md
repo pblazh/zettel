@@ -17,9 +17,9 @@ To create a replica you:
 
 ## Approach
 
-- [Leader based replication](Leader%20based%20replication.md)
-- [Multileader replication](Multileader%20replication.md)
-- [Leader Follower replication](Leader%20Follower%20replication.md)
+- [leader-based-replication](leader-based-replication.md)
+- [multileader-replication](multileader-replication.md)
+- [leader-follower-replication](leader-follower-replication.md)
 - [chain-replication-for-supporting-high-throughput-and-availability](chain-replication-for-supporting-high-throughput-and-availability.md)
 
 ### [Consistency](Consistency)
@@ -34,12 +34,12 @@ All [SQL](SQL.md) statement sent to replicas
 
 ### Disadvantages
 
-- If there is **NOW()** in [SQL](SQL.md) data might be skewed. [Data Anomalies](Data%20Anomalies.md)
-- hard to guarantee [Idempotence](Idempotence.md) and deal with *autoincrements*
+- If there is **NOW()** in [SQL](SQL.md) data might be skewed. [data-anomalies](data-anomalies.md)
+- hard to guarantee [idempotence](idempotence.md) and deal with *autoincrements*
 
 ## Write ahead log based
 
-Send [Write ahead log](Write%20ahead%20log.md) to replicas. [SStable](LSM.md)
+Send [Write ahead log](Write%20ahead%20log.md) to replicas. [SStable](lsm.md)
 
 ### Disadvantages
 
@@ -58,7 +58,7 @@ Add triggers on [database](database.md) to send data to replicas immediately
 - hard to use for [async-replication](async-replication.md)
 
 > [!INFO] See
-> [Leader based replication](Leader%20based%20replication.md)
+> [leader-based-replication](leader-based-replication.md)
 > [chain-replication-for-supporting-high-throughput-and-availability](chain-replication-for-supporting-high-throughput-and-availability.md)
 > [Snowflake architecture](Snowflake%20architecture.md)
 > [database](database.md)

@@ -1,11 +1,11 @@
 ---
 aliases: 
 created: 2023.07.28 08:32
-updated: 2024.07.17 07:37
+updated: 2024.07.22 12:31
 tags: [note, CS, data-structure, graph]
 ---
 
-# Graph [Data structure](Data%20structure.md)
+# Graph [data-structure](data-structure.md)
 
 ## Directed
 

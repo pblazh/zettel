@@ -7,13 +7,13 @@ tags: [note, system-design, DDD]
 
 # Bounded context
 
-Bounded context is a semantic contextual boundary in [DDD](DDD.md).
+Bounded context is a semantic contextual boundary in [ddd](ddd.md).
 
 It means every component inside a context has a meaning specific to this context and do thing specific to this context.
 
 One of the key properties of a bounding context is an [Ubiquitous language](Ubiquitous%20language.md)
 
-Separate [bounded-context](bounded-context.md)s are connected using [Context mapper](Context%20mapper.md)s
+Separate [bounded-context](bounded-context.md)s are connected using [context-mapper](context-mapper.md)s
 
 A [bounded-context](bounded-context.md) might have an [Open host service](Open%20host%20service.md) to give access to the context by using some API.
 

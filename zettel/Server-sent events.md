@@ -83,7 +83,7 @@ app.listen(PORT, () => {
 #### Advantages
 
 - Easier to implement
-- [https](https) by default
+- [https](https.md) by default
 - Reconnect and retry are implemented out of the box
 
 #### Disadvantages

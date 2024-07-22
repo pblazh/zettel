@@ -11,7 +11,7 @@ tags: [note, network]
 2. The client sends a request with the appropriate credentials encoded in the `Authorization` header. `Authorization: Basic base64("username:password")`
 
 > [!WARNING]
-> As password send in plain text always use [HTTPS](HTTPS)
+> As password send in plain text always use [https](https.md)
 
 
 > [!INFO] See
