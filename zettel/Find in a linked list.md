@@ -63,4 +63,4 @@ print("\n")
 
 > [!INFO] See
 > [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 2.2
-> [Coding tasks](Coding%20tasks.md)
+> [coding-tasks](coding-tasks.md)

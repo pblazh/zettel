@@ -38,4 +38,4 @@ assert (''.join(urlfy(list('abc d e    ')))) == 'abc%20d%20e'
 
 > [!INFO] See
 > [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 1.3
-> [Coding tasks](Coding%20tasks.md)
+> [coding-tasks](coding-tasks.md)

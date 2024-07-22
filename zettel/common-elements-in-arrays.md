@@ -2,7 +2,7 @@
 aliases: 
 created: 2023.07.28 08:32
 progress: DONE
-updated: 2024.07.17 07:37
+updated: 2024.07.21 09:36
 tags: [coding-task, array, 1, 2]
 ---
 
@@ -75,4 +75,4 @@ assert find_common(
 ```
 
 > [!INFO] See
-> [Coding tasks](Coding%20tasks.md)
+> [coding-tasks](coding-tasks.md)

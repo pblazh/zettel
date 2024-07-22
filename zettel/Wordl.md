@@ -15,4 +15,4 @@ Make a game on JS
 <https://gitlab.com/pblazh/wordle>
 
 > [!INFO] See
-> [Coding tasks](Coding%20tasks.md)
+> [coding-tasks](coding-tasks.md)

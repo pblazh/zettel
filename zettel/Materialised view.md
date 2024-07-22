@@ -7,7 +7,7 @@ tags: [note]
 
 # Materialised view
 
-Some representation of a data stored in a separate table / [database](database.md) or [Warehouse](Warehouse.md) quite often in a [Column database](Column%20database.md)
+Some representation of a data stored in a separate table / [database](database.md) or [Warehouse](Warehouse.md) quite often in a [column-database](column-database.md)
 
 > [!INFO] See
 > [database](database.md)

@@ -83,4 +83,4 @@ int main(){
 ```
 
 > [!INFO] See
-> See [Coding tasks](Coding%20tasks.md)
+> See [coding-tasks](coding-tasks.md)

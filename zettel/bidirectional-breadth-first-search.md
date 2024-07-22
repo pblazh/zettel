@@ -23,4 +23,4 @@ print('\n')
 > [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 4.1
 
 > [!INFO] See
-> [Coding tasks](Coding%20tasks.md)
+> [coding-tasks](coding-tasks.md)

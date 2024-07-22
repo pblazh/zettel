@@ -51,4 +51,4 @@ PS. Here could be used a [Counting sort](Counting%20sort.md) because the maximum
 Do the same but for stream when numbers appears one by one and on each step we have to calculate index.
 
 > [!INFO] See
-> [Coding tasks](Coding%20tasks.md)
+> [coding-tasks](coding-tasks.md)

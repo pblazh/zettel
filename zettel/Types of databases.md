@@ -41,7 +41,7 @@ When you usually need to extract data of a single row
 
 ### Column oriented
 
-- [Column database](Column%20database.md)
+- [column-database](column-database.md)
 - [Materialised view](Materialised%20view.md)
 - [Warehouse](Warehouse.md)
 

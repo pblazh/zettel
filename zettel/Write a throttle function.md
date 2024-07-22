@@ -20,5 +20,5 @@ print('Done')
 ```
 
 > [!INFO] See
-> [Coding tasks](Coding%20tasks.md)
+> [coding-tasks](coding-tasks.md)
 > [Write a debounce function](Write%20a%20debounce%20function.md)

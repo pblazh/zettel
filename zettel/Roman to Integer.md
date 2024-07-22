@@ -47,4 +47,4 @@ int romanToInt(char *s) {
 ```
 
 > [!INFO] See
-> [Coding tasks](Coding%20tasks.md)
+> [coding-tasks](coding-tasks.md)

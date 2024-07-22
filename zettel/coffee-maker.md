@@ -7,7 +7,7 @@ tags: [note, CS, system-design, system-design-task]
 
 # Coffee maker
 
-The software design problem from [Coffee](Coffee.md) article which in case is borrowed from the [First Principles of OOD and UML"](First%20Principles%20of%20OOD%20and%20UML") book.
+The software design problem from [coffee](coffee.md) article which in case is borrowed from the [First Principles of OOD and UML"](First%20Principles%20of%20OOD%20and%20UML") book.
 
 The proposed solution contains of
 

@@ -14,4 +14,4 @@ Two function could be called only when in a same context. Two backend services c
 >[!INFO] See
 >[Platform coupling](Platform%20coupling.md)
 >[Temporal coupling](Temporal%20coupling.md)
->[Code coupling](Code%20coupling.md)
+>[code-coupling](code-coupling.md)

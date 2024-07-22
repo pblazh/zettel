@@ -75,4 +75,4 @@ You could copy only the first half of the list and then compare.
 
 > [!INFO] See
 > [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 2.6
-> [Coding tasks](Coding%20tasks.md)
+> [coding-tasks](coding-tasks.md)

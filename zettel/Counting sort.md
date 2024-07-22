@@ -44,4 +44,4 @@ If possible values are known counter could be stored in an array, so no need for
 In real life it is better not to recreate an array but rather iterate over it and fill the values.
 
 > [!INFO] See
-> [Coding tasks](Coding%20tasks.md)
+> [coding-tasks](coding-tasks.md)

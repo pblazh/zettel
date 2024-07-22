@@ -58,4 +58,4 @@ print('Done\n')
 
 > [!INFO] See
 > [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 4.10
-> [Coding tasks](Coding%20tasks.md)
+> [coding-tasks](coding-tasks.md)

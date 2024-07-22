@@ -19,4 +19,4 @@ assert True
 print('Done')
 ```
 
-> See [Coding tasks](Coding%20tasks.md)
+> See [coding-tasks](coding-tasks.md)

@@ -22,5 +22,5 @@ export const repeatTimesAsync =
 ```
 
 > [!INFO] See
-> [Coding tasks](Coding%20tasks.md)
+> [coding-tasks](coding-tasks.md)
 > [Snippets](Snippets.md)

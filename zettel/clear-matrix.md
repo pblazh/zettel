@@ -2,7 +2,7 @@
 aliases: 
 created: 2023.07.28 08:32
 progress: DONE
-updated: 2024.07.17 07:37
+updated: 2024.07.21 09:35
 tags: [coding-task, array]
 ---
 
@@ -38,4 +38,4 @@ print("\n")
 
 > [!INFO] See
 > [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 1.8
-> [Coding tasks](Coding%20tasks.md)
+> [coding-tasks](coding-tasks.md)

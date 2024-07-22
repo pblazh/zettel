@@ -24,4 +24,4 @@ print('Done')
 ```
 
 > [!INFO] See
-> [[Coding tasks]]
+> [[../zettel/coding-tasks]]

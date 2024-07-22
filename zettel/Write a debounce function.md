@@ -56,6 +56,6 @@ run()
 ```
 
 > [!INFO] See
-> [Coding tasks](Coding%20tasks.md)
+> [coding-tasks](coding-tasks.md)
 > [JavaScript](JavaScript.md)
 > [Write a throttle function](Write%20a%20throttle%20function.md)

@@ -62,4 +62,4 @@ assert out == [
 
 > [!INFO] See
 > [Cracking the coding interview](Cracking%20the%20coding%20interview.md) 3.2
-> [Coding tasks](Coding%20tasks.md)
+> [coding-tasks](coding-tasks.md)

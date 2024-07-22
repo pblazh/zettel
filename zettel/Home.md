@@ -88,7 +88,7 @@ AND file.name = "Articles inbox"
 LIMIT 1
 ```
 
-## [Coding tasks](Coding%20tasks.md)
+## [coding-tasks](coding-tasks.md)
 
 ```dataview
 LIST FROM #coding-task
