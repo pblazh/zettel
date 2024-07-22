@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.08.25 08:54
-updated: 2024.07.17 07:37
+updated: 2024.07.22 10:26
 tags: [note, programming, network]
 ---
 
@@ -31,4 +31,4 @@ As soon as connection closed the client open it again.
 [Glossary > SSE](Glossary#SSE)
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

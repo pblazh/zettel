@@ -48,4 +48,4 @@ tags:
 - [State machine](state-machine.md)
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

@@ -6,7 +6,7 @@ aliases:
 tags: [note]
 ---
 
-# Tell us about `Thenable` contract and its relation to [Promise](Promise.md)
+# Tell us about `Thenable` contract and its relation to [promise](promise.md)
 
 The `Thenable` contract defines an object that has a `then` method, similar to a Promise.
 

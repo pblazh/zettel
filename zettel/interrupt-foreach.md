@@ -13,4 +13,4 @@ Is there any way to interrupt [javascript](javascript.md) `forEach`?
 - Mutate an underlying array
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

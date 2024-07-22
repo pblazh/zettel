@@ -13,7 +13,7 @@ tags: [board, CS, system-design]
 
 ## IN PROGRESS
 
-- [ ] [[Rate limiter implementation]]
+- [ ] [[../zettel/rate-limiter-implementation]]
 
 ## DONE
 

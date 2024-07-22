@@ -5,7 +5,7 @@ updated: 2024.07.22 12:31
 tags: [note, system-design]
 ---
 
-# Gossip [Protocol](Protocol.md)
+# Gossip [protocol](protocol.md)
 
 Gossip [protocol](protocol.md) is the way to share information in the [Peer-To-Peer](Peer-To-Peer) network.
 

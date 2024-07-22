@@ -20,4 +20,4 @@ When reading it is a [Tree > Binary search tree](Tree#Binary%20search%20tree)
 When writing if there is a space just wright it down otherwise split the node in two.
 
 > [!INFO] See
-[Programming](Programming.md)
+[programming](programming.md)

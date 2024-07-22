@@ -19,5 +19,5 @@ There is one entity to rule other services. It is responsible for calling other 
 
 > [!INFO] See
 > [domain-events](domain-events.md)
-> [Reactive Design Patterns](Reactive%20Design%20Patterns.md)
+> [reactive-design-patterns](reactive-design-patterns.md)
 > [System Design](System%20Design.md)

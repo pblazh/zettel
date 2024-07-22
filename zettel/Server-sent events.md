@@ -94,5 +94,5 @@ app.listen(PORT, () => {
 
 > [!INFO] See
 > [Web-development](Web-development.md)
-> [Programming](Programming.md)
+> [programming](programming.md)
 > [MDN](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events)

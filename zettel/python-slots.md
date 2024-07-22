@@ -23,4 +23,4 @@ class MyClass(object):
 
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

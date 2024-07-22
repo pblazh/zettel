@@ -20,7 +20,7 @@ updated: 2024.07.21 09:27
 ## For application backend programmer
 
 - [?] [How to replace the node:domain API with a modern one?](node-domain-api.md)
-- [?] [Why do you need to `return await` inside asynchronous functions instead of returning a promise?](Return%20await.md)
+- [?] [Why do you need to `return await` inside asynchronous functions instead of returning a promise?](return-await.md)
 - [ ] What can you do with `for await`the object `request: IncomingMessage`?
 - [ ] [What is `async hook`](Async%20hook)?
 - [ ] What is `npm link`?
@@ -66,7 +66,7 @@ updated: 2024.07.21 09:27
 - [x] [What if you need different versions of npm dependencies in two parts of the same application?](npm-dependencies.md)
 - [x] [Why is middleware an anti-pattern](Why%20is%20middleware%20an%20anti-pattern.md)
 - [x] [What is it an AbortController? Provide examples of APIs where it is used.](What%20is%20an%20AbortController.md)
-- [x] [What are the pros and cons of splitting code into .js and separate .d.ts typings?](pros%20and%20cons%20of%20splitting%20code%20into%20.js%20and%20.d.ts%20files.md)
+- [x] [What are the pros and cons of splitting code into .js and separate .d.ts typings?](pros-and-cons-of-splitting-code-into-js-and-d.ts-files.md)
 - [x] [Why do I need to add the node: prefix when loading built-ins?](node-prefix.md)
 - [x] [When can we use synchronous versions of file operations `node:fs` instead of asynchronous ones, and what should we look for when making such a decision?](synchronous%20vs%20asynchronous%20io.md)
 - [x] [How does a node natively hash passwords and in what cases are dependencies needed for this?](how-does-a-node-natively-hash-passwords.md)
@@ -162,7 +162,7 @@ updated: 2024.07.21 09:27
 - [x] [What abstractions implementing the Observable pattern do we have in JavaScript for backend and frontend?](observable.md)
 - [x] [What is back pressure?](back-pressure.md)
 - [x] [What is the difference between creating a Stream with extends vs passing read, write, or transform function to a revealing constructor?](creating-streams.md)
-- [x] [How can we handle errors in `Promise.all`?](promise.all-errors.md)
+- [x] [How can we handle errors in `Promise.all`?](promise-all-errors.md)
 - [x] [How can we chain async operations?](chaining-asyncs.md)
 - [x] [How can we handle long-running async operations? (Processes may exit, results may become obsolete, etc.)](async-with-application-restart.md)
 - [x] [How can we ensure idempotency in async operations and when do we need it?](how-can-we-ensure-idempotency-in-async-operations.md)
@@ -172,7 +172,7 @@ updated: 2024.07.21 09:27
 - [x] [What are the main problems of handling state in asynchronous code in a stateful application?](async-in-stateful.md)
 - [x] [When can we use internal async queues and when do we need external queue systems?](async-vs-message-broker.md)
 - [x] [What are throttling and debouncing in the context of asynchronous programming?](throttling-vs-debouncing.md)
-- [x] [What is the difference between Promise.all() and Promise.allSettled()?](promise.allsettled.md)
+- [x] [What is the difference between Promise.all() and Promise.allSettled()?](promise-allsettled.md)
 - [x] [What is the difference between f2 and f3 in the following expression: promiseInstance.then(f1, f2).catch(f3)?](catch-in-promises.md)
 - [x] [When and why might we have multiple catch clauses: promiseInstance.catch(f1).catch(f2).catch(f3)?](multiple-catch-clauses.md)
 - [x] [Solve the micro / macro tasks order question](micro-and-macro-tasks-order.md)
@@ -185,7 +185,7 @@ updated: 2024.07.21 09:27
 - [x] [How are async contracts (callbacks, events, async/await, promises) related, and is it possible to eliminate older ones?](async-await.md)
 - [x] [Why do we have Promise method finally, and what are its use cases?](promise.finally.md)
 - [x] [Describe micro-tasks and macro-tasks and their relation to the event loop.](micro-task-vs-macro-task.md)
-- [x] [Provide use cases for `Promise.race`, `Promise.all`, and `Promise.allSettled`](promise.race-vs-promise.all-vs-promise.allsettled.md)
+- [x] [Provide use cases for `Promise.race`, `Promise.all`, and `Promise.allSettled`](promise-race-vs-promise-all-vs-promise-allsettled.md)
 - [x] [How Semaphore is different from Spinlock](semaphore-vs-spinlock.md)
 - [x] [What is a race condition, and how can we avoid it?](race-condition.md)
 

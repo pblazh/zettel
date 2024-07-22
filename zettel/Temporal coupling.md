@@ -13,4 +13,4 @@ For example a sync requests to a backend
 
 >[!INFO] See
 >[code-coupling](code-coupling.md)
->[Platform coupling](Platform%20coupling.md)
+>[platform-coupling](platform-coupling.md)

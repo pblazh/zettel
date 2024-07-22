@@ -17,4 +17,4 @@ for(char *str; str != '\0'; str++){
 
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

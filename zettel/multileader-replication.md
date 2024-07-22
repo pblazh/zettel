@@ -26,5 +26,5 @@ There is a background process which [eventually](Eventual%20consistency.md) repa
 - Write -> (N + 1) / 2
 
 > [!INFO] See
-> [Replication](Replication.md)
+> [replication](replication.md)
 > [Sloppy quorum](Sloppy%20quorum.md)

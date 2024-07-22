@@ -79,6 +79,6 @@ It helps with possible dead locks from the 3-PC
 
 ## State replication
 
-[Protocol](Protocol.md)s like Raft, [Paxos](../files/paxos.pdf), and Zab are popular and widely used solutions to the problem of distributed consensus. These implement state replication or primary-backup using leaders, quorums, and replicas of operation logs or incremental delta states.
+[protocol](protocol.md)s like Raft, [Paxos](../files/paxos.pdf), and Zab are popular and widely used solutions to the problem of distributed consensus. These implement state replication or primary-backup using leaders, quorums, and replicas of operation logs or incremental delta states.
 
 Those solutions can survive partitioning [cap-theorem](cap-theorem.md) as they could select a new Coordinator for a partition.

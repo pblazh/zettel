@@ -13,4 +13,4 @@ tags: [note, programming, C]
 - free(ptr) -- deallocate the memory block pointed to by ptr.
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

@@ -14,4 +14,4 @@ So monotonic clock is the clock which give you a number a seconds since computer
 In **JavaScript** `performance.now();` should be used instead of `date.now()`
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

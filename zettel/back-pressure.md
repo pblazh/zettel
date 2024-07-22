@@ -14,7 +14,7 @@ Back pressure in programming refers to the ability to handle and manage the flow
 
 - buffering the data streams
 - dropping or rejecting excess data
-- changing [pushing architecture to pooling one](Pool%20vs%20Push%20pattern.md)
+- changing [pushing architecture to pooling one](pool-vs-push-pattern.md)
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

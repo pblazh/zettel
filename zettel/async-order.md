@@ -14,11 +14,11 @@ review: 1 week
 **Please suggest cases in which we might experience problems.**
 
 - Await syntax allows to write async operations as they are synchronous.
-- Using [promise-then-value](promise-then-value.md), [Promise.all](Promise.all.md), [promise.allsettled](promise.allsettled.md) etc
+- Using [promise-then-value](promise-then-value.md), [promise-all](promise-all.md), [promise-allsettled](promise-allsettled.md) etc
 - Using a queue data structure to maintain the order of execution.
 - Using [Semaphore](Semaphore.md), [Spinlock](Spinlock.md) etc
 
-Another option is not to use [Promise](Promise.md) but relay on callbacks, however in such case you have to be cautious to not get [callback-hell](callback-hell.md) problem
+Another option is not to use [promise](promise.md) but relay on callbacks, however in such case you have to be cautious to not get [callback-hell](callback-hell.md) problem
 
 ## Please suggest cases in which we might experience problems
 

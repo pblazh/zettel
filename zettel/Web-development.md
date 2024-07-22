@@ -13,4 +13,4 @@ LIST FROM #web-development
 SORT file.name
 ```
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

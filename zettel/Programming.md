@@ -1,9 +1,23 @@
 ---
 aliases: 
 created: 2023.11.12 08:15
-updated: 2024.07.17 07:37
+updated: 2024.07.22 10:29
 tags: [collection, programming]
 ---
+---
+
+created: 2024.07.22 22:29
+
+updated: 2024.07.22 22:29
+
+tags:
+
+  - note
+---
+
+# Programming
+
+> [!INFO] See
 
 # Programming
 

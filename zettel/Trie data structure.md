@@ -7,7 +7,7 @@ tags: [note, CS, data-structure]
 
 # Trie [data-structure](data-structure.md)
 
-[Prefix tree](Prefix%20tree.md). Optimal for re`TRIE`val words matching prefix.
+[prefix-tree](prefix-tree.md). Optimal for re`TRIE`val words matching prefix.
 
 ```mermaid
 flowchart TB

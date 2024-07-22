@@ -14,4 +14,4 @@ If you request `GET /api/resource/01` and API resource url is valid, but resourc
 
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

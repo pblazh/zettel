@@ -18,4 +18,4 @@ tags: [note, programming]
 For example `mailto://alise@some.domain` is a **URI** but not **URL**
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

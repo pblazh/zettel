@@ -25,4 +25,4 @@ Promise.resolve().then(() => {
 ```
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

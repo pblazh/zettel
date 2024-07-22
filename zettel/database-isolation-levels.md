@@ -25,13 +25,13 @@ The lowest level. You can read uncommitted aka dirty records.
 
 Only allow to read committed or own uncommitted records. [Data Anomalies > P1 Dirty read](data-anomalies.md#P1%20Dirty%20read)
 
-See [Read committed isolation](Read%20committed%20isolation.md)
+See [read-committed-isolation](read-committed-isolation.md)
 
 ## Repeatable Read
 
 Guaranties the once read data won't change during transaction. However new rows can be inserted [Data Anomalies > Non-Repeatable read](data-anomalies.md#Non-Repeatable%20read)
 
-See [Repeatable read isolation](Repeatable%20read%20isolation.md)
+See [repeatable-read-isolation](repeatable-read-isolation.md)
 
 ## Serialisable
 

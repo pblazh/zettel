@@ -1,11 +1,11 @@
 ---
 aliases: 
 created: 2023.11.12 05:40
-updated: 2024.07.17 07:37
+updated: 2024.07.22 10:29
 tags: [note, programming, javascript]
 ---
 
 # Promise
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

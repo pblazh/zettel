@@ -21,7 +21,7 @@ It is implemented using a few queues for **task**s and **micro-task**s:
 ### Micro-tasks
 
 1. nextTick (`process.nextTick`)
-2. [Promise](Promise.md) queue
+2. [promise](promise.md) queue
 
 The timer, I/O, setImmediate, and close queues are all part of **libuv**.
 

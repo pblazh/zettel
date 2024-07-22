@@ -18,7 +18,7 @@ A planner to track and plan multiple simultaneous activities in a smart way so i
 
 ## More
 
-Another thing is how to track the progress and help to follow the habit streaks [Personal development visualiser](Personal%20development%20visualiser.md)
+Another thing is how to track the progress and help to follow the habit streaks [personal-development-visualiser](personal-development-visualiser.md)
 
 > [!INFO] See
 > [ideas](ideas.md)

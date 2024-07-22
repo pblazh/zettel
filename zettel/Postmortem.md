@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.09 03:32
-updated: 2024.07.17 07:37
+updated: 2024.07.22 10:27
 tags: [note, self-improvement, management]
 ---
 
@@ -10,7 +10,7 @@ tags: [note, self-improvement, management]
 > [!ATTENTION]
 >   Always spend time on reflecting on the finished project and write postmortem file down.
 
-- Review the [Premortem](Premortem.md) file
+- Review the [premortem](premortem.md) file
 - Review collected information and move to the place where it could be used in future
 - Explicitly mark project as closed
 
@@ -28,6 +28,6 @@ tags: [note, self-improvement, management]
 - What was the return on investment?
 
 > [!INFO] See
-> [Premortem](Premortem.md)
+> [premortem](premortem.md)
 > [Self-Improvement](Self-Improvement.md)
 > [management](management.md)

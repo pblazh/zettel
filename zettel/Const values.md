@@ -28,4 +28,4 @@ const char *foo = "BAR";
 ```
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

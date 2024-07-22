@@ -17,4 +17,4 @@ WHERE file.path != this.file.path
 ```
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

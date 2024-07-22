@@ -20,4 +20,4 @@ Rule 5. **Data dominates**. If you’ve chosen the right data structures and org
 (C) "Notes on Programming in C" by [Rob Pike](pike-rob.md)
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

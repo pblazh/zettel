@@ -12,4 +12,4 @@ In practice Vector is always faster than a linked list, even [big-o](big-o.md) a
 (C) Bjarne Stroustrup
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

@@ -51,4 +51,4 @@ flowchart LR
 > Bucket with a bigger capacity could have more nodes put in the hash ring
 
 
->[!INFO] Another way is [Rendezvous hashing](Rendezvous%20hashing.md)
+>[!INFO] Another way is [rendezvous-hashing](rendezvous-hashing.md)

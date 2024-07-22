@@ -9,7 +9,7 @@ tags: [note, system-design, system-design-task]
 
 ## Data partition
 
- Use multiple nodes and [Consistent hashing](Consistent%20hashing.md) or [Rendezvous hashing](Rendezvous%20hashing.md)
+ Use multiple nodes and [Consistent hashing](Consistent%20hashing.md) or [rendezvous-hashing](rendezvous-hashing.md)
 
 ## Data replication
 

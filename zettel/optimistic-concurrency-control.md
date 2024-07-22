@@ -19,4 +19,4 @@ It's different from the [Pessimistic Concurrency Control](Pessimistic%20Concurre
 
 > [!INFO] See
 > [multi-version-concurrency-control](multi-version-concurrency-control.md)
-> [Pessimistic Concurrency Controll](Pessimistic%20Concurrency%20Controll.md)
+> [pessimistic-concurrency-controll](pessimistic-concurrency-controll.md)

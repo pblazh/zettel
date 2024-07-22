@@ -56,5 +56,5 @@ const getConnection = async () => {
 ```
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)
 > [JavaScript](JavaScript.md)

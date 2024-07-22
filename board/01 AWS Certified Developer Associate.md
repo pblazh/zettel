@@ -155,9 +155,9 @@ updated: 2024.07.17 07:37
 	- [ ] 118: S3 Website Hands On
 	- [ ] 119: S3 Versioning
 	- [ ] 120: S3 Versioning - Hands On
-	- [ ] 121: S3 [[Replication]]
-	- [ ] 122: S3 [[Replication]] Notes
-	- [ ] 123: S3 [[Replication]] - Hands On
+	- [ ] 121: S3 [[../zettel/replication]]
+	- [ ] 122: S3 [[../zettel/replication]] Notes
+	- [ ] 123: S3 [[../zettel/replication]] - Hands On
 	- [ ] 124: S3 Storage Classes Overview
 	- [ ] 125: S3 Storage Classes Hands On
 	- [ ] Quiz 8: Amazon S3 Quiz

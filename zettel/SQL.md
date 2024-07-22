@@ -20,4 +20,4 @@ tags: [note]
 
 > [!INFO] See
 > [database](database.md)
-> [Programming](Programming.md)
+> [programming](programming.md)

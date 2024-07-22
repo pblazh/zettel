@@ -7,7 +7,7 @@ tags: [note, javascript, programming]
 
 # Async iterator protocol
 
-Is very similar on [iterator protocol](iterator%20protocol.md) but instead of object it returns a [Promise](Promise.md) of an object.
+Is very similar on [iterator protocol](iterator%20protocol.md) but instead of object it returns a [promise](promise.md) of an object.
 
 ```javaScript
 (async function () {
@@ -33,4 +33,4 @@ Is very similar on [iterator protocol](iterator%20protocol.md) but instead of ob
 
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

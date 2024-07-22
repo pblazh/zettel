@@ -9,7 +9,7 @@ tags:
 review: 2 months
 ---
 
-# Why do we have [Promise](Promise.md) method `finally`, and what are its use cases?
+# Why do we have [promise](promise.md) method `finally`, and what are its use cases?
 
 The `finally` method in JavaScript Promises is used to execute a callback function after a Promise is settled, regardless of whether it was fulfilled or rejected. Common use cases include cleanup operations, like closing resources or handling loading indicators.
 

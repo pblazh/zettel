@@ -55,4 +55,4 @@ Another thing that [Structural typing](Structural%20typing) give a better result
 Classical advice is to use *interfaces* instead of *Classes*. Think about [Structural typing](Structural%20typing)!
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

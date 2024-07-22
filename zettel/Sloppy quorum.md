@@ -14,4 +14,4 @@ You have an additional DB. So when a dedicated DB is down, you write data on tha
 Downside is that write is successful but it's not really stored in a dedicated DB
 
 > [!INFO] See
-> [Replication](Replication.md)
+> [replication](replication.md)

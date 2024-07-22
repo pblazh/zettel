@@ -24,5 +24,5 @@ if(isNumber(unknownValue)){
 ```
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)
 > [assertion-function](assertion-function.md)

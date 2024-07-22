@@ -1,6 +1,6 @@
 ---
 created: 2023.11.12 09:14
-updated: 2024.07.17 07:37
+updated: 2024.07.22 10:24
 aliases:
     - ORM
     - Object Relational Mapper

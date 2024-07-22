@@ -568,9 +568,9 @@ tags: [note, job-interview]
 
   - [ ] Async.js library
   - [x] RxJS library
-  - [x] [Promise.all](Promise.all.md)
-  - [x] [promise.allsettled](promise.allsettled.md)
-  - [x] [Promise.race](promise.race-vs-promise.all-vs-promise.allsettled.md)
+  - [x] [promise-all](promise-all.md)
+  - [x] [promise-allsettled](promise-allsettled.md)
+  - [x] [Promise.race](promise-race-vs-promise-all-vs-promise-allsettled.md)
   - [ ] Promise.any
   - [ ] Web Locks API
   - [ ] IPC
@@ -797,7 +797,7 @@ tags: [note, job-interview]
   - [ ] [Repository Pattern](Repository%20Pattern)
   - [ ] Active record
   - [x] [query-builder](query-builder.md)
-  - [x] [Object-Relational Mapping](ORM.md)
+  - [x] [Object-Relational Mapping](orm.md)
   - [x] [Object-Document Mapping](odm.md)
   - [x] [CRUD](CRUD)
   - [x] [DTO](DTO)

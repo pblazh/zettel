@@ -19,5 +19,5 @@ Consider the obscenity filter
 
 > [!INFO] See
 > [How We Built Prefixy](https://medium.com/@prefixyteam/how-we-built-prefixy-a-scalable-prefix-search-service-for-powering-autocomplete-c20f98e2eff1)
-> [Prefix Hash Tree](Prefix%20Hash%20Tree.md)
+> [prefix-hash-tree](prefix-hash-tree.md)
 > [System Design](System%20Design.md)

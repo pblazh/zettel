@@ -10,4 +10,4 @@ tags: [note, programming, javascript]
 [async-iterator](async-iterator.md) in an object which conforms to the [async-iterator-protocol](async-iterator-protocol.md).
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

@@ -43,5 +43,5 @@ tags: [note, system-design, system-design-task]
 
 
 > [!INFO] See
-> [Rate limiter implementation](Rate%20limiter%20implementation.md)
+> [rate-limiter-implementation](rate-limiter-implementation.md)
 > [System Design](System%20Design.md)

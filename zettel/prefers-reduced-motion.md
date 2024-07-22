@@ -16,4 +16,4 @@ The prefers-reduced-motion [CSS media query](CSS%20media%20query) is used to det
 ```
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

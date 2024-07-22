@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.10.09 11:50
-updated: 2024.07.17 07:37
+updated: 2024.07.22 10:34
 tags: [note, system-design, database]
 ---
 
@@ -25,7 +25,7 @@ To create a replica you:
 ### [Consistency](Consistency)
 
 - [Eventual consistency](Eventual%20consistency.md)
-- [Read after write consistency](Read%20after%20write%20consistency.md)
+- [read-after-write-consistency](read-after-write-consistency.md)
 - [causal-consistency](causal-consistency.md)
 
 ## Statement based

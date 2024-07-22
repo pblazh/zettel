@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.09 03:36
-updated: 2024.07.17 07:37
+updated: 2024.07.22 10:28
 tags: [note, management]
 ---
 
@@ -19,4 +19,4 @@ Answer premortemI questions:
 
 > [!INFO] See
  [lets-try-and-see-fallacy](lets-try-and-see-fallacy.md)
- > [Postmortem](Postmortem.md)
+ > [postmortem](postmortem.md)

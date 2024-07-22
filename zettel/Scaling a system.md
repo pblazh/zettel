@@ -16,4 +16,4 @@ Design for scaling out in advance, or you just may and up being stuck with scale
 [video](https://learn.particular.net/courses/take/distributed-systems-design-fundamentals-online/lessons/22697775-fallacy-9-the-system-is-atomic)
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)

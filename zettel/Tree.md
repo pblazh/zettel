@@ -53,8 +53,8 @@ See a [minimum-heap-tree](minimum-heap-tree.md) coding task
 
 ## Prefix tree (Trie)
 
-[Prefix tree](Prefix%20tree.md) is a tree where a parent stores a common prefix for its descendants.
+[prefix-tree](prefix-tree.md) is a tree where a parent stores a common prefix for its descendants.
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)
 > [Trie data structure](Trie%20data%20structure.md)

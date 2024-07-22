@@ -10,8 +10,8 @@ tags: [note]
 A query builder is a tool that helps construct database queries using a fluent interface.
 
 - knex <https://github.com/knex/knex>
-- postgres.js <https://github.com/porsager/postgres> for [PostgreSQL](PostgreSQL.md)
+- postgres.js <https://github.com/porsager/postgres> for [postgresql](postgresql.md)
 
 > [!INFO] See
-> [ORM](ORM.md)
+> [orm](orm.md)
 > [orm-vs-odm](orm-vs-odm.md)

@@ -23,7 +23,7 @@ A piece of software which enables applications systems and services communicate 
 
 ## Ready made solutions
 
-- [RabbitMQ](RabbitMQ.md)
+- [rabbitmq](rabbitmq.md)
 - [Kafka](Kafka)
 - [Amazon SQS](Amazon%20SQS)
 > [!INFO] See

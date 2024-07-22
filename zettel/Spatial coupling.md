@@ -12,6 +12,6 @@ When two parts a coupled by a place of execution.
 Two function could be called only when in a same context. Two backend services could run only when on specific computers.
 
 >[!INFO] See
->[Platform coupling](Platform%20coupling.md)
+>[platform-coupling](platform-coupling.md)
 >[Temporal coupling](Temporal%20coupling.md)
 >[code-coupling](code-coupling.md)

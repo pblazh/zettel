@@ -77,5 +77,5 @@ DB_2 -->> Coordinator : DONE
 ```
 
 > [!INFO] See
-> [Paxos algorithm](Paxos%20algorithm.md)
+> [paxos-algorithm](paxos-algorithm.md)
 > [Raft algorithm](Raft%20algorithm)

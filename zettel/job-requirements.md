@@ -9,7 +9,7 @@ tags: [note]
 
 ## Reading
 
-- [x] [OSI model](OSI%20model.md) [completion:: 2023-07-26]
+- [x] [osi-model](osi-model.md) [completion:: 2023-07-26]
 - [x] [SSL](SSL.md) / [TLS](TLS.md) [completion:: 2023-07-26]
 - [x] [circuit-breaker-pattern](circuit-breaker-pattern.md) [completion:: 2023-07-26]
 - [ ] OpenID
@@ -54,7 +54,7 @@ tags: [note]
 - [ ] [SQL](SQL.md)
 - [ ] Postgress
 - [ ] [Redis](https://redis.com/solutions/use-cases/messaging/)
-- [ ] [ORM](ORM.md)
+- [ ] [orm](orm.md)
 - [ ] MongoDB
 - [ ] ElasticSearch
 
@@ -63,7 +63,7 @@ tags: [note]
 - [ ] SQS
 - [ ] Redis
 - [ ] Kafka
-- [ ] [RabbitMQ](RabbitMQ.md)
+- [ ] [rabbitmq](rabbitmq.md)
 - [ ] Celery (Distributed Task [queue](queue.md))
 
 ## Cloud
@@ -111,7 +111,7 @@ tags: [note]
 - you have strong experience in writing unit, integration, and end-to-end tests for robust code coverage (Jest)
 - you are familiar with Linux operating systems and **Amazon Web Services** and/or Google Cloud and/or Microsoft Azure Cloud
 - you have practical knowledge of various **CI/CD** tools for continuous integration and deployment
-- you have a proven track record with message brokers for asynchronous communication (**Redis**, **[RabbitMQ](RabbitMQ.md)**)
+- you have a proven track record with message brokers for asynchronous communication (**Redis**, **[rabbitmq](rabbitmq.md)**)
 - you have hands-on experience in working effectively within teams, fostering collaboration and achieving collective goals
 - you demonstrate enthusiasm and willingness to learn and adapt to new technologies, frameworks, and tools to stay updated with industry trends and best practices
 - your skill set includes strong ability in maintaining and enhancing existing code bases, ensuring code quality, and implementing necessary improvements

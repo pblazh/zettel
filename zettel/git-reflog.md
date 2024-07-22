@@ -15,5 +15,5 @@ git reset --hard HEAD@{offset of your choice}
 ```
 
 > [!INFO] See
-> [Programming](Programming.md)
+> [programming](programming.md)
 > [hints](hints.md)
