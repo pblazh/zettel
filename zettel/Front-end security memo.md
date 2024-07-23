@@ -21,7 +21,7 @@ If consider the to 10 attacks listed by OWASP[fn:1] most of them could be caused
 - [ ] XML Entities
 - [ ] Broken Access control
 - [X] Security misconfiguration
-- [X] [Cross Site Scripting](XSS.md)
+- [X] [Cross Site Scripting](xss.md)
 - [X] Insecure deserialisation
 - [X] Using components with known vulnerabilities
 - [X] Insufficient logging and monitoring
@@ -106,7 +106,7 @@ To successfully withstand the danger of an outer world the absolute necessity is
 	- Reporting should be enabled
   - Security headers are sent by server
 	- Content-Security-Policy
-	- X-[XSS](XSS.md)-Protection
+	- X-[xss](xss.md)-Protection
 	- X-Frame-Options
 	- Public-Key-Pins
 	- Strict-Transport-Security
@@ -125,7 +125,7 @@ To successfully withstand the danger of an outer world the absolute necessity is
   - Insecure language constructs which should be prevented by static code
 	analyzer. If some of them is absolute necessity they should be placed
 	into the separate thorously controlled module.
-		- Which facilitate usage of [XSS](XSS.md)[fn:3]
+		- Which facilitate usage of [xss](xss.md)[fn:3]
 				- document.write
 				- document.writeln
 				- document.createElement
@@ -163,7 +163,7 @@ The best way to make security audit regular is to make fast and cheap and the on
 
 #### Links
 
-  - [DOM [XSS](XSS.md)|<http://www.domxss.com/domxss/>]
+  - [DOM [xss](xss.md)|<http://www.domxss.com/domxss/>]
   - [Open Web Application Security Project|<https://www.owasp.org/>]
   - [OWASP Top Ten|./OWASP_Top_10*2017.pdf]
   - [OWASP Testing guide|./OTGv4.pdf]
@@ -183,13 +183,13 @@ The best way to make security audit regular is to make fast and cheap and the on
 
   [hTML5 Security Cheat Sheet|<https://www.owasp.org/index.php/HTML5_Security_Cheat_Sheet>]
 
-  [[XSS](XSS.md) ([Cross Site Scripting](XSS.md)) Prevention Cheat Sheet|<https://www.owasp.org/index.php/XSS_(Cross_Site_Scripting)>_Prevention_Cheat_Sheet]
+  [[xss](xss.md) ([Cross Site Scripting](xss.md)) Prevention Cheat Sheet|<https://www.owasp.org/index.php/XSS_(Cross_Site_Scripting)>_Prevention_Cheat_Sheet]
 
   [Web Application Security Testing Cheat Sheet|<https://www.owasp.org/index.php/Web_Application_Security_Testing_Cheat_Sheet>]
 
-  [[XSS](XSS.md) filter invasion cheat sheet|<https://www.owasp.org/index.php/XSS_Filter_Evasion_Cheat_Sheet>]
+  [[xss](xss.md) filter invasion cheat sheet|<https://www.owasp.org/index.php/XSS_Filter_Evasion_Cheat_Sheet>]
 
-  [[Cross Site Scripting](XSS.md) Prevention Cheat Sheet|<https://www.owasp.org/index.php/XSS_%28Cross_Site_Scripting%29_Prevention_Cheat_Sheet>]
+  [[Cross Site Scripting](xss.md) Prevention Cheat Sheet|<https://www.owasp.org/index.php/XSS_%28Cross_Site_Scripting%29_Prevention_Cheat_Sheet>]
 
 [fn:1] Open Web Application Security Project
 

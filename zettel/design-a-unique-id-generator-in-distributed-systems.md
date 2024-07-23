@@ -72,4 +72,4 @@ Generate id on each server as:
 > [!INFO] See
 > [System Design](System%20Design.md)
 
-[^uuid]: [UUID](UUID.md)
+[^uuid]: [uuid](uuid.md)

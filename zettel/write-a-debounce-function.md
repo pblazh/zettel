@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.11.12 09:12
-updated: 2024.07.17 07:37
+updated: 2024.07.23 08:13
 progress: DONE
 tags: [coding-task, programming, javascript, snippet]
 ---
@@ -58,4 +58,4 @@ run()
 > [!INFO] See
 > [coding-tasks](coding-tasks.md)
 > [JavaScript](JavaScript.md)
-> [Write a throttle function](Write%20a%20throttle%20function.md)
+> [write-a-throttle-function](write-a-throttle-function.md)

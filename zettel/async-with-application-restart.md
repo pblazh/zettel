@@ -13,7 +13,7 @@ review: 1 month
 
 **Processes may exit, results may become obsolete, etc**
 
-One way is by utilising [Write ahead log](Write%20ahead%20log.md) for requested operations to resurrect them after restart. In such case you have to ensure [idempotence](idempotence.md) of operations.
+One way is by utilising [write-ahead-log](write-ahead-log.md) for requested operations to resurrect them after restart. In such case you have to ensure [idempotence](idempotence.md) of operations.
 
 Another way is to spin off a separate [Process](Process) for such tasks and use some kind of [IPC](IPC) to handle data
 

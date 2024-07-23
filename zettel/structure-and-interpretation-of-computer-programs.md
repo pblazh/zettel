@@ -3,12 +3,14 @@ aliases:
 created: 2023.07.28 08:32
 read: true
 rate: +++++
-
-author:  Harold Abelson, Gerald Jay Sussman, Julie Sussman
+author: Harold Abelson, Gerald Jay Sussman, Julie Sussman
 published: 1996.09.01
-ISBN:     0262510871
-updated: 2024.07.20 07:48
-tags: [book, CS]
+ISBN: 262510871
+updated: 2024.07.23 08:08
+tags:
+  - book
+  - CS
+top: "true"
 ---
 
 # Structure and Interpretation of Computer Programs

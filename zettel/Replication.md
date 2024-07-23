@@ -39,7 +39,7 @@ All [SQL](SQL.md) statement sent to replicas
 
 ## Write ahead log based
 
-Send [Write ahead log](Write%20ahead%20log.md) to replicas. [SStable](lsm.md)
+Send [write-ahead-log](write-ahead-log.md) to replicas. [SStable](lsm.md)
 
 ### Disadvantages
 

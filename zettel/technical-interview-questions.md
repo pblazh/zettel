@@ -26,7 +26,7 @@ updated: 2024.07.21 09:27
 - [ ] What is `npm link`?
 - [ ] What is `npm` `shrinkwrap` file?
 - [ ] Provide best practices for error handling in asynchronous code.
-- [ ] How can vulnerabilities appear in node projects? Explain the choice of [XSS](XSS.md), Path traversal, SQL injection, [csrf](csrf.md)? How to protect yourself from them?
+- [ ] How can vulnerabilities appear in node projects? Explain the choice of [xss](xss.md), Path traversal, SQL injection, [csrf](csrf.md)? How to protect yourself from them?
 - [ ] How is a race condition possible in asynchronous programming? And how to protect yourself from this?
 - [ ] Give several typical design patterns for Node (based on GoF and not only) with examples.
 - [ ] Give examples of the flow of abstractions (typical for a node).
@@ -64,8 +64,8 @@ updated: 2024.07.21 09:27
 - [x] [What API does it implement nodejs undici?](undici.md)
 - [x] [What is the difference between stateful and stateless approaches for Node applications? How to choose?](stateful-vs-stateless.md)
 - [x] [What if you need different versions of npm dependencies in two parts of the same application?](npm-dependencies.md)
-- [x] [Why is middleware an anti-pattern](Why%20is%20middleware%20an%20anti-pattern.md)
-- [x] [What is it an AbortController? Provide examples of APIs where it is used.](What%20is%20an%20AbortController.md)
+- [x] [why-is-middleware-an-anti-pattern](why-is-middleware-an-anti-pattern.md)
+- [x] [What is it an AbortController? Provide examples of APIs where it is used.](what-is-an-abortcontroller.md)
 - [x] [What are the pros and cons of splitting code into .js and separate .d.ts typings?](pros-and-cons-of-splitting-code-into-js-and-d.ts-files.md)
 - [x] [Why do I need to add the node: prefix when loading built-ins?](node-prefix.md)
 - [x] [When can we use synchronous versions of file operations `node:fs` instead of asynchronous ones, and what should we look for when making such a decision?](synchronous%20vs%20asynchronous%20io.md)

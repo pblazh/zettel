@@ -262,7 +262,7 @@ tags: [note, job-interview]
   - [x] ISO
   - [x] MIME
   - [x] OWASP
-  - [x] [UTF](UTF.md)
+  - [x] [utf](utf.md)
   - [x] W3C
   - [ ] ODMG
 
@@ -767,7 +767,7 @@ tags: [note, job-interview]
   - [ ] Routing
   - [ ] [DoS](DoS)
   - [ ] [DDoS](DDoS)
-  - [ ] [XSS](XSS.md)
+  - [ ] [xss](xss.md)
   - [ ] Path traversal
   - [ ] [csrf](csrf.md)
   - [ ] DNS

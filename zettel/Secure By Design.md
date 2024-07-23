@@ -1,10 +1,10 @@
 ---
 aliases: 
 created: 2023.11.11 11:01
-updated: 2024.07.20 07:40
+updated: 2024.07.23 08:09
 read: false
 current: true
-page: 0
+page: 80
 pages: 410
 rate: +++++
 author: Daniel Deogun, Dan Bergh Johnsson, Daniel Sawano
@@ -12,6 +12,7 @@ published: 2019.09.09
 ISBN: "617294357"
 tags:
   - book
+top: "true"
 ---
 
 # Secure By Design

@@ -111,7 +111,7 @@ tags: [note, security, programming]
 
   for a given page and prevent from embeding inline scripts.
 
-  This helps guard against cross-site scripting attacks ([XSS](XSS.md)).
+  This helps guard against cross-site scripting attacks ([xss](xss.md)).
 
 ### Vulnerability types
 
@@ -121,7 +121,7 @@ tags: [note, security, programming]
 
   forbiden but one method with one method but open with another.
 
-- [XSS](XSS.md)
+- [xss](xss.md)
 - [csrf](csrf.md)
 
   Is an attack that forces an end user to execute unwanted actions on a
@@ -154,7 +154,7 @@ tags: [note, security, programming]
 
 [fn:4] Content Security Policy
 
-[fn:5] [Cross Site Scripting](XSS.md)
+[fn:5] [Cross Site Scripting](xss.md)
 
 [fn:6] [Cross-Site Request Forgery](csrf.md)
 

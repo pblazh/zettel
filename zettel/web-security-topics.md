@@ -18,7 +18,7 @@ tags: [note, programming, security]
 
 [security/candidates_need_to_know.org][Need-to-know list to test candidates on the frontend dev positions](security/candidates_need_to_know.org][Need-to-know%20list%20to%20test%20candidates%20on%20the%20frontend%20dev%20positions)
 
-- Testing for DOM based [Cross Site Scripting](XSS.md)
+- Testing for DOM based [Cross Site Scripting](xss.md)
 - Testing for JavaScript Execution
 - Testing for HTML Injection
 - Testing for Client Side URL Redirect
@@ -39,11 +39,11 @@ the same domain. This means that any JavaScript running on your site will
 
 have access to web storage, and because of this can be vulnerable to
 
-cross-site scripting ([XSS](XSS.md)) attacks. [XSS](XSS.md) in a nutshell is a type of
+cross-site scripting ([xss](xss.md)) attacks. [xss](xss.md) in a nutshell is a type of
 
 vulnerability where an attacker can inject JavaScript that will run on your
 
-page. Basic [XSS](XSS.md) attacks attempt to inject JavaScript through form inputs,
+page. Basic [xss](xss.md) attacks attempt to inject JavaScript through form inputs,
 
 where the attacker puts alert('You are Hacked'); into a form to see if it is
 
@@ -51,7 +51,7 @@ run by the browser and can be viewed by other users.
 
 ## Prevention
 
-To prevent [XSS](XSS.md), the common response is to escape and encode all untrusted
+To prevent [xss](xss.md), the common response is to escape and encode all untrusted
 
 data. But this is far from the full story. In 2015, modern web apps use
 
@@ -67,7 +67,7 @@ What if only one of the scripts you use is compromised? Malicious JavaScript
 
 can be embedded on the page, and Web Storage is compromised. These types of
 
-[XSS](XSS.md) attacks can get everyone’s Web Storage that visits your site, without
+[xss](xss.md) attacks can get everyone’s Web Storage that visits your site, without
 
 their knowledge. This is probably why a bunch of organizations advise not to
 
@@ -85,7 +85,7 @@ diligence to ensure they always send the JWT over HTTPS and never HTTP.
 
 Cookies, when used with the HttpOnly cookie flag, are not accessible through
 
-JavaScript, and are immune to [XSS](XSS.md). You can also set the Secure cookie flag to
+JavaScript, and are immune to [xss](xss.md). You can also set the Secure cookie flag to
 
 guarantee the cookie is only sent over HTTPS. This is one of the main reasons
 

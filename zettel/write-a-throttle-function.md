@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.08 10:20
-updated: 2024.07.17 07:37
+updated: 2024.07.23 08:13
 progress: TODO
 tags: [coding-task]
 ---
@@ -21,4 +21,4 @@ print('Done')
 
 > [!INFO] See
 > [coding-tasks](coding-tasks.md)
-> [Write a debounce function](Write%20a%20debounce%20function.md)
+> [write-a-debounce-function](write-a-debounce-function.md)

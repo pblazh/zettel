@@ -9,6 +9,7 @@ created: <% tp.date.now("YYYY.MM.DD HH:mm") %>
 updated: <% tp.date.now("YYYY.MM.DD HH:mm") %>
 read: false
 current: false
+top: false
 page: 0
 pages: 0
 rate: +

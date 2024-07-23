@@ -4,6 +4,19 @@ created: 2023.08.25 08:54
 updated: 2024.07.20 07:38
 tags: [collection]
 ---
+---
+created: 2024.07.23 08:11
+updated: 2024.07.23 08:11
+review: 3 days
+tags:
+  - note
+  - job-interview
+---
+
+# reading-list
+
+> [!INFO] See
+> [Technical Interview questions](./technical-interview-questions.md)
 
 # Reading list
 

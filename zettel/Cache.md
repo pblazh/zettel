@@ -119,6 +119,6 @@ App ->> Cache: Read 2
 The policy by which values get evicted or removed from a cache. Popular cache eviction policies include [LRU](LRU) (least-recently used), [FIFO](FIFO) (first in first out), and [LFU](LFU) (least-frequently used).
 
 > [!INFO] See
-> [Write ahead log](Write%20ahead%20log.md)
+> [write-ahead-log](write-ahead-log.md)
 > [System Design](System%20Design.md)
 > [database](database.md)

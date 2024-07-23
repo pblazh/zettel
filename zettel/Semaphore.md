@@ -11,4 +11,4 @@ A semaphore limits access to a resource to some number of consumers. Any new req
 
 > [!INFO] See
 [semaphore-vs-spinlock](semaphore-vs-spinlock.md)
-> [Write own implementation of Semaphore](Write%20own%20implementation%20of%20Semaphore.md)
+> [write-own-implementation-of-semaphore](write-own-implementation-of-semaphore.md)

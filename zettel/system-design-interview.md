@@ -3,12 +3,14 @@ aliases:
 created: 2023.07.28 08:32
 read: true
 rate: ++++
-
-author:   Alex Xu
+author: Alex Xu
 published: 2016.05.01
-ISBN:     979-8664653403
-updated: 2024.07.20 07:49
-tags: [book, CS]
+ISBN: 979-8664653403
+updated: 2024.07.23 08:11
+tags:
+  - book
+  - CS
+top: "true"
 ---
 
 # System Design Interview – An insider's guide
