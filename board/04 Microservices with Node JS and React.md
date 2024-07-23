@@ -25,11 +25,11 @@ updated: 2024.07.17 07:37
 - [x] Section 16: Managing a NATS Client [completion:: 2023.11.17]
 - [x] Section 17: Cross-Service Data [[../zettel/replication]] In Action [completion:: 2023.11.20]
 - [x] Section 18: Understanding Event Flow [completion:: 2023.11.25]
-- [x] Section 19: Listening for Events and Handling [[Concurrency]] Issues [completion:: 2023.11.25]
+- [x] Section 19: Listening for Events and Handling [[../zettel/concurrency]] Issues [completion:: 2023.11.25]
 - [x] Section 20: Worker Services [completion:: 2023.11.25]
 - [ ] Section 21: Handling Payments
 - [ ] Section 22: Back to the Client
 - [ ] Section 23: CI/CD
 - [x] Section 24: [Appendix A] - Basics of [[../zettel/docker]]
-- [ ] Section 25: [Appendix B] - Basics of [[Typescript]]
+- [ ] Section 25: [Appendix B] - Basics of [[../zettel/typescript]]
 - [ ] Section 26: Bonus!

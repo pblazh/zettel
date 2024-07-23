@@ -139,7 +139,7 @@ tags: [note, job-interview]
   - [x] Circular list
   - [x] Queue
   - [x] Stack
-  - [x] [Tree](Tree.md)
+  - [x] [tree](tree.md)
   - [x] Graph
   - [x] Iterator
   - [x] Mutable state
@@ -467,7 +467,7 @@ tags: [note, job-interview]
 - [x] Microservices
 - [x] Process choreography [orchestration-vs-choreography](orchestration-vs-choreography.md)
 - [x] Service orchestration
-- [x] Data [Warehouse](Warehouse.md)
+- [x] Data [warehouse](warehouse.md)
 - [ ] Business Intelligence
 - [ ] OLAP
 - [ ] OLTP
@@ -539,9 +539,9 @@ tags: [note, job-interview]
   - [ ] Async Pool
   - [ ] Async Queue
   - [ ] Async Collector
-  - [ ] [Semaphore](Semaphore.md)
+  - [ ] [semaphore](semaphore.md)
   - [ ] Mutex
-  - [ ] [Spinlock](Spinlock.md)
+  - [ ] [spinlock](spinlock.md)
 
 ### JavaScript & Node.js specific
 
@@ -750,16 +750,16 @@ tags: [note, job-interview]
   - [ ] Endpoint throttling
   - [ ] ALPN
   - [ ] SNI callback
-  - [ ] [SSL](SSL.md) certificates
+  - [ ] [ssl](ssl.md) certificates
   - [ ] Protocol agnostic approach
   - [ ] Fetch API
   - [ ] IncomingMessage
   - [ ] HTTP(S)
-  - [ ] TCP/[SSL](SSL.md)
+  - [ ] TCP/[ssl](ssl.md)
   - [ ] UDP
   - [ ] TLS
   - [ ] Websocket
-  - [x] [Server-sent events](Server-sent%20events.md)
+  - [x] [server-sent-events](server-sent-events.md)
   - [ ] HTTP/3 (QUIC)
   - [ ] Long polling
   - [ ] REST
@@ -934,7 +934,7 @@ tags: [note, job-interview]
 
 ### Data engineering
 
-  - [x] [Data warehousing](Warehouse.md)
+  - [x] [Data warehousing](warehouse.md)
   - [ ] Business intelligence
   - [x] Big data
   - [ ] Data analysis

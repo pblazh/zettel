@@ -7,7 +7,7 @@ tags: [note, idea]
 
 # Genealogical Tree
 
-Make an application to create and materialise a nice looking genealogical [Tree](Tree.md).
+Make an application to create and materialise a nice looking genealogical [tree](tree.md).
 
 ## Downsides of existing solutions
 

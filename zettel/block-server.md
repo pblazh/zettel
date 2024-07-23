@@ -11,4 +11,4 @@ To store big changing files they are split into the separate chunks. Each chunk 
 
 > [!INFO] See
 > [Rope](Rope) structure
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

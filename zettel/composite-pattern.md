@@ -7,9 +7,9 @@ tags: [note]
 
 # Composite pattern
 
-The Composite pattern is a structural design pattern that composes objects into [Tree](Tree.md) structures to represent part-whole hierarchies.
+The Composite pattern is a structural design pattern that composes objects into [tree](tree.md) structures to represent part-whole hierarchies.
 
-For example some UI interface could contain widgets which contain another widgets which in turn could have another, so you can form them into a [Tree](Tree.md) and give renderer a root of it.
+For example some UI interface could contain widgets which contain another widgets which in turn could have another, so you can form them into a [tree](tree.md) and give renderer a root of it.
 
 Another example it could be used with the [chain-of-responsibility-pattern](chain-of-responsibility-pattern.md)
 

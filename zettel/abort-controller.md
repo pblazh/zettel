@@ -1,13 +1,13 @@
 ---
 aliases: 
 created: 2024.01.09 08:57
-updated: 2024.07.21 09:27
+updated: 2024.07.23 01:15
 tags: [note, programming, javascript]
 ---
 
 # Abort controller
 
-**new AbortController();** creates an object with two fields: *signal* and *abort*. Signal is passed to fetch options and by calling the *abort* you cant abort the fetch.
+**new AbortController();** creates an object with two fields: *signal: [AbortSignal](abort-signal.md)* and *abort*. Signal is passed to fetch options and by calling the *abort* you cant abort the fetch.
 
 >[!WARNING]
 >`abort` is a method and has to be bound!

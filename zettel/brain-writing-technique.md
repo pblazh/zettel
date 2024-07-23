@@ -14,4 +14,4 @@ So each person takes a card and writing an idea, but instead of [posting it](pos
 Then ideas are reviewed and graded using dots by every participant.
 
 > [!INFO] See
-> [Self-Improvement](Self-Improvement.md)
+> [self-improvement](self-improvement.md)

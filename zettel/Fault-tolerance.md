@@ -13,4 +13,4 @@ tags: [note, system-design]
 >Fault-tolerance mechanisms that prevent faults from causing failures
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

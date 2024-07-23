@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.07.28 08:32
-updated: 2024.07.17 07:37
+updated: 2024.07.23 11:20
 tags: [note]
 ---
 
@@ -9,7 +9,7 @@ tags: [note]
 
 - **T**ransport **L**ayer **S**ecurity
 
-[HTTP](HTTP) over [TLS](TLS.md) also known as [https](https.md)
+[HTTP](HTTP) over [tls](tls.md) also known as [https](https.md)
 
 ## TLS handshake
 
@@ -47,16 +47,16 @@ end
 	- *client random*: random string of bytes
 - **Server hello**:
 	- *selected cipher*
-	- *[SSL](SSL.md) certificate*
+	- *[ssl](ssl.md) certificate*
 	- *server random*: signed random string of bytes
 - **Pre master secret**:
-	- random string of bytes encrypted by [SSL](SSL.md) public key
+	- random string of bytes encrypted by [ssl](ssl.md) public key
 - **Session keys**:
 	Created on a client and a server as *client random* + *master random* + *premaster secret*
 - **is ready**:
 	"finished" message encrypted with a session key
 
 > [!INFO] See
-> [SSL](SSL.md)
+> [ssl](ssl.md)
 > [Diffie-Hellman](Diffie-Hellman)
 > [programming](programming.md)

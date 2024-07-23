@@ -44,4 +44,4 @@ If scale one CPU cycle up to a second, then:
 | Physical system reboot                | 32,000 years  |
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

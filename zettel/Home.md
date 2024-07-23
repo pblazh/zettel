@@ -97,7 +97,7 @@ WHERE progress = "PENDING"
 SORT progress DESC, updated DESC, file.mtime DESC
 ```
 
-## [Watching coding interview](Watching%20coding%20interview.md)
+## [watching-coding-interview](watching-coding-interview.md)
 
 ```dataview
 TASK
@@ -106,7 +106,7 @@ AND file.name = "Watching coding interview"
 LIMIT 1
 ```
 
-## [Watching lectures](Watching%20lectures.md)
+## [watching-lectures](watching-lectures.md)
 
 ```dataview
 TASK

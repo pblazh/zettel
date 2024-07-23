@@ -8,7 +8,7 @@ tags: [coding-task, tree]
 
 # Prefix tree
 
-Implement a [Trie data structure](Trie%20data%20structure.md)
+Implement a [trie-data-structure](trie-data-structure.md)
 
 ## Solution
 

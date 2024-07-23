@@ -37,4 +37,4 @@ unless you do the full migration including backups or remove the data.
 If your old client reads a new data modifies some fields data back and does not care about *unknown* fields it might remove data which is meaningful for a new client.
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

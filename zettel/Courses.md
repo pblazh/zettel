@@ -10,7 +10,7 @@ tags: [note]
 - [ ] [Creative Thinking: Techniques and Tools for Success](https://www.coursera.org/learn/creative-thinking-techniques-and-tools-for-success/home/welcome)
 - [ ] [Creative Problem Solving](https://www.coursera.org/learn/creative-problem-solving)
 - [ ] [Creative Thinking](https://www.coursera.org/learn/creative-thinking-techniques-and-tools-for-success)
-- [ ] [The [System Design](System%20Design.md) Interview Prep Handbook](<https://www.educative.io/courses/system-design-interview-handbook>]
+- [ ] [The [system-design](system-design.md) Interview Prep Handbook](<https://www.educative.io/courses/system-design-interview-handbook>]
 - [ ] [Algorithms: Design and Analysis | by Stanford](https://online.stanford.edu/courses/soe-ycsalgorithms1-algorithms-design-and-analysis-part-1)
 - [ ] [Artificial Intelligence for Robotics | by Stanford](https://www.udacity.com/course/artificial-intelligence-for-robotics--cs373)
 - [ ] [Machine Learning Introduction | by Stanford](https://www.coursera.org/specializations/machine-learning-introduction)

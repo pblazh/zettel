@@ -18,5 +18,5 @@ It is recommended to use different colours or markers for each person filling in
 In a way it is very similar to the [brain-writing-technique](brain-writing-technique.md) with the exception there is now predifined order of passing cards and ideas are tend to be related to other on the same card.
 
 > [!INFO] See
-> [Self-Improvement](Self-Improvement.md)
+> [self-improvement](self-improvement.md)
 >

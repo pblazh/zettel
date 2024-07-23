@@ -9,7 +9,7 @@ tags: [note, system-design, system-design-task]
 
 ## Data partition
 
- Use multiple nodes and [Consistent hashing](Consistent%20hashing.md) or [rendezvous-hashing](rendezvous-hashing.md)
+ Use multiple nodes and [consistent-hashing](consistent-hashing.md) or [rendezvous-hashing](rendezvous-hashing.md)
 
 ## Data replication
 
@@ -62,10 +62,10 @@ class Node{
 | ---------------------------- | ------------------------------------------------------------ |
 | Store big data               | Use consistent hashing and multiple nodes                    |
 | [High availability](High%20availability) read   | Data replication                                             |
-| [High availability](High%20availability) writes | Versioning and conflict resolution with [Versioning clock](Versioning%20clock.md) |
+| [High availability](High%20availability) writes | Versioning and conflict resolution with [versioning-clock](versioning-clock.md) |
 | Tunable consistency          | [Quorum consensus](Quorum%20consensus.md)                                         |
-| Temporal failures            | [gossip-protocol](gossip-protocol.md), [Sloppy quorum](Sloppy%20quorum.md)                       |
+| Temporal failures            | [gossip-protocol](gossip-protocol.md), [sloppy-quorum](sloppy-quorum.md)                       |
 | Permanent failures           | [hash-tree](hash-tree.md)                                                |
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

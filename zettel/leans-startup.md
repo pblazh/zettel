@@ -5,7 +5,7 @@ updated: 2024.07.22 12:45
 tags: [quote]
 ---
 
-# Lean [Startup](Startup.md)
+# Lean [startup](startup.md)
 
 - [lets-try-and-see-fallacy](lets-try-and-see-fallacy.md)
 

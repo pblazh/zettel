@@ -29,7 +29,7 @@ Everything is fast, but some things are much slower than others and a system as 
 - Storage capacity grew *=1000 where bandwidth grew *=10
 - Prefetch or not is battle latency against bandwidth
 
-[Segregating APIs by performance](Segregating%20APIs%20by%20performance.md)
+[segregating-apis-by-performance](segregating-apis-by-performance.md)
 
 ## The network is secure
 
@@ -47,11 +47,11 @@ To avoid a [distributed-monolith](distributed-monolith.md) do performance tests 
 
 The more configurable a system is the less chance somebody knows how the system works
 
-[Software configurability](Software%20configurability.md)
+[software-configurability](software-configurability.md)
 
 - Slow down development, do not postpone decisions, document extensively etc…
 - Regularly rollout system from scratch to check if it still works
-- To create a highly available service [SLA](SLA.md) make sure it is possible to have different version run on different nodes simultaneously. Plan backward compatibility in advance.
+- To create a highly available service [sla](sla.md) make sure it is possible to have different version run on different nodes simultaneously. Plan backward compatibility in advance.
 - Make sure it is possible take down one part of a system instead of taking down the system entirely
 - Log wisely not excessively
 
@@ -84,6 +84,6 @@ If so there is no such thing as maintenance. Software is a long living product.
 
 ## Business logic should be centralised
 
-- [Software configurability](Software%20configurability.md)
+- [software-configurability](software-configurability.md)
 - [dry-vs-wet](dry-vs-wet.md)
 - [Code reusability](Code%20reusability.md)

@@ -8,7 +8,7 @@ tags: [coding-task, array]
 
 # Clear matrix
 
-[Rotate matrix](Rotate%20matrix.md) in place.
+[rotate-matrix](rotate-matrix.md) in place.
 
 ## Example
 

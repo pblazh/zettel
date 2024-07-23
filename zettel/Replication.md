@@ -30,11 +30,11 @@ To create a replica you:
 
 ## Statement based
 
-All [SQL](SQL.md) statement sent to replicas
+All [sql](sql.md) statement sent to replicas
 
 ### Disadvantages
 
-- If there is **NOW()** in [SQL](SQL.md) data might be skewed. [data-anomalies](data-anomalies.md)
+- If there is **NOW()** in [sql](sql.md) data might be skewed. [data-anomalies](data-anomalies.md)
 - hard to guarantee [idempotence](idempotence.md) and deal with *autoincrements*
 
 ## Write ahead log based
@@ -60,6 +60,6 @@ Add triggers on [database](database.md) to send data to replicas immediately
 > [!INFO] See
 > [leader-based-replication](leader-based-replication.md)
 > [chain-replication-for-supporting-high-throughput-and-availability](chain-replication-for-supporting-high-throughput-and-availability.md)
-> [Snowflake architecture](Snowflake%20architecture.md)
+> [snowflake-architecture](snowflake-architecture.md)
 > [database](database.md)
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

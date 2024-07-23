@@ -1,0 +1,61 @@
+---
+aliases: 
+created: 2023.08.25 08:54
+updated: 2024.07.18 07:01
+tags: [note, system-design, pattern]
+---
+
+# Saga pattern
+
+A software pattern to implement distributed transactions.
+
+The idea that you split a monolithic transaction into smaller distributed ones. You run those smaller ones one by one, and if one of them failed you run a compensation transaction on previous ones.
+
+```mermaid
+sequenceDiagram
+actor Runner
+participant Order
+participant Payment
+participant Deliver
+
+Runner ->> Order: Order
+Order ->> Runner: Confirmed
+
+Runner ->> Payment: Pay
+Payment ->> Runner: Confirmed
+
+Runner ->> Deliver: Deliver
+Deliver --X Runner: Failure
+
+Runner ->> Payment: Cancel
+Payment --X Runner: Failure
+
+Runner ->> Payment: Cancel
+Payment ->> Runner: Confirmed
+
+Runner ->> Order: Cancel
+Order ->> Runner: Confirmed
+```
+
+Rollback transaction has to be [Idempotent](idempotence.md) as they potentially run multiple times.
+
+The whole saga framework could be built in to manners with an [Orchestrator](orchestration-vs-choreography.md) or with a [Choreography](orchestration-vs-choreography.md).
+
+An [Orchestrator](orchestration-vs-choreography.md) approach is easier to grasp, but harder to scale.
+
+A [Choreography](orchestration-vs-choreography.md) with a [message-broker](message-broker.md) makes it easier to implement [long running sagas](saga-pattern.md#^long-runing),
+
+but it is hard do detect when saga stopped.
+
+- Last operation succeeded or failed
+- Some service haven't published any event
+- Nobody consumed a published event
+
+> [!INFO]
+> 1. Theoretically saga could run for ages as it is rather a concept and at any time you can have any parts of it stored in a [database](database.md) ^long-runing
+
+> [!INFO] See
+> [pub-sub](pub-sub.md)
+> [messaging](messaging.md)
+> [system-design](system-design.md)
+> [Software Patterns](software-patterns.md)

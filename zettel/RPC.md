@@ -15,4 +15,4 @@ Remote Procedure Call
 - parameters might be need to be encoded differently (client and server might use different technologies, ie int in Java and number in [javascript](javascript.md).
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

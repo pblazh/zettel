@@ -22,7 +22,7 @@ tags: [board, CS, system-design]
 - [x] Back to the envelope estimation
 - [x] [[../zettel/framework-for-system-design-interviews]]
 - [x] [[../zettel/design-a-rate-limiter]]
-- [x] [[Consistent hashing]]
+- [x] [[../zettel/consistent-hashing]]
 - [x] [[../zettel/design-a-key-value-store]]
 - [x] [[../zettel/design-a-unique-id-generator-in-distributed-systems]]
 - [x] [[../zettel/design-a-url-shortener]]

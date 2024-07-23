@@ -10,7 +10,7 @@ tags: [note]
 ## Reading
 
 - [x] [osi-model](osi-model.md) [completion:: 2023-07-26]
-- [x] [SSL](SSL.md) / [TLS](TLS.md) [completion:: 2023-07-26]
+- [x] [ssl](ssl.md) / [tls](tls.md) [completion:: 2023-07-26]
 - [x] [circuit-breaker-pattern](circuit-breaker-pattern.md) [completion:: 2023-07-26]
 - [ ] OpenID
 - [ ] OAuth
@@ -35,7 +35,7 @@ tags: [note]
 ## JavaScript
 
 - [ ] MobX
-- [ ] [WebSocket](WebSocket.md)
+- [ ] [websocket](websocket.md)
 - [ ] PWA
 - [ ] D3
 - [ ] RxJS
@@ -51,7 +51,7 @@ tags: [note]
 
 ## Databases
 
-- [ ] [SQL](SQL.md)
+- [ ] [sql](sql.md)
 - [ ] Postgress
 - [ ] [Redis](https://redis.com/solutions/use-cases/messaging/)
 - [ ] [orm](orm.md)

@@ -16,8 +16,8 @@ review: 3 days
 It can be ensured by utilising:
 
 - pure functions
-- synchronisation mechanisms like [Versioning clock](Versioning%20clock.md).
-- [Saga pattern](Saga%20pattern.md)
+- synchronisation mechanisms like [versioning-clock](versioning-clock.md).
+- [saga-pattern](saga-pattern.md)
 
 
 > [!INFO] See

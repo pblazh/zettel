@@ -13,8 +13,8 @@ By implement pagination or streaming techniques.
 - Data chunking
 - [web-streams](web-streams.md)
 - [node-streams](node-streams.md)
-- [WebSocket](WebSocket.md)
-- [Server-sent events](Server-sent%20events.md)
+- [websocket](websocket.md)
+- [server-sent-events](server-sent-events.md)
 
 
 > [!INFO] See

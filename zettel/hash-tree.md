@@ -7,11 +7,11 @@ tags: [note, programming, data-structure, algorithm]
 
 # Hash tree
 
-- # Hash [Tree](Tree.md) [data-structure](data-structure.md)
+- # Hash [tree](tree.md) [data-structure](data-structure.md)
 
   > Another name is [Merkle tree](Merkle%20tree)
 
-  Hash [Tree](Tree.md) is a [Tree](Tree.md) where each node contains a hash of its content if it is a leaf or a hash of a sum of hashes of its children
+  Hash [tree](tree.md) is a [tree](tree.md) where each node contains a hash of its content if it is a leaf or a hash of a sum of hashes of its children
 
  ```mermaid
 classDiagram  
@@ -56,4 +56,4 @@ classDiagram
   [Hash tree](https://en.wikipedia.org/wiki/Merkle_tree)
 
   > [!INFO] See
-  > [Tree](Tree.md)s
+  > [tree](tree.md)s

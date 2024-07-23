@@ -10,5 +10,5 @@ tags: [note, tools, git]
 Better console diff for [git](git.md)
 
 > [!INFO] See
-> [Tools](Tools.md)
+> [tools](tools.md)
 <https://github.com/dandavison/delta?tab=readme-ov-file>

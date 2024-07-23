@@ -6,7 +6,7 @@ tags:
   - job-interview
   - collection
 created: 2024.06.29 04:54
-updated: 2024.07.21 09:27
+updated: 2024.07.23 01:36
 ---
 
 # Technical Interview questions
@@ -23,8 +23,6 @@ updated: 2024.07.21 09:27
 - [?] [Why do you need to `return await` inside asynchronous functions instead of returning a promise?](return-await.md)
 - [ ] What can you do with `for await`the object `request: IncomingMessage`?
 - [ ] [What is `async hook`](Async%20hook)?
-- [ ] What is `npm link`?
-- [ ] What is `npm` `shrinkwrap` file?
 - [ ] Provide best practices for error handling in asynchronous code.
 - [ ] How can vulnerabilities appear in node projects? Explain the choice of [xss](xss.md), Path traversal, SQL injection, [csrf](csrf.md)? How to protect yourself from them?
 - [ ] How is a race condition possible in asynchronous programming? And how to protect yourself from this?
@@ -53,9 +51,11 @@ updated: 2024.07.21 09:27
 - [ ] How can it be dangerous if a dependency patches global objects, classes and prototypes?
 - [ ] Why do we need WebSocket, why is using socket.io a bad option in 2023, and what should we buy for WebSocket?
 - [ ] What is the current state of the native test runner in Node?
-- [ ] Is it possible in Node to deliver an application as a single executable file, how and why?
 - [ ] What are the ways to track asynchronous contexts and are they needed at all?
 - [ ] When and how should I update Node versions in projects?
+- [x] [Is it possible in Node to deliver an application as a single executable file, how and why?](node-app-executable.md)
+- [x] [What is  npm link ?](npm-link.md)
+- [x] [What is npm shrinkwrap file?](npm-shrinkwrap.md)
 - [x] [Why it is considered insecure to pass sensitive information in query params?](insecure-query-params.ms)
 - [x] [What is the advantage of async/await over callbacks in a node? What is not possible to achieve without callback?](asyncs-over-callbacks.md)
 - [x] [What does promise.then(value) do?](promise-then-value.md)
@@ -138,10 +138,6 @@ updated: 2024.07.21 09:27
 - [ ] How can we use async functions with `Array.prototype.map`?
 - [ ] How can we debug async code effectively?
 - [ ] How can we ensure data consistency in async operations?
-- [ ] What are the benefits of using `async/await` over callbacks?
-- [ ] Which operations can't be rewritten from callbacks to `async/await` syntax (but are possible with `Promises`)?
-- [ ] Propose use cases for `AbortSignal.timeout()`. Which well-known APIs support it?
-- [ ] Where and for what purposes can we use `AbortSignal.any(iterable)`?
 - [ ] What is the role of the event loop in async programming?
 - [ ] How can we use async functions with caching, memoization, and recalculations on state updates?
 - [ ] How can we use async functions with database connections and what are the use cases?
@@ -154,6 +150,10 @@ updated: 2024.07.21 09:27
 - [ ] What are the trade-offs between using `Promise` and `async/await`?
 - [ ] What is the difference between simple async programming and the RxJS approach?
 - [ ] What are async collections and how can they improve developer experience?
+- [x] [What are the benefits of using `async/await` over callbacks?](asyncs-over-callbacks.md)
+- [x] [Which operations can't be rewritten from callbacks to `async/await` syntax (but are possible with `Promises`)?](calbacks-to-async.md)
+- [x] [Propose use cases for `AbortSignal.timeout()`. Which well-known APIs support it?](abort-signal-timeout.md)
+- [x] [Where and for what purposes can we use `AbortSignal.any(iterable)`?](abort-signal-any.md)
 - [x] [How can we handle async code in a high-availability system?](async-vs-high-availability.md)
 - [x] [What are async generators and iterators, how do they work, and what are their use cases?](async-generator.md)
 - [x] [What are Worker Threads in Node, and how might we use this technique?](node-workers.md)
@@ -236,7 +236,7 @@ updated: 2024.07.21 09:27
 - [ ] How to build a flame graph?
 - [ ] Tell us about ALPN and SNI and their support in the node.
 - [ ] How to implement automatic process reboot using native tools when the code changes?
-- [ ] How to work with self-signed [SSL](SSL.md) certificates? And what are the limitations of their use?
+- [ ] How to work with self-signed [ssl](ssl.md) certificates? And what are the limitations of their use?
 - [ ] Why is there a Web Crypto API in Node and what is the difference with `node:crypto`?
 - [ ] What are classes for `Blob`and `File`from `node:buffer`?
 - [ ] What is the difference between the access rights models `module-based`and `process-based`the ?
@@ -256,12 +256,12 @@ updated: 2024.07.21 09:27
 
 - [ ] [What is Prepared statement?](Prepared%20statement)
 - [ ] How DELETE is different TRUNCATE
-- [ ] What is self join
 - [ ] What are isolation levels of transactions
-- [ ] Could PRIMARY KEY be NULL?
 - [ ] Could PRIMARY KEY be compound?
 - [ ] Name Database optimisation techniques?
 - [ ] What is PG bouncer?
+- [x] [What is self join?](self-join.md)
+- [x] [Could PRIMARY KEY be NULL?](primary-key.md)
 - [x] [What is ORM and ODM?](orm-vs-odm.md)
 - [x] [How do do you improve request filtering not indexed field?](request-not-indexed-filtering.md)
 - [x] [How do you optimise database storage?](database-storage-optimisation.md)

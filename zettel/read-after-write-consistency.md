@@ -7,7 +7,7 @@ tags: [note, system-design, database]
 
 # Read after write consistency
 
-Guaranties that if you wrote your data successfully you could read it which is not always a case in [Snowflake architecture](Snowflake%20architecture.md) when [async-replication](async-replication.md) is used.
+Guaranties that if you wrote your data successfully you could read it which is not always a case in [snowflake-architecture](snowflake-architecture.md) when [async-replication](async-replication.md) is used.
 
 Here *Read data 1* is unsuccessful as it happens before data was synchronised with a replica. So system has an [Eventual consistency](Eventual%20consistency.md) but not [read-after-write-consistency](read-after-write-consistency.md)
 
@@ -20,4 +20,4 @@ Replica -->> Client : Read data 2
 ```
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

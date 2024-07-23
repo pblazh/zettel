@@ -16,4 +16,4 @@ tags: [note, CS, system-design, system-design-task]
 
 See [impossibility-of-distributed-consensus-with-one-faulty-process](impossibility-of-distributed-consensus-with-one-faulty-process.md)
 
-> See [System Design](System%20Design.md)
+> See [system-design](system-design.md)

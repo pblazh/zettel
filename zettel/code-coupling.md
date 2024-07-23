@@ -73,6 +73,6 @@ However it means that `B` afferent coupling is still 1. As if `B` changes it'll 
 
 > [!INFO] See
 > [platform-coupling](platform-coupling.md)
-> [Temporal coupling](Temporal%20coupling.md)
-> [Spatial coupling](Spatial%20coupling.md)
-> [System Design](System%20Design.md)
+> [temporal-coupling](temporal-coupling.md)
+> [spatial-coupling](spatial-coupling.md)
+> [system-design](system-design.md)

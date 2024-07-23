@@ -99,4 +99,4 @@ TABLE author as "Author", length(rate) as "R" FROM #article WHERE read = true SO
 
 ## Other
 
-[Tech company blogs](Tech%20company%20blogs.md)
+[tech-company-blogs](tech-company-blogs.md)

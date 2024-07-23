@@ -24,4 +24,4 @@ A [bounded-context](bounded-context.md) might have an [open-host-service](open-h
 
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

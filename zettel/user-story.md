@@ -15,4 +15,4 @@ User story should follow the [INVEST](User%20story#INVEST) approach.
 
 > [!INFO] See
 > [management](management.md)
-> [Scrum](Scrum.md)
+> [scrum](scrum.md)

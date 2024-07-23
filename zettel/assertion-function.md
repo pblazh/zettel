@@ -7,7 +7,7 @@ tags: [note, programming, typescript, snippet]
 
 # Assertion function
 
-The variant of a [Type guard](Type%20guard.md)
+The variant of a [type-guard](type-guard.md)
 
 ```typeScript
 let unknownValue: unknown

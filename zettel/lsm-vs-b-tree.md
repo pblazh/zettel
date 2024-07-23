@@ -16,4 +16,4 @@ tags: [note, system-design, database, data-structure]
 > [!INFO] See
 > [lsm](lsm.md)
 > [b-tree](b-tree.md)
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

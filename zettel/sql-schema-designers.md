@@ -14,5 +14,5 @@ tags: [note, database, tools]
 - [ondras.zarovi.cz/sql/demo]
 
 > [!INFO] See
-> [Tools](Tools.md)
+> [tools](tools.md)
 > [database](database.md)

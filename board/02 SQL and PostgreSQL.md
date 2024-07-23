@@ -7,7 +7,7 @@ updated: 2024.07.17 07:37
 
 # 02 SQL and PostgreSQL
 
-- [x] Section 1: Simple - But Powerful - [[SQL]] Statements [completion:: 2023-10-09]
+- [x] Section 1: Simple - But Powerful - [[../zettel/sql]] Statements [completion:: 2023-10-09]
 	- [x] 1: Join Our Community! [completion:: 2023-10-09]
 	- [x] 2: Course Resources [completion:: 2023-10-09]
 	- [x] 3: What is PostgreSQL All About? [completion:: 2023-10-09]
@@ -218,7 +218,7 @@ updated: 2024.07.17 07:37
 
 - [x] Section 15: [[../zettel/database]] Structure Design Patterns [completion:: 2023-10-09]
 	- [x] 145: Approaching More Complicated Designs [completion:: 2023-10-09]
-	- [x] 146: Using a [[SQL]] Design Tool [completion:: 2023-10-09]
+	- [x] 146: Using a [[../zettel/sql]] Design Tool [completion:: 2023-10-09]
 	- [x] 147: A Config-based Schema Designer [completion:: 2023-10-09]
 	- [x] 148: Here's the Plan [completion:: 2023-10-09]
 	- [x] 149: Rebuilding Some Schema [completion:: 2023-10-09]
@@ -334,7 +334,7 @@ updated: 2024.07.17 07:37
 	- [x] 225: Creating and Refreshing Materialized Views
 		Quiz 20: Views vs Materialized Views
 
-- [x] Section 30: Handling [[Concurrency]] and Reversibility with Transactions [completion:: 2023-10-19]
+- [x] Section 30: Handling [[../zettel/concurrency]] and Reversibility with Transactions [completion:: 2023-10-19]
 	- [x] 226: What are Transactions Used For? [completion:: 2023-10-19]
 	- [x] 227: Some Sample Data [completion:: 2023-10-19]
 	- [x] 228: Opening and Closing Transactions [completion:: 2023-10-19]
@@ -385,9 +385,9 @@ updated: 2024.07.17 07:37
 	- [x] 265: Finding Particular Users [completion:: 2023-10-23]
 
 - [x] Section 35: Security Around PostgreSQL [completion:: 2023-10-23]
-	- [x] 266: [[SQL]] Injection Exploits [completion:: 2023-10-23]
-	- [x] 267: Handling [[SQL]] Injection with Prepared Statements [completion:: 2023-10-23]
-	- [x] 268: Preventing [[SQL]] Injection [completion:: 2023-10-23]
+	- [x] 266: [[../zettel/sql]] Injection Exploits [completion:: 2023-10-23]
+	- [x] 267: Handling [[../zettel/sql]] Injection with Prepared Statements [completion:: 2023-10-23]
+	- [x] 268: Preventing [[../zettel/sql]] Injection [completion:: 2023-10-23]
 	- [x] 269: Reminder on Post Requests [completion:: 2023-10-23]
 	- [x] 270: Inserting Users [completion:: 2023-10-23]
 	- [x] 271: Handling Updates [completion:: 2023-10-23]

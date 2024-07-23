@@ -12,4 +12,4 @@ It's a quality of a system that at any time you could determine order of events 
 There is also an [Eventual consistency](Eventual%20consistency.md)
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

@@ -19,8 +19,8 @@ top: "true"
 
 ## Quotes
 
-- [Types of databases](Types%20of%20databases.md)
-- [Types of scaling](Types%20of%20scaling.md)
+- [types-of-databases](types-of-databases.md)
+- [types-of-scaling](types-of-scaling.md)
 
 > [!INFO] See
 > [Reading list](reading-list.md)

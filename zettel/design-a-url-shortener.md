@@ -71,4 +71,4 @@ Introduce a database table
 **301 permanent** or **302 temporal** redirect
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

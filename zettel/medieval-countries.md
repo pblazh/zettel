@@ -12,4 +12,4 @@ Medieval countries were not about nation or nationality, but rather the ownershi
 Another thing a country was about cities, roads, some meaningful objects, nobody cared about the land to a meter. People were happy with this city is yours, and this one is ours.
 
 > [!INFO] See
-> [Thoughts](Thoughts.md)
+> [thoughts](thoughts.md)

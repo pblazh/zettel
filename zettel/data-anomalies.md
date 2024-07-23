@@ -34,5 +34,5 @@ A *Read Skew* occurs when when some items have integrity constraints and during 
 A *Write Skew* occurs when when some items have integrity constraints and during write inconsistent state was read.
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)
 > [database](database.md)

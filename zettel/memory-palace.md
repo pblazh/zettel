@@ -13,4 +13,4 @@ A technique foe memory improvement. The idea to remember something you convert i
 > Definitely worth trying
 
 > [!INFO] See
-> [Self-Improvement](Self-Improvement.md)
+> [self-improvement](self-improvement.md)

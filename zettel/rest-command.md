@@ -7,7 +7,7 @@ tags: [note, programming, network]
 
 # REST command
 
- A way to make a [REST](REST)full [RPC](RPC.md)
+ A way to make a [REST](REST)full [rpc](rpc.md)
 
 ```http
 POST api/user/<id>/commands

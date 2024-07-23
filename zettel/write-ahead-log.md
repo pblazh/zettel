@@ -10,5 +10,5 @@ tags: [note, system-design, database]
 Used in databases. Before everything else just write data down into an unordered log. So just in case of eventual crash [database](database.md) can restore a correct state. This thing is mostly wright only as speed of recover usually is not important.
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)
 > [database](database.md)

@@ -8,6 +8,6 @@ tags:
   - hint
 ---
 
-# {} [Typescript](Typescript.md) type
+# {} [typescript](typescript.md) type
 
 *{}* - means everything except *null* and *undefined*

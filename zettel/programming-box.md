@@ -24,7 +24,7 @@ tags: [note, todo]
 - [ ] [MVC > MVVM-C](mvc.md#MVVM-C) [MVC > VIPER](mvc.md#VIPER)
 - [ ] code memoize with multiple arguments, with weakMap
 	- weakMap?
-	- [Tree](Tree.md)?
+	- [tree](tree.md)?
 - [ ] [Confusing (ts) Type ... is not assignable to type (2322)](https://stackoverflow.com/questions/54610445/confusing-ts-type-is-not-assignable-to-type-2322-errors-inside-constra)
 - [ ] [REST vs RPC](REST%20vs%20RPC.md)
 - [ ] [design-a-rate-limiter](https://medium.com/geekculture/system-design-design-a-rate-limiter-81d200c9d392)
@@ -45,7 +45,7 @@ tags: [note, todo]
 - [ ] [Blind 75 LeetCode Questions - LeetCode Discuss](https://leetcode.com/discuss/general-discussion/460599/blind-75-leetcode-questions)
 - [ ] [NeetCode.io](https://neetcode.io/)
 - [ ] Read about P versus NP problem
-- [ ] Read about Splay [Tree](Tree.md)
+- [ ] Read about Splay [tree](tree.md)
 - [ ] Read about RegExp `g` flag is introducing a global state
 - [ ] Write own implementation of a signal. (see PReact, Jotai, Solid)
 - [ ] Read about Actors model
@@ -58,6 +58,6 @@ tags: [note, todo]
 
 - [x] Branding types in TypeScript [completion:: 2023-08-27] 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box
 - [x] [multi-version-concurrency-control](multi-version-concurrency-control.md) aka MVCC [completion:: 2023-10-09] 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box
-- [x] Write about [SOLID](SOLID.md) 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box
+- [x] Write about [solid](solid.md) 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box
 - [x] [Open / Close principle](https://www.youtube.com/watch?v=mD9uNzM1FA4) [completion:: 2023-08-09] 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box
 - [x] code debounce 🔒 [2023-11-15](2023-11-15) 🕸️ Programming box

@@ -17,7 +17,7 @@ You're given a tree where value is a number if number is positive it is just a n
 | -3    | //        |
 | -4    | *         |
 
-Evaluate a [Tree](Tree.md) to a single value.
+Evaluate a [tree](tree.md) to a single value.
 
 ## Solution
 

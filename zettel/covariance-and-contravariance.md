@@ -63,7 +63,7 @@ class CatShelter extends Shelter<Cat> {
 
 
 >[!INFO]
-> [Typescript](Typescript.md) only allowes covariance of returns in methods, but doesn't care if input parameters are covariant or contravariant
+> [typescript](typescript.md) only allowes covariance of returns in methods, but doesn't care if input parameters are covariant or contravariant
 
 
 > [!INFO] See

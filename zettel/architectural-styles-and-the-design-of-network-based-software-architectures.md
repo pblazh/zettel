@@ -19,6 +19,6 @@ tags:
 [Architectural Styles and the Design of Network-based Software Architectures](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)
 > [reading-list](reading-list.md)
 > [fielding-roy-thomas](fielding-roy-thomas.md)

@@ -70,6 +70,6 @@ Generate id on each server as:
 [Wikipedia](https://en.wikipedia.org/wiki/Snowflake_ID)
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)
 
 [^uuid]: [uuid](uuid.md)

@@ -120,5 +120,5 @@ The policy by which values get evicted or removed from a cache. Popular cache ev
 
 > [!INFO] See
 > [write-ahead-log](write-ahead-log.md)
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)
 > [database](database.md)

@@ -18,7 +18,7 @@ tags:
 
 # If tree is balanced
 
-Check if [Tree](Tree.md) is a [Tree > Balanced tree](Tree#Balanced%20tree) Here the [Tree](Tree.md) is balanced means the depth of branches not differs in more than one
+Check if [tree](tree.md) is a [Tree > Balanced tree](tree.md#Balanced%20tree) Here the [tree](tree.md) is balanced means the depth of branches not differs in more than one
 
 ## Solution
 

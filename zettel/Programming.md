@@ -32,7 +32,7 @@ SORT file.name
 ```
 
 > [!SEE] See:
-> [Snippets > JavaScript](Snippets#JavaScript)
+> [Snippets > JavaScript](snippets.md#JavaScript)
 
 ## TypeScript
 

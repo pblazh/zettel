@@ -11,6 +11,6 @@ A concurrency control method used in databases to handle access of multiply clie
 
 The idea is to have multiple versions of the same data and give different clients to different versions depending on [database-isolation-levels](database-isolation-levels.md)
 
-Them most common approach is a [Snapshot isolation](Snapshot%20isolation.md)
+Them most common approach is a [snapshot-isolation](snapshot-isolation.md)
 
 > [!INFO] See

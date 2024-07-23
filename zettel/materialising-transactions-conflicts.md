@@ -7,7 +7,7 @@ tags: [note, database]
 
 # Materialising transactions conflict
 
-Create a separate table not for data but to perform an [SQL Explicit lock](SQL%20Explicit%20lock.md) on it
+Create a separate table not for data but to perform an [sql-explicit-lock](sql-explicit-lock.md) on it
 
 > [!INFO] See
 > [database](database.md)

@@ -52,7 +52,7 @@ def fib(n: int) -> int :
 	return fib(n-1) + fib(n-2)
 ```
 
-It actually builds a [Binary tree](Tree.md) of calls.
+It actually builds a [Binary tree](tree.md) of calls.
 
 ```mermaid
 flowchart TB
@@ -65,7 +65,7 @@ flowchart TB
 	C-->G((0))
 ```
 
-The big O for a [Tree](Tree.md) is usually is `$ O(branches ^ n) $`
+The big O for a [tree](tree.md) is usually is `$ O(branches ^ n) $`
 
 So for this it is equal `$ O(2 ^ n) $`
 
@@ -87,4 +87,4 @@ It could be done at best at `$ O(n * log n) $`
 
 > [!INFO] See:
 > [Best Case Runtime](Best%20Case%20Runtime)
-> [Best Conceivable Runtime](Best%20Conceivable%20Runtime.md)
+> [best-conceivable-runtime](best-conceivable-runtime.md)

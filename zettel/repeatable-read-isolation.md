@@ -34,7 +34,7 @@ Note left of Alice : Total is $1000!
 
 ```
 
-Could be solved by [Snapshot isolation](Snapshot%20isolation.md) but lead to [lost-updates](lost-updates.md)
+Could be solved by [snapshot-isolation](snapshot-isolation.md) but lead to [lost-updates](lost-updates.md)
 
 > [!INFO] See
 > [database-isolation-levels](database-isolation-levels.md)

@@ -11,8 +11,8 @@ Once a database has been sharded across multiple servers, it is hard to perform 
 
 Another downside is when sharded using hash. Adjacent records might go to different servers so continues read of such records become expensive. Think about [column-database](column-database.md) case
 
-Another thing is how to get a shard of a [Secondary index](Secondary%20index.md).
+Another thing is how to get a shard of a [secondary-index](secondary-index.md).
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)
 > [database](database.md)

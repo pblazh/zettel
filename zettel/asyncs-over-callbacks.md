@@ -1,10 +1,11 @@
 ---
 aliases: 
 created: 2024.07.18 09:27
-updated: 2024.07.18 11:26
+updated: 2024.07.23 01:36
 tags:
   - note
   - job-interview
+  - javascript
 review: 1 week
 ---
 

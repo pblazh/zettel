@@ -7,8 +7,8 @@ tags: [note]
 
 # Materialised view
 
-Some representation of a data stored in a separate table / [database](database.md) or [Warehouse](Warehouse.md) quite often in a [column-database](column-database.md)
+Some representation of a data stored in a separate table / [database](database.md) or [warehouse](warehouse.md) quite often in a [column-database](column-database.md)
 
 > [!INFO] See
 > [database](database.md)
-> [Snowflake architecture](Snowflake%20architecture.md)
+> [snowflake-architecture](snowflake-architecture.md)

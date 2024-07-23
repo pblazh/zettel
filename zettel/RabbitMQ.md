@@ -46,7 +46,7 @@ channel.consume(queue, (msg) => console.log(msg.content.toString()))
 
 ## Workers
 
-One common queue and multiple workers consuming tasks. If prefetched is not set, by default RabbitMQ uses [round-robin](Round-robin%20scheduling.md) which only works if all the tasks processed by the same time
+One common queue and multiple workers consuming tasks. If prefetched is not set, by default RabbitMQ uses [round-robin](round-robin-scheduling.md) which only works if all the tasks processed by the same time
 
 ```JavaScript
 import amqplib from 'amqplib'
@@ -148,7 +148,7 @@ channel.consume(queue, (msg) => console.log(msg.conteng.toString()))
 
 # Request-Replay
 
-A way to handle [RPC](RPC.md) flow. The idea is to have two queues send a request to one and get a response from another.
+A way to handle [rpc](rpc.md) flow. The idea is to have two queues send a request to one and get a response from another.
 
 ![](RabbitMQ_RPC.excalidraw)
 

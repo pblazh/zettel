@@ -12,4 +12,4 @@ Post-it is a [Brain-storm](Brain-storm) technique to parallelise working with th
 Later ideas are evaluated with the dots the same way as in the [brain-writing-technique](brain-writing-technique.md).
 
 > [!INFO] See
-> [Self-Improvement](Self-Improvement.md)
+> [self-improvement](self-improvement.md)

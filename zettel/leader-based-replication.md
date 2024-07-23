@@ -23,5 +23,5 @@ A[Leader] --> D[Replica d]
 > [!INFO] See
 > [replication](replication.md)
 > [multileader-replication](multileader-replication.md)
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)
 > [database](database.md)

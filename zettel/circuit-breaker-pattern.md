@@ -70,5 +70,5 @@ CircuitBreaker ->> Client: Response
 ```
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)
 > [Software Patterns](software-patterns.md)

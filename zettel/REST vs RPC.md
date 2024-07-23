@@ -8,5 +8,5 @@ tags: [note, CS, system-design, todo]
 # REST vs RPC
 
 > [!INFO] See
-> [System Design](System%20Design.md)
-> [RPC](RPC.md)
+> [system-design](system-design.md)
+> [rpc](rpc.md)

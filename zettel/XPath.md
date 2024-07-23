@@ -10,4 +10,4 @@ tags: [note, web-development]
 **XPath** stands for XML Path Language. It uses a non-XML syntax to provide a flexible way of addressing (pointing to) different parts of an [XML](XML) document.
 
 > [!INFO] See
-> [Web-development](Web-development.md)
+> [web-development](web-development.md)

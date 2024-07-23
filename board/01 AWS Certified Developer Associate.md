@@ -90,8 +90,8 @@ updated: 2024.07.17 07:37
 	- [ ] 65: Gateway Load Balancer (GWLB)
 	- [ ] 66: Elastic Load Balancer - Sticky Sessions
 	- [ ] 67: Elastic Load Balancer - Cross Zone Load Balancing
-	- [ ] 68: Elastic Load Balancer - [[SSL]] Certificates
-	- [ ] 69: Elastic Load Balancer - [[SSL]] Certificates - Hands On
+	- [ ] 68: Elastic Load Balancer - [[../zettel/ssl]] Certificates
+	- [ ] 69: Elastic Load Balancer - [[../zettel/ssl]] Certificates - Hands On
 	- [ ] 70: Elastic Load Balancer - Connection Draining
 	- [ ] 71: Auto Scaling Groups (ASG) Overview
 	- [ ] 72: Auto Scaling Groups Hands On
@@ -365,8 +365,8 @@ updated: 2024.07.17 07:37
 	- [ ] 297: Lambda Layers
 	- [ ] 298: Lambda Layers - Hands On
 	- [ ] 299: Lambda File Systems Mounting
-	- [ ] 300: Lambda [[Concurrency]]
-	- [ ] 301: Lambda [[Concurrency]] Hands On
+	- [ ] 300: Lambda [[../zettel/concurrency]]
+	- [ ] 301: Lambda [[../zettel/concurrency]] Hands On
 	- [ ] 302: Lambda External Dependencies
 	- [ ] 303: Lambda External Dependencies - Hands On
 	- [ ] 304: Lambda and CloudFormation

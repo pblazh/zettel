@@ -16,4 +16,4 @@ Divide data by clusters, and have much more clusters then replicas. So one repli
 ![](Rebalancing.excalidraw)
 
 > [!INFO] See
-> [Consistent hashing](Consistent%20hashing.md)
+> [consistent-hashing](consistent-hashing.md)

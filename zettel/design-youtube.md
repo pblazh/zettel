@@ -22,4 +22,4 @@ tags: [note, CS, system-design-task]
 Video could be split and sent in chunks by a client. To fast re-upload in case of network failure
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

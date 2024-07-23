@@ -29,5 +29,5 @@ tags: [note, self-improvement, management]
 
 > [!INFO] See
 > [premortem](premortem.md)
-> [Self-Improvement](Self-Improvement.md)
+> [self-improvement](self-improvement.md)
 > [management](management.md)

@@ -37,7 +37,7 @@ updated: 2024.07.17 07:37
 # Archived
 
 - [x] Figure out connecting JS debugger to NeoVim [completion:: 2023-11-12] 🔒 [2023-11-15](2023-11-15) 🕸️ Input Box
-- [x] Add a snippet plugin to [Vim](Vim.md) [completion:: 2023-08-18] 🔒 [2023-11-15](2023-11-15) 🕸️ Input Box
+- [x] Add a snippet plugin to [vim](vim.md) [completion:: 2023-08-18] 🔒 [2023-11-15](2023-11-15) 🕸️ Input Box
 - [x] Make a resume [Builders](https://twitter.com/madzadev/status/1694326123788935278?t=-FYmleLYaPAw20Lxuz7bOw&s=09) [completion:: 2023-10-25] 🔒 [2023-11-15](2023-11-15) 🕸️ Input Box
 - [x] make a saving account [completion:: 2023-11-11] 🔒 [2023-11-15](2023-11-15) 🕸️ Input Box
 - [x] Move YouTube watch later list to Obsidian [completion:: 2023-08-17] 🔒 [2023-11-15](2023-11-15) 🕸️ Input Box

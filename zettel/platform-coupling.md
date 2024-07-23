@@ -15,5 +15,5 @@ Coupling when code is coupled to a platform.
 
 >[!INFO] See
 >[code-coupling](code-coupling.md)
->[Temporal coupling](Temporal%20coupling.md)
->[Spatial coupling](Spatial%20coupling.md)
+>[temporal-coupling](temporal-coupling.md)
+>[spatial-coupling](spatial-coupling.md)

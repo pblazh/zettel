@@ -169,4 +169,4 @@ pipeline(
 In some way they are close to the [Observable pattern](Observable%20pattern) as readable streams support: **flatMap**, **take**, **drop** , **map**, **filter**, **reduce**, **every**, **tee**
 
 > [!INFO] See
-> [Stream powered Node APIs](Stream%20powered%20Node%20APIs.md)
+> [stream-powered-node-apis](stream-powered-node-apis.md)

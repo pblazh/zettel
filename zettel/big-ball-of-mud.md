@@ -10,4 +10,4 @@ tags: [note, system-design]
 A type of unintended architecture where a big number of [aggregate](aggregate.md)s have too much unwanted and not curated number of connections and dependencies. Making changes in on [aggregate](aggregate.md) causes ripples of changes in a lot of others.
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

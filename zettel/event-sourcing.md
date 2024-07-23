@@ -14,4 +14,4 @@ To overcame performance issues the state of the model could be stored in a cache
 Also when you use [event-sourcing](event-sourcing.md) you almost certainly obligated to use [CQRS](CQRS)
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

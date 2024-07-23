@@ -22,7 +22,7 @@ B-->C;
 C-->A;
 ```
 
-In real life you also have to handle eventual death of a nod so instead of number [Consistent hashing](Consistent%20hashing.md) and [heartbeat-service](heartbeat-service.md) are used.
+In real life you also have to handle eventual death of a nod so instead of number [consistent-hashing](consistent-hashing.md) and [heartbeat-service](heartbeat-service.md) are used.
 
 ### Weighted Round Robin
 
@@ -78,4 +78,4 @@ Round_Robin#2 --> Region#2_Server#3
 ```
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

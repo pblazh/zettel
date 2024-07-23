@@ -16,4 +16,4 @@ In a same way they have an opposite direction and have to be in balance.
 PS. I have to improve my [creative-thinking](creative-thinking.md) to make in balance with critical
 
 > [!INFO] See
-> [Self-Improvement](Self-Improvement.md)
+> [self-improvement](self-improvement.md)

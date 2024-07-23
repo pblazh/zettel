@@ -8,11 +8,11 @@ tags: [coding-task]
 
 # First common ancestor
 
-Find a common ancestor of two nodes in a [Tree > Binary search tree](Tree#Binary%20search%20tree).
+Find a common ancestor of two nodes in a [Tree > Binary search tree](tree.md#Binary%20search%20tree).
 
 ## Solution
 
-Going to to bottom, turning left or right until the node where have to turn in opposite directions. There has to be and additional check if nodes could not belong to the same [Tree](Tree.md).
+Going to to bottom, turning left or right until the node where have to turn in opposite directions. There has to be and additional check if nodes could not belong to the same [tree](tree.md).
 
 ```python
 from collections import namedtuple

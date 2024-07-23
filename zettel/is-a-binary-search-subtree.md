@@ -8,7 +8,7 @@ tags: [coding-task]
 
 # Is a binary search subtree
 
-Given two [Tree > Binary search tree](Tree#Binary%20search%20tree)s where the first one is very big. Determine if the second one is a subtree of the first.
+Given two [Tree > Binary search tree](tree.md#Binary%20search%20tree)s where the first one is very big. Determine if the second one is a subtree of the first.
 
 ## Solution
 

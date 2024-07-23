@@ -9,8 +9,8 @@ tags:
 
 # Articles to see
 
-- [ ] [The Vietnam of Computer Science](The%20Vietnam%20of%20Computer%20Science.md)
-- [ ] [Statecharts. A visual formalism for complex systems](Statecharts.%20A%20visual%20formalism%20for%20complex%20systems.md)
+- [ ] [the-vietnam-of-computer-science](the-vietnam-of-computer-science.md)
+- [ ] [statecharts.-a-visual-formalism-for-complex-systems](statecharts.-a-visual-formalism-for-complex-systems.md)
 - [ ] [Map Reduce](app://obsidian.md/zettel/Map%20Reduce.md)
 - [ ] [Chain Replication for Supporting High Throughput and Availability](app://obsidian.md/zettel/Chain%20Replication%20for%20Supporting%20High%20Throughput%20and%20Availability.md)
 - [ ] [The Effect of Education on Religion](app://obsidian.md/zettel/The%20Effect%20of%20Education%20on%20Religion.md)

@@ -7,7 +7,7 @@ tags: [note, self-improvement]
 
 # Primers effect
 
- A cognitive effect happens when somebody was exposed to some information shortly before it comes to mind first and gives a greater pleasure as requires less energy. See "[Thinking fast and slow](Thinking%20fast%20and%20slow.md)".
+ A cognitive effect happens when somebody was exposed to some information shortly before it comes to mind first and gives a greater pleasure as requires less energy. See "[thinking-fast-and-slow](thinking-fast-and-slow.md)".
 
 ## Example
 

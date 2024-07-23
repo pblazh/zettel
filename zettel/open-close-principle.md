@@ -13,4 +13,4 @@ tags: [note]
 
 
 > [!INFO] See
-> [SOLID](SOLID.md)
+> [solid](solid.md)

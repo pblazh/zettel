@@ -14,7 +14,7 @@ There are different approaches of more then one leader replication to achieve hi
 - Client sends writes to multiple leaders
 - Read performed from multiple replicas and then used data with most recent timestamp. Then write it back on out of date leaders
 
-Time stamp doesn't really work because of [Concurrent write](Concurrent%20write.md) issues. [Versioning clock](Versioning%20clock.md) should be used instead
+Time stamp doesn't really work because of [concurrent-write](concurrent-write.md) issues. [versioning-clock](versioning-clock.md) should be used instead
 
 ## Leaderless background repair
 
@@ -27,4 +27,4 @@ There is a background process which [eventually](Eventual%20consistency.md) repa
 
 > [!INFO] See
 > [replication](replication.md)
-> [Sloppy quorum](Sloppy%20quorum.md)
+> [sloppy-quorum](sloppy-quorum.md)

@@ -8,7 +8,7 @@ tags: [coding-task]
 
 # If tree is binary search
 
-Check if a [Tree](Tree.md) is a [Tree > Binary search tree](Tree#Binary%20search%20tree)
+Check if a [tree](tree.md) is a [Tree > Binary search tree](tree.md#Binary%20search%20tree)
 
 ## Solution
 

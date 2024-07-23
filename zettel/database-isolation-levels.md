@@ -37,7 +37,7 @@ See [repeatable-read-isolation](repeatable-read-isolation.md)
 
 Guaranties the second select will see exactly same data as a first one. Nothing can be inserted, deleted or updated so it blocks all concurrent operations. [Data Anomalies > Non-Repeatable read](data-anomalies.md#Non-Repeatable%20read)
 
-See [Serialisability](Serialisability.md)
+See [serialisability](serialisability.md)
 
 ## Snapshot
 

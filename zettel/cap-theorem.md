@@ -35,4 +35,4 @@ If we have a partitioned system then we have to chose one of the other propertie
 If C goes down we could select **Availability** over **Consistency** and allow reading a possibly obsolete data from A or chose **Consistency** over **Availability** and block all the operations until **C** is up
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

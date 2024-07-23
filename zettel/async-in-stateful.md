@@ -15,7 +15,7 @@ review: 1 month
 - Inconsistent state
 	- [acid](acid.md) principles are applicable to the application as well
 - Rolling back in case errors
-	- [Saga pattern](Saga%20pattern.md)
+	- [saga-pattern](saga-pattern.md)
 - handling [application restart](async-with-application-restart.md)
 
 > [!INFO] See

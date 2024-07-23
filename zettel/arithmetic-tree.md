@@ -8,7 +8,7 @@ tags: [coding-task]
 
 # Arithmetic tree
 
-Given a [binary tree](Tree#Binary%20tree) which contains integer numbers and a number find all the subpaths in the [Tree](Tree.md) where a sum of visited nodes is equal to a given number.
+Given a [binary tree](tree.md#Binary%20tree) which contains integer numbers and a number find all the subpaths in the [tree](tree.md) where a sum of visited nodes is equal to a given number.
 
 ## Solution
 

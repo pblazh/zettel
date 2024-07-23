@@ -7,7 +7,7 @@ tags: [note, system-design, CS]
 
 # Optimistic Concurrency Control
 
-A way to handle concurrency but updating data and then during the writing detect if it could be updated, if now roll-back and try again. To achieve that you have to know which version of data is allowed to modify. So you have to introduce [Versioning clock](Versioning%20clock.md)
+A way to handle concurrency but updating data and then during the writing detect if it could be updated, if now roll-back and try again. To achieve that you have to know which version of data is allowed to modify. So you have to introduce [versioning-clock](versioning-clock.md)
 
 ```SQL
 SELECT * from users WHERE user_id = 1;

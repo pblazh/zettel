@@ -16,4 +16,4 @@ Each event should contain
 - enough data to be able to know the changes in the [aggregate](aggregate.md) without comparing its state before and after. See [event-sourcing](event-sourcing.md)
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

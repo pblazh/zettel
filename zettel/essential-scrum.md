@@ -17,5 +17,5 @@ tags: [book]
 
 
 > [!INFO] See
-> [Scrum](Scrum.md)
+> [scrum](scrum.md)
 > [Reading list](reading-list.md)

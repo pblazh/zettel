@@ -13,7 +13,7 @@ review: 1 week
 
 Stateful approaches maintain the state of the application on the server, while stateless approaches do not store client state. The choice depends on factors like scalability, performance, and data persistence requirements.
 
-Stateful application stores user client state in memory while stateless might utilise the [Saga pattern](Saga%20pattern.md)
+Stateful application stores user client state in memory while stateless might utilise the [saga-pattern](saga-pattern.md)
 
 > [!INFO] See
 > [Technical Interview questions](./technical-interview-questions.md)

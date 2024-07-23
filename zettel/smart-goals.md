@@ -17,4 +17,4 @@ tags: [note, management, thought]
 
 > [!INFO] See
 > [management](management.md)
-> [Thoughts](Thoughts.md)
+> [thoughts](thoughts.md)

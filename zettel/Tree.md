@@ -1,6 +1,6 @@
 ---
 created: 2023.08.25 08:54
-updated: 2024.07.17 07:37
+updated: 2024.07.23 11:20
 aliases:
     - Tree
     - Binary tree
@@ -57,4 +57,4 @@ See a [minimum-heap-tree](minimum-heap-tree.md) coding task
 
 > [!INFO] See
 > [programming](programming.md)
-> [Trie data structure](Trie%20data%20structure.md)
+> [trie-data-structure](trie-data-structure.md)

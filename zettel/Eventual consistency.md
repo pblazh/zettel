@@ -10,4 +10,4 @@ tags: [note, system-design]
 If consistency is **eventual** it means that the system become consistent but **eventually**, not right now.
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

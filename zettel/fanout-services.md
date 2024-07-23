@@ -36,4 +36,4 @@ Another variant is to ask all friends for update when visit a board.
 - If somebody is subscribed on a lot of friends reading might be quite long.
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

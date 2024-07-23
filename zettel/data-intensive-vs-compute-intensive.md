@@ -10,4 +10,4 @@ tags: [note, system-design]
 Raw CPU power is rarely a limiting factor. Mostly it is the amount of data to be processed in a quant of time due to its amount or disk/network throughput. [latency-of-computer-operations](latency-of-computer-operations.md)
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

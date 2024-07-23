@@ -34,4 +34,4 @@ Observe the changes of the devices and notifies the controller.
 Defines in which way a monitory request the devices. It can be a timer or a hardware interruptions handler
 
 > [!INFO] See
-> [System Design](System%20Design.md)
+> [system-design](system-design.md)

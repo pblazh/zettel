@@ -10,6 +10,6 @@ tags:
 
 # Kaizen
 
-Kaizen is a Japanese business philosophy of continuous improvement. Which has objections similar to [Scrum](Scrum.md)
+Kaizen is a Japanese business philosophy of continuous improvement. Which has objections similar to [scrum](scrum.md)
 
 > [!INFO] See

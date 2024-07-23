@@ -17,7 +17,7 @@ Owner create a task to perform analysis. Analytic do and create a task for a Dev
 
 Owner create a task for **developer**. Then **developer** create a task for an **analytic**. to perform analysis. This way is better as in this scenario an **analytic** only perform analysis which is needed.
 
-In [Scrum](Scrum.md) the same way [QA](QA) and [Product Owner](Product%20Owner) create a task for **developers** what they are going to consume and **developers** only do things which are required
+In [scrum](scrum.md) the same way [QA](QA) and [Product Owner](Product%20Owner) create a task for **developers** what they are going to consume and **developers** only do things which are required
 
 > [!INFO] See
 > [management](management.md)
