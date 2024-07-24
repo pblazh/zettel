@@ -1,20 +1,26 @@
 ---
 aliases: 
 created: 2024.07.18 02:19
-updated: 2024.07.18 02:27
+updated: 2024.07.24 09:09
 tags:
   - note
-review_at: 2024.07.20
+review_at: 2024.07.25
 ---
 
+# Uzasadnienie
+
+Pochodzę z rodziny Polaków od zawsze mieszkających na Ukrainie, ale pamiętających o swoich korzeniach. Przeprowadziłem się do Polski z żoną i synem 8 lat temu, z zamiarem osiedlenia się tu na stałe. Najpierw przebywałem tu na podstawie niebieskiej karty pobytu, a trzy lata temu otrzymałem kartę rezydenta długoterminowego UE.
+
+Posiadam certyfikat znajomości języka polskiego na poziomie B2, choć w rzeczywistości poziom jest wyższy, ponieważ od dziecka podejmowałem próby nauki języka przodków i obecnie posługuję się prawie wyłącznie językiem polskim.
+
+Obecnie pracuję jako starszy programista w polskim oddziale firmy Revolut. Mój syn ukończył studia na Politechnice Krakowskiej, otrzymał dyplom magistra i również pracuje w polskiej firmie jako programista. Żona obecnie zamierza zmienić zawód nauczyciela plastyki na florystę i studiuje w szkole policealnej.
+
+Kupiliśmy i urządziliśmy w Krakowie własne mieszkanie. Musieliśmy zaciągnąć kredyt hipoteczny, ale już został w pełni spłacony.
+
+Jestem całkowicie zintegrowany z Polską – mam tu pracę, mieszkanie, przyjaciół oraz całą rodzinę. Planuję zakupić dom pod Krakowem dla moich rodziców, którzy stracili mieszkanie podczas wojny na Ukrainie i dla których obecnie wynajmuję mieszkanie w Krakowie.
+
+Polskie obywatelstwo, o którym marzyłem od lat, pozwoli mi być pełnoprawnym obywatelem oraz w pełni zintegrować się z krajem, w którym żyję.
+
 w miarę możliwości wpisania - nazwisko rodowe matki;
-
-# uzasadnienie
-
-> Każde przypadek jest indywidualny, więc nie ma mowy o jednolitym wzorze.
-Jeżeli pisać będzie osoba która nie posiada korzeni polskich to jej uzasadnienie powinno zawierać takie dane jak rodzina w Polsce (jeżeli ma ślub z obywatelem Polski), praca - jeżeli wykonuje ważną funkcję w firmie, uchodźca powinien zrobić nacisk na niemożliwość powrotu do ojczystego kraju z przyczyn humanitarnych, natomiast osoby posiadające polskie korzenie powinny opisać to powołując się na dokumenty zachowane w rodzinie lub urzędowe odpisy z archiwów kraju w którym dotychczas mieszkali oraz wykazać że są aktywnymi członkami polonijnej organizacji.
-
-> P.S. W Uzasadnieniu dla tych kto nie posiada polskich korzeni powinny się znaleźć nie tylko dokumenty ale i bardzo istotne dane - to jest pierwsza rzecz na którą urzędnik zwróci uwagę.
-Np.: Mieszkam w Polsce od 7 lat. W (napisz datę) zawarłem ślub z obywatelką polski. Mamy 2 dzieci. W (napisz datę) założyłem w Polsce firmę i zatrudniam ludzi. / Podjąłem studia magisterskie/doktoranckie na Uniwersytecie (nazwa uczelni). Jestem pracownikiem (podaj nazwę firmy). Dwa lata temu rozpocząłem budowę domu / Kupiłem mieszkanie w (nazwa miejscowości) na który zaciągnąłem kredyt w banku. Posiadam zezwolenie na osiedlenie się / zezwolenie na pobyt rezydenta długoterminowego Wspólnot Europejskich / prawo stałego pobytu - które otrzymałem (data wydania). Posiadam inne obywatelstwo lub nie posiada żadnego obywatelstwa (bardzo ważne powiadomić o tym). Otrzymując Polskie obywatelstwo pozwoli mi być pełnoprawnym obywatelem Polski oraz zademonstrowanie tego że jestem w pełni zintegrowany z krajem w którym żyję.
 
 > [!INFO] See

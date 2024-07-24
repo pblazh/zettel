@@ -6,7 +6,7 @@ tags:
   - job-interview
   - collection
 created: 2024.06.29 04:54
-updated: 2024.07.23 01:36
+updated: 2024.07.24 05:18
 ---
 
 # Technical Interview questions
@@ -98,7 +98,7 @@ updated: 2024.07.23 01:36
 - [ ] What are `process.hrtime` and `process.hrtime.bigint()`, and what is the difference?
 - [ ] Tell us about the following Node API: `const { performance } = require('node:perf_hooks');`
 - [ ] How can we ensure state isolation between different asynchronous requests in a single Node process?
-- [ ] What is CLS (continuation local storage), and do we have a modern substitution for this async technique in Node?
+- [ ] [What is CLS (continuation local storage), and do we have a modern substitution for this async technique in Node?](continuation-local-storage.md)
 - [ ] Which event loop phases are related to pending callbacks?
 - [ ] How can we associate some state (collection or data structure) with the chain of async calls?
 - [ ] How can we track the chain of async calls from external requests (originating from API call via HTTP, UDP, IPC, WebSocket)?
