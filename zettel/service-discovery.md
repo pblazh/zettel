@@ -13,6 +13,6 @@ Discover an address of a node.
 - Use a [gossip-protocol](gossip-protocol.md)
 
 > [!INFO] See
-> [Database sharding](Database%20sharding.md)
+> [database-sharding](database-sharding.md)
 > [load-balancer](load-balancer.md)
 > [dynamic-partitioning](dynamic-partitioning.md)

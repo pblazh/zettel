@@ -13,7 +13,7 @@ A technic of adding / removing new nodes for [load-balancer](load-balancer.md) A
 
 Divide data by clusters, and have much more clusters then replicas. So one replica host multiple clusters. When you need to introduce a new node and steal some clusters from other nodes.
 
-![](Rebalancing.excalidraw)
+![](../excalidraw/rebalancing.excalidraw.md)
 
 > [!INFO] See
 > [consistent-hashing](consistent-hashing.md)

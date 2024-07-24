@@ -86,4 +86,4 @@ If so there is no such thing as maintenance. Software is a long living product.
 
 - [software-configurability](software-configurability.md)
 - [dry-vs-wet](dry-vs-wet.md)
-- [Code reusability](Code%20reusability.md)
+- [code-reusability](code-reusability.md)

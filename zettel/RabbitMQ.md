@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.11.11 11:01
-updated: 2024.07.22 10:31
+updated: 2024.07.24 10:18
 tags: [note]
 ---
 
@@ -19,7 +19,7 @@ Buffer messages
 
 Connect a specific exchange to a specific queues
 
-![](Excalidraw/RabbitMQ.excalidraw)
+![](../excalidraw/rabbitmq.excalidraw.md)
 
 - **Direct** exchange send all messages to an exact queue
 - **Topic** exchange send to queues based on topic, where `a.*.c` means `a.ANYTHING.c` and `a.#.c` means `a.anything.something.another.c`
@@ -80,7 +80,7 @@ channel.consume(
 
 Subscribe only on some messages
 
-![](FilteredDirectExchangeRabbitMQ.excalidraw)
+![](../excalidraw/filtered-direct-exchange-rabbitmq.excalidraw.md)
 
 ```JavaScript
 import amqplib from 'amqplib'
@@ -150,7 +150,7 @@ channel.consume(queue, (msg) => console.log(msg.conteng.toString()))
 
 A way to handle [rpc](rpc.md) flow. The idea is to have two queues send a request to one and get a response from another.
 
-![](RabbitMQ_RPC.excalidraw)
+![](../excalidraw/rabbitmq_rpc.excalidraw.md)
 
 ```JavaScript
 import amqplib from 'amqplib'

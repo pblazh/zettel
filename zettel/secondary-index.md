@@ -7,7 +7,7 @@ tags: [note, database]
 
 # Secondary index
 
-[Database sharding](Database%20sharding.md)
+[database-sharding](database-sharding.md)
 
 ## Local index
 

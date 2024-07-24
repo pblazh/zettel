@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.01.25 12:09
-updated: 2024.07.21 09:32
+updated: 2024.07.24 10:15
 tags: [note, programming, system-design]
 ---
 
@@ -11,7 +11,7 @@ Bloom filter is a data structure which gives a fast answer if value does not exi
 
 The bloom filter is a set of bits. To put a value to the set. First you have to calculate a hash and then *OR* it with the filter.
 
-![](Bloom%20filter.excalidraw)
+![](../excalidraw/bloom-filter.excalidraw.md)
 
 Then to check if value in the set, calculate hash and check bits.
 
@@ -26,6 +26,6 @@ To make it more accurate many hash functions are used at once and every hash is 
 
 To make removal of a value possible instead of storing bits could be used integer counters
 
-![](Counting%20Bloom%20filter.excalidraw)
+![](../excalidraw/counting-bloom-filter.excalidraw.md)
 
 > [!INFO] See

@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.11.12 09:10
-updated: 2024.07.21 09:30
+updated: 2024.07.24 10:14
 tags: [note, programming, database, data-structure]
 ---
 
@@ -13,7 +13,7 @@ A structure used to store database data on a disk.
 
 The structure is a [tree](tree.md) where each node is a segment of a same size and the same number of chunk. Chunks are sorted. Every chunk could be a link to a subtree.
 
-![](B-[Tree](Tree.md).excalidraw)
+![b-tree.excalidraw](../excalidraw/b-tree.excalidraw.md)
 
 When reading it is a [Tree > Binary search tree](tree.md#Binary%20search%20tree)
 

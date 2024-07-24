@@ -22,7 +22,7 @@ Write it down to **not forget** about some important part later.
 ## Estimate
 
 - Is it **possible** to make that thing. For example: You're planing to store cache in [RAM](RAM), calculate if you data can fit it.
-- Is it **worth** it. Your planing to do [Database sharding](Database%20sharding.md). Calculate if you can not put everything on one computer first.
+- Is it **worth** it. Your planing to do [database-sharding](database-sharding.md). Calculate if you can not put everything on one computer first.
 - **Simplify** Use international system 1000 bytes = 1 kB. Round up all the values, ie:
 	- Item profile --> 1kB
 	- Thumbnail --> 1mB
