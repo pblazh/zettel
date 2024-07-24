@@ -1,8 +1,7 @@
 <%*
   let title = tp.file.title
   let modTitle = title.split(' ').reverse().join('-').toLowerCase()
-  let aliases = tp.user.permute(tp.file.title.split(' '))
-  tp.frontmatter.aliases = aliases.map(a => `"${a.join(' ')}"`).join(', ')
+  tp.frontmatter.aliases = tp.user.author_aliases(tp.file.title).map((a) => `"${a}"`).join(', ')
   
   await tp.file.rename(modTitle)
 _%>
