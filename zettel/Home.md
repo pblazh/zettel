@@ -3,7 +3,7 @@ id: Home
 aliases: 
 tags: 
 created: 2023.10.27 02:01
-updated: 2024.07.21 08:26
+updated: 2024.07.24 07:56
 ---
 
 # Home
@@ -41,6 +41,8 @@ WHERE !reviewed
 SORT updated DESC, file.mtime DESC
 LIMIT 3
 ```
+
+# [Self review](self-review.md)
 
 # [Brag file](./brag-file.md)
 

@@ -1,7 +1,9 @@
 <%*
   let title = tp.file.title
-  let modTitle = title.replace(/ /g, "-").toLowerCase()
-
+  let modTitle = title.split(' ').join('-').toLowerCase()
+  let aliases = tp.user.permute(tp.file.title.split(' '))
+  tp.frontmatter.aliases = [title].map(a => `"${a}"`).join(', ')
+  
   await tp.file.rename(modTitle)
 _%>
 ---
@@ -16,6 +18,7 @@ rate: +
 author: Unknown
 published: 0000.00.00
 ISBN: Unknown
+aliases: [<% tp.frontmatter.aliases %>]
 tags:
   - book
 ---

@@ -1,11 +1,15 @@
 ---
-aliases: 
+aliases:
+  - Text Project Management
+  - Markdown Project Management
 created: 2024.07.15 02:54
-updated: 2024.07.17 07:37
-tags: [note, idea]
+updated: 2024.07.24 08:08
+tags:
+  - note
+  - idea
 ---
 
-# markdown project planner
+# Text Project Management
 
 Jira project planer which stores a project in markdown file ing [git](git.md)
 
