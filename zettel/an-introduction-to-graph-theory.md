@@ -1,11 +1,11 @@
 ---
 aliases: 
 created: 2023.10.09 11:50
-updated: 2024.07.21 09:28
+updated: 2024.07.24 09:32
 read: false
 rate: +
-
-author:   Darij Grinberg
+authors:   
+    - Darij Grinberg
 pub_date: 2003.08.02
 tags: [article]
 ---

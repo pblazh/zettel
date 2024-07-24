@@ -3,11 +3,11 @@ aliases:
 created: 2023.07.28 08:32
 read: true
 rate: +++
-
-author:   Vaughn Vernon
+authors:   
+    - Vaughn Vernon
 published: 2016.05.01
 ISBN:     9780134434964
-updated: 2024.07.20 07:44
+updated: 2024.07.24 09:22
 tags: [book, CS]
 ---
 

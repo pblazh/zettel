@@ -6,11 +6,11 @@ current: false
 page: 0
 pages: 0
 rate: ++++
-
-author:   Kent Beck
+authors:   
+    - Kent Beck
 published: 2004.11.17
 ISBN:     978-0321278654
-updated: 2024.07.22 12:29
+updated: 2024.07.24 09:22
 tags: [book]
 ---
 

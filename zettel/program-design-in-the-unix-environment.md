@@ -1,12 +1,15 @@
 ---
 aliases: 
 created: 2024.01.10 04:12
-updated: 2024.07.22 10:28
+updated: 2024.07.24 09:36
 read: false
 rate: +
-author: Rob Pike, Brian W. Kernighan
+authors: 
+    - Rob Pike
+    - Brian W. Kernighan
 pub_date: 1984.10.01
-tags: [article]
+tags:
+  - article
 ---
 
 # Program design in the UNIX environment

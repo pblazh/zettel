@@ -15,7 +15,8 @@ top: false
 page: 0
 pages: 0
 rate: +
-author: Unknown
+authors: 
+    - Unknown
 published: 0000.00.00
 ISBN: Unknown
 aliases: [<% tp.frontmatter.aliases %>]

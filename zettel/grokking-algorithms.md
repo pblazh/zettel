@@ -1,13 +1,14 @@
 ---
 aliases: 
 created: 2023.10.27 02:01
-updated: 2024.07.20 07:46
+updated: 2024.07.24 09:23
 read: true
 current: false
 page: 256
 pages: 256
 rate: ++++++
-author: Aditya Bhargava
+authors: 
+    - Aditya Bhargava
 published: 2016.05.01
 ISBN: "1617292230"
 tags: [book]

@@ -1,14 +1,15 @@
 ---
 aliases: 
 created: 2023.10.09 11:50
-updated: 2024.07.20 07:47
+updated: 2024.07.24 09:25
 read: false
 current: false
 page: 0
 pages: 288
 rate: +
-
-author:   Jason Fried, David Hansson
+authors:   
+    - Jason Fried 
+    - David Hansson
 published: 2010.03.01
 ISBN:     0091929784
 tags: [book]

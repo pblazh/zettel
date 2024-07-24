@@ -6,11 +6,11 @@ current: false
 page: 42
 pages: 295
 rate: ++++++
-
-author:    Luca Mezzalira
+authors:    
+    - Luca Mezzalira
 published: 2021.11.17
 ISBN:      978-1492082996
-updated: 2024.07.20 07:43
+updated: 2024.07.24 09:21
 tags: [book]
 ---
 

@@ -1,13 +1,14 @@
 ---
 aliases: 
 created: 2023.11.12 07:22
-updated: 2024.07.20 07:49
+updated: 2024.07.24 09:27
 read: false
 current: false
 page: 0
 pages: 304
 rate: +
-author: Vladimir Khorikov
+authors: 
+    - Vladimir Khorikov
 published: 2020.01.14
 ISBN: "1617296279"
 tags: [book]

@@ -3,11 +3,13 @@ aliases:
 created: 2023.07.28 08:32
 read: false
 rate: +
-
-author:   Sriram Ramabhadran, Joseph M. Hellerstein, Sylvia Ratnasamy, Scott Shenker
+authors: Sriram Ramabhadran, Joseph M. Hellerstein, Sylvia Ratnasamy, Scott Shenker
 pub_date: 0000.00.00
 updated: 2024.07.22 10:28
-tags: [article, CS, data-structure]
+tags:
+  - article
+  - CS
+  - data-structure
 ---
 
 # Prefix Hash Tree

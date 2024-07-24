@@ -1,11 +1,11 @@
 ---
 aliases: 
 created: 2023.08.25 08:54
-updated: 2024.07.23 11:25
+updated: 2024.07.24 09:35
 read: false
 rate: +
-
-author:   Ted Neward
+authors:   
+    - Ted Neward
 pub_date: 2006.06.26
 tags: [article]
 ---

@@ -3,11 +3,11 @@ aliases:
 created: 2023.07.28 08:32
 read: false
 rate: ++
-
-author:   Wladston Ferreira Filho
+authors:   
+    - Wladston Ferreira Filho
 published: 2017.01.17
 ISBN:     0997316020
-updated: 2024.07.20 07:50
+updated: 2024.07.24 09:21
 tags: [book, CS]
 ---
 

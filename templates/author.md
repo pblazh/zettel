@@ -16,5 +16,12 @@ tags:
 
 # <% tp.file.title %>
 
+## Books
+
+```dataview
+LIST FROM #book or #article 
+WHERE any(this.aliases, (a) => econtains(authors, a))
+```
+
 > [!INFO] See
 > [Authors](authors.md)

@@ -6,11 +6,11 @@ current: false
 page: 0
 pages: 0
 rate: +
-
-author:   Tom DeMarco
+authors:   
+    - Tom DeMarco
 published: 2011.12.15
 ISBN:     0932633390
-updated: 2024.07.20 07:54
+updated: 2024.07.24 09:27
 tags: [book]
 ---
 

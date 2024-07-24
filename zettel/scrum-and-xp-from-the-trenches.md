@@ -1,14 +1,14 @@
 ---
 aliases: 
 created: 2023.10.09 11:50
-updated: 2024.07.23 11:35
+updated: 2024.07.24 09:25
 read: true
 current: false
 page: 186
 pages: 186
 rate: +++
-
-author:   Henrik Kniberg
+authors:   
+    - Henrik Kniberg
 published: 2007.01.01
 ISBN:     978-1-4303-2264-1
 tags: [book]

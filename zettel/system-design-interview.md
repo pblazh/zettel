@@ -3,10 +3,11 @@ aliases:
 created: 2023.07.28 08:32
 read: true
 rate: ++++
-author: Alex Xu
+authors: 
+    - Alex Xu
 published: 2016.05.01
 ISBN: 979-8664653403
-updated: 2024.07.23 08:11
+updated: 2024.07.24 09:26
 tags:
   - book
   - CS

@@ -26,4 +26,4 @@ Brief description
 Continuation
 
 > [!INFO] See
-> [[../zettel/ideas]]
+> [Ideas](ideas.md)

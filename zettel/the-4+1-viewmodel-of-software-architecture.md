@@ -3,11 +3,11 @@ aliases:
 created: 2023.07.28 08:32
 read: false
 rate: ++
-
-author:   Philippe Kruchten
+authors: Philippe Kruchten
 pub_date: 1995.11.01
 updated: 2024.07.23 11:25
-tags: [article]
+tags:
+  - article
 ---
 
 # The 4+1 ViewModel of Software Architecture

@@ -1,12 +1,19 @@
 ---
 created: 2024.07.05 08:26
-updated: 2024.07.19 09:21
+updated: 2024.07.24 09:16
 aliases:
   - Kent Beck
 tags: [author]
 ---
 
 # Beck Kent
+
+## Books
+
+```dataview
+LIST FROM #book or #article 
+WHERE any(this.aliases, (a) => econtains(author, a))
+```
 
 > [!INFO] See
 > [Authors](authors.md)

@@ -1,14 +1,14 @@
 ---
 aliases: 
 created: 2023.10.09 11:50
-updated: 2024.07.20 07:54
+updated: 2024.07.24 09:27
 read: true
 current: false
 page: 240
 pages: 240
 rate: +
-
-author:   Kent Beck
+authors:   
+    - Kent Beck
 published: 2002.11.08
 ISBN:     9780321146533
 tags: [book]

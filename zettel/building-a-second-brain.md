@@ -1,13 +1,14 @@
 ---
 aliases: 
 created: 2024.07.08 12:34
-updated: 2024.07.20 07:42
+updated: 2024.07.24 09:21
 read: true
 current: false
 page: 272
 pages: 272
 rate: ++
-author: Forte Tiago
+authors: 
+    - Forte Tiago
 published: 2022.06.14
 ISBN: "1982167386"
 tags: [book, management, self-improvement]

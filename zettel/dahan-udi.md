@@ -1,12 +1,19 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.07.17 07:37
+updated: 2024.07.24 09:16
 aliases:
   - Udi Dahan
 tags: [author]
 ---
 
-# Dahan Udi
+# Udi Dahan
+
+## Books
+
+```dataview
+LIST FROM #book or #article 
+WHERE any(this.aliases, (a) => econtains(author, a))
+```
 
 ## Resources
 

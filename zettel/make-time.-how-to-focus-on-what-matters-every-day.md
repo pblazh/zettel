@@ -1,13 +1,15 @@
 ---
 aliases: 
 created: 2024.06.24 12:32
-updated: 2024.07.20 07:52
+updated: 2024.07.24 09:24
 read: false
 current: false
 page: 0
 pages: 304
 rate: +
-author: Jake Knapp, John Zeratsky
+authors: 
+    - Jake Knapp
+    - John Zeratsky
 published: 2018.01.01
 ISBN: "0593079582"
 tags: [book, self-improvement]

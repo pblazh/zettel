@@ -6,10 +6,11 @@ current: false
 page: 1366
 pages: 1366
 rate: ++++
-author: Martin Kleppmann
+authors: 
+    - Martin Kleppmann
 ISBN: 1449373321
 published: 0000.00.00
-updated: 2024.07.23 08:08
+updated: 2024.07.24 09:22
 tags:
   - book
   - CS

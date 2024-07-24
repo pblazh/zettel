@@ -7,7 +7,8 @@ current: false
 page: 680
 pages: 680
 rate: +++++
-author: Yevgeniy Brikman
+authors: 
+    - Yevgeniy Brikman
 published: 2022.10.25
 ISBN: 1098116747
 tags: [book]

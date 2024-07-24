@@ -11,7 +11,8 @@ created: <% tp.date.now("YYYY.MM.DD HH:mm") %>
 updated: <% tp.date.now("YYYY.MM.DD HH:mm") %>
 read: false
 rate: +
-author: Unknown
+authors: 
+    - Unknown
 pub_date: 0000.00.00
 aliases: [<% tp.frontmatter.aliases %>]
 tags:
@@ -23,4 +24,4 @@ tags:
 Content
 
 > [!INFO] See
-> [[../zettel/reading-list]]
+> [Reading list](reading-list.md)

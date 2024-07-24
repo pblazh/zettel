@@ -8,5 +8,12 @@ tags: [author]
 
 # Weirich Jim
 
+## Books
+
+```dataview
+LIST FROM #book
+WHERE author = this.aliases[0]
+```
+
 > [!INFO] See
 > [Authors](authors.md)

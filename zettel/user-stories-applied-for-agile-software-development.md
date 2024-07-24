@@ -1,14 +1,14 @@
 ---
 aliases: 
 created: 2023.10.09 11:50
-updated: 2024.07.23 08:06
+updated: 2024.07.24 09:27
 read: false
 current: false
 page: 0
 pages: 0
 rate: +
-
-author:   Mike Cohn
+authors:   
+    - Mike Cohn
 published: 2004.03.01
 ISBN:     0321205685
 tags: [book]

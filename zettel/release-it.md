@@ -1,14 +1,14 @@
 ---
 aliases: 
 created: 2023.07.28 08:32
-updated: 2024.07.20 07:52
+updated: 2024.07.24 09:25
 read: false
 current: false
 page: 0
 pages: 0
 rate: +++
-
-author:   Michael T. Nygard 
+authors:   
+    - Michael T. Nygard 
 published: 2018.02.30
 ISBN:     9781680502398
 tags: [book]

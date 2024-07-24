@@ -3,9 +3,10 @@ aliases:
 created: 2023.07.28 08:32
 read: false
 rate: ++
-author: Roy Thomas Fielding
+authors: 
+    - Roy Thomas Fielding
 pub_date: 2000.01.01
-updated: 2024.07.21 09:29
+updated: 2024.07.24 09:32
 tags:
   - article
   - system-design

@@ -1,13 +1,15 @@
 ---
 aliases: 
 created: 2023.11.03 06:06
-updated: 2024.07.20 07:46
+updated: 2024.07.24 09:29
 read: false
 current: false
 page: 111
 pages: 316
 rate: +
-author: Ronnie Mitra, Irakli Nadareishvili
+authors: 
+    - Ronnie Mitra
+    - Irakli Nadareishvili
 published: 2020.12.29
 ISBN: "1492075450"
 tags: [book]

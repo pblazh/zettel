@@ -1,14 +1,14 @@
 ---
 aliases: 
 created: 2023.08.25 08:54
-updated: 2024.07.20 07:52
+updated: 2024.07.24 09:24
 read: false
 current: false
 page: 0
 pages: 0
 rate: +
-
-author:   David West
+authors:   
+    - David West
 published: 2004.04.01
 ISBN:     0735619654
 tags: [book]

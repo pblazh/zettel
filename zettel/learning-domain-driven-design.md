@@ -1,13 +1,14 @@
 ---
 aliases: 
 created: 2023.11.11 11:01
-updated: 2024.07.20 07:46
+updated: 2024.07.24 09:23
 read: false
 current: false
 page: 0
 pages: 337
 rate: ++++
-author: Vlad Khononov
+authors: 
+    - Vlad Khononov
 published: 2021.11.16
 ISBN: "1098100131"
 tags: [book]

@@ -1,16 +1,18 @@
 ---
 aliases: 
 created: 2024.06.24 01:12
-updated: 2024.07.20 07:49
+updated: 2024.07.24 09:18
 read: false
 current: false
 page: 0
 pages: 416
 rate: +
-author: Charles Duhigg
+authors: 
+    - Charles Duhigg
 published: 2014.01.07
 ISBN: 081298160X
-tags: [book]
+tags:
+  - book
 ---
 
 # The Power of Habit. Why We Do What We Do, and How to Change

@@ -44,4 +44,4 @@ tags:
 ## Key Questions & Decisions
 
 > [!INFO] See
-> [[Projects]]
+> [Projects](projects.md)

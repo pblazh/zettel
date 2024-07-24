@@ -3,10 +3,10 @@ aliases:
 created: 2023.07.28 08:32
 read: false
 rate: +
-
-author:   Michael J. Fischer
+authors:   
+    - Michael J. Fischer
 pub_date: 1985.04.02
-updated: 2024.07.22 12:37
+updated: 2024.07.24 09:35
 tags: [article, CS]
 ---
 

@@ -1,13 +1,14 @@
 ---
 aliases: 
 created: 2024.06.24 01:14
-updated: 2024.07.20 07:48
+updated: 2024.07.24 09:26
 read: false
 current: false
 page: 0
 pages: 400
 rate: +
-author: Charles Duhigg
+authors: 
+    - Charles Duhigg
 published: 2017.03.07
 ISBN: "0812983599"
 tags: [book]

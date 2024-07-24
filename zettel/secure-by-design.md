@@ -1,13 +1,16 @@
 ---
 aliases: 
 created: 2023.11.11 11:01
-updated: 2024.07.23 08:09
+updated: 2024.07.24 09:25
 read: false
 current: true
 page: 80
 pages: 410
 rate: +++++
-author: Daniel Deogun, Dan Bergh Johnsson, Daniel Sawano
+authors: 
+    - Daniel Deogun
+    - Dan Bergh Johnsson
+    - Daniel Sawano
 published: 2019.09.09
 ISBN: "617294357"
 tags:

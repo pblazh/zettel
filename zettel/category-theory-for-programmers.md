@@ -3,11 +3,11 @@ aliases:
 created: 2023.07.28 08:32
 read: false
 rate: +
-
-author:   Bartosz Milewski
+authors:   
+    - Bartosz Milewski
 ISBN:     Unknown
 published: 2014.10.28
-updated: 2024.07.20 07:43
+updated: 2024.07.24 09:21
 tags: [book, CS]
 ---
 

@@ -6,11 +6,14 @@ current: false
 page: 17
 pages: 771
 rate: +
-
-author: Neal Ford, Mark Richards,  Pramod Sadalage, Zhamak Dehghani 
+authors: 
+    - Neal Ford
+    - Mark Richards
+    - Pramod Sadalage
+    - Zhamak Dehghani 
 published: 2021.11.30
 ISBN: 1492086894
-updated: 2024.07.20 07:49
+updated: 2024.07.24 09:26
 tags: [book]
 ---
 

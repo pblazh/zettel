@@ -3,11 +3,13 @@ aliases:
 created: 2023.07.28 08:32
 read: false
 rate: +
-
-author:   Jeffrey Dean, Sanjay Ghemawat
+authors:
+  - Jeffrey Dean
+  - Sanjay Ghemawat
 pub_date: 2004.01.01
-updated: 2024.07.22 12:47
-tags: [article]
+updated: 2024.07.24 09:35
+tags:
+  - article
 ---
 
 # Map Reduce: Simplified Data Processing on Large Clusters

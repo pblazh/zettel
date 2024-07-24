@@ -3,10 +3,12 @@ aliases:
 created: 2023.07.28 08:32
 read: true
 rate: +
-author: Lydia Hallie, Addy Osmani
+authors: 
+    - Lydia Hallie 
+    - Addy Osmani
 ISBN: Unknown
 pub_date: 2021.01.01
-updated: 2024.07.20 07:51
+updated: 2024.07.24 09:24
 tags:
   - book
   - CS

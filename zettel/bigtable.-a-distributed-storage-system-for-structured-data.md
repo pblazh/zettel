@@ -3,10 +3,10 @@ aliases:
 created: 2023.07.28 08:32
 read: false
 rate: +
-
-author:   Google.inc
+authors:   
+    - Google.inc
 pub_date: 2006.01.01
-updated: 2024.07.21 09:31
+updated: 2024.07.24 09:32
 tags: [article]
 ---
 

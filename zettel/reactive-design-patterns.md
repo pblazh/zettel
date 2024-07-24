@@ -3,11 +3,11 @@ aliases:
 created: 2023.07.28 08:32
 read: false
 rate: ++
-
-author:   Jamie Allen
+authors:   
+    - Jamie Allen
 published: 2017.02.21
 ISBN:     978-1617291807
-updated: 2024.07.20 07:47
+updated: 2024.07.24 09:24
 tags: [book, CS]
 ---
 

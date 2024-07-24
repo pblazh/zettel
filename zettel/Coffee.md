@@ -3,11 +3,13 @@ aliases:
 created: 2023.07.28 08:32
 read: true
 rate: +
-
-author:   Jim Weirich
+authors: 
+    - Jim Weirich
 pub_date: 1999.12.28
-updated: 2024.07.21 09:35
-tags: [article, CS]
+updated: 2024.07.24 09:33
+tags:
+  - article
+  - CS
 ---
 
 # Coffee
