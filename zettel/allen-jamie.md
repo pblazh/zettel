@@ -1,12 +1,14 @@
 ---
 created: 2024.07.05 08:32
-updated: 2024.07.24 09:19
+updated: 2024.07.24 11:35
 aliases:
   - Jamie Allen
-tags: [author]
+  - Allen Jamie
+tags:
+  - author
 ---
 
-# Allen Jamie
+# Jamie Allen
 
 ## Books
 

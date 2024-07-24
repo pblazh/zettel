@@ -1,12 +1,22 @@
 ---
 created: 2024.07.05 09:23
-updated: 2024.07.19 09:24
+updated: 2024.07.24 11:25
 aliases:
   - Ted Neward
-tags: [author]
+  - Neward Ted
+tags:
+  - author
 ---
 
-# Neward Ted
+# Ted Neward
+
+## Books
+
+```dataview
+LIST FROM #book or #article 
+WHERE any(this.aliases, (a) => econtains(authors, a))
+```
+
 
 > [!INFO] See
 > [Authors](authors.md)

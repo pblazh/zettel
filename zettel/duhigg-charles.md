@@ -1,18 +1,20 @@
 ---
 created: 2024.07.05 08:37
-updated: 2024.07.24 09:06
+updated: 2024.07.24 11:33
 aliases:
   - Charles Duhigg
-tags: [author]
+  - Duhigg Charles
+tags:
+  - author
 ---
 
-# Duhigg Charles
+# Charles Duhigg
 
 ## Books
 
 ```dataview
 LIST FROM #book or #article 
-WHERE author = this.aliases[0]
+WHERE any(this.aliases, (a) => econtains(authors, a))
 ```
 
 > [!INFO] See

@@ -1,12 +1,21 @@
 ---
 created: 2024.07.05 09:16
-updated: 2024.07.17 07:37
+updated: 2024.07.24 11:32
 aliases:
   - Roy Thomas Fielding
-tags: [author]
+  - Fielding Roy Thomas
+tags:
+  - author
 ---
 
-# Fielding Roy Thomas
+# Roy Thomas Fielding
+
+## Books
+
+```dataview
+LIST FROM #book or #article 
+WHERE author = this.aliases[0]
+```
 
 > [!INFO] See
 > [Authors](authors.md)

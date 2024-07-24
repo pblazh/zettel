@@ -1,18 +1,20 @@
 ---
 created: 2024.07.05 08:26
-updated: 2024.07.24 09:16
+updated: 2024.07.24 11:35
 aliases:
   - Aditya Bhargava
-tags: [author]
+  - Bhargava Aditya
+tags:
+  - author
 ---
 
-# Bhargava Aditya
+# Aditya Bhargava
 
 ## Books
 
 ```dataview
 LIST FROM #book or #article 
-WHERE any(this.aliases, (a) => econtains(author, a))
+WHERE any(this.aliases, (a) => econtains(authors, a))
 ```
 
 > [!INFO] See

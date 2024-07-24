@@ -3,7 +3,9 @@ created: 2023.07.28 08:32
 updated: 2024.07.24 09:16
 aliases:
   - Udi Dahan
-tags: [author]
+  - Dahan Udi
+tags:
+  - author
 ---
 
 # Udi Dahan

@@ -1,19 +1,22 @@
 ---
 created: 2024.07.05 09:15
-updated: 2024.07.19 09:22
+updated: 2024.07.24 11:19
 aliases:
   - Jim Weirich
-tags: [author]
+  - Weirich Jim
+tags:
+  - author
 ---
 
-# Weirich Jim
+# Jim Weirich
 
 ## Books
 
 ```dataview
-LIST FROM #book
-WHERE author = this.aliases[0]
+LIST FROM #book or #article 
+WHERE any(this.aliases, (a) => econtains(authors, a))
 ```
+
 
 > [!INFO] See
 > [Authors](authors.md)

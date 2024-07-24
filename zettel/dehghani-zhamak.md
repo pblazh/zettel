@@ -1,19 +1,22 @@
 ---
 created: 2024.07.05 08:40
-updated: 2024.07.24 09:04
+updated: 2024.07.24 11:34
 aliases:
   - Zhamak Dehghani
-tags: [author]
+  - Dehghani Zhamak
+tags:
+  - author
 ---
 
-# Dehghani Zhamak
+# Zhamak Dehghani
 
 ## Books
 
 ```dataview
 LIST FROM #book or #article 
-WHERE author = this.aliases[0]
+WHERE any(this.aliases, (a) => econtains(authors, a))
 ```
+
 
 > [!INFO] See
 > [Authors](authors.md)

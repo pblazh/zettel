@@ -1,18 +1,20 @@
 ---
 created: 2024.07.05 08:42
-updated: 2024.07.24 09:14
+updated: 2024.07.24 11:20
 aliases:
   - Julie Sussman
-tags: [author]
+  - Sussman Julie
+tags:
+  - author
 ---
 
-# Sussman Julie
+# Julie Sussman
 
 ## Books
 
 ```dataview
 LIST FROM #book or #article 
-WHERE any(this.aliases, (a) => econtains(author, a))
+WHERE any(this.aliases, (a) => econtains(authors, a))
 ```
 
 > [!INFO] See

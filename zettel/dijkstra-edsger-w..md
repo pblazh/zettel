@@ -1,20 +1,21 @@
 ---
 created: 2024.07.05 09:22
-updated: 2024.07.24 09:06
+updated: 2024.07.24 11:33
 aliases:
   - Edsger W. Dijkstra
   - Edsger Dijkstra
-tags: [author]
+  - Dijkstra Edsger
+tags:
+  - author
 ---
 
-# Dijkstra Edsger W
+# Edsger W. Dijkstra
 
 ## Books
 
 ```dataview
 LIST FROM #book or #article 
-WHERE author = this.aliases[0]
+WHERE any(this.aliases, (a) => econtains(authors, a))
 ```
-
 > [!INFO] See
 > [Authors](authors.md)

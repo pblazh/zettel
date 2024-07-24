@@ -1,13 +1,23 @@
 ---
 created: 2024.07.05 09:19
-updated: 2024.07.19 09:26
+updated: 2024.07.24 11:29
 aliases:
   - Brian W. Kernighan
   - Brian Kernighan
-tags: [author]
+  - Kernighan Brian
+tags:
+  - author
 ---
 
-# Kernighan Brian W
+# Brian W. Kernighan
+
+## Books
+
+```dataview
+LIST FROM #book or #article 
+WHERE any(this.aliases, (a) => econtains(authors, a))
+```
+
 
 > [!INFO] See
 > [Authors](authors.md)

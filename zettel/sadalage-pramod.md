@@ -1,12 +1,21 @@
 ---
 created: 2024.07.05 08:40
-updated: 2024.07.19 09:22
+updated: 2024.07.24 11:21
 aliases:
   - Pramod Sadalage
-tags: [author]
+  - Sadalage Pramod
+tags:
+  - author
 ---
 
-# Sadalage Pramod
+# Pramod Sadalage
+
+## Books
+
+```dataview
+LIST FROM #book or #article 
+WHERE any(this.aliases, (a) => econtains(authors, a))
+```
 
 > [!INFO] See
 > [Authors](authors.md)

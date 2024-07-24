@@ -1,12 +1,14 @@
 ---
 created: 2024.07.05 08:46
-updated: 2024.07.24 09:31
+updated: 2024.07.24 11:34
 aliases:
   - Mike Cohn
-tags: [author]
+  - Cohn Mike
+tags:
+  - author
 ---
 
-# Cohn Mike
+# Mike Cohn
 
 ## Books
 
@@ -16,8 +18,3 @@ WHERE any(this.aliases, (a) => econtains(authors, a))
 ```
 > [!INFO] See
 > [Authors](authors.md)
-
-```dataview
-LIST from #article  
-where author
-```

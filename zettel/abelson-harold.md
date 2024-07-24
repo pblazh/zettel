@@ -1,18 +1,20 @@
 ---
 created: 2024.07.05 08:42
-updated: 2024.07.24 09:14
+updated: 2024.07.24 11:36
 aliases:
   - Harold Abelson
-tags: [author]
+  - Abelson Harold
+tags:
+  - author
 ---
 
-# Abelson Harold
+# Harold Abelson
 
 ## Books
 
 ```dataview
 LIST FROM #book or #article 
-WHERE any(this.aliases, (a) => econtains(author, a))
+WHERE any(this.aliases, (a) => econtains(authors, a))
 ```
 
 > [!INFO] See

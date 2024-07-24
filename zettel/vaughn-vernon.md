@@ -1,9 +1,11 @@
 ---
 created: 2024.07.05 09:12
-updated: 2024.07.24 09:07
+updated: 2024.07.24 11:17
 aliases:
   - Vernon Vaughn
-tags: [author]
+  - Vaughn Vernon
+tags:
+  - author
 ---
 
 # Vaughn Vernon
@@ -12,8 +14,10 @@ tags: [author]
 
 ```dataview
 LIST FROM #book or #article 
-WHERE author = this.aliases[0]
+WHERE any(this.aliases, (a) => econtains(authors, a))
 ```
+
+
 
 > [!INFO] See
 > [Authors](authors.md)

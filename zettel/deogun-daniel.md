@@ -1,18 +1,20 @@
 ---
 created: 2024.07.05 08:36
-updated: 2024.07.24 09:05
+updated: 2024.07.24 11:33
 aliases:
   - Daniel Deogun
-tags: [author]
+  - Deogun Daniel
+tags:
+  - author
 ---
 
-# Deogun Daniel
+# Daniel Deogun
 
 ## Books
 
 ```dataview
 LIST FROM #book or #article 
-WHERE author = this.aliases[0]
+WHERE any(this.aliases, (a) => econtains(authors, a))
 ```
 
 > [!INFO] See

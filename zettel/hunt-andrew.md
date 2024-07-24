@@ -1,12 +1,22 @@
 ---
 created: 2024.07.05 08:45
-updated: 2024.07.17 07:37
+updated: 2024.07.24 11:29
 aliases:
   - Andrew Hunt
-tags: [author]
+  - Hunt Andrew
+tags:
+  - author
 ---
 
-# Hunt Andrew
+# Andrew Hunt
+
+## Books
+
+```dataview
+LIST FROM #book or #article 
+WHERE any(this.aliases, (a) => econtains(authors, a))
+```
+
 
 > [!INFO] See
 > [Authors](authors.md)

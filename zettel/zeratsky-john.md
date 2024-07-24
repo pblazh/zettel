@@ -1,19 +1,20 @@
 ---
 created: 2024.07.05 08:30
-updated: 2024.07.24 09:00
+updated: 2024.07.24 11:18
 aliases:
   - John Zeratsky
-tags: [author]
+  - Zeratsky John
+tags:
+  - author
 ---
 
-# Zeratsky John
+# John Zeratsky
 
 ## Books
 
 ```dataview
-LIST FROM #book
-WHERE author = this.aliases[0]
+LIST FROM #book or #article 
+WHERE any(this.aliases, (a) => econtains(authors, a))
 ```
-
 > [!INFO] See
 > [Authors](authors.md)

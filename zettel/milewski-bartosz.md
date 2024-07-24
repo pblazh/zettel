@@ -1,12 +1,22 @@
 ---
 created: 2024.07.05 08:24
-updated: 2024.07.19 09:24
+updated: 2024.07.24 11:26
 aliases:
   - Bartosz Milewski
-tags: [author]
+  - Milewski Bartosz
+tags:
+  - author
 ---
 
-# Milewski Bartosz
+# Bartosz Milewski
+
+## Books
+
+```dataview
+LIST FROM #book or #article 
+WHERE any(this.aliases, (a) => econtains(authors, a))
+```
+
 
 > [!INFO] See
 > [Authors](authors.md)

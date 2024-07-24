@@ -1,18 +1,20 @@
 ---
 created: 2024.07.05 08:44
-updated: 2024.07.24 09:05
+updated: 2024.07.24 11:33
 aliases:
   - Tom DeMarco
-tags: [author]
+  - DeMarco Tom
+tags:
+  - author
 ---
 
-# DeMarco Tom
+# Tom DeMarco
 
 ## Books
 
 ```dataview
 LIST FROM #book or #article 
-WHERE author = this.aliases[0]
+WHERE any(this.aliases, (a) => econtains(authors, a))
 ```
 
 > [!INFO] See

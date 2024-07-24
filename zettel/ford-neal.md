@@ -1,12 +1,14 @@
 ---
 created: 2024.07.05 08:26
-updated: 2024.07.24 09:37
+updated: 2024.07.24 11:32
 aliases:
   - Neal Ford
-tags: [author]
+  - Ford Neal
+tags:
+  - author
 ---
 
-# Ford Neal
+# Neal Ford
 
 ## Books
 

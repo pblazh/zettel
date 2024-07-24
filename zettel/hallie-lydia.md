@@ -1,12 +1,22 @@
 ---
 created: 2024.07.05 08:29
-updated: 2024.07.19 09:28
+updated: 2024.07.24 11:30
 aliases:
   - Lydia Hallie
-tags: [author]
+  - Hallie Lydia
+tags:
+  - author
 ---
 
-# Hallie Lydia
+# Lydia Hallie
+
+## Books
+
+```dataview
+LIST FROM #book or #article 
+WHERE any(this.aliases, (a) => econtains(authors, a))
+```
+
 
 > [!INFO] See
 > [Authors](authors.md)
