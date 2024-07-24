@@ -28,7 +28,7 @@ As soon as connection closed the client open it again.
 
 ## SSE
 
-[Glossary > SSE](Glossary#SSE)
+[Glossary > SSE](glossary.md#SSE)
 
 > [!INFO] See
 > [programming](programming.md)

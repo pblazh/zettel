@@ -14,6 +14,6 @@ Kanban is a [agile](agile.md) management approach based on [lean-manufacturing](
 
 However it has few disadvantages
 
-[Requires stable process](../Omnivore/What%20Is%20the%20Kanban%20System-#disadvantages)
+[Requires stable process](../omnivore/What%20Is%20the%20Kanban%20System-.md#disadvantages)
 
 > [!INFO] See

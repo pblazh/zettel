@@ -1,12 +1,12 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 09:51
+updated: 2024.07.24 09:31
 tags:
   - note
   - job-interview
   - javascript
-review: 3 days
+review: 3 weeks
 ---
 
 # What are async generators and iterators, how do they work, and what are their use cases?

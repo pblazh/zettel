@@ -12,7 +12,7 @@ tags:
  - `script-src: 'unsafe-inline'` directive allows execute inline scripts on the page
 
 > [!ALERT] Important
-> [It is only ok to use `unsafe-inline` when it is combined with the strict-dynamic csp directive](../Omnivore/unsafe-inline)
+> [It is only ok to use `unsafe-inline` when it is combined with the strict-dynamic csp directive](../omnivore/unsafe-inline.md)
 
 > [!INFO] See
 [ CSP directive `strict-dynamic`](./strict-dynamic-csp-directive.md)

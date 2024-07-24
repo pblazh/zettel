@@ -18,4 +18,4 @@ The main property of an Aggregate is a [transactional-transparency](transactiona
 > - It has to be as small as possible.
 > - Reference other Aggregates only by id.
 > - An only ==one== aggregate could be committed in one transaction.
-> - Update other Aggregates using [Eventual consistency](Eventual%20consistency.md)
+> - Update other Aggregates using [eventual-consistency](eventual-consistency.md)

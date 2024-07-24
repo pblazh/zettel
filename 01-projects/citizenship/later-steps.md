@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.01 01:08
-updated: 2024.07.17 07:37
+updated: 2024.07.24 09:55
 tags: [note, citizenship]
 ---
 

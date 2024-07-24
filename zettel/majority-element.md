@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.08.25 08:54
-updated: 2024.07.22 12:46
+updated: 2024.07.24 10:10
 progress: DONE
 tags: [coding-task]
 ---
@@ -29,7 +29,7 @@ assert majority([1, 2, 3, 2, 2, 1, 2]) == 2
 print('Done')
 ```
 
-Time complexity is `$ O(n * log n) $` because of sorting and space complexity depends on the sorting [algorithm](algorithm.md)
+Time complexity is $O(n * log n)$ because of sorting and space complexity depends on the sorting [algorithm](algorithm.md)
 
 ### Smart
 
@@ -58,7 +58,7 @@ assert majority([1, 2, 3, 2, 2, 1, 2]) == 2
 print('Done')
 ```
 
-Time complexity is `$ O(n) $` and space complexity is `$ O(1) $`
+Time complexity is $O(n)$ and space complexity is $O(1)$
 
 ### Bit manipulation solution
 

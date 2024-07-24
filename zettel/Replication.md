@@ -24,7 +24,7 @@ To create a replica you:
 
 ### [Consistency](Consistency)
 
-- [Eventual consistency](Eventual%20consistency.md)
+- [eventual-consistency](eventual-consistency.md)
 - [read-after-write-consistency](read-after-write-consistency.md)
 - [causal-consistency](causal-consistency.md)
 

@@ -9,7 +9,7 @@ tags: [note, system-design, database]
 
 Guaranties that if you wrote your data successfully you could read it which is not always a case in [snowflake-architecture](snowflake-architecture.md) when [async-replication](async-replication.md) is used.
 
-Here *Read data 1* is unsuccessful as it happens before data was synchronised with a replica. So system has an [Eventual consistency](Eventual%20consistency.md) but not [read-after-write-consistency](read-after-write-consistency.md)
+Here *Read data 1* is unsuccessful as it happens before data was synchronised with a replica. So system has an [eventual-consistency](eventual-consistency.md) but not [read-after-write-consistency](read-after-write-consistency.md)
 
 ```mermaid
 sequenceDiagram

@@ -18,7 +18,7 @@ Time stamp doesn't really work because of [concurrent-write](concurrent-write.md
 
 ## Leaderless background repair
 
-There is a background process which [eventually](Eventual%20consistency.md) repairs data skew
+There is a background process which [eventually](eventual-consistency.md) repairs data skew
 
 ## R/W quorum
 

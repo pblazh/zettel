@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.08.25 08:54
-updated: 2024.07.22 12:30
+updated: 2024.07.24 10:09
 progress: DONE
 tags: [coding-task]
 ---
@@ -12,7 +12,7 @@ Given an array of integers between 1 and n, inclusive, where n is the length of 
 
 ## Solution
 
-Brute force solution is `$ O(n ^ 2) $` of time and `$ O(1) $` of space.
+Brute force solution is $O(n ^ 2)$ of time and $O(1)$ of space.
 
 ```python
 def first_duplicate(array):
@@ -28,7 +28,7 @@ assert first_duplicate([2, 1, 5, 2, 3, 3, 4]) == 2
 print('Done')
 ```
 
-Smarter solution is `$ O(n) $` of time and `$ O(n) $` of space unless you're fine with mutating an input array.
+Smarter solution is $O(n)$ of time and $O(n)$ of space unless you're fine with mutating an input array.
 
 As it is stated that values small and we know what is the biggest one we could use an array to store found values. You could also use map, but here is the question which is faster in real life a *map* or a *brute force*.
 

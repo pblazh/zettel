@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.08.25 08:54
-updated: 2024.07.21 09:31
+updated: 2024.07.24 10:09
 tags: [note, CS, coding-interview]
 ---
 
@@ -32,7 +32,7 @@ def some(a: list[int]) -> void:
 			print(e + k)
 ```
 
-The inner loop has a complexity of ==O(n)== and it is performed for an each iteration of an outer loop which is ==n== times. So the Big O is `$ O(n * n) $` which is `$ O(n ^ 2) $`
+The inner loop has a complexity of ==O(n)== and it is performed for an each iteration of an outer loop which is ==n== times. So the Big O is $O(n * n)$ which is $O(n ^ 2)$
 
 ```python
 def some(a: list[int], b: list[int]) -> void:
@@ -41,7 +41,7 @@ def some(a: list[int], b: list[int]) -> void:
 			print(e + k)
 ```
 
-Here arrays are different so it is `$ O( n * m ) $`
+Here arrays are different so it is $O( n * m )$
 
 ## Trees
 
@@ -65,25 +65,25 @@ flowchart TB
 	C-->G((0))
 ```
 
-The big O for a [tree](tree.md) is usually is `$ O(branches ^ n) $`
+The big O for a [tree](tree.md) is usually is $O(branches ^ n)$
 
-So for this it is equal `$ O(2 ^ n) $`
+So for this it is equal $O(2 ^ n)$
 
 ## Amortized time
 
 **What is big O for insertion into an ArrayList?**
 
-- One insertion is `$ O(1) $`
-- After N insertions where is a resize which is `$ O(N) $`
-The total is `$ O(1) $` because you can see it as on insertion is `$ O(1) $` of insertion itself + `$ O(1) $` of a future resize, so total is `$ O(1 + 1) $` which = `$ O(1) $`
+- One insertion is $O(1)$
+- After N insertions where is a resize which is $O(N)$
+The total is $O(1)$ because you can see it as on insertion is $O(1)$ of insertion itself + $O(1)$ of a future resize, so total is $O(1 + 1)$ which = $O(1)$
 
 ## Memoization
 
-It usually transforms `$ O(n^m) $` into `$ O(n) $`
+It usually transforms $O(n^m)$ into $O(n)$
 
 ## Sorting
 
-It could be done at best at `$ O(n * log n) $`
+It could be done at best at $O(n * log n)$
 
 > [!INFO] See:
 > [Best Case Runtime](Best%20Case%20Runtime)

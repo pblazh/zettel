@@ -52,7 +52,7 @@ print('Done')
 
 Find a sum of missing numbers which is a sum of full list - sum of given list. Now you know that you need two numbers, one of them is smaller then the half of expected sum and other is bigger.
 
-When a middle is found, repeat the first step but consider only numbers which are `$ <= $` middle.
+When a middle is found, repeat the first step but consider only numbers which are $<=$ middle.
 
 ```python
 def missing_numbers(nums):

@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.01 01:21
-updated: 2024.07.18 07:15
+updated: 2024.07.24 09:55
 tags: [note]
 ---
 
@@ -11,7 +11,7 @@ Cudzoziemca przebywającego nieprzerwanie na terytorium Rzeczypospolitej Polskie
 
 - [ ] [list-of-documents](list-of-documents.md)
 - [ ] Appointment
-- [Later steps](Later%20steps.md)
+- [later-steps](later-steps.md)
 
 > [!INFO] See
 > <https://www.malopolska.uw.gov.pl/default.aspx?page=uznanie_za_obywatela_polskiego>

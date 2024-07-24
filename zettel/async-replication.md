@@ -13,7 +13,7 @@ Approach when [leader-based-replication](leader-based-replication.md) a leader [
 
 In contrast the [Sync replication](async-replication.md) means that updated data is sent immediately to replicas.
 
-What to chose what type of consistency required [eventual](Eventual%20consistency.md) or [Strict consistency](Strict%20consistency). See [cap-theorem](cap-theorem.md).
+What to chose what type of consistency required [eventual](eventual-consistency.md) or [Strict consistency](Strict%20consistency). See [cap-theorem](cap-theorem.md).
 
 > [!INFO] See
 > [database](database.md)

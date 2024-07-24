@@ -1,13 +1,13 @@
 ---
 aliases: 
 created: 2023.07.28 08:32
-updated: 2024.07.17 07:37
+updated: 2024.07.24 09:51
 tags: [note, thinking, logical-fallacy]
 ---
 
-# Appeal to emotion
+# Appeal to nature
 
-When appeal to emotion instead of proving you statement with facts.
+To say that something is good just because it is natural.
 
 > [!INFO] See
 > [logical-fallacy](logical-fallacy.md)

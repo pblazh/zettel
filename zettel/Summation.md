@@ -13,7 +13,7 @@ sum _(n=1) ^9 A n = A1 + A2 + ... + A9
 
 ## Where
 
-- **`$ sum $`** - Summation or running sum
+- **$sum$** - Summation or running sum
 - **A1 + A2 + … + A9** - summand
 - **An** - running index
 - **1** - lower limit

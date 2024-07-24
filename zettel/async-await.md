@@ -1,12 +1,12 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.17 09:02
+updated: 2024.07.24 09:30
 tags:
   - note
   - job-interview
   - javascript
-review: 4 days
+review: 1month
 ---
 
 # How are async contracts (callbacks, events, async/await, promises) related, and is it possible to eliminate older ones?
