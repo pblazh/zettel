@@ -3,7 +3,7 @@ id: Home
 aliases: 
 tags: 
 created: 2023.10.27 02:01
-updated: 2024.07.24 07:56
+updated: 2024.07.25 09:41
 ---
 
 # Home
@@ -36,7 +36,7 @@ LIMIT 15
 
 ```dataview
 LIST
-FROM "Omnivore"
+FROM "omnivore"
 WHERE !reviewed
 SORT updated DESC, file.mtime DESC
 LIMIT 3
@@ -86,7 +86,7 @@ LIMIT 1
 ```dataview
 TASK
 WHERE !completed
-AND file.name = "Articles inbox"
+AND file.name = "articles-inbox"
 LIMIT 1
 ```
 
@@ -104,7 +104,7 @@ SORT progress DESC, updated DESC, file.mtime DESC
 ```dataview
 TASK
 WHERE !completed
-AND file.name = "Watching coding interview"
+AND file.name = "watching-coding-interview"
 LIMIT 1
 ```
 
@@ -113,7 +113,7 @@ LIMIT 1
 ```dataview
 TASK
 WHERE !completed
-AND file.name = "Watching lectures"
+AND file.name = "watching-lectures"
 LIMIT 1
 ```
 
@@ -142,7 +142,7 @@ LIMIT 3
 ```dataview
 TASK
 WHERE !completed
-AND file.name = "Movies inbox"
+AND file.name = "movies-inbox"
 LIMIT 3
 ```
 
@@ -151,7 +151,7 @@ LIMIT 3
 ```dataview
 TASK
 WHERE !completed
-AND file.name = "Courses"
+AND file.name = "courses"
 LIMIT 3
 ```
 
