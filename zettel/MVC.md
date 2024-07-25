@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.07.28 08:32
-updated: 2024.07.22 12:49
+updated: 2024.07.25 08:13
 tags: [note, system-design, pattern]
 ---
 
@@ -9,7 +9,26 @@ tags: [note, system-design, pattern]
 
 A family of software design approaches
 
-## MVC
+## Original
+
+> [Original MVC paper](../files/1979-12-MVC.pdf)
+
+View acts as a filter for the model and very similar to ViewModel
+
+```mermaid
+flowchart LR
+
+View_1 <---> Model_1
+View_2 <---> Model_1
+View_3 <---> Model_2
+
+Controller --update--> View_1
+Controller --update--> View_2
+Controller --update--> View_3
+Model
+```
+
+## [Martin Fowler](fowler-martin.md) MVC
 
 > Model, View, Controller
 
@@ -17,8 +36,12 @@ A family of software design approaches
 flowchart LR
 
 View --notify--> Controller
-Controller --update--> Model
-Model --get data--> View
+
+Controller --update--> Model_1
+Model_1 --notify--> View
+
+Controller --update--> Model_2
+Model_2 --notify--> View
 ```
 
 ## MVP
@@ -84,4 +107,5 @@ Router --manage--> Presenter
 ```
 
 > [!INFO] See
-> [system-design](system-design.md)
+> [System design](system-design.md)
+> [Software patterns](software-patterns.md)

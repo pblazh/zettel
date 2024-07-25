@@ -2,7 +2,7 @@
 aliases:
   - Software patterns
 created: 2023.07.28 08:32
-updated: 2024.07.19 09:13
+updated: 2024.07.25 08:14
 tags:
   - note
   - programming
