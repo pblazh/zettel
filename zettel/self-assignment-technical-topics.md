@@ -357,7 +357,7 @@ tags: [note, job-interview]
   - [ ] [iterator-pattern](iterator-pattern.md)
   - [ ] [Mediator pattern](Mediator%20pattern)
   - [ ] [Memento pattern](Memento%20pattern)
-  - [ ] [Observer pattern](Observer%20pattern)
+  - [ ] [observer-pattern](observer-pattern.md)
   - [ ] [prototype-pattern](prototype-pattern.md)
   - [ ] [proxy-pattern](proxy-pattern.md)
   - [ ] [Reactor pattern](Reactor%20pattern)

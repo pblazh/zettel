@@ -2,7 +2,7 @@
 aliases:
   - Software patterns
 created: 2023.07.28 08:32
-updated: 2024.07.25 08:14
+updated: 2024.07.25 11:25
 tags:
   - note
   - programming
@@ -40,8 +40,8 @@ tags:
 - [State pattern](state-pattern.md)
 - [Strategy pattern](strategy-pattern.md)
 - [[chain-of-responsibility-pattern]]
-- Observer pattern AKA [Pub/Sub](pub-sub.md)
-- Observable pattern
+- [Observer pattern](observer-pattern.md) AKA [Pub/Sub](pub-sub.md)
+- [Observable pattern](observer-pattern.md)
 - Mediator pattern
 - Memento pattern
 - Visitor

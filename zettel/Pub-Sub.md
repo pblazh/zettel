@@ -1,9 +1,14 @@
 ---
 created: 2023.07.28 08:32
-updated: 2024.07.18 06:33
+updated: 2024.07.25 11:12
 aliases:
-  - Observer pattern
-tags: [note, CS, system-design, messaging, pattern]
+  - Pub/Sub
+tags:
+  - note
+  - CS
+  - system-design
+  - messaging
+  - pattern
 ---
 
 # Pub/Sub

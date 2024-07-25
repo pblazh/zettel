@@ -30,7 +30,7 @@ updated: 2024.07.24 05:18
 - [ ] Give examples of the flow of abstractions (typical for a node).
 - [ ] What is the easiest way to implement the Strategy pattern in JavaScript (and where to use it in a node)?
 - [ ] Give an example of a pattern `Adapter`from the node's built-in libraries (there are several).
-- [ ] What design pattern does `EventEmitter`?
+- [ ] [What design pattern does `EventEmitter`?](event-emitter-pattern.md)
 - [ ] [How are contracts EventEmitter and Readable?](eventemitter-vs-readable.md)
 - [ ] Why do we need the following fields `Error: error.cause, error.code, error.message, error.stack`?
 - [ ] What approaches to logging are there? Their differences, pros and cons.
