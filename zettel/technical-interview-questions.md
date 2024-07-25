@@ -6,7 +6,7 @@ tags:
   - job-interview
   - collection
 created: 2024.06.29 04:54
-updated: 2024.07.24 05:18
+updated: 2024.07.25 11:26
 ---
 
 # Technical Interview questions
@@ -24,13 +24,13 @@ updated: 2024.07.24 05:18
 - [ ] What can you do with `for await`the object `request: IncomingMessage`?
 - [ ] [What is `async hook`](Async%20hook)?
 - [ ] Provide best practices for error handling in asynchronous code.
-- [ ] How can vulnerabilities appear in node projects? Explain the choice of [xss](xss.md), Path traversal, SQL injection, [csrf](csrf.md)? How to protect yourself from them?
+- [ ] How can vulnerabilities appear in node projects? Explain the choice of [XSS](xss.md), Path traversal, [[SQL injection]], [CSRF](csrf.md)? How to protect yourself from them?
 - [ ] How is a race condition possible in asynchronous programming? And how to protect yourself from this?
 - [ ] Give several typical design patterns for Node (based on GoF and not only) with examples.
 - [ ] Give examples of the flow of abstractions (typical for a node).
 - [ ] What is the easiest way to implement the Strategy pattern in JavaScript (and where to use it in a node)?
 - [ ] Give an example of a pattern `Adapter`from the node's built-in libraries (there are several).
-- [ ] [What design pattern does `EventEmitter`?](event-emitter-pattern.md)
+- [x] [What design pattern does `EventEmitter`?](event-emitter-pattern.md)
 - [ ] [How are contracts EventEmitter and Readable?](eventemitter-vs-readable.md)
 - [ ] Why do we need the following fields `Error: error.cause, error.code, error.message, error.stack`?
 - [ ] What approaches to logging are there? Their differences, pros and cons.
@@ -98,7 +98,7 @@ updated: 2024.07.24 05:18
 - [ ] What are `process.hrtime` and `process.hrtime.bigint()`, and what is the difference?
 - [ ] Tell us about the following Node API: `const { performance } = require('node:perf_hooks');`
 - [ ] How can we ensure state isolation between different asynchronous requests in a single Node process?
-- [ ] [What is CLS (continuation local storage), and do we have a modern substitution for this async technique in Node?](continuation-local-storage.md)
+- [x] [What is CLS (continuation local storage), and do we have a modern substitution for this async technique in Node?](continuation-local-storage.md)
 - [ ] Which event loop phases are related to pending callbacks?
 - [ ] How can we associate some state (collection or data structure) with the chain of async calls?
 - [ ] How can we track the chain of async calls from external requests (originating from API call via HTTP, UDP, IPC, WebSocket)?
