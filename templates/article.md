@@ -1,9 +1,9 @@
 <%*
   let title = tp.file.title
-  let modTitle = title.split(' ').join('-').toLowerCase()
-  let aliases = tp.user.permute(tp.file.title.split(' '))
-  tp.frontmatter.aliases = [title].map(a => `"${a}"`).join(', ')
   
+  tp.frontmatter.aliases = [`"${title}"`]
+  
+  let modTitle = title.split(' ').map((w) => w.trim().replace(/[^A-z0-9-_]/,'')).filter(Boolean).join('-')
   await tp.file.rename(modTitle)
 _%>
 ---

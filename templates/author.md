@@ -1,6 +1,8 @@
 <%*
   let title = tp.file.title
-  let modTitle = title.split(' ').reverse().join('-').toLowerCase()
+  let fullName = title.split(' ').map((w) => w.trim().replace(/[^A-z0-9-_]/,'')).filter(Boolean)
+  let shortName = fullName.length === 1 ? fullName : [fullName[0], fullName[fullName.length - 1]] 
+  let modTitle = shortName.reverse().join('-').toLowerCase()
   tp.frontmatter.aliases = tp.user.author_aliases(tp.file.title).map((a) => `"${a}"`).join(', ')
   
   await tp.file.rename(modTitle)
