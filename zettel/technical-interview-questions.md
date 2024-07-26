@@ -6,7 +6,7 @@ tags:
   - job-interview
   - collection
 created: 2024.06.29 04:54
-updated: 2024.07.25 11:26
+updated: 2024.07.26 09:59
 ---
 
 # Technical Interview questions
@@ -30,9 +30,6 @@ updated: 2024.07.25 11:26
 - [ ] Give examples of the flow of abstractions (typical for a node).
 - [ ] What is the easiest way to implement the Strategy pattern in JavaScript (and where to use it in a node)?
 - [ ] Give an example of a pattern `Adapter`from the node's built-in libraries (there are several).
-- [x] [What design pattern does `EventEmitter`?](event-emitter-pattern.md)
-- [ ] [How are contracts EventEmitter and Readable?](eventemitter-vs-readable.md)
-- [ ] Why do we need the following fields `Error: error.cause, error.code, error.message, error.stack`?
 - [ ] What approaches to logging are there? Their differences, pros and cons.
 - [ ] Where to keep secrets? (api keys, tokens and database passwords)
 - [ ] How can you avoid blocking service from other users while processing a request from one of them?
@@ -53,6 +50,9 @@ updated: 2024.07.25 11:26
 - [ ] What is the current state of the native test runner in Node?
 - [ ] What are the ways to track asynchronous contexts and are they needed at all?
 - [ ] When and how should I update Node versions in projects?
+- [x] [What design pattern does `EventEmitter`?](event-emitter-pattern.md)
+- [x] [How are contracts EventEmitter and Readable related?](eventemitter-vs-readable.md)
+- [x] [Why do we need the following fields `Error: error.cause, error.code, error.message, error.stack`?](js-error.md)
 - [x] [Is it possible in Node to deliver an application as a single executable file, how and why?](node-app-executable.md)
 - [x] [What is  npm link ?](npm-link.md)
 - [x] [What is npm shrinkwrap file?](npm-shrinkwrap.md)
