@@ -1,18 +1,18 @@
 ---
 created: 2024.07.26 07:50
-updated: 2024.07.26 07:52
+updated: 2024.07.26 08:06
 read: false
 rate: +
 authors:
   - Melvin E. Conway
 pub_date: 0000.00.00
 aliases:
-  - Ho Do Committees Invent
+  - How Do Committees Invent
 tags:
   - article
 ---
 
-# Ho Do Committees Invent
+# How Do Committees Invent
 
 > Author: [Melvin E. Conway](conway-melvin.md)
 

@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.08.25 08:54
-updated: 2024.07.21 09:30
+updated: 2024.07.26 08:06
 tags:
   - note
   - collection
@@ -9,6 +9,7 @@ tags:
 
 # Articles to see
 
+- [ ] [How Do Committees Invent](how-do-committees-invent.md)
 - [ ] [the-vietnam-of-computer-science](the-vietnam-of-computer-science.md)
 - [ ] [statecharts.-a-visual-formalism-for-complex-systems](statecharts.-a-visual-formalism-for-complex-systems.md)
 - [ ] [Map Reduce](app://obsidian.md/zettel/Map%20Reduce.md)

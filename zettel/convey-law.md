@@ -17,4 +17,4 @@ Any organisation that designs a system (defined broadly) will produce a design w
 > [!INFO] See
 > [Management](management.md)
 > [Agile](agile.md)
-> [[ho-do-committees-invent]]
+> [[how-do-committees-invent]]
