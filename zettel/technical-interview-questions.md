@@ -6,7 +6,7 @@ tags:
   - job-interview
   - collection
 created: 2024.06.29 04:54
-updated: 2024.07.26 09:59
+updated: 2024.07.27 11:26
 ---
 
 # Technical Interview questions
@@ -93,7 +93,7 @@ updated: 2024.07.26 09:59
 - [ ] How can we avoid losing steps in the stack trace and improve debugging and understanding of control flow using async/await?
 - [ ] How can we write async code with sync generators? What are the advantages and disadvantages of this approach?
 - [ ] Provide examples of using `yield` in async programming. How to rewrite it in modern JavaScript?
-- [ ] Describe the differences between Web Workers, Shared Workers, and Worker Threads.
+- [ ] [Describe the differences between Web Workers, Shared Workers, and Worker Threads.](web-worker-vs-shared-worker-vs-worker-thread.md)
 - [ ] How can we measure I/O operations performance and resource usage?
 - [ ] What are `process.hrtime` and `process.hrtime.bigint()`, and what is the difference?
 - [ ] Tell us about the following Node API: `const { performance } = require('node:perf_hooks');`

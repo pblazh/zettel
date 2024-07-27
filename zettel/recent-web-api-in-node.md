@@ -1,11 +1,11 @@
 ---
 aliases: 
 created: 2024.07.18 11:28
-updated: 2024.07.21 08:19
+updated: 2024.07.27 11:22
 tags:
   - note
   - job-interview
-review: 1 day
+review: 1 month
 ---
 
 # What Web APIs have appeared in Node recently and what was the reason to pull them there?
