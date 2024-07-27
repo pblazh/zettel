@@ -1,5 +1,6 @@
 ---
-aliases: 
+aliases:
+  - TypeScript branded types
 created: 2023.10.09 11:50
 updated: 2024.07.27 11:16
 tags:

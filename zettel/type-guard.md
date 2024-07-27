@@ -3,7 +3,7 @@ aliases:
   - Type guard
   - TypeScript type guard
 created: 2023.08.25 08:54
-updated: 2024.07.27 11:16
+updated: 2024.07.27 11:17
 tags:
   - note
   - programming
@@ -33,3 +33,4 @@ if(isNumber(unknownValue)){
 > [Programming](programming.md)
 > [TypeScript](typescript.md)
 > [TypeScript assert](typescript-assert.md)
+> [TypeScript branded types](branded-types.md)
