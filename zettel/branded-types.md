@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.10.09 11:50
-updated: 2024.07.27 10:33
+updated: 2024.07.27 11:16
 tags:
   - note
   - programming
@@ -59,27 +59,48 @@ printAgeAndWeightImproved(weight, age)
 
 ```
 
-Match perfectly with type guards:
+Match perfectly with type guards and asserts:
 
 ```typeScript
 
 declare const __brand: unique symbol;
-type Email = string & { [__brand]: "Email" };
+export type Branded<T, B extends string> = T & { [__brand]: B }
+
+type Email = Branded<string, "Email">;
 
 const isEmail = (input: string): input is Email => input.includes("@");
+
+function assertEmail(input: string): asserts input is Email {
+  if (isEmail(input)) return;
+  throw new Error("Not an email");
+}
+
+const toEmail = (input: string): Email => {
+  if (isEmail(input)) return;
+  throw new Error("Not an email");
+};
 
 const sendEmail = (email: Email, text: string) => {
   console.log(`Send ${text} to ${email}`);
 };
 
-const email = "john@mail.com";
+const email: string = "john@mail.com";
 
 if (isEmail(email)) {
   sendEmail(email, "Hello");
 }
+
+sendEmail(toEmail(email), "Hello");
+
 // @ts-expect-error
+sendEmail(email, "Hello");
+
+assertEmail(email);
 sendEmail(email, "Hello");
 
 ```
 > [!INFO] See
-> [programming](programming.md)
+> [Programming](programming.md)
+> [TypeScript](typescript.md)
+> [TypeScript assert](typescript-assert.md)
+> [TypeScript type guard](type-guard.md)

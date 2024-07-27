@@ -1,8 +1,14 @@
 ---
-aliases: 
+aliases:
+  - Type guard
+  - TypeScript type guard
 created: 2023.08.25 08:54
-updated: 2024.07.23 11:19
-tags: [note, programming, typescript, snippet]
+updated: 2024.07.27 11:16
+tags:
+  - note
+  - programming
+  - typescript
+  - snippet
 ---
 
 # Type guard
@@ -24,5 +30,6 @@ if(isNumber(unknownValue)){
 ```
 
 > [!INFO] See
-> [programming](programming.md)
-> [assertion-function](assertion-function.md)
+> [Programming](programming.md)
+> [TypeScript](typescript.md)
+> [TypeScript assert](typescript-assert.md)
