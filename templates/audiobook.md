@@ -21,6 +21,7 @@ ASIN: Unknown
 aliases: [<% tp.frontmatter.aliases %>]
 tags:
   - book
+  - audiobook
 ---
 
 # <% tp.file.title %>
