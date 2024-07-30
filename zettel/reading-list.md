@@ -2,7 +2,7 @@
 aliases:
   - Reading list
 created: 2023.08.25 08:54
-updated: 2024.07.30 03:46
+updated: 2024.07.30 03:51
 tags:
   - collection
 ---
@@ -68,7 +68,7 @@ SORT rate DESC
 ## Books to Read
 
 ```dataview
-TABLE author as Author, rate
+TABLE authors as Authors, rate
 FROM #book and "zettel" 
 WHERE read = false 
   AND current != true 
