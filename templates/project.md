@@ -3,7 +3,7 @@
   
   tp.frontmatter.aliases = [`"${title}"`]
   
-  let modTitle = title.split(' ').map((w) => w.trim().replace(/[^A-z0-9-_]/,'')).filter(Boolean).join('-')
+  let modTitle = title.split(' ').map((w) => w.trim().replace(/[^A-z0-9-_]/,'')).filter(Boolean).join('-').toLowerCase()
   await tp.file.rename(modTitle)
 _%>
 ---
