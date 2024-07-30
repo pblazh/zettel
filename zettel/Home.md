@@ -3,7 +3,7 @@ id: Home
 aliases: 
 tags: 
 created: 2023.10.27 02:01
-updated: 2024.07.25 09:41
+updated: 2024.07.30 10:53
 ---
 
 # Home
@@ -29,7 +29,7 @@ FROM "zettel" or "01-projects" OR "02-areas"
 WHERE (review  AND (date(updated,"yyyy.MM.dd hh:mm") + review <= date(today))
 OR (review_at AND date(review_at,"yyyy.MM.dd") <= date(today)))
 SORT updated DESC, file.mtime DESC
-LIMIT 15
+LIMIT 5
 ```
 
 ## Omnivore

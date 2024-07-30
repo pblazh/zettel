@@ -6,7 +6,7 @@ tags:
   - job-interview
   - collection
 created: 2024.06.29 04:54
-updated: 2024.07.29 04:49
+updated: 2024.07.30 11:26
 ---
 
 # Technical Interview questions
@@ -30,27 +30,27 @@ updated: 2024.07.29 04:49
 - [ ] Give several typical design patterns for Node (based on GoF and not only) with examples.
 - [ ] Give examples of the flow of abstractions (typical for a node).
 - [ ] What is the easiest way to implement the Strategy pattern in JavaScript (and where to use it in a node)?
-- [ ] Give an example of a pattern `Adapter`from the node's built-in libraries (there are several).
 - [ ] What approaches to logging are there? Their differences, pros and cons.
-- [ ] Where to keep secrets? (api keys, tokens and database passwords)
 - [ ] How can you avoid blocking service from other users while processing a request from one of them?
 - [ ] What to do if processing a request led to the need to terminate the process (after all, it serves many requests in parallel)?
 - [ ] What programming styles and paradigms do you use in Node applications? Why?
-- [ ] How to limit endpoint throughput (number of requests per unit of time)?
 - [ ] What is the danger of mix-ins for application code? (with typical examples in Node)
 - [ ] How to implement an architectural boundary in Node applications?
 - [ ] How to reduce code snags in Node applications?
 - [ ] JSON serialisation and deserialisation can take a long time and block the stream, what should I do about it?
 - [ ] How can all connections from the connection pool to the database leak and how to prevent this?
 - [ ] How do you organise the data access layer?
-- [ ] [What Web APIs have appeared in the node recently and why are they being pulled there?](recent-web-api-in-node.md)
 - [ ] How to make business logic independent of the framework and the protocol through which requests come?
 - [ ] Why might we need queues inside the application and external MQ systems?
 - [ ] How can it be dangerous if a dependency patches global objects, classes and prototypes?
 - [ ] Why do we need WebSocket, why is using socket.io a bad option in 2023, and what should we buy for WebSocket?
 - [ ] What is the current state of the native test runner in Node?
 - [ ] What are the ways to track asynchronous contexts and are they needed at all?
-- [ ] When and how should I update Node versions in projects?
+- [x] [Give an example of a pattern `Adapter`from the node's built-in libraries (there are several).](adapter-in-nodejs.md)
+- [x] When and how should I update Node versions in projects?
+- [x] [What Web APIs have appeared in the node recently and why are they being pulled there?](recent-web-api-in-node.md)
+- [x] [Where to keep secrets? (api keys, tokens and database passwords)](secrets.md)
+- [x] [How to limit endpoint throughput (number of requests per unit of time)?](rate-limiter.md)
 - [x] [What design pattern does `EventEmitter`?](event-emitter-pattern.md)
 - [x] [How are contracts EventEmitter and Readable related?](eventemitter-vs-readable.md)
 - [x] [Why do we need the following fields `Error: error.cause, error.code, error.message, error.stack`?](js-error.md)

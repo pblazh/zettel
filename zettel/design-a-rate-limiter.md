@@ -1,8 +1,12 @@
 ---
 aliases: 
 created: 2023.07.28 08:32
-updated: 2024.07.22 12:26
-tags: [note, system-design, system-design-task]
+updated: 2024.07.30 11:14
+tags:
+  - note
+  - system-design
+  - system-design-task
+  - algorithm
 ---
 
 # Design a rate limiter
@@ -17,7 +21,7 @@ tags: [note, system-design, system-design-task]
 - On the server
 	- Coupled
 
-## [algorithm](algorithm.md)s
+## Algorithms
 
 - **Token bucket**
 >	To a bucket tokens are are added at some rate
@@ -45,3 +49,4 @@ tags: [note, system-design, system-design-task]
 > [!INFO] See
 > [rate-limiter-implementation](rate-limiter-implementation.md)
 > [system-design](system-design.md)
+> [Algorithms](algorithms.md)
