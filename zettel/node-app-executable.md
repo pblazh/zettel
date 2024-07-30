@@ -1,8 +1,8 @@
 ---
 aliases: 
 created: 2024.07.23 12:43
-updated: 2024.07.23 12:50
-review: 1 day
+updated: 2024.07.30 08:05
+review: 2 months
 tags:
   - note
   - job-interview

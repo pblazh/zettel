@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.11.11 11:01
-updated: 2024.07.23 11:18
+updated: 2024.07.29 10:38
 tags: [note, hint, vim]
 ---
 
@@ -178,6 +178,14 @@ g; jump back to last edited position.
 - **d**: Create a new directory in the current directory
 - **%**: Create a new file in the current directory
 
+## Tree-sitter
+
+- **:Inspect** - inspect symbol under the cursor
+
+## External command
+
+- **:r !cmd** - read output of the cmd and paste in place of cursor
+- **:w !cmd** - write current buffer into the cmd
 
 > [!INFO] See
 > [hints](hints.md)

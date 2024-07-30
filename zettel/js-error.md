@@ -1,7 +1,7 @@
 ---
 created: 2024.07.26 09:40
-updated: 2024.07.26 09:59
-review: 1 day
+updated: 2024.07.30 08:04
+review: 1 month
 aliases:
   - JavaScript error
 tags:

@@ -2,12 +2,13 @@
 aliases: 
 tags: 
 created: 2023.11.12 07:22
-updated: 2024.07.22 12:49
+updated: 2024.07.30 07:39
 ---
 
 # Watching list
 
 - [ ] [Oppenheimer](https://rezka.ag/films/drama/54016-oppengeymer-2023.html)
+- [ ] [The Name of the Rose](https://rezka.ag/films/thriller/6052-imya-rozy-1986.html)
 - [ ] Дом у озера
 - [ ] [Белый шум](https://rezka.ag/films/drama/51186-belyy-shum-2022.html)
 - [ ] [Часовой](https://rezka.ag/films/fiction/57193-chasovoy-2023.html)

@@ -1,7 +1,8 @@
 ---
 created: 2024.07.27 11:32
-updated: 2024.07.27 11:32
-aliases: ["shared-worker"]
+updated: 2024.07.29 10:29
+aliases:
+  - Shared worker
 tags:
   - note
 ---
@@ -19,4 +20,31 @@ tags:
 - **Sharing:** They can be accessed by multiple scripts and can maintain a shared state, which makes them suitable for tasks that require coordination between different parts of an application.
 - **Lifecycle:** Shared Workers exist as long as any script retains a reference to it. They can persist even if the creating script is closed, as long as there are other active connections.
 
+```javaScript
+// main.js
+const worker = new SharedWorker('worker.js');
+worker.port.start();
+
+worker.port.onmessage = (e) => {
+  console.log(e.data);
+};
+
+worker.port.postMessage([1, 2]);
+ 
+// worker.js
+onconnect = (e) => {
+  const port = e.ports[0];
+
+  port.addEventListener("message", (e) => {
+    const result = e.data[0] + e.data[1];
+    port.postMessage(result);
+  });
+
+  port.start(); 
+};
+
+```
+
 > [!INFO] See
+> [Programming](programming.md)
+> [Web worker](web-worker.md)

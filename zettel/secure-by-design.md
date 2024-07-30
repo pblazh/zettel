@@ -1,11 +1,12 @@
 ---
-aliases: 
+aliases:
+  - Secure By Design
 created: 2023.11.11 11:01
-updated: 2024.07.25 09:40
+updated: 2024.07.30 08:09
 read: false
 current: true
-page: 110
-pages: 410
+page: 146
+pages: 392
 rate: +++++
 authors:
   - Daniel Deogun

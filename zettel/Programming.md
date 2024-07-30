@@ -1,18 +1,12 @@
 ---
-aliases: 
+aliases:
+  - Programming
 created: 2023.11.12 08:15
-updated: 2024.07.22 10:29
-tags: [collection, programming]
----
----
-
-created: 2024.07.22 22:29
-
-updated: 2024.07.22 22:29
-
+updated: 2024.07.29 10:43
 tags:
-
-  - note
+  - collection
+  - programming
+---
 ---
 
 # Programming

@@ -6,7 +6,7 @@ tags:
   - job-interview
   - collection
 created: 2024.06.29 04:54
-updated: 2024.07.27 11:26
+updated: 2024.07.29 04:49
 ---
 
 # Technical Interview questions
@@ -23,6 +23,7 @@ updated: 2024.07.27 11:26
 - [?] [Why do you need to `return await` inside asynchronous functions instead of returning a promise?](return-await.md)
 - [ ] What can you do with `for await`the object `request: IncomingMessage`?
 - [ ] [What is `async hook`](Async%20hook)?
+- [ ] [What is Arrange Act Assert pattern?](arrange-act-assert.md)
 - [ ] Provide best practices for error handling in asynchronous code.
 - [ ] How can vulnerabilities appear in node projects? Explain the choice of [XSS](xss.md), Path traversal, [[SQL injection]], [CSRF](csrf.md)? How to protect yourself from them?
 - [ ] How is a race condition possible in asynchronous programming? And how to protect yourself from this?

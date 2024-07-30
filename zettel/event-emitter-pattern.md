@@ -1,7 +1,7 @@
 ---
 created: 2024.07.25 11:10
-updated: 2024.07.25 11:12
-review: 1 day
+updated: 2024.07.30 08:10
+review: 13 days
 aliases:
   - EventEmitter pattern
 tags:

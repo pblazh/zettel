@@ -1,7 +1,8 @@
 ---
-aliases: 
+aliases:
+  - CJS
 created: 2024.07.02 10:36
-updated: 2024.07.21 08:24
+updated: 2024.07.30 08:14
 tags:
   - note
   - job-interview
