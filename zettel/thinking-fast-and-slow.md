@@ -1,11 +1,30 @@
 ---
-aliases: 
-created: 2024.06.11 08:52
-updated: 2024.07.23 11:25
-tags: [note, self-improvement, thinking]
+created: 2024.07.17 07:04
+updated: 2024.07.30 03:45
+read: true
+current: false
+top: false
+page: 300
+pages: 483
+rate: +
+authors:
+  - Daniel Kahneman
+published: 2011.11.03
+ISBN: "0374275637"
+aliases:
+  - Thinking fast and slow
+tags:
+  - book
 ---
 
 # Thinking fast and slow
+
+> Author: [ Daniel Kahneman](kahneman-daniel.md)
+
+
+> [!ATTENTION] Mostly noncence
+
+# Notes
 
 Brain has to systems
 
@@ -28,3 +47,4 @@ For example forcing yourself to concentrate is voluntary act which involves 2nd 
 
 > [!INFO] See
 > [self-improvement](self-improvement.md)
+> [Reading list](reading-list.md)
