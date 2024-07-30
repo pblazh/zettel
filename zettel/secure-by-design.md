@@ -2,7 +2,7 @@
 aliases:
   - Secure By Design
 created: 2023.11.11 11:01
-updated: 2024.07.30 08:09
+updated: 2024.07.30 03:26
 read: false
 current: true
 page: 146
@@ -16,7 +16,7 @@ published: 2019.09.09
 ISBN: "617294357"
 tags:
   - book
-top: "true"
+top: true
 ---
 
 # Secure By Design

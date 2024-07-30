@@ -9,11 +9,11 @@ authors:
     - Julie Sussman
 published: 1996.09.01
 ISBN: 262510871
-updated: 2024.07.24 09:29
+updated: 2024.07.30 03:28
 tags:
   - book
   - CS
-top: "true"
+top: true
 ---
 
 # Structure and Interpretation of Computer Programs

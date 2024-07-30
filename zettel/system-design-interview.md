@@ -11,7 +11,7 @@ updated: 2024.07.24 09:26
 tags:
   - book
   - CS
-top: "true"
+top: true
 ---
 
 # System Design Interview – An insider's guide

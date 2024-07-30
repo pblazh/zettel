@@ -1,14 +1,19 @@
 ---
 aliases: 
 created: 2023.08.25 08:54
-updated: 2024.07.20 07:38
+updated: 2024.07.30 03:26
 tags: [collection]
 ---
 ---
+
 created: 2024.07.23 08:11
+
 updated: 2024.07.23 08:11
+
 review: 3 days
+
 tags:
+
   - note
   - job-interview
 ---
@@ -42,7 +47,7 @@ const chartData = {
         label: 'Books',
         data: [
             ...read.values.map(() => 100),
-            ...current.values.map(x => Math.round(x.page/x.pages*100)),
+            ...current.values.map(x => x.progress? parseInt(x.progress) :  Math.round(x.page/x.pages*100)),
             ...toRead.values.map(x => 0),
         ],
         borderWidth:0,
@@ -58,10 +63,21 @@ const chartData = {
 window.renderChart(chartData, this.container);
 ```
 
+## Current books
+
 ```dataview
 TABLE author as Author, page, pages 
 FROM #book and "zettel" 
 WHERE current = true 
+SORT rate DESC
+```
+
+## Top books
+
+```dataview
+TABLE author as Author, page, pages 
+FROM #book and "zettel" 
+WHERE top = true 
 SORT rate DESC
 ```
 
