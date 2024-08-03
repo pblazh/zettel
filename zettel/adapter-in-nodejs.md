@@ -1,8 +1,9 @@
 ---
 created: 2024.07.30 11:17
-updated: 2024.07.30 11:25
-review: 1 day
-aliases: ["adapter-in-nodejs"]
+updated: 2024.08.01 11:09
+review: 1 week
+aliases:
+  - adapter-in-nodejs
 tags:
   - note
   - job-interview

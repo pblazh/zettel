@@ -1,8 +1,9 @@
 ---
 created: 2024.07.30 10:54
-updated: 2024.07.30 11:04
-review: 1 day
-aliases: ["secrets"]
+updated: 2024.08.01 11:09
+review: 1 month
+aliases:
+  - secrets
 tags:
   - note
   - job-interview

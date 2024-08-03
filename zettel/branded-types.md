@@ -2,13 +2,13 @@
 aliases:
   - TypeScript branded types
 created: 2023.10.09 11:50
-updated: 2024.07.27 11:16
+updated: 2024.08.03 08:30
 tags:
   - note
   - programming
   - typescript
   - snippet
-review: 4 days
+review: 4 weeks
 ---
 
 # Branded types

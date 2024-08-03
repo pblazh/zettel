@@ -6,7 +6,7 @@ tags:
   - job-interview
   - collection
 created: 2024.06.29 04:54
-updated: 2024.07.30 11:26
+updated: 2024.08.01 11:11
 ---
 
 # Technical Interview questions
@@ -25,7 +25,7 @@ updated: 2024.07.30 11:26
 - [ ] [What is `async hook`](Async%20hook)?
 - [ ] [What is Arrange Act Assert pattern?](arrange-act-assert.md)
 - [ ] Provide best practices for error handling in asynchronous code.
-- [ ] How can vulnerabilities appear in node projects? Explain the choice of [XSS](xss.md), Path traversal, [[SQL injection]], [CSRF](csrf.md)? How to protect yourself from them?
+- [x] How can vulnerabilities appear in node projects? Explain the choice of [XSS](xss.md), Path traversal, [[SQL injection]], [CSRF](csrf.md)? How to protect yourself from them?
 - [ ] How is a race condition possible in asynchronous programming? And how to protect yourself from this?
 - [ ] Give several typical design patterns for Node (based on GoF and not only) with examples.
 - [ ] Give examples of the flow of abstractions (typical for a node).
@@ -44,7 +44,7 @@ updated: 2024.07.30 11:26
 - [ ] Why might we need queues inside the application and external MQ systems?
 - [ ] How can it be dangerous if a dependency patches global objects, classes and prototypes?
 - [ ] Why do we need WebSocket, why is using socket.io a bad option in 2023, and what should we buy for WebSocket?
-- [ ] What is the current state of the native test runner in Node?
+- [ ] [What is the current state of the native test runner in Node?](native-test-runner-in-node.md)
 - [ ] What are the ways to track asynchronous contexts and are they needed at all?
 - [x] [Give an example of a pattern `Adapter`from the node's built-in libraries (there are several).](adapter-in-nodejs.md)
 - [x] When and how should I update Node versions in projects?
@@ -104,7 +104,7 @@ updated: 2024.07.30 11:26
 - [ ] How can we associate some state (collection or data structure) with the chain of async calls?
 - [ ] How can we track the chain of async calls from external requests (originating from API call via HTTP, UDP, IPC, WebSocket)?
 - [ ] How can we ensure safe processing of competing requests to a resource?
-- [ ] Why do we need locks API, such as Web Locks?
+- [x] [Why do we need locks API, such as Web Locks?](web-locks.md)
 - [ ] How can we use parallel programming primitives (semaphore, mutex, critical section, etc.) in async programming?
 - [ ] Tell us about "Reactive programming" paradigm.
 - [ ] What is the difference between streams and signals approaches in reactive programming?

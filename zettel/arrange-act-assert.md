@@ -1,9 +1,9 @@
 ---
 created: 2024.07.29 04:49
-updated: 2024.07.29 04:51
-review: 1 day
+updated: 2024.07.31 11:14
+review: 2 weeks
 aliases:
-  - arrange-act-assert
+  - Arrange Act Assert
 tags:
   - note
   - job-interview
