@@ -1,7 +1,8 @@
 ---
-aliases: 
+aliases:
+  - Race condition
 created: 2024.07.04 09:21
-updated: 2024.07.24 08:08
+updated: 2024.08.06 02:13
 tags:
   - note
   - job-interview

@@ -1,7 +1,8 @@
 ---
-aliases: 
+aliases:
+  - Callback hell
 created: 2024.07.05 11:08
-updated: 2024.07.17 09:52
+updated: 2024.08.06 02:13
 tags:
   - note
   - job-interview

@@ -1,7 +1,7 @@
 ---
 created: 2024.08.01 11:11
 updated: 2024.08.01 05:28
-review: 1 day
+review: 2 day
 aliases:
   - Web Locks
 tags:

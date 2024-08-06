@@ -6,7 +6,7 @@ tags:
   - job-interview
   - collection
 created: 2024.06.29 04:54
-updated: 2024.08.01 11:11
+updated: 2024.08.06 02:16
 ---
 
 # Technical Interview questions
@@ -104,7 +104,6 @@ updated: 2024.08.01 11:11
 - [ ] How can we associate some state (collection or data structure) with the chain of async calls?
 - [ ] How can we track the chain of async calls from external requests (originating from API call via HTTP, UDP, IPC, WebSocket)?
 - [ ] How can we ensure safe processing of competing requests to a resource?
-- [x] [Why do we need locks API, such as Web Locks?](web-locks.md)
 - [ ] How can we use parallel programming primitives (semaphore, mutex, critical section, etc.) in async programming?
 - [ ] Tell us about "Reactive programming" paradigm.
 - [ ] What is the difference between streams and signals approaches in reactive programming?
@@ -144,13 +143,14 @@ updated: 2024.08.01 11:11
 - [ ] How can we use async functions with database connections and what are the use cases?
 - [ ] How can we separate async code from business logic and why might we want to do this?
 - [ ] What is the impact of async code on CPU-bound vs I/O-bound operations?
-- [ ] What are the security considerations in async programming?
 - [ ] How can we implement a priority queue for async tasks?
-- [ ] How can we use async functions with file system operations?
 - [ ] How can we ensure atomicity in async operations and what for?
 - [ ] What are the trade-offs between using `Promise` and `async/await`?
 - [ ] What is the difference between simple async programming and the RxJS approach?
-- [ ] What are async collections and how can they improve developer experience?
+- [x] [Why do we need locks API, such as Web Locks?](web-locks.md)
+- [x] [What are the security considerations in async programming?](async-security.md)
+- [x] How can we use async functions with file system operations?
+- [x] [What are async collections in Node and how can they improve developer experience?](async-collection.md)
 - [x] [What are the benefits of using `async/await` over callbacks?](asyncs-over-callbacks.md)
 - [x] [Which operations can't be rewritten from callbacks to `async/await` syntax (but are possible with `Promises`)?](calbacks-to-async.md)
 - [x] [Propose use cases for `AbortSignal.timeout()`. Which well-known APIs support it?](abort-signal-timeout.md)
