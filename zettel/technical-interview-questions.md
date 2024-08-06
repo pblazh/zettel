@@ -6,7 +6,7 @@ tags:
   - job-interview
   - collection
 created: 2024.06.29 04:54
-updated: 2024.08.06 02:16
+updated: 2024.08.06 02:41
 ---
 
 # Technical Interview questions
@@ -94,12 +94,10 @@ updated: 2024.08.06 02:16
 - [ ] How can we avoid losing steps in the stack trace and improve debugging and understanding of control flow using async/await?
 - [ ] How can we write async code with sync generators? What are the advantages and disadvantages of this approach?
 - [ ] Provide examples of using `yield` in async programming. How to rewrite it in modern JavaScript?
-- [ ] [Describe the differences between Web Workers, Shared Workers, and Worker Threads.](web-worker-vs-shared-worker-vs-worker-thread.md)
 - [ ] How can we measure I/O operations performance and resource usage?
 - [ ] What are `process.hrtime` and `process.hrtime.bigint()`, and what is the difference?
 - [ ] Tell us about the following Node API: `const { performance } = require('node:perf_hooks');`
 - [ ] How can we ensure state isolation between different asynchronous requests in a single Node process?
-- [x] [What is CLS (continuation local storage), and do we have a modern substitution for this async technique in Node?](continuation-local-storage.md)
 - [ ] Which event loop phases are related to pending callbacks?
 - [ ] How can we associate some state (collection or data structure) with the chain of async calls?
 - [ ] How can we track the chain of async calls from external requests (originating from API call via HTTP, UDP, IPC, WebSocket)?
@@ -119,8 +117,6 @@ updated: 2024.08.06 02:16
 - [ ] Why can't TypeScript describe async contracts in all aspects?
 - [ ] How can we prevent memory leaks in async code?
 - [ ] What are the best practices for managing concurrency in JavaScript?
-- [ ] How can we use async/await with `EventEmitter`?
-- [ ] What is the difference between `EventEmitter` and `EventTarget`?
 - [ ] What is the role of the `await` keyword in async functions?
 - [ ] What happens if we use `await` with non-promise values (or expressions)?
 - [ ] How can we add timeouts in async operations (including `await` syntax)?
@@ -147,6 +143,10 @@ updated: 2024.08.06 02:16
 - [ ] How can we ensure atomicity in async operations and what for?
 - [ ] What are the trade-offs between using `Promise` and `async/await`?
 - [ ] What is the difference between simple async programming and the RxJS approach?
+- [x] [Describe the differences between Web Workers, Shared Workers, and Worker Threads.](web-worker-vs-shared-worker-vs-worker-thread.md)
+- [x] [What is CLS (continuation local storage), and do we have a modern substitution for this async technique in Node?](continuation-local-storage.md)
+- [x] [How can we use async/await with `EventEmitter`?](async-await-with-event-emitter.md)
+- [x] [What is the difference between `EventEmitter` and `EventTarget`?](event-emitter-vs-event-target.md)
 - [x] [Why do we need locks API, such as Web Locks?](web-locks.md)
 - [x] [What are the security considerations in async programming?](async-security.md)
 - [x] How can we use async functions with file system operations?
