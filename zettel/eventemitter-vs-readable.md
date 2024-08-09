@@ -1,12 +1,12 @@
 ---
 aliases: 
 created: 2024.07.04 09:21
-updated: 2024.07.26 09:38
+updated: 2024.08.07 03:50
 tags:
   - note
   - job-interview
   - javascript
-review: 1 day
+review: 1 week
 ---
 
 # How are contracts EventEmitter and Readable related?

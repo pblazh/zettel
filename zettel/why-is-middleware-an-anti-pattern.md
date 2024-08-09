@@ -1,12 +1,12 @@
 ---
 aliases: 
 created: 2024.06.29 05:59
-updated: 2024.07.30 08:07
+updated: 2024.08.07 03:49
 tags:
   - note
   - job-interview
   - programming
-review: 1 week
+review: 3 weeks
 ---
 
 # Why is [middleware](middleware-pattern.md) an anti-pattern? And how to write without it?

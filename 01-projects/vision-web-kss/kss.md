@@ -10,4 +10,9 @@ review: 1 day
 # KSS
 
 - Should we split our proxy on two **prod proxy** and **demo proxy** to utilise **vision-api** and **demo-api**?
+- Share JWT token secret between Web-KYC-proxy Vision-WEB-token-storage
+- Automatic image quality testing (Android, IOs)
+- should we store secrets in the PG how to clean? or Redis how to survive?
+
+
 > [!INFO] See

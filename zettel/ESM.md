@@ -1,14 +1,14 @@
 ---
 aliases: 
 created: 2024.07.02 10:34
-updated: 2024.07.30 08:14
+updated: 2024.08.07 09:07
 tags:
   - note
   - job-interview
   - javascript
   - nodejs
   - programming
-review: 3 days
+review: 13 days
 ---
 
 # ESM
