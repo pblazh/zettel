@@ -15,4 +15,6 @@ review: 1 day
 - should we store secrets in the PG how to clean? or Redis how to survive?
 
 
+![vision-web-demo.excalidraw](../../excalidraw/vision-web-demo.excalidraw.md)
+
 > [!INFO] See
