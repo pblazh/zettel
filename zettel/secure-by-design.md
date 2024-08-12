@@ -2,10 +2,10 @@
 aliases:
   - Secure By Design
 created: 2023.11.11 11:01
-updated: 2024.08.06 01:58
+updated: 2024.08.12 08:23
 read: false
 current: true
-page: 275
+page: 359
 pages: 392
 rate: +++++
 authors:
