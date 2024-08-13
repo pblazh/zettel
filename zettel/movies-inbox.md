@@ -2,7 +2,7 @@
 aliases: 
 tags: 
 created: 2023.11.12 07:22
-updated: 2024.07.30 07:39
+updated: 2024.08.12 09:44
 ---
 
 # Watching list
@@ -11,6 +11,7 @@ updated: 2024.07.30 07:39
 - [ ] [The Name of the Rose](https://rezka.ag/films/thriller/6052-imya-rozy-1986.html)
 - [ ] Дом у озера
 - [ ] [Белый шум](https://rezka.ag/films/drama/51186-belyy-shum-2022.html)
+- [ ] Fried Green Tomatoes
 - [ ] [Часовой](https://rezka.ag/films/fiction/57193-chasovoy-2023.html)
 - [ ] [Невероятная история Острова роз](https://rezka.ag/films/drama/36204-neveroyatnaya-istoriya-ostrova-roz-2020.html)
 - [ ] [Лебединая песня](https://rezka.ag/films/fiction/44679-lebedinaya-pesnya-2021.html)
