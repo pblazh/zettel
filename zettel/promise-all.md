@@ -1,9 +1,12 @@
 ---
-aliases: 
+aliases:
+  - Promise.all
 created: 2024.01.12 12:11
-updated: 2024.07.22 10:29
+updated: 2024.08.16 10:20
 progress: DONE
-tags: [coding-task, javascript]
+tags:
+  - coding-task
+  - javascript
 ---
 ---
 
