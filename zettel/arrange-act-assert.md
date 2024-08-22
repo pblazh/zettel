@@ -1,7 +1,7 @@
 ---
 created: 2024.07.29 04:49
-updated: 2024.07.31 11:14
-review: 2 weeks
+updated: 2024.08.16 10:24
+review: 2 months
 aliases:
   - Arrange Act Assert
 tags:

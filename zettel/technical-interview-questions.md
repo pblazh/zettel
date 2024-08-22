@@ -6,7 +6,7 @@ tags:
   - job-interview
   - collection
 created: 2024.06.29 04:54
-updated: 2024.08.16 10:20
+updated: 2024.08.16 11:07
 ---
 
 # Technical Interview questions
@@ -30,7 +30,7 @@ updated: 2024.08.16 10:20
 - [ ] Give several typical design patterns for Node (based on GoF and not only) with examples.
 - [ ] Give examples of the flow of abstractions (typical for a node).
 - [ ] What is the easiest way to implement the Strategy pattern in JavaScript (and where to use it in a node)?
-- [ ] What approaches to logging are there? Their differences, pros and cons.
+- [ ] [What approaches to logging are there? What are their differences, pros and cons?](logging-strategies.md)
 - [ ] How can you avoid blocking service from other users while processing a request from one of them?
 - [ ] What to do if processing a request led to the need to terminate the process (after all, it serves many requests in parallel)?
 - [ ] What programming styles and paradigms do you use in Node applications? Why?

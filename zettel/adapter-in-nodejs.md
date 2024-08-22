@@ -1,7 +1,7 @@
 ---
 created: 2024.07.30 11:17
-updated: 2024.08.01 11:09
-review: 1 week
+updated: 2024.08.16 10:22
+review: 2 weeks
 aliases:
   - adapter-in-nodejs
 tags:

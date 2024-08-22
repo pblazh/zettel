@@ -1,7 +1,7 @@
 ---
 created: 2024.08.06 02:12
-updated: 2024.08.06 02:15
-review: 1 week
+updated: 2024.08.16 10:21
+review: 2 weeks
 aliases:
   - async-security
 tags:
