@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.11.11 11:01
-updated: 2024.07.29 10:38
+updated: 2024.09.01 10:36
 tags: [note, hint, vim]
 ---
 
@@ -186,6 +186,15 @@ g; jump back to last edited position.
 
 - **:r !cmd** - read output of the cmd and paste in place of cursor
 - **:w !cmd** - write current buffer into the cmd
+
+## Tips
+
+Enumerate lines
+
+- Insert 1 in the beginning of lines
+- go to the second line
+- block select 1s
+- press `g Ctrl<a>`
 
 > [!INFO] See
 > [hints](hints.md)
