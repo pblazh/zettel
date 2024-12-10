@@ -1,9 +1,9 @@
 ---
-id: Home
-aliases: 
+id: Homnne
+aliases2: 
 tags: 
 created: 2023.10.27 02:01
-updated: 2024.07.30 10:53
+x:
 ---
 
 # Home

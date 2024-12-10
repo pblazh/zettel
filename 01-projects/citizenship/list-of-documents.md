@@ -7,25 +7,25 @@ tags: [note, citizenship]
 
 # List of documents
 
-- [ ] wniosek [Formularz wniosku o uznanie za obywatela polskiego.pdf](Formularz%20wniosku%20o%20uznanie%20za%20obywatela%20polskiego.pdf)
-- [ ] uwierzytelniona kopia wszystkich zapisanych stron paszportu
-- [ ] uwierzytelniona kopia karty pobytu (oryginał do wglądu)
-- [ ] uwierzytelnioną kopię decyzji zezwalającej na pobyt w Polsce
+- [x] wniosek [Formularz wniosku o uznanie za obywatela polskiego.pdf](Formularz%20wniosku%20o%20uznanie%20za%20obywatela%20polskiego.pdf)
+- [x] uwierzytelniona kopia wszystkich zapisanych stron paszportu
+- [x] uwierzytelniona kopia karty pobytu (oryginał do wglądu)
+- [x] uwierzytelnioną kopię decyzji zezwalającej na pobyt w Polsce
 - [x] oryginały odpisów  wydane przez polski urząd stanu cywilnego:
 	- [x] aktu urodzenia
 	- [x] aktu małżeństwa
-- [ ] dokumenty potwierdzające informacje o źródłach utrzymania w Rzeczypospolitej Polskiej
-	- [ ] Umowa pracy
-	- [ ] PIT wraz z potwierdzeniem nadania do Urzędu Skarbowego
-- [ ] tytułu prawnego do zajmowania lokalu mieszkalnego np:
-	- [ ] wypis aktu notarialnego,
+- [x] dokumenty potwierdzające informacje o źródłach utrzymania w Rzeczypospolitej Polskiej
+	- [x] Umowa pracy
+	- [x] PIT wraz z potwierdzeniem nadania do Urzędu Skarbowego
+- [x] tytułu prawnego do zajmowania lokalu mieszkalnego np:
+	- [x] wypis aktu notarialnego,
 	- [ ] odpis księgi wieczystej
 - [ ] aktualna biometryczna fotografia osoby
-- [ ] urzędowe poświadczenie znajomości języka polskiego
+- [x] urzędowe poświadczenie znajomości języka polskiego
 - w przypadku pozostawania w związku małżeńskim -
-	- [ ] kopia dokumentu tożsamości małżonka.
+	- [x] kopia dokumentu tożsamości małżonka.
 	- [ ] pisemne oświadczenie twojego małżonka o wyrażeniu zgody na udostępnienie kopii ważnego dokumentu tożsamości małżonka na potrzeby postępowania w sprawie nadania tobie obywatelstwa polskiego;
-- [ ] analiza przerw w pobycie [analiza przerw w pobycie.pdf](analiza%20przerw%20w%20pobycie.pdf)
+- [x] analiza przerw w pobycie [analiza przerw w pobycie.pdf](analiza%20przerw%20w%20pobycie.pdf)
 
 
 **Dokumenty można składać osobiście:**

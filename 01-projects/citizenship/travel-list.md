@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2024.07.15 06:16
-updated: 2024.07.18 01:39
+updated: 2024.11.25 12:38
 tags: [note]
 ---
 
@@ -26,5 +26,7 @@ tags: [note]
 | **7**  | 02.05.2023 | 08.05.2023 | Belgium  | tourism        |
 | **4**  | 30.06.2023 | 03.07.2023 | Portugal | business       |
 | **15** | 02.09.2023 | 16.09.2023 | Greece   | tourism        |
+| **12** | 23.09.2024 | 04.10.2024 | Italy    | tourism        |
+| **9**  | 19.10.2024 | 28.10.2024 | Portugal | business       |
 
-Total outside Poland since 03.06.2016 - **120**
+Total outside Poland since 03.06.2016 - **141**

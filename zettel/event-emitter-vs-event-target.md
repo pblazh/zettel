@@ -1,8 +1,9 @@
 ---
 created: 2024.08.06 02:26
-updated: 2024.08.06 02:30
-review: 1 day
-aliases: ["event-emitter-vs-event-target"]
+updated: 2024.09.02 12:13
+review: 3 weeks
+aliases:
+  - event-emitter-vs-event-target
 tags:
   - note
   - job-interview

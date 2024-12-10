@@ -9,8 +9,8 @@ updated: 2024.07.17 07:37
 
 - [ ] [web-security-topics](web-security-topics.md)
 - [ ] [Docker at Stepic](https://stepik.org/course/1612/promo)
-- [ ] create a learning plan from the JS job requirements list
-	- [ ] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap)
+- [x] create a learning plan from the JS job requirements list [completion:: 2024-09-27]
+	- [x] [Developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) [completion:: 2024-09-27]
 - [ ] Move Medium read it later list to Obsidian
 - [ ] Find out a good app to draw architecture and play with it
 - [ ] code home assistant to not switch off if it was just switched on
