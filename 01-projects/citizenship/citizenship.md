@@ -9,8 +9,8 @@ tags: [note]
 
 Cudzoziemca przebywającego nieprzerwanie na terytorium Rzeczypospolitej Polskiej co najmniej od 3 lat na podstawie zezwolenia na pobyt stały, zezwolenia na pobyt rezydenta długoterminowego Unii Europejskiej lub prawa stałego pobytu, który posiada w Rzeczypospolitej Polskiej stabilne i regularne źródło dochodu oraz tytuł prawny do zajmowania lokalu mieszkalnego;
 
-- [ ] [list-of-documents](list-of-documents.md)
-- [ ] Appointment
+- [x] [list-of-documents](list-of-documents.md)
+- [x] Appointment
 - [later-steps](later-steps.md)
 
 > [!INFO] See

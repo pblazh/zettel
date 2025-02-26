@@ -19,12 +19,12 @@ tags: [note, citizenship]
 	- [x] PIT wraz z potwierdzeniem nadania do Urzędu Skarbowego
 - [x] tytułu prawnego do zajmowania lokalu mieszkalnego np:
 	- [x] wypis aktu notarialnego,
-	- [ ] odpis księgi wieczystej
-- [ ] aktualna biometryczna fotografia osoby
+	- [x] odpis księgi wieczystej
+- [x] aktualna biometryczna fotografia osoby
 - [x] urzędowe poświadczenie znajomości języka polskiego
 - w przypadku pozostawania w związku małżeńskim -
 	- [x] kopia dokumentu tożsamości małżonka.
-	- [ ] pisemne oświadczenie twojego małżonka o wyrażeniu zgody na udostępnienie kopii ważnego dokumentu tożsamości małżonka na potrzeby postępowania w sprawie nadania tobie obywatelstwa polskiego;
+	- [x] pisemne oświadczenie twojego małżonka o wyrażeniu zgody na udostępnienie kopii ważnego dokumentu tożsamości małżonka na potrzeby postępowania w sprawie nadania tobie obywatelstwa polskiego;
 - [x] analiza przerw w pobycie [analiza przerw w pobycie.pdf](analiza%20przerw%20w%20pobycie.pdf)
 
 
