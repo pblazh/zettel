@@ -6,7 +6,7 @@ tags:
   - job-interview
   - collection
 created: 2024.06.29 04:54
-updated: 2024.08.16 11:07
+updated: 2025.04.24 12:29
 ---
 
 # Technical Interview questions
@@ -43,7 +43,7 @@ updated: 2024.08.16 11:07
 - [ ] How to make business logic independent of the framework and the protocol through which requests come?
 - [ ] Why might we need queues inside the application and external MQ systems?
 - [ ] How can it be dangerous if a dependency patches global objects, classes and prototypes?
-- [ ] Why do we need WebSocket, why is using socket.io a bad option in 2023, and what should we buy for WebSocket?
+- [x] [Why do we need WebSocket, why is using socket.io a bad option in 2023, and what should we buy for WebSocket?](why-do-we-need-websocket)
 - [ ] [What is the current state of the native test runner in Node?](native-test-runner-in-node.md)
 - [ ] What are the ways to track asynchronous contexts and are they needed at all?
 - [x] [Give an example of a pattern `Adapter`from the node's built-in libraries (there are several).](adapter-in-nodejs.md)
@@ -87,7 +87,7 @@ updated: 2024.08.16 11:07
 
 - [?] [What is worker threads under the hood of Nodejs](Node%20workers%20under%20the%20hood)
 - [!] [What is Async iteration protocol?](Async%20iteration%20protocol)
-- [ ] How to detect blocked event loop. How to block even look?
+- [x] [How to detect blocked event loop. How to block even look?](how-to-detect-blocked-event-loop)
 - [ ] How can we handle a blocked event loop to exit the blocking state from the same process?
 - [ ] How do we handle errors in async code?
 - [ ] Which async abstraction supports the `captureRejections` flag, and what is it for?
