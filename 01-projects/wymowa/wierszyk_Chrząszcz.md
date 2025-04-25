@@ -1,6 +1,6 @@
 ---
 created: 2025.04.24 04:25
-updated: 2025.04.25 12:04
+updated: 2025.04.25 12:34
 aliases: ["praca_domowa_0"]
 tags: [note, 0]
 ---
@@ -52,6 +52,6 @@ Lecz nie zastał chrząszcza w trzcinie,
 Bo chrząszcz właśnie brzęczał w Pszczynie.
 ```
 
-- 2025.04.25 ![](../../files/Recording%2020250425120201.m4a)
+- 2025.04.25  ![](../../files/Recording%2020250425123202.m4a)
 
 > [!INFO] See
