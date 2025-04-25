@@ -1,0 +1,47 @@
+---
+created: 2025.04.24 04:25
+updated: 2025.04.24 04:37
+aliases: ["praca_domowa_0"]
+tags: [note, 0]
+---
+
+# Praca domowa 2
+
+**Wierszyk nr 1**
+
+Entliczek-pętliczek, czerwony stoliczek,
+
+a na tym stoliczku pleciony koszyczek,
+
+w koszyczku jabłuszko, w jabłuszku robaczek,
+
+a na tym robaczku zielony kubraczek*.
+
+_J. Brzechwa_
+
+---
+
+**Wierszyk nr 2**
+
+Czarek czyta bajeczkę o czerwonym kapturku.
+
+Mama czystą ściereczką czyści teczki na biurku.
+
+Babcia piecze dziś pączki, dziadek znaczki układa.
+
+Tata liczy kamyczki w oczku wodnym sąsiada.
+
+Tylko Szczeniak Szczoteczka mruczy cicho z rozpaczy. 
+
+Czy z uroczym szczeniaczkiem nikt wyjść dzisiaj nie raczy?**
+
+_B. Czarnik_
+
+---
+
+**Tekst**
+Dzisiaj od rana świeciło ciepłe jesienne słońce, więc postanowiliśmy pojechać na wycieczkę do Szczecina. Czekaliśmy jak zawsze tylko na Czarka, który często się spóźnia. Czarek oznajmił przez telefon: “Musicie poczekać, przyjaciele. Ćwiczyłem, spociłem się i muszę się ochłodzić”***.
+
+- 2025.04.23 ![2025.04.23](01_PD_2025.04.23.mp3)
+
+> [!INFO] See
