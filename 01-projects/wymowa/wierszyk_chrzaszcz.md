@@ -1,6 +1,6 @@
 ---
 created: 2025.04.24 04:25
-updated: 2025.04.25 12:37
+updated: 2025.04.25 01:23
 aliases:
   - wymowa
 tags:
@@ -55,7 +55,7 @@ Lecz nie zastał chrząszcza w trzcinie,
 Bo chrząszcz właśnie brzęczał w Pszczynie.
 ```
 
-- Example ![](./chrzaszcz.mp3)
+- Example ![](../../files/chrzaszcz.mp3)
 - 2025.04.25 ![](../../files/Recording%2020250425123202.m4a)
 
 > [!INFO] See

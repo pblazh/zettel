@@ -98,5 +98,5 @@ I żem się stał świntuchów hersztem,
 Całujcie mnie wszyscy w dupę!
 ```
 
-- Example ![](./wierszyk_calujcie_mnie_wszyscy_w_dupe.mp3)
+- Example ![](../../files/wierszyk_calujcie_mnie_wszyscy_w_dupe.mp3)
 > [!INFO] See
