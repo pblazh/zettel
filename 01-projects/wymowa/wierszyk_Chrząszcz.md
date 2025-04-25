@@ -5,9 +5,7 @@ aliases: ["praca_domowa_0"]
 tags: [note, 0]
 ---
 
-# wierszyk_Chrząszcz
-
-## Chrząszcz
+# Chrząszcz
 
 _Jan Brzechwa_
 
