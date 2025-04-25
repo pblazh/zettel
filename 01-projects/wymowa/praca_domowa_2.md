@@ -1,8 +1,11 @@
 ---
 created: 2025.04.24 04:25
 updated: 2025.04.24 04:37
-aliases: ["praca_domowa_0"]
-tags: [note, 0]
+aliases:
+  - praca_domowa_0
+tags:
+  - note
+  - wymowa
 ---
 
 # Praca domowa 2
@@ -42,6 +45,6 @@ _B. Czarnik_
 **Tekst**
 Dzisiaj od rana świeciło ciepłe jesienne słońce, więc postanowiliśmy pojechać na wycieczkę do Szczecina. Czekaliśmy jak zawsze tylko na Czarka, który często się spóźnia. Czarek oznajmił przez telefon: “Musicie poczekać, przyjaciele. Ćwiczyłem, spociłem się i muszę się ochłodzić”***.
 
-- 2025.04.23 ![2025.04.23](01_PD_2025.04.23.mp3)
+- 2025.04.23 ![2025.04.23](../../files/01_PD_2025.04.23.mp3)
 
 > [!INFO] See

@@ -1,8 +1,11 @@
 ---
 created: 2025.04.24 04:25
 updated: 2025.04.25 12:37
-aliases: ["praca_domowa_0"]
-tags: [note, 0]
+aliases:
+  - wymowa
+tags:
+  - note
+  - wymowa
 ---
 
 # Chrząszcz

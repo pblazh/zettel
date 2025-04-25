@@ -1,8 +1,11 @@
 ---
 created: 2025.04.24 04:25
 updated: 2025.04.24 05:05
-aliases: ["praca_domowa_0"]
-tags: [note, 0]
+aliases:
+  - praca_domowa_0
+tags:
+  - note
+  - wymowa
 ---
 
 # Praca domowa 7
