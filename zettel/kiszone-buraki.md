@@ -12,7 +12,7 @@ tags:
 
 - 2,5 kg buraków
 - 6 szklanek wody - 1500 ml przegotowanej wystygłej wody
-- 2 łyżki soli
+- 2.5 łyżki soli
 - 4 spore listki laurowe
 - 6 ząbków czosnku lub pół małej główki
 - po płaskiej łyżeczce ziaren pieprzu i ziela angielskiego
