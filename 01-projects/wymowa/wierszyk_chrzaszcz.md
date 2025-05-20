@@ -56,6 +56,6 @@ Bo chrząszcz właśnie brzęczał w Pszczynie.
 ```
 
 - Example ![](../../files/chrzaszcz.mp3)
-- 2025.04.25 ![](../../files/Recording%2020250425123202.m4a)
+- 2025.04.25 ![](../../files/W_Szczebrzeszynie_2025.04.25.mp3)
 
 > [!INFO] See
