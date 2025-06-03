@@ -1,6 +1,6 @@
 ---
 created: 2025.04.24 04:25
-updated: 2025.04.24 04:50
+updated: 2025.06.03 04:13
 aliases: ["praca_domowa_0"]
 tags: [note, 0]
 ---
@@ -26,6 +26,10 @@ Chętnie szynkę je i groszek,
 Kaszę, gulasz, gruszek koszyk*.
 
 _D. Krupa, Rymowanki i utrwalanki_
+
+- 2025.06.03
+
+![](../../files/szara_myszka.m4a)
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 aliases: 
 created: 2023.11.11 11:01
-updated: 2025.04.28 11:03
+updated: 2025.05.20 02:41
 tags: [note, culinary, bakery]
 ---
 
@@ -26,7 +26,18 @@ tags: [note, culinary, bakery]
 Temperatura: 230C
 
 10-12 minut - ciasto cienkie
+
 12-15 minut - ciasto grube
+
+### 1 1/4
+
+- mąka 560 g
+- 1 szklanka ciepłej wody - 310 ml
+- 1.25 łyżki ulubionej oliwy z oliwek
+- 1.25 płaskiej łyżki suchych drożdży lub 20 g drożdży świeżych
+- 1.25 płaska łyżeczka soli
+- 1.25 płaska łyżeczka cukru
+
 
 > [!INFO] See
 > [culinary](culinary.md)
