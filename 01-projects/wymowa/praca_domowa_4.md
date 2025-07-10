@@ -1,6 +1,6 @@
 ---
 created: 2025.04.24 04:25
-updated: 2025.04.24 04:50
+updated: 2025.07.10 12:40
 aliases:
   - praca_domowa_0
 tags:
@@ -22,5 +22,7 @@ tags:
 10. Apostoł Paweł chodził w sandałach*.
 
 _Oprac. А. Tafelska-Mielniczek
+
+- 10.07.2025 ![](../../files/los_wpadl_w_pulapke_10.07.2025.mp3)
 
 > [!INFO] See

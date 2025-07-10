@@ -1,6 +1,6 @@
 ---
 created: 2025.04.24 04:25
-updated: 2025.06.03 04:13
+updated: 2025.06.05 09:28
 aliases: ["praca_domowa_0"]
 tags: [note, 0]
 ---
@@ -29,8 +29,7 @@ _D. Krupa, Rymowanki i utrwalanki_
 
 - 2025.06.03
 
-![](../../files/szara_myszka.m4a)
-
+![](../../files/szara_myszka_2025.06.03.mp3)
 ---
 
 **Wierszyk nr 2**
@@ -49,6 +48,7 @@ Nie! Ugotuję jajka na twardo**.
 
 _G. Demel_
 
+![](../../files/przynioslem_z_targu_2025.06.03.mp3)
 ---
 
 **Wierszyk nr 3**
@@ -62,5 +62,7 @@ O powidłach śliwkowych?
 Nie! O pysznych lodach śmietankowych***!
 
 _A. Chrzanowska, K. Szoplik
+
+![](../../files/pod_jesionem_2025.06.03.mp3)
 
 > [!INFO] See

@@ -97,6 +97,21 @@ TABLE author as "Author", length(rate) as "R" FROM #article WHERE read = true SO
 
 - [A RESTful Tutorial](https://www.restapitutorial.com/index.html)
 
+## Fictional authors
+- Jarosław Grzędowicz
+- Robert Wegner
+- Jacek Dukaj
+- Jacek Komuda
+- Szczepan Twardoch
+- Olga Tokarczuk: # Prawiek i inne czasy
+- Макс Кідрук
+- Valeriy Shevchuk
+- Павло Загребельний: # Смерть у Києві
+- Юрій Шовкопляс
+- Юрій Винничук
+- Богдан Коломійчук: Експрес до Ґаліції 
+
+
 ## Other
 
 [tech-company-blogs](tech-company-blogs.md)
