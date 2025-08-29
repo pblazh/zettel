@@ -7,4 +7,4 @@
 жек           ,           ,          ,          , 253.27грн
 квартира      ,           ,          ,          , 8000.00грн
               ,           ,          , усього   , 8952.86грн
-#csvssfile:./script.csvs
+#tabulafile:./script.tbl
