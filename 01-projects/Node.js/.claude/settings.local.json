@@ -1,7 +1,20 @@
 {
   "permissions": {
     "allow": [
-      "Bash(mv:*)"
+      "Bash(mv:*)",
+      "Bash(sed:*)",
+      "WebFetch(domain:blog.logrocket.com)",
+      "WebFetch(domain:nodejs.dev)",
+      "WebFetch(domain:ruanmartinelli.com)",
+      "WebFetch(domain:blog.risingstack.com)",
+      "Bash(grep:*)",
+      "WebFetch(domain:www.joyent.com)",
+      "WebFetch(domain:martinfowler.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:developer.mozilla.org)",
+      "WebFetch(domain:pouchdb.com)",
+      "Bash(curl:*)",
+      "Bash(pandoc:*)"
     ],
     "deny": []
   }
