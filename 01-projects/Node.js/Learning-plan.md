@@ -5,7 +5,7 @@ aliases: ["90 days plan"]
 tags:
   - note
 ---
-# 90-days-plan
+# Learning plan
 
 ## 13-Week Calendar (Sept 16 - Dec 13, 2025)
 
