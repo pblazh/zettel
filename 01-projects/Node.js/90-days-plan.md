@@ -7,7 +7,25 @@ tags:
 ---
 # 90-days-plan
 
+## 13-Week Calendar (Sept 16 - Dec 13, 2025)
 
+| Mo | Tu | We | Th | Fr | Task |
+|----|----|----|----|----|------|
+| . | . | . | . | . | Week 1: File System (fs module) |
+| . | . | . | . | . | Week 2: Async Programming & Events |
+| . | . | . | . | . | Week 3: Core Modules (Path, OS, URL) |
+| . | . | . | . | . | Week 4: Network Programming |
+| . | . | . | . | . | Week 5: Streams & Buffers |
+| . | . | . | . | . | Week 6: Child Processes & Worker Threads |
+| . | . | . | . | . | Week 7: Error Handling & Logging |
+| . | . | . | . | . | Week 8: Testing & Debugging |
+| . | . | . | . | . | Week 9: Performance & Optimization |
+| . | . | . | . | . | Week 10: Clustering & Process Management |
+| . | . | . | . | . | Week 11: Advanced Networking & Security |
+| . | . | . | . | . | Week 12: Internals & API Design |
+| . | . | . | . | . | Week 13: Production & Deployment |
+
+---
 
 ## Week 1: File System (fs module) - Sept 16-20, 2025
 - [ ] **Monday:** File descriptors & basic operations (`fs.open`, `fs.close`, `fs.read`, `fs.write`)
