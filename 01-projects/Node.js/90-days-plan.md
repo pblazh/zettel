@@ -11,55 +11,55 @@ tags:
 
 **Topics:**
 
-### 1. File descriptors & basic operations (`fs.open`, `fs.close`, `fs.read`, `fs.write`)
-   - [ ] File descriptor lifecycle and management
-   - [ ] Synchronous vs asynchronous file operations
-   - [ ] Error handling in file operations
-   - [ ] File permissions and flags
+- [ ] 1. File descriptors & basic operations (`fs.open`, `fs.close`, `fs.read`, `fs.write`)
+  - [ ] File descriptor lifecycle and management
+  - [ ] Synchronous vs asynchronous file operations
+  - [ ] Error handling in file operations
+  - [ ] File permissions and flags
    
-   **Reading:** [Understanding File Descriptors in Node.js](https://blog.logrocket.com/understanding-file-descriptors-node-js/) - LogRocket
+  **Reading:** [Understanding File Descriptors in Node.js](https://blog.logrocket.com/understanding-file-descriptors-node-js/) - LogRocket
    
-   **Documentation:** [Node.js fs module](https://nodejs.org/api/fs.html#file-descriptors)
+  **Documentation:** [Node.js fs module](https://nodejs.org/api/fs.html#file-descriptors)
 
-### 2. File streams (`fs.createReadStream`, `fs.createWriteStream`) & piping
-   - [ ]  Creating readable and writable file streams
-   - [ ]  Stream options and configuration
-   - [ ]  Piping between streams
-   - [ ]  Handling large files efficiently
+- [ ] 2. File streams (`fs.createReadStream`, `fs.createWriteStream`) & piping
+  - [ ]  Creating readable and writable file streams
+  - [ ]  Stream options and configuration
+  - [ ]  Piping between streams
+  - [ ]  Handling large files efficiently
    
-   **Reading:** [Node.js Streams: Everything you need to know](https://www.freecodecamp.org/news/node-js-streams-everything-you-need-to-know-c9141306be93/) - FreeCodeCamp
+  **Reading:** [Node.js Streams: Everything you need to know](https://www.freecodecamp.org/news/node-js-streams-everything-you-need-to-know-c9141306be93/) - FreeCodeCamp
    
-   **Documentation:** [Node.js Streams API](https://nodejs.org/api/stream.html)
+  **Documentation:** [Node.js Streams API](https://nodejs.org/api/stream.html)
 
-### 3. Directory operations (`fs.readdir`, `fs.mkdir`, `fs.rmdir`, `fs.stat`)
-   - [ ]  Reading directory contents
-   - [ ]  Creating and removing directories
-   - [ ]  File and directory statistics
-   - [ ]  Recursive directory operations
+- [ ] 3. Directory operations (`fs.readdir`, `fs.mkdir`, `fs.rmdir`, `fs.stat`)
+  - [ ]  Reading directory contents
+  - [ ]  Creating and removing directories
+  - [ ]  File and directory statistics
+  - [ ]  Recursive directory operations
    
-   **Reading:** [Working with Directories in Node.js](https://nodejs.dev/learn/working-with-folders-in-nodejs) - Node.js Dev
+  **Reading:** [Working with Directories in Node.js](https://nodejs.dev/learn/working-with-folders-in-nodejs) - Node.js Dev
    
-   **Documentation:** [Node.js fs module - Directory methods](https://nodejs.org/api/fs.html#fsmkdirpath-options-callback)
+  **Documentation:** [Node.js fs module - Directory methods](https://nodejs.org/api/fs.html#fsmkdirpath-options-callback)
 
-### 4. File watching (`fs.watch`, `fs.watchFile`) & change detection
-   - [ ] Monitoring file system changes
-   - [ ] Difference between watch methods
-   - [ ] Handling watch events
-   - [ ] Cross-platform considerations
+- [ ] 4. File watching (`fs.watch`, `fs.watchFile`) & change detection
+  - [ ] Monitoring file system changes
+  - [ ] Difference between watch methods
+  - [ ] Handling watch events
+  - [ ] Cross-platform considerations
    
-   **Reading:** [File System Watching with Node.js](https://www.digitalocean.com/community/tutorials/nodejs-file-system-watching) - DigitalOcean
+  **Reading:** [File System Watching with Node.js](https://www.digitalocean.com/community/tutorials/nodejs-file-system-watching) - DigitalOcean
    
-   **Documentation:** [Node.js fs.watch](https://nodejs.org/api/fs.html#fswatchfilename-options-listener)
+  **Documentation:** [Node.js fs.watch](https://nodejs.org/api/fs.html#fswatchfilename-options-listener)
 
-### 5. Buffers & binary data handling
-   - [ ] Buffer creation and manipulation
-   - [ ] Encoding and decoding data
-   - [ ] Binary data operations
-   - [ ] Memory management with buffers
+- [ ] 5. Buffers & binary data handling
+  - [ ] Buffer creation and manipulation
+  - [ ] Encoding and decoding data
+  - [ ] Binary data operations
+  - [ ] Memory management with buffers
    
-   **Reading:** [A Complete Guide to Buffers in Node.js](https://ruanmartinelli.com/blog/a-complete-guide-to-buffers) - Ruan Martinelli
+  **Reading:** [A Complete Guide to Buffers in Node.js](https://ruanmartinelli.com/blog/a-complete-guide-to-buffers) - Ruan Martinelli
    
-   **Documentation:** [Node.js Buffer API](https://nodejs.org/api/buffer.html)
+  **Documentation:** [Node.js Buffer API](https://nodejs.org/api/buffer.html)
 
 **Practical task:** 
 - [ ] [ ] Build a CLI tool that watches a directory and logs changes in real time.
@@ -76,55 +76,55 @@ tags:
 
 **Topics:**
 
-### 1. Promises fundamentals (creation, chaining, Promise.all/race/allSettled)
-   - [ ] Promise constructor and states
-   - [ ] Chaining with .then() and .catch()
-   - [ ] Promise static methods
-   - [ ] Error propagation in promise chains
+- [ ] 1. Promises fundamentals (creation, chaining, Promise.all/race/allSettled)
+  - [ ] Promise constructor and states
+  - [ ] Chaining with .then() and .catch()
+  - [ ] Promise static methods
+  - [ ] Error propagation in promise chains
    
-   **Reading:** [JavaScript Promises: Zero To Hero Plus Cheat Sheet](https://medium.com/@madhavdaga/javascript-promises-zero-to-hero-plus-cheat-sheet-64d75051cffa) - Medium
+  **Reading:** [JavaScript Promises: Zero To Hero Plus Cheat Sheet](https://medium.com/@madhavdaga/javascript-promises-zero-to-hero-plus-cheat-sheet-64d75051cffa) - Medium
    
-   **Documentation:** [MDN Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+  **Documentation:** [MDN Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
 
-### 2. async/await syntax, error handling & best practices
-   - [ ] Converting promises to async/await
-   - [ ] Try/catch with async functions
-   - [ ] Parallel vs sequential execution
-   - [ ] Common pitfalls and best practices
+- [ ] 2. async/await syntax, error handling & best practices
+  - [ ] Converting promises to async/await
+  - [ ] Try/catch with async functions
+  - [ ] Parallel vs sequential execution
+  - [ ] Common pitfalls and best practices
    
-   **Reading:** [Async/Await in Node.js – How to Master it?](https://www.digitalocean.com/community/tutorials/nodejs-async-await) - DigitalOcean
+  **Reading:** [Async/Await in Node.js – How to Master it?](https://www.digitalocean.com/community/tutorials/nodejs-async-await) - DigitalOcean
    
-   **Documentation:** [MDN async function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
+  **Documentation:** [MDN async function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
 
-### 3. Event loop phases (timers, I/O callbacks, idle/prepare, poll, check, close)
-   - [ ] Understanding the event loop architecture
-   - [ ] Six phases of the event loop
-   - [ ] Process.nextTick() vs setImmediate()
-   - [ ] Microtasks and macrotasks
+- [ ] 3. Event loop phases (timers, I/O callbacks, idle/prepare, poll, check, close)
+  - [ ] Understanding the event loop architecture
+  - [ ] Six phases of the event loop
+  - [ ] Process.nextTick() vs setImmediate()
+  - [ ] Microtasks and macrotasks
    
-   **Reading:** [The Node.js Event Loop, Timers, and process.nextTick()](https://nodejs.org/en/guides/event-loop-timers-and-nexttick) - Node.js Guides
+  **Reading:** [The Node.js Event Loop, Timers, and process.nextTick()](https://nodejs.org/en/guides/event-loop-timers-and-nexttick) - Node.js Guides
    
-   **Documentation:** [Node.js Event Loop Guide](https://nodejs.org/en/guides/event-loop-timers-and-nexttick)
+  **Documentation:** [Node.js Event Loop Guide](https://nodejs.org/en/guides/event-loop-timers-and-nexttick)
 
-### 4. EventEmitter class & custom event-driven patterns
-   - [ ] Creating custom EventEmitter instances
-   - [ ] Emitting and listening to events
-   - [ ] Event handling patterns
-   - [ ] Memory leaks and listener management
+- [ ] 4. EventEmitter class & custom event-driven patterns
+  - [ ] Creating custom EventEmitter instances
+  - [ ] Emitting and listening to events
+  - [ ] Event handling patterns
+  - [ ] Memory leaks and listener management
    
-   **Reading:** [How to build custom Node.js event emitters](https://blog.logrocket.com/how-build-custom-node-js-event-emitters/) - LogRocket
+  **Reading:** [How to build custom Node.js event emitters](https://blog.logrocket.com/how-build-custom-node-js-event-emitters/) - LogRocket
    
-   **Documentation:** [Node.js Events API](https://nodejs.org/api/events.html)
+  **Documentation:** [Node.js Events API](https://nodejs.org/api/events.html)
 
-### 5. Error handling patterns (try/catch vs error-first callbacks)
-   - [ ] Error-first callback convention
-   - [ ] Promise rejection handling
-   - [ ] Async function error handling
-   - [ ] Global error handling strategies
+- [ ] 5. Error handling patterns (try/catch vs error-first callbacks)
+  - [ ] Error-first callback convention
+  - [ ] Promise rejection handling
+  - [ ] Async function error handling
+  - [ ] Global error handling strategies
    
-   **Reading:** [Error Handling in Node.js](https://www.joyent.com/node-js/production/design/errors) - Joyent
+  **Reading:** [Error Handling in Node.js](https://www.joyent.com/node-js/production/design/errors) - Joyent
    
-   **Documentation:** [Node.js Error Handling](https://nodejs.org/api/errors.html)
+  **Documentation:** [Node.js Error Handling](https://nodejs.org/api/errors.html)
 
 **Practical task:** 
 - [ ] Implement a custom logger using `EventEmitter` and async patterns.
@@ -141,55 +141,55 @@ tags:
 
 **Topics:**
 
-### 1. Stream types (Readable/Writable/Duplex/Transform) & implementation
-   - [ ] Understanding the four stream types
-   - [ ] Creating custom streams
-   - [ ] Stream modes and flowing states
-   - [ ] Stream composition patterns
+- [ ] 1. Stream types (Readable/Writable/Duplex/Transform) & implementation
+  - [ ] Understanding the four stream types
+  - [ ] Creating custom streams
+  - [ ] Stream modes and flowing states
+  - [ ] Stream composition patterns
    
-   **Reading:** [Node.js Streams: Everything you need to know](https://www.freecodecamp.org/news/node-js-streams-everything-you-need-to-know-c9141306be93/) - FreeCodeCamp
+  **Reading:** [Node.js Streams: Everything you need to know](https://www.freecodecamp.org/news/node-js-streams-everything-you-need-to-know-c9141306be93/) - FreeCodeCamp
    
-   **Documentation:** [Node.js Stream API](https://nodejs.org/api/stream.html)
+  **Documentation:** [Node.js Stream API](https://nodejs.org/api/stream.html)
 
-### 2. Stream piping, backpressure handling & error management
-   - [ ] Using .pipe() method effectively
-   - [ ] Understanding and handling backpressure
-   - [ ] Stream error propagation
-   - [ ] Pipeline method for better error handling
+- [ ] 2. Stream piping, backpressure handling & error management
+  - [ ] Using .pipe() method effectively
+  - [ ] Understanding and handling backpressure
+  - [ ] Stream error propagation
+  - [ ] Pipeline method for better error handling
    
-   **Reading:** [Backpressure in Node.js Streams](https://nodejs.org/en/guides/backpressuring-in-streams) - Node.js Guides
+  **Reading:** [Backpressure in Node.js Streams](https://nodejs.org/en/guides/backpressuring-in-streams) - Node.js Guides
    
-   **Documentation:** [Stream Pipeline](https://nodejs.org/api/stream.html#streampipelinesource-transforms-destination-callback)
+  **Documentation:** [Stream Pipeline](https://nodejs.org/api/stream.html#streampipelinesource-transforms-destination-callback)
 
-### 3. TCP server/client with `net` module & connection handling
-   - [ ] Creating TCP servers and clients
-   - [ ] Socket connection lifecycle
-   - [ ] Handling multiple connections
-   - [ ] Connection pooling concepts
+- [ ] 3. TCP server/client with `net` module & connection handling
+  - [ ] Creating TCP servers and clients
+  - [ ] Socket connection lifecycle
+  - [ ] Handling multiple connections
+  - [ ] Connection pooling concepts
    
-   **Reading:** [Building a TCP Chat Server with Node.js](https://medium.com/@mohamed.albanna/building-a-tcp-chat-server-with-node-js-c9c7533b2bc7) - Medium
+  **Reading:** [Building a TCP Chat Server with Node.js](https://medium.com/@mohamed.albanna/building-a-tcp-chat-server-with-node-js-c9c7533b2bc7) - Medium
    
-   **Documentation:** [Node.js Net API](https://nodejs.org/api/net.html)
+  **Documentation:** [Node.js Net API](https://nodejs.org/api/net.html)
 
-### 4. Socket data flow, connection lifecycle & cleanup
-   - [ ] Socket events and state management
-   - [ ] Data transmission patterns
-   - [ ] Connection termination handling
-   - [ ] Resource cleanup and memory management
+- [ ] 4. Socket data flow, connection lifecycle & cleanup
+  - [ ] Socket events and state management
+  - [ ] Data transmission patterns
+  - [ ] Connection termination handling
+  - [ ] Resource cleanup and memory management
    
-   **Reading:** [TCP Socket Programming in Node.js](https://www.tutorialspoint.com/nodejs/nodejs_tcp_socket.htm) - TutorialsPoint
+  **Reading:** [TCP Socket Programming in Node.js](https://www.tutorialspoint.com/nodejs/nodejs_tcp_socket.htm) - TutorialsPoint
    
-   **Documentation:** [Node.js Net Socket](https://nodejs.org/api/net.html#class-netsocket)
+  **Documentation:** [Node.js Net Socket](https://nodejs.org/api/net.html#class-netsocket)
 
-### 5. UDP basics with `dgram` module & broadcast communication
-   - [ ] UDP vs TCP differences
-   - [ ] Creating UDP sockets
-   - [ ] Broadcast and multicast messaging
-   - [ ] Error handling in UDP communication
+- [ ] 5. UDP basics with `dgram` module & broadcast communication
+  - [ ] UDP vs TCP differences
+  - [ ] Creating UDP sockets
+  - [ ] Broadcast and multicast messaging
+  - [ ] Error handling in UDP communication
    
-   **Reading:** [UDP in Node.js using dgram module](https://www.geeksforgeeks.org/node-js-udp-datagram/) - GeeksforGeeks
+  **Reading:** [UDP in Node.js using dgram module](https://www.geeksforgeeks.org/node-js-udp-datagram/) - GeeksforGeeks
    
-   **Documentation:** [Node.js dgram API](https://nodejs.org/api/dgram.html)
+  **Documentation:** [Node.js dgram API](https://nodejs.org/api/dgram.html)
 
 **Practical task:** 
 - [ ] Create a TCP chat server with streaming file transfer capabilities.
@@ -206,55 +206,55 @@ tags:
 
 **Topics:**
 
-### 1. Path module (cross-platform paths, parsing, joining) & OS module (system info)
-   - [ ] Cross-platform path handling
-   - [ ] Path parsing and manipulation
-   - [ ] System information retrieval
-   - [ ] Platform-specific operations
+- [ ] 1. Path module (cross-platform paths, parsing, joining) & OS module (system info)
+  - [ ] Cross-platform path handling
+  - [ ] Path parsing and manipulation
+  - [ ] System information retrieval
+  - [ ] Platform-specific operations
    
-   **Reading:** [Node.js Path Module: Working with File Paths](https://www.digitalocean.com/community/tutorials/nodejs-how-to-use__dirname) - DigitalOcean
+  **Reading:** [Node.js Path Module: Working with File Paths](https://www.digitalocean.com/community/tutorials/nodejs-how-to-use__dirname) - DigitalOcean
    
-   **Documentation:** [Node.js Path API](https://nodejs.org/api/path.html) | [Node.js OS API](https://nodejs.org/api/os.html)
+  **Documentation:** [Node.js Path API](https://nodejs.org/api/path.html) | [Node.js OS API](https://nodejs.org/api/os.html)
 
-### 2. URL module (modern parsing, URLSearchParams) & query string handling
-   - [ ] Modern URL parsing with WHATWG URL API
-   - [ ] URLSearchParams for query manipulation
-   - [ ] Legacy querystring module
-   - [ ] URL validation and construction
+- [ ] 2. URL module (modern parsing, URLSearchParams) & query string handling
+  - [ ] Modern URL parsing with WHATWG URL API
+  - [ ] URLSearchParams for query manipulation
+  - [ ] Legacy querystring module
+  - [ ] URL validation and construction
    
-   **Reading:** [Working with URLs in Node.js](https://nodejs.dev/learn/the-nodejs-url-module) - Node.js Dev
+  **Reading:** [Working with URLs in Node.js](https://nodejs.dev/learn/the-nodejs-url-module) - Node.js Dev
    
-   **Documentation:** [Node.js URL API](https://nodejs.org/api/url.html)
+  **Documentation:** [Node.js URL API](https://nodejs.org/api/url.html)
 
-### 3. Crypto module (hashing, random bytes, encryption basics)
-   - [ ] Hash functions and message digests
-   - [ ] Cryptographic random number generation
-   - [ ] Basic encryption/decryption
-   - [ ] HMAC and digital signatures
+- [ ] 3. Crypto module (hashing, random bytes, encryption basics)
+  - [ ] Hash functions and message digests
+  - [ ] Cryptographic random number generation
+  - [ ] Basic encryption/decryption
+  - [ ] HMAC and digital signatures
    
-   **Reading:** [Node.js Crypto Module: A Tutorial](https://www.section.io/engineering-education/nodejs-crypto-module/) - Section
+  **Reading:** [Node.js Crypto Module: A Tutorial](https://www.section.io/engineering-education/nodejs-crypto-module/) - Section
    
-   **Documentation:** [Node.js Crypto API](https://nodejs.org/api/crypto.html)
+  **Documentation:** [Node.js Crypto API](https://nodejs.org/api/crypto.html)
 
-### 4. HTTPS server setup (certificates, TLS) & secure connections
-   - [ ] Creating HTTPS servers
-   - [ ] TLS certificate management
-   - [ ] SSL/TLS configuration options
-   - [ ] Secure connection handling
+- [ ] 4. HTTPS server setup (certificates, TLS) & secure connections
+  - [ ] Creating HTTPS servers
+  - [ ] TLS certificate management
+  - [ ] SSL/TLS configuration options
+  - [ ] Secure connection handling
    
-   **Reading:** [Create a HTTPS Server in Node.js](https://nodejs.org/en/knowledge/HTTP/servers/how-to-create-a-HTTPS-server/) - Node.js Knowledge
+  **Reading:** [Create a HTTPS Server in Node.js](https://nodejs.org/en/knowledge/HTTP/servers/how-to-create-a-HTTPS-server/) - Node.js Knowledge
    
-   **Documentation:** [Node.js HTTPS API](https://nodejs.org/api/https.html)
+  **Documentation:** [Node.js HTTPS API](https://nodejs.org/api/https.html)
 
-### 5. HTTP deep dive (headers, status codes, request/response lifecycle)
-   - [ ] HTTP request/response anatomy
-   - [ ] Header manipulation and validation
-   - [ ] Status code semantics
-   - [ ] Request/response lifecycle management
+- [ ] 5. HTTP deep dive (headers, status codes, request/response lifecycle)
+  - [ ] HTTP request/response anatomy
+  - [ ] Header manipulation and validation
+  - [ ] Status code semantics
+  - [ ] Request/response lifecycle management
    
-   **Reading:** [Understanding HTTP in Node.js](https://blog.logrocket.com/creating-a-crud-api-with-node-express-and-grpc/) - LogRocket
+  **Reading:** [Understanding HTTP in Node.js](https://blog.logrocket.com/creating-a-crud-api-with-node-express-and-grpc/) - LogRocket
    
-   **Documentation:** [Node.js HTTP API](https://nodejs.org/api/http.html)
+  **Documentation:** [Node.js HTTP API](https://nodejs.org/api/http.html)
 
 **Practical task:** 
 - [ ] Create an HTTPS server with file upload/download and basic authentication.
@@ -271,55 +271,55 @@ tags:
 
 **Topics:**
 
-### 1. Process spawning (`exec`, `spawn`, `fork`) & differences
-   - [ ] Understanding process creation methods
-   - [ ] When to use each spawning method
-   - [ ] Process communication patterns
-   - [ ] Performance considerations
+- [ ] 1. Process spawning (`exec`, `spawn`, `fork`) & differences
+  - [ ] Understanding process creation methods
+  - [ ] When to use each spawning method
+  - [ ] Process communication patterns
+  - [ ] Performance considerations
    
-   **Reading:** [Node.js Child Process Spawn vs Fork vs Exec](https://www.freecodecamp.org/news/node-js-child-processes-everything-you-need-to-know-e69498fe970a/) - FreeCodeCamp
+  **Reading:** [Node.js Child Process Spawn vs Fork vs Exec](https://www.freecodecamp.org/news/node-js-child-processes-everything-you-need-to-know-e69498fe970a/) - FreeCodeCamp
    
-   **Documentation:** [Node.js Child Process API](https://nodejs.org/api/child_process.html)
+  **Documentation:** [Node.js Child Process API](https://nodejs.org/api/child_process.html)
 
-### 2. Inter-process communication (IPC) & data exchange
-   - [ ] Setting up IPC channels
-   - [ ] Message passing between processes
-   - [ ] Serialization and data formats
-   - [ ] IPC error handling
+- [ ] 2. Inter-process communication (IPC) & data exchange
+  - [ ] Setting up IPC channels
+  - [ ] Message passing between processes
+  - [ ] Serialization and data formats
+  - [ ] IPC error handling
    
-   **Reading:** [Inter Process Communication in Node.js](https://www.digitalocean.com/community/tutorials/nodejs-inter-process-communication) - DigitalOcean
+  **Reading:** [Inter Process Communication in Node.js](https://www.digitalocean.com/community/tutorials/nodejs-inter-process-communication) - DigitalOcean
    
-   **Documentation:** [Node.js IPC](https://nodejs.org/api/child_process.html#subprocesssendmessage-sendhandle-options-callback)
+  **Documentation:** [Node.js IPC](https://nodejs.org/api/child_process.html#subprocesssendmessage-sendhandle-options-callback)
 
-### 3. Child process streams (stdout/stderr) & termination handling
-   - [ ] Stream handling from child processes
-   - [ ] Capturing and processing output
-   - [ ] Graceful process termination
-   - [ ] Signal handling and cleanup
+- [ ] 3. Child process streams (stdout/stderr) & termination handling
+  - [ ] Stream handling from child processes
+  - [ ] Capturing and processing output
+  - [ ] Graceful process termination
+  - [ ] Signal handling and cleanup
    
-   **Reading:** [Managing Child Processes in Node.js](https://blog.risingstack.com/node-js-child-processes/) - RisingStack
+  **Reading:** [Managing Child Processes in Node.js](https://blog.risingstack.com/node-js-child-processes/) - RisingStack
    
-   **Documentation:** [Node.js Process Streams](https://nodejs.org/api/child_process.html#subprocessstdout)
+  **Documentation:** [Node.js Process Streams](https://nodejs.org/api/child_process.html#subprocessstdout)
 
-### 4. Environment variables (`process.env`) & configuration management
-   - [ ] Reading and setting environment variables
-   - [ ] Configuration patterns and best practices
-   - [ ] Environment-specific settings
-   - [ ] Security considerations for config
+- [ ] 4. Environment variables (`process.env`) & configuration management
+  - [ ] Reading and setting environment variables
+  - [ ] Configuration patterns and best practices
+  - [ ] Environment-specific settings
+  - [ ] Security considerations for config
    
-   **Reading:** [Environment Variables in Node.js](https://www.twilio.com/blog/working-with-environment-variables-in-node-js-html) - Twilio
+  **Reading:** [Environment Variables in Node.js](https://www.twilio.com/blog/working-with-environment-variables-in-node-js-html) - Twilio
    
-   **Documentation:** [Node.js Process env](https://nodejs.org/api/process.html#processenv)
+  **Documentation:** [Node.js Process env](https://nodejs.org/api/process.html#processenv)
 
-### 5. Parallel processing patterns & worker orchestration
-   - [ ] Designing parallel processing workflows
-   - [ ] Load distribution strategies
-   - [ ] Worker pool management
-   - [ ] Task queuing and scheduling
+- [ ] 5. Parallel processing patterns & worker orchestration
+  - [ ] Designing parallel processing workflows
+  - [ ] Load distribution strategies
+  - [ ] Worker pool management
+  - [ ] Task queuing and scheduling
    
-   **Reading:** [Parallel Processing in Node.js](https://blog.logrocket.com/parallel-processing-node-js-worker-threads/) - LogRocket
+  **Reading:** [Parallel Processing in Node.js](https://blog.logrocket.com/parallel-processing-node-js-worker-threads/) - LogRocket
    
-   **Documentation:** [Node.js Child Process Examples](https://nodejs.org/api/child_process.html#child-process-examples)
+  **Documentation:** [Node.js Child Process Examples](https://nodejs.org/api/child_process.html#child-process-examples)
 
 **Practical task:** 
 - [ ] Write a parallel file processor with configurable workers and environment-based settings.
@@ -336,55 +336,55 @@ tags:
 
 **Topics:**
 
-### 1. Worker Threads vs Child Processes (use cases & performance)
-   - [ ] Architectural differences and trade-offs
-   - [ ] Memory sharing capabilities
-   - [ ] Performance characteristics
-   - [ ] Use case selection criteria
+- [ ] 1. Worker Threads vs Child Processes (use cases & performance)
+  - [ ] Architectural differences and trade-offs
+  - [ ] Memory sharing capabilities
+  - [ ] Performance characteristics
+  - [ ] Use case selection criteria
    
-   **Reading:** [Worker Threads vs Child Processes in Node.js](https://blog.logrocket.com/parallel-processing-node-js-worker-threads/) - LogRocket
+  **Reading:** [Worker Threads vs Child Processes in Node.js](https://blog.logrocket.com/parallel-processing-node-js-worker-threads/) - LogRocket
    
-   **Documentation:** [Node.js Worker Threads API](https://nodejs.org/api/worker_threads.html)
+  **Documentation:** [Node.js Worker Threads API](https://nodejs.org/api/worker_threads.html)
 
-### 2. Worker creation, data passing & SharedArrayBuffer/Atomics
-   - [ ] Creating and managing worker threads
-   - [ ] Message passing and data serialization
-   - [ ] Shared memory with SharedArrayBuffer
-   - [ ] Atomic operations for thread safety
+- [ ] 2. Worker creation, data passing & SharedArrayBuffer/Atomics
+  - [ ] Creating and managing worker threads
+  - [ ] Message passing and data serialization
+  - [ ] Shared memory with SharedArrayBuffer
+  - [ ] Atomic operations for thread safety
    
-   **Reading:** [Getting Started with Node.js Worker Threads](https://www.digitalocean.com/community/tutorials/how-to-use-multithreading-in-node-js) - DigitalOcean
+  **Reading:** [Getting Started with Node.js Worker Threads](https://www.digitalocean.com/community/tutorials/how-to-use-multithreading-in-node-js) - DigitalOcean
    
-   **Documentation:** [SharedArrayBuffer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer)
+  **Documentation:** [SharedArrayBuffer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer)
 
-### 3. CPU-bound vs I/O-bound task optimization
-   - [ ] Identifying task characteristics
-   - [ ] Optimization strategies for different workloads
-   - [ ] Threading vs event loop decisions
-   - [ ] Performance measurement and tuning
+- [ ] 3. CPU-bound vs I/O-bound task optimization
+  - [ ] Identifying task characteristics
+  - [ ] Optimization strategies for different workloads
+  - [ ] Threading vs event loop decisions
+  - [ ] Performance measurement and tuning
    
-   **Reading:** [CPU vs I/O Bound Tasks in Node.js](https://medium.com/@lanceolson/cpu-bound-vs-i-o-bound-b7b1d7d7b7c2) - Medium
+  **Reading:** [CPU vs I/O Bound Tasks in Node.js](https://medium.com/@lanceolson/cpu-bound-vs-i-o-bound-b7b1d7d7b7c2) - Medium
    
-   **Documentation:** [Node.js Performance Guide](https://nodejs.org/en/guides/simple-profiling)
+  **Documentation:** [Node.js Performance Guide](https://nodejs.org/en/guides/simple-profiling)
 
-### 4. Memory management, garbage collection & leak detection
-   - [ ] V8 memory model and heap structure
-   - [ ] Garbage collection phases
-   - [ ] Memory leak identification
-   - [ ] Memory profiling techniques
+- [ ] 4. Memory management, garbage collection & leak detection
+  - [ ] V8 memory model and heap structure
+  - [ ] Garbage collection phases
+  - [ ] Memory leak identification
+  - [ ] Memory profiling techniques
    
-   **Reading:** [Memory Management in Node.js](https://blog.risingstack.com/finding-a-memory-leak-in-node-js/) - RisingStack
+  **Reading:** [Memory Management in Node.js](https://blog.risingstack.com/finding-a-memory-leak-in-node-js/) - RisingStack
    
-   **Documentation:** [Node.js Memory Usage](https://nodejs.org/api/process.html#processmemoryusage)
+  **Documentation:** [Node.js Memory Usage](https://nodejs.org/api/process.html#processmemoryusage)
 
-### 5. Worker error handling & graceful termination
-   - [ ] Error propagation between threads
-   - [ ] Unhandled error management
-   - [ ] Clean worker shutdown procedures
-   - [ ] Resource cleanup strategies
+- [ ] 5. Worker error handling & graceful termination
+  - [ ] Error propagation between threads
+  - [ ] Unhandled error management
+  - [ ] Clean worker shutdown procedures
+  - [ ] Resource cleanup strategies
    
-   **Reading:** [Error Handling in Worker Threads](https://nodejs.org/en/guides/worker-threads/) - Node.js Guides
+  **Reading:** [Error Handling in Worker Threads](https://nodejs.org/en/guides/worker-threads/) - Node.js Guides
    
-   **Documentation:** [Worker Thread Events](https://nodejs.org/api/worker_threads.html#event-error)
+  **Documentation:** [Worker Thread Events](https://nodejs.org/api/worker_threads.html#event-error)
 
 **Practical task:** 
 - [ ] [ ] Implement CPU-intensive image processing with memory optimization.
@@ -401,55 +401,55 @@ tags:
 
 **Topics:**
 
-### 1. Async error patterns (`try/catch`, `unhandledRejection`, `uncaughtException`)
-   - [ ] Async function error handling
-   - [ ] Global error event handling
-   - [ ] Promise rejection management
-   - [ ] Error boundary patterns
+- [ ] 1. Async error patterns (`try/catch`, `unhandledRejection`, `uncaughtException`)
+  - [ ] Async function error handling
+  - [ ] Global error event handling
+  - [ ] Promise rejection management
+  - [ ] Error boundary patterns
    
-   **Reading:** [Error Handling Best Practices in Node.js](https://www.joyent.com/node-js/production/design/errors) - Joyent
+  **Reading:** [Error Handling Best Practices in Node.js](https://www.joyent.com/node-js/production/design/errors) - Joyent
    
-   **Documentation:** [Node.js Error Events](https://nodejs.org/api/process.html#event-uncaughtexception)
+  **Documentation:** [Node.js Error Events](https://nodejs.org/api/process.html#event-uncaughtexception)
 
-### 2. Process lifecycle (signals, exit codes, graceful shutdown)
-   - [ ] Signal handling (SIGTERM, SIGINT)
-   - [ ] Exit code conventions
-   - [ ] Graceful shutdown patterns
-   - [ ] Resource cleanup on termination
+- [ ] 2. Process lifecycle (signals, exit codes, graceful shutdown)
+  - [ ] Signal handling (SIGTERM, SIGINT)
+  - [ ] Exit code conventions
+  - [ ] Graceful shutdown patterns
+  - [ ] Resource cleanup on termination
    
-   **Reading:** [Graceful Shutdown in Node.js](https://blog.risingstack.com/graceful-shutdown-node-js-kubernetes/) - RisingStack
+  **Reading:** [Graceful Shutdown in Node.js](https://blog.risingstack.com/graceful-shutdown-node-js-kubernetes/) - RisingStack
    
-   **Documentation:** [Node.js Process Signals](https://nodejs.org/api/process.html#signal-events)
+  **Documentation:** [Node.js Process Signals](https://nodejs.org/api/process.html#signal-events)
 
-### 3. Structured logging strategies & log levels
-   - [ ] Log level hierarchies
-   - [ ] Structured vs unstructured logging
-   - [ ] JSON logging formats
-   - [ ] Log aggregation patterns
+- [ ] 3. Structured logging strategies & log levels
+  - [ ] Log level hierarchies
+  - [ ] Structured vs unstructured logging
+  - [ ] JSON logging formats
+  - [ ] Log aggregation patterns
    
-   **Reading:** [Node.js Logging Best Practices](https://blog.logrocket.com/node-js-logging-best-practices-essential-guide/) - LogRocket
+  **Reading:** [Node.js Logging Best Practices](https://blog.logrocket.com/node-js-logging-best-practices-essential-guide/) - LogRocket
    
-   **Documentation:** [Node.js Console API](https://nodejs.org/api/console.html)
+  **Documentation:** [Node.js Console API](https://nodejs.org/api/console.html)
 
-### 4. Input validation & sanitization techniques
-   - [ ] Data validation strategies
-   - [ ] Sanitization methods
-   - [ ] Schema validation
-   - [ ] Security considerations
+- [ ] 4. Input validation & sanitization techniques
+  - [ ] Data validation strategies
+  - [ ] Sanitization methods
+  - [ ] Schema validation
+  - [ ] Security considerations
    
-   **Reading:** [Input Validation in Node.js](https://blog.logrocket.com/handling-user-input-validation-node-js/) - LogRocket
+  **Reading:** [Input Validation in Node.js](https://blog.logrocket.com/handling-user-input-validation-node-js/) - LogRocket
    
-   **Documentation:** [Node.js Security Best Practices](https://nodejs.org/en/guides/security/)
+  **Documentation:** [Node.js Security Best Practices](https://nodejs.org/en/guides/security/)
 
-### 5. Error propagation & centralized error handling
-   - [ ] Error middleware patterns
-   - [ ] Centralized error processing
-   - [ ] Error context preservation
-   - [ ] Error reporting and monitoring
+- [ ] 5. Error propagation & centralized error handling
+  - [ ] Error middleware patterns
+  - [ ] Centralized error processing
+  - [ ] Error context preservation
+  - [ ] Error reporting and monitoring
    
-   **Reading:** [Centralized Error Handling in Node.js](https://www.digitalocean.com/community/tutorials/error-handling-in-node-js) - DigitalOcean
+  **Reading:** [Centralized Error Handling in Node.js](https://www.digitalocean.com/community/tutorials/error-handling-in-node-js) - DigitalOcean
    
-   **Documentation:** [Node.js Domain Module](https://nodejs.org/api/domain.html) (deprecated but educational)
+  **Documentation:** [Node.js Domain Module](https://nodejs.org/api/domain.html) (deprecated but educational)
 
 **Practical task:** 
 - [ ] [ ] Build a robust service with comprehensive error handling and structured logging.
@@ -466,55 +466,55 @@ tags:
 
 **Topics:**
 
-### 1. Built-in test runner (Node.js 18+) & assertion testing
-   - [ ] Using node:test module
-   - [ ] Writing test suites and assertions
-   - [ ] Test organization and structure
-   - [ ] Mock and stub techniques
+- [ ] 1. Built-in test runner (Node.js 18+) & assertion testing
+  - [ ] Using node:test module
+  - [ ] Writing test suites and assertions
+  - [ ] Test organization and structure
+  - [ ] Mock and stub techniques
    
-   **Reading:** [Node.js Built-in Test Runner](https://blog.logrocket.com/exploring-node-js-built-in-test-runner/) - LogRocket
+  **Reading:** [Node.js Built-in Test Runner](https://blog.logrocket.com/exploring-node-js-built-in-test-runner/) - LogRocket
    
-   **Documentation:** [Node.js Test Runner](https://nodejs.org/api/test.html)
+  **Documentation:** [Node.js Test Runner](https://nodejs.org/api/test.html)
 
-### 2. Package.json deep dive & NPM scripts configuration
-   - [ ] Package.json anatomy and fields
-   - [ ] Script lifecycle and hooks
-   - [ ] Dependency management
-   - [ ] Publishing and versioning
+- [ ] 2. Package.json deep dive & NPM scripts configuration
+  - [ ] Package.json anatomy and fields
+  - [ ] Script lifecycle and hooks
+  - [ ] Dependency management
+  - [ ] Publishing and versioning
    
-   **Reading:** [Complete Guide to package.json](https://heynode.com/tutorial/what-packagejson-file-nodejs/) - HeyNode
+  **Reading:** [Complete Guide to package.json](https://heynode.com/tutorial/what-packagejson-file-nodejs/) - HeyNode
    
-   **Documentation:** [NPM package.json](https://docs.npmjs.com/cli/v10/configuring-npm/package-json)
+  **Documentation:** [NPM package.json](https://docs.npmjs.com/cli/v10/configuring-npm/package-json)
 
-### 3. Debugging tools (`node inspect`, Chrome DevTools inspector)
-   - [ ] Command-line debugging with node inspect
-   - [ ] Visual debugging with Chrome DevTools
-   - [ ] Breakpoint management
-   - [ ] Variable inspection techniques
+- [ ] 3. Debugging tools (`node inspect`, Chrome DevTools inspector)
+  - [ ] Command-line debugging with node inspect
+  - [ ] Visual debugging with Chrome DevTools
+  - [ ] Breakpoint management
+  - [ ] Variable inspection techniques
    
-   **Reading:** [Debugging Node.js Applications](https://nodejs.org/en/guides/debugging-getting-started) - Node.js Guides
+  **Reading:** [Debugging Node.js Applications](https://nodejs.org/en/guides/debugging-getting-started) - Node.js Guides
    
-   **Documentation:** [Node.js Debugger](https://nodejs.org/api/debugger.html)
+  **Documentation:** [Node.js Debugger](https://nodejs.org/api/debugger.html)
 
-### 4. Advanced console methods & util.inspect for object debugging
-   - [ ] Console methods beyond log
-   - [ ] Object inspection and formatting
-   - [ ] Performance timing
-   - [ ] Debug output customization
+- [ ] 4. Advanced console methods & util.inspect for object debugging
+  - [ ] Console methods beyond log
+  - [ ] Object inspection and formatting
+  - [ ] Performance timing
+  - [ ] Debug output customization
    
-   **Reading:** [Advanced Console Techniques in Node.js](https://blog.logrocket.com/node-js-console-object-methods/) - LogRocket
+  **Reading:** [Advanced Console Techniques in Node.js](https://blog.logrocket.com/node-js-console-object-methods/) - LogRocket
    
-   **Documentation:** [Node.js Console API](https://nodejs.org/api/console.html) | [Util.inspect](https://nodejs.org/api/util.html#utilinspectobject-options)
+  **Documentation:** [Node.js Console API](https://nodejs.org/api/console.html) | [Util.inspect](https://nodejs.org/api/util.html#utilinspectobject-options)
 
-### 5. Source maps, stack traces & performance debugging
-   - [ ] Source map generation and usage
-   - [ ] Stack trace interpretation
-   - [ ] Performance profiling
-   - [ ] CPU and memory debugging
+- [ ] 5. Source maps, stack traces & performance debugging
+  - [ ] Source map generation and usage
+  - [ ] Stack trace interpretation
+  - [ ] Performance profiling
+  - [ ] CPU and memory debugging
    
-   **Reading:** [Source Maps and Debugging in Node.js](https://nodejs.medium.com/source-maps-in-node-js-482872b56116) - Node.js Medium
+  **Reading:** [Source Maps and Debugging in Node.js](https://nodejs.medium.com/source-maps-in-node-js-482872b56116) - Node.js Medium
    
-   **Documentation:** [V8 Inspector API](https://nodejs.org/api/inspector.html)
+  **Documentation:** [V8 Inspector API](https://nodejs.org/api/inspector.html)
 
 **Practical task:** 
 - [ ] Create a tested API with file-based JSON storage and comprehensive debugging setup.
@@ -531,55 +531,55 @@ tags:
 
 **Topics:**
 
-### 1. Performance measurement (`perf_hooks`, event loop delay monitoring)
-   - [ ] Performance timing APIs
-   - [ ] Event loop lag measurement
-   - [ ] Benchmark creation and analysis
-   - [ ] Performance mark and measure
+- [ ] 1. Performance measurement (`perf_hooks`, event loop delay monitoring)
+  - [ ] Performance timing APIs
+  - [ ] Event loop lag measurement
+  - [ ] Benchmark creation and analysis
+  - [ ] Performance mark and measure
    
-   **Reading:** [Performance Monitoring in Node.js](https://blog.risingstack.com/measuring-http-timings-node-js/) - RisingStack
+  **Reading:** [Performance Monitoring in Node.js](https://blog.risingstack.com/measuring-http-timings-node-js/) - RisingStack
    
-   **Documentation:** [Node.js Performance Hooks](https://nodejs.org/api/perf_hooks.html)
+  **Documentation:** [Node.js Performance Hooks](https://nodejs.org/api/perf_hooks.html)
 
-### 2. CPU profiling & memory usage analysis
-   - [ ] V8 profiler integration
-   - [ ] CPU flame graphs
-   - [ ] Memory heap analysis
-   - [ ] Profile interpretation techniques
+- [ ] 2. CPU profiling & memory usage analysis
+  - [ ] V8 profiler integration
+  - [ ] CPU flame graphs
+  - [ ] Memory heap analysis
+  - [ ] Profile interpretation techniques
    
-   **Reading:** [Profiling Node.js Applications](https://nodejs.org/en/guides/simple-profiling) - Node.js Guides
+  **Reading:** [Profiling Node.js Applications](https://nodejs.org/en/guides/simple-profiling) - Node.js Guides
    
-   **Documentation:** [Node.js Inspector Profiling](https://nodejs.org/api/inspector.html)
+  **Documentation:** [Node.js Inspector Profiling](https://nodejs.org/api/inspector.html)
 
-### 3. Async operation optimization & bottleneck identification
-   - [ ] Async bottleneck identification
-   - [ ] Promise performance patterns
-   - [ ] Event loop optimization
-   - [ ] Concurrent operation strategies
+- [ ] 3. Async operation optimization & bottleneck identification
+  - [ ] Async bottleneck identification
+  - [ ] Promise performance patterns
+  - [ ] Event loop optimization
+  - [ ] Concurrent operation strategies
    
-   **Reading:** [Optimizing Async Operations in Node.js](https://blog.logrocket.com/optimizing-performance-node-js-apps/) - LogRocket
+  **Reading:** [Optimizing Async Operations in Node.js](https://blog.logrocket.com/optimizing-performance-node-js-apps/) - LogRocket
    
-   **Documentation:** [Node.js Performance Best Practices](https://nodejs.org/en/guides/dont-block-the-event-loop/)
+  **Documentation:** [Node.js Performance Best Practices](https://nodejs.org/en/guides/dont-block-the-event-loop/)
 
-### 4. Database connection pooling concepts & caching strategies
-   - [ ] Connection pool management
-   - [ ] Cache implementation patterns
-   - [ ] Memory vs external caching
-   - [ ] Cache invalidation strategies
+- [ ] 4. Database connection pooling concepts & caching strategies
+  - [ ] Connection pool management
+  - [ ] Cache implementation patterns
+  - [ ] Memory vs external caching
+  - [ ] Cache invalidation strategies
    
-   **Reading:** [Database Connection Pooling in Node.js](https://blog.logrocket.com/database-connection-pooling-node-js/) - LogRocket
+  **Reading:** [Database Connection Pooling in Node.js](https://blog.logrocket.com/database-connection-pooling-node-js/) - LogRocket
    
-   **Documentation:** [Node.js Cluster for Scaling](https://nodejs.org/api/cluster.html)
+  **Documentation:** [Node.js Cluster for Scaling](https://nodejs.org/api/cluster.html)
 
-### 5. Production performance patterns & monitoring
-   - [ ] APM integration patterns
-   - [ ] Key performance indicators
-   - [ ] Alerting and monitoring setup
-   - [ ] Performance optimization workflows
+- [ ] 5. Production performance patterns & monitoring
+  - [ ] APM integration patterns
+  - [ ] Key performance indicators
+  - [ ] Alerting and monitoring setup
+  - [ ] Performance optimization workflows
    
-   **Reading:** [Node.js Production Performance](https://blog.risingstack.com/nodejs-production-monitoring/) - RisingStack
+  **Reading:** [Node.js Production Performance](https://blog.risingstack.com/nodejs-production-monitoring/) - RisingStack
    
-   **Documentation:** [Node.js Diagnostic Reports](https://nodejs.org/api/report.html)
+  **Documentation:** [Node.js Diagnostic Reports](https://nodejs.org/api/report.html)
 
 **Practical task:** 
 - [ ] Profile and optimize a data-intensive application with caching.
@@ -596,55 +596,55 @@ tags:
 
 **Topics:**
 
-### 1. Process module (system info, environment, lifecycle management)
-   - [ ] Process information and metrics
-   - [ ] Environment variable management
-   - [ ] Process lifecycle events
-   - [ ] Resource usage monitoring
+- [ ] 1. Process module (system info, environment, lifecycle management)
+  - [ ] Process information and metrics
+  - [ ] Environment variable management
+  - [ ] Process lifecycle events
+  - [ ] Resource usage monitoring
    
-   **Reading:** [Understanding the Node.js Process Object](https://www.digitalocean.com/community/tutorials/how-to-use-the-node-js-repl) - DigitalOcean
+  **Reading:** [Understanding the Node.js Process Object](https://www.digitalocean.com/community/tutorials/how-to-use-the-node-js-repl) - DigitalOcean
    
-   **Documentation:** [Node.js Process API](https://nodejs.org/api/process.html)
+  **Documentation:** [Node.js Process API](https://nodejs.org/api/process.html)
 
-### 2. Cluster module architecture & worker spawning
-   - [ ] Master-worker architecture
-   - [ ] Worker process creation
-   - [ ] Load distribution mechanisms
-   - [ ] Cluster event handling
+- [ ] 2. Cluster module architecture & worker spawning
+  - [ ] Master-worker architecture
+  - [ ] Worker process creation
+  - [ ] Load distribution mechanisms
+  - [ ] Cluster event handling
    
-   **Reading:** [Why Node.js clustering is key for optimized applications](https://kinsta.com/blog/node-js-clustering/) - Kinsta
+  **Reading:** [Why Node.js clustering is key for optimized applications](https://kinsta.com/blog/node-js-clustering/) - Kinsta
    
-   **Documentation:** [Node.js Cluster API](https://nodejs.org/api/cluster.html)
+  **Documentation:** [Node.js Cluster API](https://nodejs.org/api/cluster.html)
 
-### 3. Load balancing strategies & request distribution
-   - [ ] Round-robin load balancing
-   - [ ] Sticky sessions handling
-   - [ ] Health check implementation
-   - [ ] Performance optimization
+- [ ] 3. Load balancing strategies & request distribution
+  - [ ] Round-robin load balancing
+  - [ ] Sticky sessions handling
+  - [ ] Health check implementation
+  - [ ] Performance optimization
    
-   **Reading:** [Scaling Beyond Limits: My Hands-On Experience with Node.js Cluster Module](https://javascript.plainenglish.io/scaling-beyond-limits-my-hands-on-experience-with-node-js-cluster-module-4690444d00b6) - JavaScript in Plain English
+  **Reading:** [Scaling Beyond Limits: My Hands-On Experience with Node.js Cluster Module](https://javascript.plainenglish.io/scaling-beyond-limits-my-hands-on-experience-with-node-js-cluster-module-4690444d00b6) - JavaScript in Plain English
    
-   **Documentation:** [Cluster Load Balancing](https://nodejs.org/api/cluster.html#how-it-works)
+  **Documentation:** [Cluster Load Balancing](https://nodejs.org/api/cluster.html#how-it-works)
 
-### 4. Worker lifecycle management & graceful restarts
-   - [ ] Worker health monitoring
-   - [ ] Automatic restart mechanisms
-   - [ ] Zero-downtime deployments
-   - [ ] Memory leak recovery
+- [ ] 4. Worker lifecycle management & graceful restarts
+  - [ ] Worker health monitoring
+  - [ ] Automatic restart mechanisms
+  - [ ] Zero-downtime deployments
+  - [ ] Memory leak recovery
    
-   **Reading:** [Understanding Node.js Cluster: A Comprehensive Guide](https://leapcell.medium.com/understanding-node-js-cluster-a-comprehensive-guide-7f1771d658ff) - Medium
+  **Reading:** [Understanding Node.js Cluster: A Comprehensive Guide](https://leapcell.medium.com/understanding-node-js-cluster-a-comprehensive-guide-7f1771d658ff) - Medium
    
-   **Documentation:** [Cluster Events](https://nodejs.org/api/cluster.html#event-disconnect)
+  **Documentation:** [Cluster Events](https://nodejs.org/api/cluster.html#event-disconnect)
 
-### 5. Inter-worker communication & shared state management
-   - [ ] Message passing between workers
-   - [ ] Shared state strategies
-   - [ ] Coordination patterns
-   - [ ] Data synchronization
+- [ ] 5. Inter-worker communication & shared state management
+  - [ ] Message passing between workers
+  - [ ] Shared state strategies
+  - [ ] Coordination patterns
+  - [ ] Data synchronization
    
-   **Reading:** [Implementing Node.js Cluster for Improved Performance](https://medium.com/@mjdrehman/implementing-node-js-cluster-for-improved-performance-f800146e58e1) - Medium
+  **Reading:** [Implementing Node.js Cluster for Improved Performance](https://medium.com/@mjdrehman/implementing-node-js-cluster-for-improved-performance-f800146e58e1) - Medium
    
-   **Documentation:** [Worker Communication](https://nodejs.org/api/cluster.html#workersendmessage-sendhandle-callback)
+  **Documentation:** [Worker Communication](https://nodejs.org/api/cluster.html#workersendmessage-sendhandle-callback)
 
 **Practical task:** 
 - [ ] Create a clustered HTTP server with basic authentication and session management.
@@ -661,55 +661,55 @@ tags:
 
 **Topics:**
 
-### 1. HTTP optimization (keep-alive, connection pooling, chunked encoding)
-   - [ ] HTTP/1.1 persistent connections
-   - [ ] Connection pool management
-   - [ ] Transfer encoding strategies
-   - [ ] Performance optimization techniques
+- [ ] 1. HTTP optimization (keep-alive, connection pooling, chunked encoding)
+  - [ ] HTTP/1.1 persistent connections
+  - [ ] Connection pool management
+  - [ ] Transfer encoding strategies
+  - [ ] Performance optimization techniques
    
-   **Reading:** [HTTP Keep-Alive in Node.js](https://blog.logrocket.com/configuring-nodejs-http-keep-alive/) - LogRocket
+  **Reading:** [HTTP Keep-Alive in Node.js](https://blog.logrocket.com/configuring-nodejs-http-keep-alive/) - LogRocket
    
-   **Documentation:** [HTTP Agent](https://nodejs.org/api/http.html#class-httpagent)
+  **Documentation:** [HTTP Agent](https://nodejs.org/api/http.html#class-httpagent)
 
-### 2. Large file handling (streaming uploads/downloads, multipart)
-   - [ ] Streaming file processing
-   - [ ] Multipart form handling
-   - [ ] Upload progress tracking
-   - [ ] Memory-efficient file operations
+- [ ] 2. Large file handling (streaming uploads/downloads, multipart)
+  - [ ] Streaming file processing
+  - [ ] Multipart form handling
+  - [ ] Upload progress tracking
+  - [ ] Memory-efficient file operations
    
-   **Reading:** [Handling File Uploads in Node.js](https://www.digitalocean.com/community/tutorials/nodejs-uploading-files-multer-express) - DigitalOcean
+  **Reading:** [Handling File Uploads in Node.js](https://www.digitalocean.com/community/tutorials/nodejs-uploading-files-multer-express) - DigitalOcean
    
-   **Documentation:** [Node.js Streams for Files](https://nodejs.org/api/fs.html#filehandlecreatereadstreamoptions)
+  **Documentation:** [Node.js Streams for Files](https://nodejs.org/api/fs.html#filehandlecreatereadstreamoptions)
 
-### 3. WebSocket implementation (pure Node.js, upgrade events, protocols)
-   - [ ] HTTP upgrade mechanism
-   - [ ] WebSocket protocol implementation
-   - [ ] Frame parsing and construction
-   - [ ] Protocol negotiation
+- [ ] 3. WebSocket implementation (pure Node.js, upgrade events, protocols)
+  - [ ] HTTP upgrade mechanism
+  - [ ] WebSocket protocol implementation
+  - [ ] Frame parsing and construction
+  - [ ] Protocol negotiation
    
-   **Reading:** [Building WebSockets from Scratch in Node.js](https://medium.com/@martin.sikora/node-js-websocket-simple-chat-tutorial-2def3a841b61) - Medium
+  **Reading:** [Building WebSockets from Scratch in Node.js](https://medium.com/@martin.sikora/node-js-websocket-simple-chat-tutorial-2def3a841b61) - Medium
    
-   **Documentation:** [HTTP Upgrade Event](https://nodejs.org/api/http.html#event-upgrade)
+  **Documentation:** [HTTP Upgrade Event](https://nodejs.org/api/http.html#event-upgrade)
 
-### 4. Rate limiting & request throttling (memory-based, sliding window)
-   - [ ] Rate limiting algorithms
-   - [ ] Memory-based counters
-   - [ ] Sliding window implementation
-   - [ ] Distributed rate limiting
+- [ ] 4. Rate limiting & request throttling (memory-based, sliding window)
+  - [ ] Rate limiting algorithms
+  - [ ] Memory-based counters
+  - [ ] Sliding window implementation
+  - [ ] Distributed rate limiting
    
-   **Reading:** [Implementing Rate Limiting in Node.js](https://blog.logrocket.com/rate-limiting-node-js/) - LogRocket
+  **Reading:** [Implementing Rate Limiting in Node.js](https://blog.logrocket.com/rate-limiting-node-js/) - LogRocket
    
-   **Documentation:** [Node.js Timers](https://nodejs.org/api/timers.html)
+  **Documentation:** [Node.js Timers](https://nodejs.org/api/timers.html)
 
-### 5. Security practices (CORS, validation middleware, headers, sanitization)
-   - [ ] CORS configuration and handling
-   - [ ] Security header implementation
-   - [ ] Input validation middleware
-   - [ ] XSS and injection prevention
+- [ ] 5. Security practices (CORS, validation middleware, headers, sanitization)
+  - [ ] CORS configuration and handling
+  - [ ] Security header implementation
+  - [ ] Input validation middleware
+  - [ ] XSS and injection prevention
    
-   **Reading:** [Node.js Security Best Practices](https://blog.risingstack.com/node-js-security-checklist/) - RisingStack
+  **Reading:** [Node.js Security Best Practices](https://blog.risingstack.com/node-js-security-checklist/) - RisingStack
    
-   **Documentation:** [Node.js Security Guide](https://nodejs.org/en/guides/security/)
+  **Documentation:** [Node.js Security Guide](https://nodejs.org/en/guides/security/)
 
 **Practical task:** 
 - [ ] Implement a secure WebSocket chat server with rate limiting and validation.
@@ -726,55 +726,55 @@ tags:
 
 **Topics:**
 
-### 1. Node.js internals (libuv, event loop deep dive, thread pool)
-   - [ ] libuv architecture overview
-   - [ ] Event loop implementation details
-   - [ ] Thread pool operations
-   - [ ] C++ addon integration
+- [ ] 1. Node.js internals (libuv, event loop deep dive, thread pool)
+  - [ ] libuv architecture overview
+  - [ ] Event loop implementation details
+  - [ ] Thread pool operations
+  - [ ] C++ addon integration
    
-   **Reading:** [Node.js Under the Hood: Event Loop and Thread Pool](https://blog.insiderattack.net/event-loop-and-the-big-picture-nodejs-event-loop-part-1-1cb67a182810) - Insider Attack
+  **Reading:** [Node.js Under the Hood: Event Loop and Thread Pool](https://blog.insiderattack.net/event-loop-and-the-big-picture-nodejs-event-loop-part-1-1cb67a182810) - Insider Attack
    
-   **Documentation:** [Node.js Architecture Guide](https://nodejs.org/en/guides/)
+  **Documentation:** [Node.js Architecture Guide](https://nodejs.org/en/guides/)
 
-### 2. Process lifecycle & native addon overview
-   - [ ] Application lifecycle management
-   - [ ] Native addon architecture
-   - [ ] N-API introduction
-   - [ ] Performance considerations
+- [ ] 2. Process lifecycle & native addon overview
+  - [ ] Application lifecycle management
+  - [ ] Native addon architecture
+  - [ ] N-API introduction
+  - [ ] Performance considerations
    
-   **Reading:** [Understanding Node.js Internals](https://medium.com/@malditobarbudo/understanding-node-js-internals-b6b6dde1e4c1) - Medium
+  **Reading:** [Understanding Node.js Internals](https://medium.com/@malditobarbudo/understanding-node-js-internals-b6b6dde1e4c1) - Medium
    
-   **Documentation:** [Node.js N-API](https://nodejs.org/api/n-api.html)
+  **Documentation:** [Node.js N-API](https://nodejs.org/api/n-api.html)
 
-### 3. Backend reliability patterns (health checks, circuit breakers)
-   - [ ] Health endpoint implementation
-   - [ ] Circuit breaker pattern
-   - [ ] Retry mechanisms
-   - [ ] Fault tolerance strategies
+- [ ] 3. Backend reliability patterns (health checks, circuit breakers)
+  - [ ] Health endpoint implementation
+  - [ ] Circuit breaker pattern
+  - [ ] Retry mechanisms
+  - [ ] Fault tolerance strategies
    
-   **Reading:** [Building Resilient Node.js Applications](https://blog.risingstack.com/designing-microservices-architecture-for-failure/) - RisingStack
+  **Reading:** [Building Resilient Node.js Applications](https://blog.risingstack.com/designing-microservices-architecture-for-failure/) - RisingStack
    
-   **Documentation:** [Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices)
+  **Documentation:** [Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices)
 
-### 4. REST API design principles & HTTP best practices
-   - [ ] RESTful architecture principles
-   - [ ] Resource-based URL design
-   - [ ] HTTP method semantics
-   - [ ] API versioning strategies
+- [ ] 4. REST API design principles & HTTP best practices
+  - [ ] RESTful architecture principles
+  - [ ] Resource-based URL design
+  - [ ] HTTP method semantics
+  - [ ] API versioning strategies
    
-   **Reading:** [RESTful API Design Best Practices](https://blog.logrocket.com/nodejs-expressjs-rest-api-design-best-practices/) - LogRocket
+  **Reading:** [RESTful API Design Best Practices](https://blog.logrocket.com/nodejs-expressjs-rest-api-design-best-practices/) - LogRocket
    
-   **Documentation:** [HTTP Methods](https://nodejs.org/api/http.html#http-methods)
+  **Documentation:** [HTTP Methods](https://nodejs.org/api/http.html#http-methods)
 
-### 5. Middleware architecture & request/response pipeline
-   - [ ] Middleware pattern implementation
-   - [ ] Request/response lifecycle
-   - [ ] Pipeline composition
-   - [ ] Error handling middleware
+- [ ] 5. Middleware architecture & request/response pipeline
+  - [ ] Middleware pattern implementation
+  - [ ] Request/response lifecycle
+  - [ ] Pipeline composition
+  - [ ] Error handling middleware
    
-   **Reading:** [Understanding Middleware in Node.js](https://www.digitalocean.com/community/tutorials/nodejs-middleware) - DigitalOcean
+  **Reading:** [Understanding Middleware in Node.js](https://www.digitalocean.com/community/tutorials/nodejs-middleware) - DigitalOcean
    
-   **Documentation:** [HTTP Request/Response](https://nodejs.org/api/http.html#class-httpincomingmessage)
+  **Documentation:** [HTTP Request/Response](https://nodejs.org/api/http.html#class-httpincomingmessage)
 
 **Practical task (capstone):** 
 - [ ] Build a mini backend framework (router, middleware, auth, validation, logging) using only Node.js core modules.
@@ -791,55 +791,55 @@ tags:
 
 **Topics:**
 
-### 1. Process managers (PM2 concepts) & daemon management
-   - [ ] Process manager benefits
-   - [ ] PM2 architecture overview
-   - [ ] Service management patterns
-   - [ ] Process monitoring strategies
+- [ ] 1. Process managers (PM2 concepts) & daemon management
+  - [ ] Process manager benefits
+  - [ ] PM2 architecture overview
+  - [ ] Service management patterns
+  - [ ] Process monitoring strategies
    
-   **Reading:** [Process Management in Node.js with PM2](https://blog.logrocket.com/complete-guide-pm2-node-js/) - LogRocket
+  **Reading:** [Process Management in Node.js with PM2](https://blog.logrocket.com/complete-guide-pm2-node-js/) - LogRocket
    
-   **Documentation:** [Node.js Production Deployment](https://nodejs.org/en/guides/getting-started-guide/)
+  **Documentation:** [Node.js Production Deployment](https://nodejs.org/en/guides/getting-started-guide/)
 
-### 2. Environment-based configuration & secrets management
-   - [ ] Environment variable patterns
-   - [ ] Configuration file strategies
-   - [ ] Secret management best practices
-   - [ ] Runtime configuration loading
+- [ ] 2. Environment-based configuration & secrets management
+  - [ ] Environment variable patterns
+  - [ ] Configuration file strategies
+  - [ ] Secret management best practices
+  - [ ] Runtime configuration loading
    
-   **Reading:** [Configuration Management in Node.js](https://blog.logrocket.com/configuration-management-in-nodejs/) - LogRocket
+  **Reading:** [Configuration Management in Node.js](https://blog.logrocket.com/configuration-management-in-nodejs/) - LogRocket
    
-   **Documentation:** [Node.js Environment Variables](https://nodejs.org/api/process.html#processenv)
+  **Documentation:** [Node.js Environment Variables](https://nodejs.org/api/process.html#processenv)
 
-### 3. Monitoring, health checks & log rotation
-   - [ ] Application monitoring setup
-   - [ ] Health check endpoints
-   - [ ] Log rotation strategies
-   - [ ] Metrics collection patterns
+- [ ] 3. Monitoring, health checks & log rotation
+  - [ ] Application monitoring setup
+  - [ ] Health check endpoints
+  - [ ] Log rotation strategies
+  - [ ] Metrics collection patterns
    
-   **Reading:** [Node.js Application Monitoring](https://blog.risingstack.com/nodejs-production-monitoring/) - RisingStack
+  **Reading:** [Node.js Application Monitoring](https://blog.risingstack.com/nodejs-production-monitoring/) - RisingStack
    
-   **Documentation:** [Node.js Diagnostics](https://nodejs.org/api/diagnostics_channel.html)
+  **Documentation:** [Node.js Diagnostics](https://nodejs.org/api/diagnostics_channel.html)
 
-### 4. Deployment strategies & container basics (Docker overview)
-   - [ ] Deployment pattern overview
-   - [ ] Container benefits and basics
-   - [ ] Docker for Node.js applications
-   - [ ] Container orchestration concepts
+- [ ] 4. Deployment strategies & container basics (Docker overview)
+  - [ ] Deployment pattern overview
+  - [ ] Container benefits and basics
+  - [ ] Docker for Node.js applications
+  - [ ] Container orchestration concepts
    
-   **Reading:** [Deploying Node.js Applications](https://www.digitalocean.com/community/tutorials/how-to-deploy-a-node-js-application-on-ubuntu) - DigitalOcean
+  **Reading:** [Deploying Node.js Applications](https://www.digitalocean.com/community/tutorials/how-to-deploy-a-node-js-application-on-ubuntu) - DigitalOcean
    
-   **Documentation:** [Node.js Docker Guide](https://nodejs.org/en/guides/nodejs-docker-webapp/)
+  **Documentation:** [Node.js Docker Guide](https://nodejs.org/en/guides/nodejs-docker-webapp/)
 
-### 5. Production security checklist & performance monitoring
-   - [ ] Security hardening checklist
-   - [ ] Performance baseline establishment
-   - [ ] Continuous monitoring setup
-   - [ ] Incident response planning
+- [ ] 5. Production security checklist & performance monitoring
+  - [ ] Security hardening checklist
+  - [ ] Performance baseline establishment
+  - [ ] Continuous monitoring setup
+  - [ ] Incident response planning
    
-   **Reading:** [Node.js Production Security](https://blog.risingstack.com/node-js-security-checklist/) - RisingStack
+  **Reading:** [Node.js Production Security](https://blog.risingstack.com/node-js-security-checklist/) - RisingStack
    
-   **Documentation:** [Node.js Security Best Practices](https://nodejs.org/en/guides/security/)
+  **Documentation:** [Node.js Security Best Practices](https://nodejs.org/en/guides/security/)
 
 **Practical task:**
 - [ ] Deploy your capstone project with proper logging, monitoring, and health checks.
