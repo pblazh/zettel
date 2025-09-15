@@ -7,58 +7,51 @@ tags:
 ---
 # 90-days-plan
 
-## Week 1: File System (fs module)
+## Week 1: File System (fs module) - Sept 16-20, 2025
 
-**Topics:**
-
-- [ ] 1. File descriptors & basic operations (`fs.open`, `fs.close`, `fs.read`, `fs.write`)
+- [ ] **Monday:** File descriptors & basic operations (`fs.open`, `fs.close`, `fs.read`, `fs.write`)
   - [ ] File descriptor lifecycle and management
   - [ ] Synchronous vs asynchronous file operations
   - [ ] Error handling in file operations
   - [ ] File permissions and flags
    
   **Reading:** [Understanding File Descriptors in Node.js](https://blog.logrocket.com/understanding-file-descriptors-node-js/) - LogRocket
-   
   **Documentation:** [Node.js fs module](https://nodejs.org/api/fs.html#file-descriptors)
 
-- [ ] 2. File streams (`fs.createReadStream`, `fs.createWriteStream`) & piping
+- [ ] **Tuesday:** File streams (`fs.createReadStream`, `fs.createWriteStream`) & piping
   - [ ]  Creating readable and writable file streams
   - [ ]  Stream options and configuration
   - [ ]  Piping between streams
   - [ ]  Handling large files efficiently
    
   **Reading:** [Node.js Streams: Everything you need to know](https://www.freecodecamp.org/news/node-js-streams-everything-you-need-to-know-c9141306be93/) - FreeCodeCamp
-   
   **Documentation:** [Node.js Streams API](https://nodejs.org/api/stream.html)
 
-- [ ] 3. Directory operations (`fs.readdir`, `fs.mkdir`, `fs.rmdir`, `fs.stat`)
+- [ ] **Wednesday:** Directory operations (`fs.readdir`, `fs.mkdir`, `fs.rmdir`, `fs.stat`)
   - [ ]  Reading directory contents
   - [ ]  Creating and removing directories
   - [ ]  File and directory statistics
   - [ ]  Recursive directory operations
    
   **Reading:** [Working with Directories in Node.js](https://nodejs.dev/learn/working-with-folders-in-nodejs) - Node.js Dev
-   
   **Documentation:** [Node.js fs module - Directory methods](https://nodejs.org/api/fs.html#fsmkdirpath-options-callback)
 
-- [ ] 4. File watching (`fs.watch`, `fs.watchFile`) & change detection
+- [ ] **Thursday:** File watching (`fs.watch`, `fs.watchFile`) & change detection
   - [ ] Monitoring file system changes
   - [ ] Difference between watch methods
   - [ ] Handling watch events
   - [ ] Cross-platform considerations
    
   **Reading:** [File System Watching with Node.js](https://www.digitalocean.com/community/tutorials/nodejs-file-system-watching) - DigitalOcean
-   
   **Documentation:** [Node.js fs.watch](https://nodejs.org/api/fs.html#fswatchfilename-options-listener)
 
-- [ ] 5. Buffers & binary data handling
+- [ ] **Friday:** Buffers & binary data handling
   - [ ] Buffer creation and manipulation
   - [ ] Encoding and decoding data
   - [ ] Binary data operations
   - [ ] Memory management with buffers
    
   **Reading:** [A Complete Guide to Buffers in Node.js](https://ruanmartinelli.com/blog/a-complete-guide-to-buffers) - Ruan Martinelli
-   
   **Documentation:** [Node.js Buffer API](https://nodejs.org/api/buffer.html)
 
 **Practical task:** 
@@ -72,51 +65,45 @@ tags:
 
 ---
 
-## Week 2: Async Programming & Events
+## Week 2: Async Programming & Events - Sept 23-27, 2025
 
-**Topics:**
-
-- [ ] 1. Promises fundamentals (creation, chaining, Promise.all/race/allSettled)
+- [ ] **Monday:** Promises fundamentals (creation, chaining, Promise.all/race/allSettled)
   - [ ] Promise constructor and states
   - [ ] Chaining with .then() and .catch()
   - [ ] Promise static methods
   - [ ] Error propagation in promise chains
    
   **Reading:** [JavaScript Promises: Zero To Hero Plus Cheat Sheet](https://medium.com/@madhavdaga/javascript-promises-zero-to-hero-plus-cheat-sheet-64d75051cffa) - Medium
-   
   **Documentation:** [MDN Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
-
-- [ ] 2. async/await syntax, error handling & best practices
+---
+- [ ] **Tuesday:** async/await syntax, error handling & best practices
   - [ ] Converting promises to async/await
   - [ ] Try/catch with async functions
   - [ ] Parallel vs sequential execution
   - [ ] Common pitfalls and best practices
    
   **Reading:** [Async/Await in Node.js – How to Master it?](https://www.digitalocean.com/community/tutorials/nodejs-async-await) - DigitalOcean
-   
   **Documentation:** [MDN async function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
-
-- [ ] 3. Event loop phases (timers, I/O callbacks, idle/prepare, poll, check, close)
+---
+- [ ] **Wednesday:** Event loop phases (timers, I/O callbacks, idle/prepare, poll, check, close)
   - [ ] Understanding the event loop architecture
   - [ ] Six phases of the event loop
   - [ ] Process.nextTick() vs setImmediate()
   - [ ] Microtasks and macrotasks
-   
   **Reading:** [The Node.js Event Loop, Timers, and process.nextTick()](https://nodejs.org/en/guides/event-loop-timers-and-nexttick) - Node.js Guides
-   
   **Documentation:** [Node.js Event Loop Guide](https://nodejs.org/en/guides/event-loop-timers-and-nexttick)
-
-- [ ] 4. EventEmitter class & custom event-driven patterns
+---
+- [ ] **Thursday:** EventEmitter class & custom event-driven patterns
   - [ ] Creating custom EventEmitter instances
   - [ ] Emitting and listening to events
   - [ ] Event handling patterns
   - [ ] Memory leaks and listener management
    
   **Reading:** [How to build custom Node.js event emitters](https://blog.logrocket.com/how-build-custom-node-js-event-emitters/) - LogRocket
-   
   **Documentation:** [Node.js Events API](https://nodejs.org/api/events.html)
 
-- [ ] 5. Error handling patterns (try/catch vs error-first callbacks)
+---
+- [ ] **Friday:** Error handling patterns (try/catch vs error-first callbacks)
   - [ ] Error-first callback convention
   - [ ] Promise rejection handling
   - [ ] Async function error handling
@@ -126,6 +113,7 @@ tags:
    
   **Documentation:** [Node.js Error Handling](https://nodejs.org/api/errors.html)
 
+---
 **Practical task:** 
 - [ ] Implement a custom logger using `EventEmitter` and async patterns.
 
@@ -136,12 +124,11 @@ tags:
 - [ ] [Promise Patterns and Anti-patterns](https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html) - PouchDB Blog
 
 ---
+## Week 3: Streams & TCP Networking - Sept 30 - Oct 4, 2025
 
-## Week 3: Streams & TCP Networking
 
-**Topics:**
 
-- [ ] 1. Stream types (Readable/Writable/Duplex/Transform) & implementation
+- [ ] **Monday:** Stream types (Readable/Writable/Duplex/Transform) & implementation
   - [ ] Understanding the four stream types
   - [ ] Creating custom streams
   - [ ] Stream modes and flowing states
@@ -151,7 +138,8 @@ tags:
    
   **Documentation:** [Node.js Stream API](https://nodejs.org/api/stream.html)
 
-- [ ] 2. Stream piping, backpressure handling & error management
+---
+- [ ] **Tuesday:** Stream piping, backpressure handling & error management
   - [ ] Using .pipe() method effectively
   - [ ] Understanding and handling backpressure
   - [ ] Stream error propagation
@@ -161,7 +149,8 @@ tags:
    
   **Documentation:** [Stream Pipeline](https://nodejs.org/api/stream.html#streampipelinesource-transforms-destination-callback)
 
-- [ ] 3. TCP server/client with `net` module & connection handling
+---
+- [ ] **Wednesday:** TCP server/client with `net` module & connection handling
   - [ ] Creating TCP servers and clients
   - [ ] Socket connection lifecycle
   - [ ] Handling multiple connections
@@ -171,7 +160,8 @@ tags:
    
   **Documentation:** [Node.js Net API](https://nodejs.org/api/net.html)
 
-- [ ] 4. Socket data flow, connection lifecycle & cleanup
+---
+- [ ] **Thursday:** Socket data flow, connection lifecycle & cleanup
   - [ ] Socket events and state management
   - [ ] Data transmission patterns
   - [ ] Connection termination handling
@@ -181,7 +171,7 @@ tags:
    
   **Documentation:** [Node.js Net Socket](https://nodejs.org/api/net.html#class-netsocket)
 
-- [ ] 5. UDP basics with `dgram` module & broadcast communication
+- [ ] **Friday:** UDP basics with `dgram` module & broadcast communication
   - [ ] UDP vs TCP differences
   - [ ] Creating UDP sockets
   - [ ] Broadcast and multicast messaging
@@ -191,6 +181,7 @@ tags:
    
   **Documentation:** [Node.js dgram API](https://nodejs.org/api/dgram.html)
 
+---
 **Practical task:** 
 - [ ] Create a TCP chat server with streaming file transfer capabilities.
 
@@ -202,11 +193,11 @@ tags:
 
 ---
 
-## Week 4: Core Modules & HTTPS
+## Week 4: Core Modules & HTTPS - Oct 7-11, 2025
 
-**Topics:**
 
-- [ ] 1. Path module (cross-platform paths, parsing, joining) & OS module (system info)
+
+- [ ] **Monday:** Path module (cross-platform paths, parsing, joining) & OS module (system info)
   - [ ] Cross-platform path handling
   - [ ] Path parsing and manipulation
   - [ ] System information retrieval
@@ -216,7 +207,8 @@ tags:
    
   **Documentation:** [Node.js Path API](https://nodejs.org/api/path.html) | [Node.js OS API](https://nodejs.org/api/os.html)
 
-- [ ] 2. URL module (modern parsing, URLSearchParams) & query string handling
+---
+- [ ] **Tuesday:** URL module (modern parsing, URLSearchParams) & query string handling
   - [ ] Modern URL parsing with WHATWG URL API
   - [ ] URLSearchParams for query manipulation
   - [ ] Legacy querystring module
@@ -226,7 +218,8 @@ tags:
    
   **Documentation:** [Node.js URL API](https://nodejs.org/api/url.html)
 
-- [ ] 3. Crypto module (hashing, random bytes, encryption basics)
+---
+- [ ] **Wednesday:** Crypto module (hashing, random bytes, encryption basics)
   - [ ] Hash functions and message digests
   - [ ] Cryptographic random number generation
   - [ ] Basic encryption/decryption
@@ -236,7 +229,8 @@ tags:
    
   **Documentation:** [Node.js Crypto API](https://nodejs.org/api/crypto.html)
 
-- [ ] 4. HTTPS server setup (certificates, TLS) & secure connections
+---
+- [ ] **Thursday:** HTTPS server setup (certificates, TLS) & secure connections
   - [ ] Creating HTTPS servers
   - [ ] TLS certificate management
   - [ ] SSL/TLS configuration options
@@ -246,7 +240,8 @@ tags:
    
   **Documentation:** [Node.js HTTPS API](https://nodejs.org/api/https.html)
 
-- [ ] 5. HTTP deep dive (headers, status codes, request/response lifecycle)
+---
+- [ ] **Friday:** HTTP deep dive (headers, status codes, request/response lifecycle)
   - [ ] HTTP request/response anatomy
   - [ ] Header manipulation and validation
   - [ ] Status code semantics
@@ -256,6 +251,7 @@ tags:
    
   **Documentation:** [Node.js HTTP API](https://nodejs.org/api/http.html)
 
+---
 **Practical task:** 
 - [ ] Create an HTTPS server with file upload/download and basic authentication.
 
@@ -267,11 +263,11 @@ tags:
 
 ---
 
-## Week 5: Child Processes & Configuration
+## Week 5: Child Processes & Configuration - Oct 14-18, 2025
 
-**Topics:**
 
-- [ ] 1. Process spawning (`exec`, `spawn`, `fork`) & differences
+
+- [ ] **Monday:** Process spawning (`exec`, `spawn`, `fork`) & differences
   - [ ] Understanding process creation methods
   - [ ] When to use each spawning method
   - [ ] Process communication patterns
@@ -281,7 +277,8 @@ tags:
    
   **Documentation:** [Node.js Child Process API](https://nodejs.org/api/child_process.html)
 
-- [ ] 2. Inter-process communication (IPC) & data exchange
+---
+- [ ] **Tuesday:** Inter-process communication (IPC) & data exchange
   - [ ] Setting up IPC channels
   - [ ] Message passing between processes
   - [ ] Serialization and data formats
@@ -291,7 +288,8 @@ tags:
    
   **Documentation:** [Node.js IPC](https://nodejs.org/api/child_process.html#subprocesssendmessage-sendhandle-options-callback)
 
-- [ ] 3. Child process streams (stdout/stderr) & termination handling
+---
+- [ ] **Wednesday:** Child process streams (stdout/stderr) & termination handling
   - [ ] Stream handling from child processes
   - [ ] Capturing and processing output
   - [ ] Graceful process termination
@@ -301,7 +299,8 @@ tags:
    
   **Documentation:** [Node.js Process Streams](https://nodejs.org/api/child_process.html#subprocessstdout)
 
-- [ ] 4. Environment variables (`process.env`) & configuration management
+---
+- [ ] **Thursday:** Environment variables (`process.env`) & configuration management
   - [ ] Reading and setting environment variables
   - [ ] Configuration patterns and best practices
   - [ ] Environment-specific settings
@@ -311,7 +310,8 @@ tags:
    
   **Documentation:** [Node.js Process env](https://nodejs.org/api/process.html#processenv)
 
-- [ ] 5. Parallel processing patterns & worker orchestration
+---
+- [ ] **Friday:** Parallel processing patterns & worker orchestration
   - [ ] Designing parallel processing workflows
   - [ ] Load distribution strategies
   - [ ] Worker pool management
@@ -321,9 +321,11 @@ tags:
    
   **Documentation:** [Node.js Child Process Examples](https://nodejs.org/api/child_process.html#child-process-examples)
 
+---
 **Practical task:** 
 - [ ] Write a parallel file processor with configurable workers and environment-based settings.
 
+---
 **Weekly Reading:**
 - [ ] [Scaling Node.js Applications](https://blog.risingstack.com/scaling-node-js-applications/) - RisingStack
 - [ ] [Node.js Configuration Best Practices](https://www.npmjs.com/package/config) - NPM Config Guide
@@ -332,11 +334,11 @@ tags:
 
 ---
 
-## Week 6: Worker Threads & Memory
+## Week 6: Worker Threads & Memory - Oct 21-25, 2025
 
-**Topics:**
 
-- [ ] 1. Worker Threads vs Child Processes (use cases & performance)
+
+- [ ] **Monday:** Worker Threads vs Child Processes (use cases & performance)
   - [ ] Architectural differences and trade-offs
   - [ ] Memory sharing capabilities
   - [ ] Performance characteristics
@@ -346,7 +348,8 @@ tags:
    
   **Documentation:** [Node.js Worker Threads API](https://nodejs.org/api/worker_threads.html)
 
-- [ ] 2. Worker creation, data passing & SharedArrayBuffer/Atomics
+---
+- [ ] **Tuesday:** Worker creation, data passing & SharedArrayBuffer/Atomics
   - [ ] Creating and managing worker threads
   - [ ] Message passing and data serialization
   - [ ] Shared memory with SharedArrayBuffer
@@ -356,7 +359,8 @@ tags:
    
   **Documentation:** [SharedArrayBuffer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer)
 
-- [ ] 3. CPU-bound vs I/O-bound task optimization
+---
+- [ ] **Wednesday:** CPU-bound vs I/O-bound task optimization
   - [ ] Identifying task characteristics
   - [ ] Optimization strategies for different workloads
   - [ ] Threading vs event loop decisions
@@ -366,7 +370,8 @@ tags:
    
   **Documentation:** [Node.js Performance Guide](https://nodejs.org/en/guides/simple-profiling)
 
-- [ ] 4. Memory management, garbage collection & leak detection
+---
+- [ ] **Thursday:** Memory management, garbage collection & leak detection
   - [ ] V8 memory model and heap structure
   - [ ] Garbage collection phases
   - [ ] Memory leak identification
@@ -376,7 +381,8 @@ tags:
    
   **Documentation:** [Node.js Memory Usage](https://nodejs.org/api/process.html#processmemoryusage)
 
-- [ ] 5. Worker error handling & graceful termination
+---
+- [ ] **Friday:** Worker error handling & graceful termination
   - [ ] Error propagation between threads
   - [ ] Unhandled error management
   - [ ] Clean worker shutdown procedures
@@ -386,9 +392,11 @@ tags:
    
   **Documentation:** [Worker Thread Events](https://nodejs.org/api/worker_threads.html#event-error)
 
+---
 **Practical task:** 
 - [ ] [ ] Implement CPU-intensive image processing with memory optimization.
 
+---
 **Weekly Reading:**
 - [ ] [V8 Memory Management Deep Dive](https://blog.appsignal.com/2020/07/01/a-deep-dive-into-v8-memory-management-and-optimization.html) - AppSignal
 - [ ] [Multithreading vs Multiprocessing in Node.js](https://blog.logrocket.com/node-js-multithreading-worker-threads-why-they-matter/) - LogRocket
@@ -397,11 +405,11 @@ tags:
 
 ---
 
-## Week 7: Error Handling & Logging
+## Week 7: Error Handling & Logging - Oct 28 - Nov 1, 2025
 
-**Topics:**
 
-- [ ] 1. Async error patterns (`try/catch`, `unhandledRejection`, `uncaughtException`)
+
+- [ ] **Monday:** Async error patterns (`try/catch`, `unhandledRejection`, `uncaughtException`)
   - [ ] Async function error handling
   - [ ] Global error event handling
   - [ ] Promise rejection management
@@ -411,7 +419,8 @@ tags:
    
   **Documentation:** [Node.js Error Events](https://nodejs.org/api/process.html#event-uncaughtexception)
 
-- [ ] 2. Process lifecycle (signals, exit codes, graceful shutdown)
+---
+- [ ] **Tuesday:** Process lifecycle (signals, exit codes, graceful shutdown)
   - [ ] Signal handling (SIGTERM, SIGINT)
   - [ ] Exit code conventions
   - [ ] Graceful shutdown patterns
@@ -421,7 +430,8 @@ tags:
    
   **Documentation:** [Node.js Process Signals](https://nodejs.org/api/process.html#signal-events)
 
-- [ ] 3. Structured logging strategies & log levels
+---
+- [ ] **Wednesday:** Structured logging strategies & log levels
   - [ ] Log level hierarchies
   - [ ] Structured vs unstructured logging
   - [ ] JSON logging formats
@@ -431,7 +441,8 @@ tags:
    
   **Documentation:** [Node.js Console API](https://nodejs.org/api/console.html)
 
-- [ ] 4. Input validation & sanitization techniques
+---
+- [ ] **Thursday:** Input validation & sanitization techniques
   - [ ] Data validation strategies
   - [ ] Sanitization methods
   - [ ] Schema validation
@@ -441,7 +452,8 @@ tags:
    
   **Documentation:** [Node.js Security Best Practices](https://nodejs.org/en/guides/security/)
 
-- [ ] 5. Error propagation & centralized error handling
+---
+- [ ] **Friday:** Error propagation & centralized error handling
   - [ ] Error middleware patterns
   - [ ] Centralized error processing
   - [ ] Error context preservation
@@ -451,9 +463,11 @@ tags:
    
   **Documentation:** [Node.js Domain Module](https://nodejs.org/api/domain.html) (deprecated but educational)
 
+---
 **Practical task:** 
 - [ ] [ ] Build a robust service with comprehensive error handling and structured logging.
 
+---
 **Weekly Reading:**
 - [ ] [Advanced Error Handling Strategies](https://blog.risingstack.com/node-hero-error-handling/) - RisingStack
 - [ ] [Production-Ready Logging in Node.js](https://blog.logrocket.com/node-js-logging-made-right/) - LogRocket
@@ -462,11 +476,11 @@ tags:
 
 ---
 
-## Week 8: Testing & Debugging
+## Week 8: Testing & Debugging - Nov 4-8, 2025
 
-**Topics:**
 
-- [ ] 1. Built-in test runner (Node.js 18+) & assertion testing
+
+- [ ] **Monday:** Built-in test runner (Node.js 18+) & assertion testing
   - [ ] Using node:test module
   - [ ] Writing test suites and assertions
   - [ ] Test organization and structure
@@ -476,7 +490,8 @@ tags:
    
   **Documentation:** [Node.js Test Runner](https://nodejs.org/api/test.html)
 
-- [ ] 2. Package.json deep dive & NPM scripts configuration
+---
+- [ ] **Tuesday:** Package.json deep dive & NPM scripts configuration
   - [ ] Package.json anatomy and fields
   - [ ] Script lifecycle and hooks
   - [ ] Dependency management
@@ -486,7 +501,8 @@ tags:
    
   **Documentation:** [NPM package.json](https://docs.npmjs.com/cli/v10/configuring-npm/package-json)
 
-- [ ] 3. Debugging tools (`node inspect`, Chrome DevTools inspector)
+---
+- [ ] **Wednesday:** Debugging tools (`node inspect`, Chrome DevTools inspector)
   - [ ] Command-line debugging with node inspect
   - [ ] Visual debugging with Chrome DevTools
   - [ ] Breakpoint management
@@ -496,7 +512,8 @@ tags:
    
   **Documentation:** [Node.js Debugger](https://nodejs.org/api/debugger.html)
 
-- [ ] 4. Advanced console methods & util.inspect for object debugging
+---
+- [ ] **Thursday:** Advanced console methods & util.inspect for object debugging
   - [ ] Console methods beyond log
   - [ ] Object inspection and formatting
   - [ ] Performance timing
@@ -506,7 +523,8 @@ tags:
    
   **Documentation:** [Node.js Console API](https://nodejs.org/api/console.html) | [Util.inspect](https://nodejs.org/api/util.html#utilinspectobject-options)
 
-- [ ] 5. Source maps, stack traces & performance debugging
+---
+- [ ] **Friday:** Source maps, stack traces & performance debugging
   - [ ] Source map generation and usage
   - [ ] Stack trace interpretation
   - [ ] Performance profiling
@@ -516,9 +534,11 @@ tags:
    
   **Documentation:** [V8 Inspector API](https://nodejs.org/api/inspector.html)
 
+---
 **Practical task:** 
 - [ ] Create a tested API with file-based JSON storage and comprehensive debugging setup.
 
+---
 **Weekly Reading:**
 - [ ] [Node.js Testing Best Practices](https://github.com/goldbergyoni/javascript-testing-best-practices) - Best Practices Guide
 - [ ] [Debugging Node.js in Production](https://blog.risingstack.com/post-mortem-diagnostics-debugging-node-js-at-scale/) - RisingStack
@@ -527,11 +547,11 @@ tags:
 
 ---
 
-## Week 9: Performance & Optimization
+## Week 9: Performance & Optimization - Nov 11-15, 2025
 
-**Topics:**
 
-- [ ] 1. Performance measurement (`perf_hooks`, event loop delay monitoring)
+
+- [ ] **Monday:** Performance measurement (`perf_hooks`, event loop delay monitoring)
   - [ ] Performance timing APIs
   - [ ] Event loop lag measurement
   - [ ] Benchmark creation and analysis
@@ -541,7 +561,8 @@ tags:
    
   **Documentation:** [Node.js Performance Hooks](https://nodejs.org/api/perf_hooks.html)
 
-- [ ] 2. CPU profiling & memory usage analysis
+---
+- [ ] **Tuesday:** CPU profiling & memory usage analysis
   - [ ] V8 profiler integration
   - [ ] CPU flame graphs
   - [ ] Memory heap analysis
@@ -551,7 +572,8 @@ tags:
    
   **Documentation:** [Node.js Inspector Profiling](https://nodejs.org/api/inspector.html)
 
-- [ ] 3. Async operation optimization & bottleneck identification
+---
+- [ ] **Wednesday:** Async operation optimization & bottleneck identification
   - [ ] Async bottleneck identification
   - [ ] Promise performance patterns
   - [ ] Event loop optimization
@@ -561,7 +583,8 @@ tags:
    
   **Documentation:** [Node.js Performance Best Practices](https://nodejs.org/en/guides/dont-block-the-event-loop/)
 
-- [ ] 4. Database connection pooling concepts & caching strategies
+---
+- [ ] **Thursday:** Database connection pooling concepts & caching strategies
   - [ ] Connection pool management
   - [ ] Cache implementation patterns
   - [ ] Memory vs external caching
@@ -571,7 +594,8 @@ tags:
    
   **Documentation:** [Node.js Cluster for Scaling](https://nodejs.org/api/cluster.html)
 
-- [ ] 5. Production performance patterns & monitoring
+---
+- [ ] **Friday:** Production performance patterns & monitoring
   - [ ] APM integration patterns
   - [ ] Key performance indicators
   - [ ] Alerting and monitoring setup
@@ -581,9 +605,11 @@ tags:
    
   **Documentation:** [Node.js Diagnostic Reports](https://nodejs.org/api/report.html)
 
+---
 **Practical task:** 
 - [ ] Profile and optimize a data-intensive application with caching.
 
+---
 **Weekly Reading:**
 - [ ] [Node.js Performance Optimization Guide](https://blog.logrocket.com/how-to-optimize-node-js-performance-with-clustering/) - LogRocket
 - [ ] [Event Loop Performance Monitoring](https://nodejs.org/en/guides/dont-block-the-event-loop/) - Node.js Guide
@@ -592,11 +618,11 @@ tags:
 
 ---
 
-## Week 10: Clustering & Process Management
+## Week 10: Clustering & Process Management - Nov 18-22, 2025
 
-**Topics:**
 
-- [ ] 1. Process module (system info, environment, lifecycle management)
+
+- [ ] **Monday:** Process module (system info, environment, lifecycle management)
   - [ ] Process information and metrics
   - [ ] Environment variable management
   - [ ] Process lifecycle events
@@ -606,7 +632,8 @@ tags:
    
   **Documentation:** [Node.js Process API](https://nodejs.org/api/process.html)
 
-- [ ] 2. Cluster module architecture & worker spawning
+---
+- [ ] **Tuesday:** Cluster module architecture & worker spawning
   - [ ] Master-worker architecture
   - [ ] Worker process creation
   - [ ] Load distribution mechanisms
@@ -616,7 +643,8 @@ tags:
    
   **Documentation:** [Node.js Cluster API](https://nodejs.org/api/cluster.html)
 
-- [ ] 3. Load balancing strategies & request distribution
+---
+- [ ] **Wednesday:** Load balancing strategies & request distribution
   - [ ] Round-robin load balancing
   - [ ] Sticky sessions handling
   - [ ] Health check implementation
@@ -626,7 +654,8 @@ tags:
    
   **Documentation:** [Cluster Load Balancing](https://nodejs.org/api/cluster.html#how-it-works)
 
-- [ ] 4. Worker lifecycle management & graceful restarts
+---
+- [ ] **Thursday:** Worker lifecycle management & graceful restarts
   - [ ] Worker health monitoring
   - [ ] Automatic restart mechanisms
   - [ ] Zero-downtime deployments
@@ -636,7 +665,8 @@ tags:
    
   **Documentation:** [Cluster Events](https://nodejs.org/api/cluster.html#event-disconnect)
 
-- [ ] 5. Inter-worker communication & shared state management
+---
+- [ ] **Friday:** Inter-worker communication & shared state management
   - [ ] Message passing between workers
   - [ ] Shared state strategies
   - [ ] Coordination patterns
@@ -646,9 +676,11 @@ tags:
    
   **Documentation:** [Worker Communication](https://nodejs.org/api/cluster.html#workersendmessage-sendhandle-callback)
 
+---
 **Practical task:** 
 - [ ] Create a clustered HTTP server with basic authentication and session management.
 
+---
 **Weekly Reading:**
 - [ ] [Production Process Management](https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps) - DigitalOcean
 - [ ] [Load Balancing Strategies](https://blog.logrocket.com/load-balancing-node-js/) - LogRocket
@@ -657,11 +689,11 @@ tags:
 
 ---
 
-## Week 11: Advanced Networking & Security
+## Week 11: Advanced Networking & Security - Nov 25-29, 2025
 
-**Topics:**
 
-- [ ] 1. HTTP optimization (keep-alive, connection pooling, chunked encoding)
+
+- [ ] **Monday:** HTTP optimization (keep-alive, connection pooling, chunked encoding)
   - [ ] HTTP/1.1 persistent connections
   - [ ] Connection pool management
   - [ ] Transfer encoding strategies
@@ -671,7 +703,8 @@ tags:
    
   **Documentation:** [HTTP Agent](https://nodejs.org/api/http.html#class-httpagent)
 
-- [ ] 2. Large file handling (streaming uploads/downloads, multipart)
+---
+- [ ] **Tuesday:** Large file handling (streaming uploads/downloads, multipart)
   - [ ] Streaming file processing
   - [ ] Multipart form handling
   - [ ] Upload progress tracking
@@ -681,7 +714,8 @@ tags:
    
   **Documentation:** [Node.js Streams for Files](https://nodejs.org/api/fs.html#filehandlecreatereadstreamoptions)
 
-- [ ] 3. WebSocket implementation (pure Node.js, upgrade events, protocols)
+---
+- [ ] **Wednesday:** WebSocket implementation (pure Node.js, upgrade events, protocols)
   - [ ] HTTP upgrade mechanism
   - [ ] WebSocket protocol implementation
   - [ ] Frame parsing and construction
@@ -691,7 +725,8 @@ tags:
    
   **Documentation:** [HTTP Upgrade Event](https://nodejs.org/api/http.html#event-upgrade)
 
-- [ ] 4. Rate limiting & request throttling (memory-based, sliding window)
+---
+- [ ] **Thursday:** Rate limiting & request throttling (memory-based, sliding window)
   - [ ] Rate limiting algorithms
   - [ ] Memory-based counters
   - [ ] Sliding window implementation
@@ -701,7 +736,8 @@ tags:
    
   **Documentation:** [Node.js Timers](https://nodejs.org/api/timers.html)
 
-- [ ] 5. Security practices (CORS, validation middleware, headers, sanitization)
+---
+- [ ] **Friday:** Security practices (CORS, validation middleware, headers, sanitization)
   - [ ] CORS configuration and handling
   - [ ] Security header implementation
   - [ ] Input validation middleware
@@ -711,9 +747,11 @@ tags:
    
   **Documentation:** [Node.js Security Guide](https://nodejs.org/en/guides/security/)
 
+---
 **Practical task:** 
 - [ ] Implement a secure WebSocket chat server with rate limiting and validation.
 
+---
 **Weekly Reading:**
 - [ ] [WebSocket Security Best Practices](https://blog.heroku.com/websockets-security) - Heroku
 - [ ] [HTTP/2 and Node.js Performance](https://blog.logrocket.com/http-2-node-js/) - LogRocket
@@ -722,11 +760,11 @@ tags:
 
 ---
 
-## Week 12: Internals & API Design
+## Week 12: Internals & API Design - Dec 2-6, 2025
 
-**Topics:**
 
-- [ ] 1. Node.js internals (libuv, event loop deep dive, thread pool)
+
+- [ ] **Monday:** Node.js internals (libuv, event loop deep dive, thread pool)
   - [ ] libuv architecture overview
   - [ ] Event loop implementation details
   - [ ] Thread pool operations
@@ -736,7 +774,8 @@ tags:
    
   **Documentation:** [Node.js Architecture Guide](https://nodejs.org/en/guides/)
 
-- [ ] 2. Process lifecycle & native addon overview
+---
+- [ ] **Tuesday:** Process lifecycle & native addon overview
   - [ ] Application lifecycle management
   - [ ] Native addon architecture
   - [ ] N-API introduction
@@ -746,7 +785,8 @@ tags:
    
   **Documentation:** [Node.js N-API](https://nodejs.org/api/n-api.html)
 
-- [ ] 3. Backend reliability patterns (health checks, circuit breakers)
+---
+- [ ] **Wednesday:** Backend reliability patterns (health checks, circuit breakers)
   - [ ] Health endpoint implementation
   - [ ] Circuit breaker pattern
   - [ ] Retry mechanisms
@@ -756,7 +796,8 @@ tags:
    
   **Documentation:** [Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices)
 
-- [ ] 4. REST API design principles & HTTP best practices
+---
+- [ ] **Thursday:** REST API design principles & HTTP best practices
   - [ ] RESTful architecture principles
   - [ ] Resource-based URL design
   - [ ] HTTP method semantics
@@ -766,7 +807,8 @@ tags:
    
   **Documentation:** [HTTP Methods](https://nodejs.org/api/http.html#http-methods)
 
-- [ ] 5. Middleware architecture & request/response pipeline
+---
+- [ ] **Friday:** Middleware architecture & request/response pipeline
   - [ ] Middleware pattern implementation
   - [ ] Request/response lifecycle
   - [ ] Pipeline composition
@@ -776,9 +818,11 @@ tags:
    
   **Documentation:** [HTTP Request/Response](https://nodejs.org/api/http.html#class-httpincomingmessage)
 
+---
 **Practical task (capstone):** 
 - [ ] Build a mini backend framework (router, middleware, auth, validation, logging) using only Node.js core modules.
 
+---
 **Weekly Reading:**
 - [ ] [Node.js Architecture Patterns](https://blog.logrocket.com/node-js-architecture-patterns/) - LogRocket
 - [ ] [Building Microservices with Node.js](https://blog.risingstack.com/building-a-microservice-with-node-js/) - RisingStack
@@ -787,11 +831,11 @@ tags:
 
 ---
 
-## Week 13: Production & Deployment
+## Week 13: Production & Deployment - Dec 9-13, 2025
 
-**Topics:**
 
-- [ ] 1. Process managers (PM2 concepts) & daemon management
+
+- [ ] **Monday:** Process managers (PM2 concepts) & daemon management
   - [ ] Process manager benefits
   - [ ] PM2 architecture overview
   - [ ] Service management patterns
@@ -801,7 +845,8 @@ tags:
    
   **Documentation:** [Node.js Production Deployment](https://nodejs.org/en/guides/getting-started-guide/)
 
-- [ ] 2. Environment-based configuration & secrets management
+---
+- [ ] **Tuesday:** Environment-based configuration & secrets management
   - [ ] Environment variable patterns
   - [ ] Configuration file strategies
   - [ ] Secret management best practices
@@ -811,7 +856,8 @@ tags:
    
   **Documentation:** [Node.js Environment Variables](https://nodejs.org/api/process.html#processenv)
 
-- [ ] 3. Monitoring, health checks & log rotation
+---
+- [ ] **Wednesday:** Monitoring, health checks & log rotation
   - [ ] Application monitoring setup
   - [ ] Health check endpoints
   - [ ] Log rotation strategies
@@ -821,7 +867,8 @@ tags:
    
   **Documentation:** [Node.js Diagnostics](https://nodejs.org/api/diagnostics_channel.html)
 
-- [ ] 4. Deployment strategies & container basics (Docker overview)
+---
+- [ ] **Thursday:** Deployment strategies & container basics (Docker overview)
   - [ ] Deployment pattern overview
   - [ ] Container benefits and basics
   - [ ] Docker for Node.js applications
@@ -831,7 +878,8 @@ tags:
    
   **Documentation:** [Node.js Docker Guide](https://nodejs.org/en/guides/nodejs-docker-webapp/)
 
-- [ ] 5. Production security checklist & performance monitoring
+---
+- [ ] **Friday:** Production security checklist & performance monitoring
   - [ ] Security hardening checklist
   - [ ] Performance baseline establishment
   - [ ] Continuous monitoring setup
@@ -841,6 +889,7 @@ tags:
    
   **Documentation:** [Node.js Security Best Practices](https://nodejs.org/en/guides/security/)
 
+---
 **Practical task:**
 - [ ] Deploy your capstone project with proper logging, monitoring, and health checks.
 
@@ -849,5 +898,3 @@ tags:
 - [ ] [Production Deployment Strategies](https://blog.risingstack.com/nodejs-production-deployment-checklist/) - RisingStack
 - [ ] [Container Orchestration Basics](https://kubernetes.io/docs/concepts/overview/) - Kubernetes
 - [ ] [Node.js Production Checklist](https://github.com/goldbergyoni/nodebestpractices#-6-security-best-practices) - Best Practices
-
-> [!INFO] See
