@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monthly Habit Tracker</title>
+    <style>
+      @page {
+        size: A4 landscape;
+        margin: 10mm 10mm 0 10mm;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        font-family:
+          "Brush Script MT", "Lucida Handwriting", "Segoe Script", cursive;
+        color: #2c2c2c;
+        background: white;
+        padding: 0;
+        line-height: 1.2;
+        width: 260mm;
+        height: 210mm;
+        margin: 0;
+        padding: 0;
+      }
+
+      .container {
+        width: 250mm;
+        height: 200mm;
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        margin: 5mm 5mm 0 5mm;
+      }
+
+      /* Header Section */
+      .header {
+        margin-bottom: 8mm;
+        border-bottom: 0.3mm solid #ccc;
+        height: 10mm;
+        position: relative;
+      }
+      .header::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        border-top: 0.1mm solid #dddddd;
+        bottom: 6mm;
+      }
+
+      /* Main Content */
+      .habits-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 6mm;
+        flex: 1;
+      }
+
+      .habit-section {
+        height: 16mm;
+        background: transparent;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .habit-title {
+        border: none;
+        border-bottom: 0.3mm solid #ccc;
+        background: transparent;
+        font-size: 3.5mm;
+        font-weight: bold;
+        width: 100%;
+        margin-bottom: 4mm;
+        text-align: left;
+        height: 14mm;
+        position: relative;
+      }
+
+      .habit-title::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        border-top: 0.1mm solid #dddddd;
+      }
+
+      /* Days Grid */
+      .days-grid {
+        display: grid;
+        grid-template-columns: repeat(31, 1fr);
+        gap: 2mm;
+        height: 15mm;
+        align-items: center;
+      }
+
+      .day-box {
+        width: 6mm;
+        height: 6mm;
+        border: 0.5mm solid #000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: white;
+        border-radius: 1mm;
+      }
+
+      .day-number {
+        font-size: 4mm;
+        color: #666;
+        line-height: 6mm;
+        font-weight: normal;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 100%;
+      }
+
+      /* Print Styles */
+      @media print {
+        body {
+          -webkit-print-color-adjust: exact;
+          color-adjust: exact;
+          width: 250mm;
+          height: 210mm;
+        }
+
+        .container {
+          width: 250mm;
+          height: 200mm;
+          margin: 5mm 5mm 0 5mm;
+          padding: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header Section -->
+      <div class="header"></div>
+
+      <!-- Habits Grid -->
+      <div class="habits-grid">
+        <!-- Habit 1 -->
+        <div class="habit-section">
+          <div class="habit-title"></div>
+          <div class="days-grid">
+            <div class="day-box"><div class="day-number">1</div></div>
+            <div class="day-box"><div class="day-number">2</div></div>
+            <div class="day-box"><div class="day-number">3</div></div>
+            <div class="day-box"><div class="day-number">4</div></div>
+            <div class="day-box"><div class="day-number">5</div></div>
+            <div class="day-box"><div class="day-number">6</div></div>
+            <div class="day-box"><div class="day-number">7</div></div>
+            <div class="day-box"><div class="day-number">8</div></div>
+            <div class="day-box"><div class="day-number">9</div></div>
+            <div class="day-box"><div class="day-number">10</div></div>
+            <div class="day-box"><div class="day-number">11</div></div>
+            <div class="day-box"><div class="day-number">12</div></div>
+            <div class="day-box"><div class="day-number">13</div></div>
+            <div class="day-box"><div class="day-number">14</div></div>
+            <div class="day-box"><div class="day-number">15</div></div>
+            <div class="day-box"><div class="day-number">16</div></div>
+            <div class="day-box"><div class="day-number">17</div></div>
+            <div class="day-box"><div class="day-number">18</div></div>
+            <div class="day-box"><div class="day-number">19</div></div>
+            <div class="day-box"><div class="day-number">20</div></div>
+            <div class="day-box"><div class="day-number">21</div></div>
+            <div class="day-box"><div class="day-number">22</div></div>
+            <div class="day-box"><div class="day-number">23</div></div>
+            <div class="day-box"><div class="day-number">24</div></div>
+            <div class="day-box"><div class="day-number">25</div></div>
+            <div class="day-box"><div class="day-number">26</div></div>
+            <div class="day-box"><div class="day-number">27</div></div>
+            <div class="day-box"><div class="day-number">28</div></div>
+            <div class="day-box"><div class="day-number">29</div></div>
+            <div class="day-box"><div class="day-number">30</div></div>
+            <div class="day-box"><div class="day-number">31</div></div>
+          </div>
+        </div>
+
+        <!-- Habit 2 -->
+        <div class="habit-section">
+          <div class="habit-title"></div>
+          <div class="days-grid">
+            <div class="day-box"><div class="day-number">1</div></div>
+            <div class="day-box"><div class="day-number">2</div></div>
+            <div class="day-box"><div class="day-number">3</div></div>
+            <div class="day-box"><div class="day-number">4</div></div>
+            <div class="day-box"><div class="day-number">5</div></div>
+            <div class="day-box"><div class="day-number">6</div></div>
+            <div class="day-box"><div class="day-number">7</div></div>
+            <div class="day-box"><div class="day-number">8</div></div>
+            <div class="day-box"><div class="day-number">9</div></div>
+            <div class="day-box"><div class="day-number">10</div></div>
+            <div class="day-box"><div class="day-number">11</div></div>
+            <div class="day-box"><div class="day-number">12</div></div>
+            <div class="day-box"><div class="day-number">13</div></div>
+            <div class="day-box"><div class="day-number">14</div></div>
+            <div class="day-box"><div class="day-number">15</div></div>
+            <div class="day-box"><div class="day-number">16</div></div>
+            <div class="day-box"><div class="day-number">17</div></div>
+            <div class="day-box"><div class="day-number">18</div></div>
+            <div class="day-box"><div class="day-number">19</div></div>
+            <div class="day-box"><div class="day-number">20</div></div>
+            <div class="day-box"><div class="day-number">21</div></div>
+            <div class="day-box"><div class="day-number">22</div></div>
+            <div class="day-box"><div class="day-number">23</div></div>
+            <div class="day-box"><div class="day-number">24</div></div>
+            <div class="day-box"><div class="day-number">25</div></div>
+            <div class="day-box"><div class="day-number">26</div></div>
+            <div class="day-box"><div class="day-number">27</div></div>
+            <div class="day-box"><div class="day-number">28</div></div>
+            <div class="day-box"><div class="day-number">29</div></div>
+            <div class="day-box"><div class="day-number">30</div></div>
+            <div class="day-box"><div class="day-number">31</div></div>
+          </div>
+        </div>
+
+        <!-- Habit 3 -->
+        <div class="habit-section">
+          <div class="habit-title"></div>
+          <div class="days-grid">
+            <div class="day-box"><div class="day-number">1</div></div>
+            <div class="day-box"><div class="day-number">2</div></div>
+            <div class="day-box"><div class="day-number">3</div></div>
+            <div class="day-box"><div class="day-number">4</div></div>
+            <div class="day-box"><div class="day-number">5</div></div>
+            <div class="day-box"><div class="day-number">6</div></div>
+            <div class="day-box"><div class="day-number">7</div></div>
+            <div class="day-box"><div class="day-number">8</div></div>
+            <div class="day-box"><div class="day-number">9</div></div>
+            <div class="day-box"><div class="day-number">10</div></div>
+            <div class="day-box"><div class="day-number">11</div></div>
+            <div class="day-box"><div class="day-number">12</div></div>
+            <div class="day-box"><div class="day-number">13</div></div>
+            <div class="day-box"><div class="day-number">14</div></div>
+            <div class="day-box"><div class="day-number">15</div></div>
+            <div class="day-box"><div class="day-number">16</div></div>
+            <div class="day-box"><div class="day-number">17</div></div>
+            <div class="day-box"><div class="day-number">18</div></div>
+            <div class="day-box"><div class="day-number">19</div></div>
+            <div class="day-box"><div class="day-number">20</div></div>
+            <div class="day-box"><div class="day-number">21</div></div>
+            <div class="day-box"><div class="day-number">22</div></div>
+            <div class="day-box"><div class="day-number">23</div></div>
+            <div class="day-box"><div class="day-number">24</div></div>
+            <div class="day-box"><div class="day-number">25</div></div>
+            <div class="day-box"><div class="day-number">26</div></div>
+            <div class="day-box"><div class="day-number">27</div></div>
+            <div class="day-box"><div class="day-number">28</div></div>
+            <div class="day-box"><div class="day-number">29</div></div>
+            <div class="day-box"><div class="day-number">30</div></div>
+            <div class="day-box"><div class="day-number">31</div></div>
+          </div>
+        </div>
+
+        <!-- Habit 4 -->
+        <div class="habit-section">
+          <div class="habit-title"></div>
+          <div class="days-grid">
+            <div class="day-box"><div class="day-number">1</div></div>
+            <div class="day-box"><div class="day-number">2</div></div>
+            <div class="day-box"><div class="day-number">3</div></div>
+            <div class="day-box"><div class="day-number">4</div></div>
+            <div class="day-box"><div class="day-number">5</div></div>
+            <div class="day-box"><div class="day-number">6</div></div>
+            <div class="day-box"><div class="day-number">7</div></div>
+            <div class="day-box"><div class="day-number">8</div></div>
+            <div class="day-box"><div class="day-number">9</div></div>
+            <div class="day-box"><div class="day-number">10</div></div>
+            <div class="day-box"><div class="day-number">11</div></div>
+            <div class="day-box"><div class="day-number">12</div></div>
+            <div class="day-box"><div class="day-number">13</div></div>
+            <div class="day-box"><div class="day-number">14</div></div>
+            <div class="day-box"><div class="day-number">15</div></div>
+            <div class="day-box"><div class="day-number">16</div></div>
+            <div class="day-box"><div class="day-number">17</div></div>
+            <div class="day-box"><div class="day-number">18</div></div>
+            <div class="day-box"><div class="day-number">19</div></div>
+            <div class="day-box"><div class="day-number">20</div></div>
+            <div class="day-box"><div class="day-number">21</div></div>
+            <div class="day-box"><div class="day-number">22</div></div>
+            <div class="day-box"><div class="day-number">23</div></div>
+            <div class="day-box"><div class="day-number">24</div></div>
+            <div class="day-box"><div class="day-number">25</div></div>
+            <div class="day-box"><div class="day-number">26</div></div>
+            <div class="day-box"><div class="day-number">27</div></div>
+            <div class="day-box"><div class="day-number">28</div></div>
+            <div class="day-box"><div class="day-number">29</div></div>
+            <div class="day-box"><div class="day-number">30</div></div>
+            <div class="day-box"><div class="day-number">31</div></div>
+          </div>
+        </div>
+
+        <!-- Habit 5 -->
+        <div class="habit-section">
+          <div class="habit-title"></div>
+          <div class="days-grid">
+            <div class="day-box"><div class="day-number">1</div></div>
+            <div class="day-box"><div class="day-number">2</div></div>
+            <div class="day-box"><div class="day-number">3</div></div>
+            <div class="day-box"><div class="day-number">4</div></div>
+            <div class="day-box"><div class="day-number">5</div></div>
+            <div class="day-box"><div class="day-number">6</div></div>
+            <div class="day-box"><div class="day-number">7</div></div>
+            <div class="day-box"><div class="day-number">8</div></div>
+            <div class="day-box"><div class="day-number">9</div></div>
+            <div class="day-box"><div class="day-number">10</div></div>
+            <div class="day-box"><div class="day-number">11</div></div>
+            <div class="day-box"><div class="day-number">12</div></div>
+            <div class="day-box"><div class="day-number">13</div></div>
+            <div class="day-box"><div class="day-number">14</div></div>
+            <div class="day-box"><div class="day-number">15</div></div>
+            <div class="day-box"><div class="day-number">16</div></div>
+            <div class="day-box"><div class="day-number">17</div></div>
+            <div class="day-box"><div class="day-number">18</div></div>
+            <div class="day-box"><div class="day-number">19</div></div>
+            <div class="day-box"><div class="day-number">20</div></div>
+            <div class="day-box"><div class="day-number">21</div></div>
+            <div class="day-box"><div class="day-number">22</div></div>
+            <div class="day-box"><div class="day-number">23</div></div>
+            <div class="day-box"><div class="day-number">24</div></div>
+            <div class="day-box"><div class="day-number">25</div></div>
+            <div class="day-box"><div class="day-number">26</div></div>
+            <div class="day-box"><div class="day-number">27</div></div>
+            <div class="day-box"><div class="day-number">28</div></div>
+            <div class="day-box"><div class="day-number">29</div></div>
+            <div class="day-box"><div class="day-number">30</div></div>
+            <div class="day-box"><div class="day-number">31</div></div>
+          </div>
+        </div>
+
+        <!-- Habit 6 -->
+        <div class="habit-section">
+          <div class="habit-title"></div>
+          <div class="days-grid">
+            <div class="day-box"><div class="day-number">1</div></div>
+            <div class="day-box"><div class="day-number">2</div></div>
+            <div class="day-box"><div class="day-number">3</div></div>
+            <div class="day-box"><div class="day-number">4</div></div>
+            <div class="day-box"><div class="day-number">5</div></div>
+            <div class="day-box"><div class="day-number">6</div></div>
+            <div class="day-box"><div class="day-number">7</div></div>
+            <div class="day-box"><div class="day-number">8</div></div>
+            <div class="day-box"><div class="day-number">9</div></div>
+            <div class="day-box"><div class="day-number">10</div></div>
+            <div class="day-box"><div class="day-number">11</div></div>
+            <div class="day-box"><div class="day-number">12</div></div>
+            <div class="day-box"><div class="day-number">13</div></div>
+            <div class="day-box"><div class="day-number">14</div></div>
+            <div class="day-box"><div class="day-number">15</div></div>
+            <div class="day-box"><div class="day-number">16</div></div>
+            <div class="day-box"><div class="day-number">17</div></div>
+            <div class="day-box"><div class="day-number">18</div></div>
+            <div class="day-box"><div class="day-number">19</div></div>
+            <div class="day-box"><div class="day-number">20</div></div>
+            <div class="day-box"><div class="day-number">21</div></div>
+            <div class="day-box"><div class="day-number">22</div></div>
+            <div class="day-box"><div class="day-number">23</div></div>
+            <div class="day-box"><div class="day-number">24</div></div>
+            <div class="day-box"><div class="day-number">25</div></div>
+            <div class="day-box"><div class="day-number">26</div></div>
+            <div class="day-box"><div class="day-number">27</div></div>
+            <div class="day-box"><div class="day-number">28</div></div>
+            <div class="day-box"><div class="day-number">29</div></div>
+            <div class="day-box"><div class="day-number">30</div></div>
+            <div class="day-box"><div class="day-number">31</div></div>
+          </div>
+        </div>
+
+        <!-- Habit 7 -->
+        <div class="habit-section">
+          <div class="habit-title"></div>
+          <div class="days-grid">
+            <div class="day-box"><div class="day-number">1</div></div>
+            <div class="day-box"><div class="day-number">2</div></div>
+            <div class="day-box"><div class="day-number">3</div></div>
+            <div class="day-box"><div class="day-number">4</div></div>
+            <div class="day-box"><div class="day-number">5</div></div>
+            <div class="day-box"><div class="day-number">6</div></div>
+            <div class="day-box"><div class="day-number">7</div></div>
+            <div class="day-box"><div class="day-number">8</div></div>
+            <div class="day-box"><div class="day-number">9</div></div>
+            <div class="day-box"><div class="day-number">10</div></div>
+            <div class="day-box"><div class="day-number">11</div></div>
+            <div class="day-box"><div class="day-number">12</div></div>
+            <div class="day-box"><div class="day-number">13</div></div>
+            <div class="day-box"><div class="day-number">14</div></div>
+            <div class="day-box"><div class="day-number">15</div></div>
+            <div class="day-box"><div class="day-number">16</div></div>
+            <div class="day-box"><div class="day-number">17</div></div>
+            <div class="day-box"><div class="day-number">18</div></div>
+            <div class="day-box"><div class="day-number">19</div></div>
+            <div class="day-box"><div class="day-number">20</div></div>
+            <div class="day-box"><div class="day-number">21</div></div>
+            <div class="day-box"><div class="day-number">22</div></div>
+            <div class="day-box"><div class="day-number">23</div></div>
+            <div class="day-box"><div class="day-number">24</div></div>
+            <div class="day-box"><div class="day-number">25</div></div>
+            <div class="day-box"><div class="day-number">26</div></div>
+            <div class="day-box"><div class="day-number">27</div></div>
+            <div class="day-box"><div class="day-number">28</div></div>
+            <div class="day-box"><div class="day-number">29</div></div>
+            <div class="day-box"><div class="day-number">30</div></div>
+            <div class="day-box"><div class="day-number">31</div></div>
+          </div>
+        </div>
+
+        <!-- Habit 8 -->
+        <div class="habit-section">
+          <div class="habit-title"></div>
+          <div class="days-grid">
+            <div class="day-box"><div class="day-number">1</div></div>
+            <div class="day-box"><div class="day-number">2</div></div>
+            <div class="day-box"><div class="day-number">3</div></div>
+            <div class="day-box"><div class="day-number">4</div></div>
+            <div class="day-box"><div class="day-number">5</div></div>
+            <div class="day-box"><div class="day-number">6</div></div>
+            <div class="day-box"><div class="day-number">7</div></div>
+            <div class="day-box"><div class="day-number">8</div></div>
+            <div class="day-box"><div class="day-number">9</div></div>
+            <div class="day-box"><div class="day-number">10</div></div>
+            <div class="day-box"><div class="day-number">11</div></div>
+            <div class="day-box"><div class="day-number">12</div></div>
+            <div class="day-box"><div class="day-number">13</div></div>
+            <div class="day-box"><div class="day-number">14</div></div>
+            <div class="day-box"><div class="day-number">15</div></div>
+            <div class="day-box"><div class="day-number">16</div></div>
+            <div class="day-box"><div class="day-number">17</div></div>
+            <div class="day-box"><div class="day-number">18</div></div>
+            <div class="day-box"><div class="day-number">19</div></div>
+            <div class="day-box"><div class="day-number">20</div></div>
+            <div class="day-box"><div class="day-number">21</div></div>
+            <div class="day-box"><div class="day-number">22</div></div>
+            <div class="day-box"><div class="day-number">23</div></div>
+            <div class="day-box"><div class="day-number">24</div></div>
+            <div class="day-box"><div class="day-number">25</div></div>
+            <div class="day-box"><div class="day-number">26</div></div>
+            <div class="day-box"><div class="day-number">27</div></div>
+            <div class="day-box"><div class="day-number">28</div></div>
+            <div class="day-box"><div class="day-number">29</div></div>
+            <div class="day-box"><div class="day-number">30</div></div>
+            <div class="day-box"><div class="day-number">31</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+

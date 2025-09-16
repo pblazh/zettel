@@ -3,9 +3,10 @@
   --text-light: #333333;
   --text-muted: #666666;
   --bg: #ffffff;
+  --bg-light: #cccccc;
   --border: #000000;
   --border-light: #cccccc;
-  --page-margin: 0.25in;
+  --page-margin: 0.3in;
 }
 
 * {
@@ -15,7 +16,7 @@
 }
 
 body {
-  font-family: "Inter", Arial, sans-serif;
+  font-family: "Bookerly", "Georgia", "Helvetica", Arial, sans-serif;
   line-height: 1.4;
   font-size: 11pt;
   color: var(--text);
@@ -97,11 +98,19 @@ ul.task-list > li {
 
 /* Checkbox styling */
 input[type="checkbox"] {
-  width: 10pt;
-  height: 10pt;
   border: 1px solid var(--border);
-  margin-right: 6pt;
+  margin-right: 2pt;
   vertical-align: baseline;
+  line-height: 0.5rem;
+}
+ul.task-list li input[type="checkbox"] {
+  font-size: inherit;
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1.6em;
+  vertical-align: middle;
+  height: 18px;
+  width: 18px;
+  line-height: 10px;
 }
 
 /* Sub-tasks indentation */
@@ -113,6 +122,13 @@ ul.task-list li ul {
 
 ul.task-list li ul li {
   margin-bottom: 2pt;
+}
+
+/* Day titles with light gray background */
+ul.task-list > li > label > strong {
+  background: var(--bg-light);
+  padding: 2pt 4pt;
+  border-radius: 2pt;
 }
 
 /* Links styling */
@@ -182,4 +198,3 @@ hr {
     page-break-inside: avoid;
   }
 }
-

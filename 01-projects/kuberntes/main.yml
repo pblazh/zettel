@@ -9,13 +9,13 @@ kind: Namespace
 metadata:
   name: production
 ---
-apiVersion: v1
+apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: pod-info-deployment
   namespace: development
   labels:
-    - pod-info
+    app: pod-info
 spec:
   replicas: 1
   selector:
@@ -43,4 +43,4 @@ spec:
             - name: POD_IP
               valueFrom:
                 fieldRef:
-                  fieldPath: metadata.podIP
+                  fieldPath: status.podIP
