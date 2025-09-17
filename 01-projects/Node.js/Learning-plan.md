@@ -10,7 +10,7 @@ tags: []
 
 | Week   | Mo  | Tu  | We  | Th  | Fr  | Task | Topic                           |
 | ------ | --- | --- | --- | --- | --- | ---- | ------------------------------- |
-| **01** | X   |     |     |     |     |      | File System                     |
+| **01** | X   | X   |     |     |     |      | File System                     |
 | **02** |     |     |     |     |     |      | Async Programming & Events      |
 | **03** |     |     |     |     |     |      | Streams & TCP Networking        |
 | **04** |     |     |     |     |     |      | Core Modules & HTTPS            |
@@ -34,11 +34,11 @@ tags: []
   - **Reading:** [File System Operations in Node.js](https://www.digitalocean.com/community/tutorials/how-to-work-with-files-using-the-fs-module-in-node-js)
   - **Specs:** [Node.js fs module](https://nodejs.org/api/fs.html#file-descriptors)
 
-- [ ] **Tuesday:** File streams _(fs.createReadStream, fs.createWriteStream)_ & piping
-  - [ ] Creating readable and writable file streams
-  - [ ] Stream options and configuration
-  - [ ] Piping between streams
-  - [ ] Handling large files efficiently
+- [x] **Tuesday:** File streams _(fs.createReadStream, fs.createWriteStream)_ & piping
+  - [x] Creating readable and writable file streams
+  - [x] Stream options and configuration
+  - [x] Piping between streams
+  - [x] Handling large files efficiently
   - **Reading:** [Node.js Streams: Everything you need to know](https://www.freecodecamp.org/news/node-js-streams-everything-you-need-to-know-c9141306be93/)
   - **Specs:** [Node.js Streams API](https://nodejs.org/api/stream.html)
 
