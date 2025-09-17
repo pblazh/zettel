@@ -31,6 +31,22 @@ Is very similar on [iterator protocol](iterator%20protocol.md) but instead of ob
 
 ```
 
+Using async generator
+```javaScript
+async function* asyncCounter() {
+  let i = 0;
+  while (i < 3) {
+    await new Promise(r => setTimeout(r, 1000)); // wait 1s
+    yield i++; // emit a value
+  }
+}
+
+for await (const n of asyncCounter()) {
+  console.log(n);
+}
+// Prints 0, 1, 2 (one per second)
+```
+
 
 > [!INFO] See
 > [programming](programming.md)

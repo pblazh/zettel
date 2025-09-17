@@ -26,7 +26,7 @@ tags: []
 
 ## Week 1: File System (fs module) - Sept 16-20, 2025
 
-- [ ] **Monday:** File descriptors & basic operations _(fs.open, fs.close, fs.read, fs.write)_
+- [x] **Monday:** File descriptors & basic operations _(fs.open, fs.close, fs.read, fs.write)_
   - [x] File descriptor lifecycle and management
   - [x] Synchronous vs asynchronous file operations
   - [x] Error handling in file operations
@@ -42,32 +42,33 @@ tags: []
   - **Reading:** [Node.js Streams: Everything you need to know](https://www.freecodecamp.org/news/node-js-streams-everything-you-need-to-know-c9141306be93/)
   - **Specs:** [Node.js Streams API](https://nodejs.org/api/stream.html)
 
-- [ ] **Wednesday:** Directory operations _(fs.readdir, fs.mkdir, fs.rmdir, fs.stat)_
-  - [ ] Reading directory contents
-  - [ ] Creating and removing directories
-  - [ ] File and directory statistics
-  - [ ] Recursive directory operations
+- [x] **Wednesday:** Directory operations _(fs.readdir, fs.mkdir, fs.rmdir, fs.stat)_
+  - [x] Reading directory contents
+  - [x] Creating and removing directories
+  - [x] File and directory statistics
+  - [x] Recursive directory operations
   - **Reading:** [Working with Directories in Node.js](https://www.tutorialspoint.com/nodejs/nodejs_file_system.htm)
   - **Specs:** [Node.js fs module - Directory methods](https://nodejs.org/api/fs.html#fsmkdirpath-options-callback)
 
-- [ ] **Thursday:** File watching _(fs.watch, fs.watchFile)_ & change detection
-  - [ ] Monitoring file system changes
-  - [ ] Difference between watch methods
-  - [ ] Handling watch events
-  - [ ] Cross-platform considerations
+- [x] **Thursday:** File watching _(fs.watch, fs.watchFile)_ & change detection
+  - [x] Monitoring file system changes
+  - [x] Difference between watch methods
+  - [x] Handling watch events
+  - [x] Cross-platform considerations
+  - [x] Async iterables
   - **Reading:** [File System Watching with Node.js](https://www.digitalocean.com/community/tutorials/nodejs-file-system-watching)
   - **Specs:** [Node.js fs.watch](https://nodejs.org/api/fs.html#fswatchfilename-options-listener)
 
-- [ ] **Friday:** Buffers & binary data handling
-  - [ ] Buffer creation and manipulation
-  - [ ] Encoding and decoding data
-  - [ ] Binary data operations
-  - [ ] Memory management with buffers
+- [x] **Friday:** Buffers & binary data handling
+  - [x] Buffer creation and manipulation
+  - [x] Encoding and decoding data
+  - [x] Binary data operations
+  - [x] Memory management with buffers
   - **Reading:** [A Complete Guide to Buffers in Node.js](https://ruanmartinelli.com/blog/a-complete-guide-to-buffers)
   - **Specs:** [Node.js Buffer API](https://nodejs.org/api/buffer.html)
 
 - [ ] **Weekend:** Practical task and optional reading
-  - [ ] Build a CLI tool that watches a directory and logs changes in real time.
+  - [ ] **Project: File Monitor CLI** - Monitors directory for changes, logs events with timestamps to file, shows file stats, displays first 100 bytes of text files, handles graceful shutdown
   - [ ] [Node.js File System Deep Dive](https://nodejs.org/en/guides/backpressuring-in-streams)
   - [ ] [Working with the File System in Node.js](https://www.digitalocean.com/community/tutorials/how-to-work-with-files-using-the-fs-module-in-node-js)
   - [ ] [Mastering Node.js File I/O](https://medium.com/@nodejs/mastering-node-js-file-i-o-8b4a8f8b1b8a)
@@ -116,7 +117,7 @@ tags: []
   - **Specs:** [Node.js Error Handling](https://nodejs.org/api/errors.html)
 
 - [ ] **Weekend:** Practical task and optional reading
-  - [ ] Implement a custom logger using _EventEmitter_ and async patterns.
+  - [ ] **Project: Event-Driven Logger** - Custom EventEmitter-based logger with multiple log levels, async file writing, promise-based API, event filtering, and timestamp formatting
   - [ ] [Mastering Asynchronous JavaScript](https://blog.bitsrc.io/mastering-asynchronous-javascript-cb2d7b92f19e) - Bits and Pieces
   - [ ] [Understanding the Node.js Event Loop](https://blog.logrocket.com/complete-guide-node-js-event-loop/) - LogRocket
   - [ ] [Event-Driven Architecture in Node.js](https://www.section.io/engineering-education/event-driven-architecture-nodejs/) - Section
@@ -163,7 +164,7 @@ tags: []
   - **Specs:** [Node.js dgram API](https://nodejs.org/api/dgram.html)
 
 - [ ] **Weekend:** Practical task and optional reading
-  - [ ] Create a TCP chat server with streaming file transfer capabilities.
+  - [ ] **Project: TCP Chat & File Server** - Multi-client chat server with username registration, private messaging, file upload/download with progress tracking, and graceful connection handling
   - [ ] [The Definitive Guide to Node.js Streams](https://nodejs.org/en/guides/backpressuring-in-streams/)
   - [ ] [TCP vs UDP: Understanding the Difference](https://www.geeksforgeeks.org/differences-between-tcp-and-udp/)
   - [ ] [Building Real-time Applications with Node.js](https://www.toptal.com/nodejs/why-the-hell-would-i-use-node-js)
@@ -211,7 +212,7 @@ tags: []
   - **Specs:** [Node.js HTTP API](https://nodejs.org/api/http.html)
 
 - [ ] **Weekend:** Practical task and optional reading
-  - [ ] Create an HTTPS server with file upload/download and basic authentication.
+  - [ ] **Project: Secure File Server** - HTTPS server with JWT authentication, encrypted file upload/download, password hashing, rate limiting, and secure headers
   - [ ] [Node.js HTTPS and SSL/TLS Complete Guide](https://blog.logrocket.com/node-js-crypto-module-a-tutorial/)
   - [ ] [Essential Node.js Core Modules](https://www.smashingmagazine.com/2019/02/node-api-http-es6-javascript/)
   - [ ] [Cryptography in Node.js](https://www.section.io/engineering-education/nodejs-crypto-module/)
@@ -260,7 +261,7 @@ tags: []
   - **Specs:** [Node.js Child Process Examples](https://nodejs.org/api/child_process.html#child-process-examples)
 
 - [ ] **Weekend:** Practical task and optional reading
-  - [ ] Write a parallel file processor with configurable workers and environment-based settings.
+  - [ ] **Project: Parallel File Processor** - Batch processes files using configurable child processes, reads settings from config files and environment variables, handles IPC communication, and provides progress reporting
   - [ ] [Scaling Node.js Applications](https://blog.logrocket.com/how-to-optimize-node-js-performance-with-clustering/)
   - [ ] [Node.js Configuration Best Practices](https://www.npmjs.com/package/config)
   - [ ] [Environment Variables Security in Node.js](https://www.freecodecamp.org/news/how-to-use-environment-variables-in-node-js/)
@@ -279,10 +280,11 @@ tags: []
 - [ ] **Tuesday:** Worker creation, data passing & SharedArrayBuffer/Atomics
   - [ ] Creating and managing worker threads
   - [ ] Message passing and data serialization
+  - [ ] MessageChannel for structured communication
   - [ ] Shared memory with SharedArrayBuffer
   - [ ] Atomic operations for thread safety
   - **Reading:** [Getting Started with Node.js Worker Threads](https://www.digitalocean.com/community/tutorials/how-to-use-multithreading-in-node-js)
-  - **Specs:** [SharedArrayBuffer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer)
+  - **Specs:** [SharedArrayBuffer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer) | [MessageChannel](https://nodejs.org/api/worker_threads.html#class-messagechannel)
 
 - [ ] **Wednesday:** CPU-bound vs I/O-bound task optimization
   - [ ] Identifying task characteristics
@@ -309,7 +311,7 @@ tags: []
   - **Specs:** [Worker Thread Events](https://nodejs.org/api/worker_threads.html#event-error)
 
 - [ ] **Weekend:** Practical task and optional reading
-  - [ ] Implement CPU-intensive image processing with memory optimization.
+  - [ ] **Project: Multi-threaded Image Processor** - Processes images using worker threads with MessageChannel communication, SharedArrayBuffer for pixel data, applies filters in parallel, monitors memory usage, handles worker errors, and provides progress tracking
   - [ ] [V8 Memory Management Deep Dive](https://blog.appsignal.com/2020/07/01/a-deep-dive-into-v8-memory-management-and-optimization.html)
   - [ ] [Multithreading vs Multiprocessing in Node.js](https://blog.logrocket.com/node-js-multithreading-worker-threads-why-they-matter/)
   - [ ] [Understanding Garbage Collection in Node.js](https://blog.risingstack.com/node-js-performance-garbage-collection/)
@@ -358,7 +360,7 @@ tags: []
   - **Specs:** [Node.js Domain Module](https://nodejs.org/api/domain.html)
 
 - [ ] **Weekend:** Practical task and optional reading
-  - [ ] Build a robust service with comprehensive error handling and structured logging.
+  - [ ] **Project: Resilient Web Service** - HTTP API with centralized error handling, structured JSON logging, graceful shutdown, input validation middleware, health checks, and automatic error recovery
   - [ ] [Advanced Error Handling Strategies](https://www.joyent.com/node-js/production/design/errors)
   - [ ] [Production-Ready Logging in Node.js](https://blog.logrocket.com/node-js-logging-best-practices-essential-guide/)
   - [ ] [Graceful Shutdown Patterns](https://blog.risingstack.com/graceful-shutdown-node-js-kubernetes/)
@@ -407,7 +409,7 @@ tags: []
   - **Specs:** [V8 Inspector API](https://nodejs.org/api/inspector.html)
 
 - [ ] **Weekend:** Practical task and optional reading
-  - [ ] Create a tested API with file-based JSON storage and comprehensive debugging setup.
+  - [ ] **Project: Tested JSON API** - REST API with file-based JSON storage, comprehensive test suite using built-in test runner, debug configuration for VS Code/Chrome DevTools, and automated testing scripts
   - [ ] [Node.js Testing Best Practices](https://github.com/goldbergyoni/javascript-testing-best-practices)
   - [ ] [Debugging Node.js in Production](https://blog.risingstack.com/post-mortem-diagnostics-debugging-node-js-at-scale/)
   - [ ] [Package.json Complete Reference](https://docs.npmjs.com/cli/v9/configuring-npm/package-json)
@@ -456,7 +458,7 @@ tags: []
   - **Specs:** [Node.js Diagnostic Reports](https://nodejs.org/api/report.html)
 
 - [ ] **Weekend:** Practical task and optional reading
-  - [ ] Profile and optimise a data-intensive application with caching.
+  - [ ] **Project: High-Performance Data API** - Data processing API with in-memory LRU cache, performance monitoring using perf_hooks, CPU profiling integration, benchmark suite, and optimization metrics dashboard
   - [ ] [Node.js Performance Optimization Guide](https://nodejs.org/en/guides/dont-block-the-event-loop/)
   - [ ] [Event Loop Performance Monitoring](https://nodejs.org/en/guides/dont-block-the-event-loop/)
   - [ ] [Caching Strategies for Node.js](https://www.digitalocean.com/community/tutorials/how-to-implement-caching-in-node-js-using-redis)
@@ -505,7 +507,7 @@ tags: []
   - **Specs:** [Worker Communication](https://nodejs.org/api/cluster.html#workersendmessage-sendhandle-callback)
 
 - [ ] **Weekend:** Practical task and optional reading
-  - [ ] Create a clustered HTTP server with basic authentication and session management.
+  - [ ] **Project: Clustered Web Server** - Multi-process HTTP server with load balancing, shared session store, worker health monitoring, graceful restart capability, and sticky session handling
   - [ ] [Production Process Management](https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps)
   - [ ] [Microservices Introduction](https://www.nginx.com/blog/introduction-to-microservices/)
   - [ ] [Zero Downtime Deployments](https://www.digitalocean.com/community/tutorials/how-to-set-up-zero-downtime-deployment-with-pm2-and-nginx-on-ubuntu)
@@ -554,7 +556,7 @@ tags: []
   - **Specs:** [Node.js Security Guide](https://nodejs.org/en/guides/security/)
 
 - [ ] **Weekend:** Practical task and optional reading
-  - [ ] Implement a secure WebSocket chat server with rate limiting and validation.
+  - [ ] **Project: Secure WebSocket Chat** - Real-time chat server with custom WebSocket implementation, JWT authentication, rate limiting per client, message validation, CORS handling, and security headers
   - [ ] [WebSocket Security Best Practices](https://blog.heroku.com/websockets-security)
   - [ ] [HTTP/2 Protocol Guide](https://developer.mozilla.org/en-US/docs/Web/HTTP/HTTP2)
   - [ ] [API Security Checklist](https://github.com/shieldfy/API-Security-Checklist)
@@ -603,7 +605,7 @@ tags: []
   - **Specs:** [HTTP Request/Response](https://nodejs.org/api/http.html#class-httpincomingmessage)
 
 - [ ] **Weekend:** Practical task and optional reading
-  - [ ] Build a mini backend framework _(router, middleware, auth, validation, logging)_ using only Node.js core modules.
+  - [ ] **Project: Mini Web Framework** - Lightweight framework with URL router, middleware pipeline, authentication system, request/response helpers, static file serving, and plugin architecture using only core Node.js modules
   - [ ] [Node.js Introduction Guide](https://nodejs.dev/learn/introduction-to-nodejs)
   - [ ] [Microservices Architecture](https://martinfowler.com/articles/microservices.html)
   - [ ] [API Design Guidelines](https://github.com/microsoft/api-guidelines)
@@ -652,7 +654,7 @@ tags: []
   - **Specs:** [Node.js Security Best Practices](https://nodejs.org/en/guides/security/)
 
 - [ ] **Weekend:** Practical task and optional reading
-  - [ ] Deploy your capstone project with proper logging, monitoring, and health checks.
+  - [ ] **Project: Production Deployment** - Deploy previous week's framework as containerized application with Docker, environment-based configuration, structured logging, health check endpoints, process monitoring, and automated restart policies
   - [ ] [Docker for Node.js Developers](https://nodejs.org/en/guides/nodejs-docker-webapp/)
   - [ ] [Production Deployment Strategies](https://www.digitalocean.com/community/tutorials/how-to-deploy-a-node-js-application-on-ubuntu)
   - [ ] [Container Orchestration Basics](https://kubernetes.io/docs/concepts/overview/)

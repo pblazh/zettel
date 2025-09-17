@@ -1,3292 +1,1632 @@
-<!doctype html>
+<!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="generator" content="pandoc" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, user-scalable=yes"
-    />
-    <title>Node.js learning plan</title>
-    <style>
-      code {
-        white-space: pre-wrap;
-      }
-      span.smallcaps {
-        font-variant: small-caps;
-      }
-      div.columns {
-        display: flex;
-        gap: min(4vw, 1.5em);
-      }
-      div.column {
-        flex: auto;
-        overflow-x: auto;
-      }
-      div.hanging-indent {
-        margin-left: 1.5em;
-        text-indent: -1.5em;
-      }
-      /* The extra [class] is a hack that increases specificity enough to
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Node.js learning-plan</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
        override a similar rule in reveal.js */
-      ul.task-list[class] {
-        list-style: none;
-      }
-      ul.task-list li input[type="checkbox"] {
-        font-size: inherit;
-        width: 0.8em;
-        margin: 0 0.8em 0.2em -1.6em;
-        vertical-align: middle;
-      }
-      .display.math {
-        display: block;
-        text-align: center;
-        margin: 0.5rem auto;
-      }
-    </style>
-    <link rel="stylesheet" href="./style.css" />
-  </head>
-  <body>
-    <h1 id="learning-plan">Learning plan</h1>
-    <h2 id="week-calendar-sept-16---dec-13-2025">
-      13-Week Calendar (Sept 16 - Dec 13, 2025)
-    </h2>
-    <table>
-      <colgroup>
-        <col style="width: 10%" />
-        <col style="width: 5%" />
-        <col style="width: 5%" />
-        <col style="width: 5%" />
-        <col style="width: 5%" />
-        <col style="width: 5%" />
-        <col style="width: 7%" />
-        <col style="width: 55%" />
-      </colgroup>
-      <thead>
-        <tr>
-          <th>Week</th>
-          <th>Mo</th>
-          <th>Tu</th>
-          <th>We</th>
-          <th>Th</th>
-          <th>Fr</th>
-          <th>Task</th>
-          <th>Topic</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>01</strong></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td>File System</td>
-        </tr>
-        <tr>
-          <td><strong>02</strong></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td>Async Programming &amp; Events</td>
-        </tr>
-        <tr>
-          <td><strong>03</strong></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td>Streams &amp; TCP Networking</td>
-        </tr>
-        <tr>
-          <td><strong>04</strong></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td>Core Modules &amp; HTTPS</td>
-        </tr>
-        <tr>
-          <td><strong>05</strong></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td>Child Processes &amp; Configuration</td>
-        </tr>
-        <tr>
-          <td><strong>06</strong></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td>Worker Threads &amp; Memory</td>
-        </tr>
-        <tr>
-          <td><strong>07</strong></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td>Error Handling &amp; Logging</td>
-        </tr>
-        <tr>
-          <td><strong>08</strong></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td>Testing &amp; Debugging</td>
-        </tr>
-        <tr>
-          <td><strong>09</strong></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td>Performance &amp; Optimisation</td>
-        </tr>
-        <tr>
-          <td><strong>10</strong></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td>Clustering &amp; Process Management</td>
-        </tr>
-        <tr>
-          <td><strong>11</strong></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td>Advanced Networking &amp; Security</td>
-        </tr>
-        <tr>
-          <td><strong>12</strong></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td>Internals &amp; API Design</td>
-        </tr>
-        <tr>
-          <td><strong>13</strong></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td></td>
-          <td>Production &amp; Deployment</td>
-        </tr>
-      </tbody>
-    </table>
-    <h2 id="week-1-file-system-fs-module---sept-16-20-2025">
-      Week 1: File System (fs module) - Sept 16-20, 2025
-    </h2>
-    <ul class="task-list">
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Monday:</strong> File descriptors
-          &amp; basic operations
-          <em>(fs.open, fs.close, fs.read, fs.write)</em></label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />File descriptor lifecycle and
-              management</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Synchronous vs asynchronous file
-              operations</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Error handling in file operations</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />File permissions and flags</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.digitalocean.com/community/tutorials/how-to-work-with-files-using-the-fs-module-in-node-js"
-              >File System Operations in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/fs.html#file-descriptors"
-              >Node.js fs module</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Tuesday:</strong> File streams
-          <em>(fs.createReadStream, fs.createWriteStream)</em> &amp;
-          piping</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Creating readable and writable file
-              streams</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Stream options and configuration</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Piping between streams</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Handling large files efficiently</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.freecodecamp.org/news/node-js-streams-everything-you-need-to-know-c9141306be93/"
-              >Node.js Streams: Everything you need to know</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/stream.html">Node.js Streams API</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Wednesday:</strong> Directory
-          operations <em>(fs.readdir, fs.mkdir, fs.rmdir, fs.stat)</em></label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Reading directory contents</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Creating and removing directories</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />File and directory statistics</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Recursive directory operations</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.tutorialspoint.com/nodejs/nodejs_file_system.htm"
-              >Working with Directories in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a
-              href="https://nodejs.org/api/fs.html#fsmkdirpath-options-callback"
-              >Node.js fs module - Directory methods</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Thursday:</strong> File watching
-          <em>(fs.watch, fs.watchFile)</em> &amp; change detection</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Monitoring file system changes</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Difference between watch methods</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Handling watch events</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Cross-platform considerations</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.digitalocean.com/community/tutorials/nodejs-file-system-watching"
-              >File System Watching with Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a
-              href="https://nodejs.org/api/fs.html#fswatchfilename-options-listener"
-              >Node.js fs.watch</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Friday:</strong> Buffers &amp;
-          binary data handling</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Buffer creation and manipulation</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Encoding and decoding data</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Binary data operations</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Memory management with buffers</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://ruanmartinelli.com/blog/a-complete-guide-to-buffers"
-              >A Complete Guide to Buffers in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/buffer.html">Node.js Buffer API</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Weekend:</strong> Practical task and
-          optional reading</label
-        >
-        <ul class="task-list">
-          <li>
-            <label
-              ><input type="checkbox" />Build a CLI tool that watches a
-              directory and logs changes in real time.</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://nodejs.org/en/guides/backpressuring-in-streams"
-                >Node.js File System Deep Dive</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.digitalocean.com/community/tutorials/how-to-work-with-files-using-the-fs-module-in-node-js"
-                >Working with the File System in Node.js</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://medium.com/@nodejs/mastering-node-js-file-i-o-8b4a8f8b1b8a"
-                >Mastering Node.js File I/O</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://nodejs.org/en/guides/buffer-constructor-deprecation/"
-                >Buffer Performance and Best Practices</a
-              ></label
-            >
-          </li>
-        </ul>
-      </li>
-    </ul>
-    <h2 id="week-2-async-programming-events---sept-23-27-2025">
-      Week 2: Async Programming &amp; Events - Sept 23-27, 2025
-    </h2>
-    <ul class="task-list">
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Monday:</strong> Promises
-          fundamentals <em>(creation, chaining)</em></label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Promise constructor and states,
-              Promise.all/race/allSettled</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Chaining with .then() and
-              .catch()</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Promise static methods</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Error propagation in promise
-              chains</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://medium.com/@madhavdaga/javascript-promises-zero-to-hero-plus-cheat-sheet-64d75051cffa"
-              >JavaScript Promises: Zero To Hero Plus Cheat Sheet</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a
-              href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"
-              >MDN Promise</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Tuesday:</strong> async/await
-          syntax, error handling &amp; best practices</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Converting promises to
-              async/await</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Try/catch with async functions</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Parallel vs sequential execution</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Common pitfalls and best
-              practices</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.digitalocean.com/community/tutorials/nodejs-async-await"
-              >Async/Await in Node.js – How to Master it?</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a
-              href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function"
-              >MDN async function</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Wednesday:</strong> Event loop
-          phases
-          <em
-            >(timers, I/O callbacks, idle/prepare, poll, check, close)</em
-          ></label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Understanding the event loop
-              architecture</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Six phases of the event loop</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Process.nextTick() vs
-              setImmediate()</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Microtasks and macrotasks</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://nodejs.org/en/guides/event-loop-timers-and-nexttick"
-              >The Node.js Event Loop, Timers, and process.nextTick()</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a
-              href="https://nodejs.org/en/guides/event-loop-timers-and-nexttick"
-              >Node.js Event Loop Guide</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Thursday:</strong> EventEmitter
-          class &amp; custom event-driven patterns</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Creating custom EventEmitter
-              instances</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Emitting and listening to events</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Event handling patterns</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Memory leaks and listener
-              management</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://blog.logrocket.com/how-build-custom-node-js-event-emitters/"
-              >How to build custom Node.js event emitters</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/events.html">Node.js Events API</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Friday:</strong> Error handling
-          patterns <em>(try/catch vs error-first callbacks)</em></label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Error-first callback convention</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Promise rejection handling</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Async function error handling</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Global error handling strategies</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://www.joyent.com/node-js/production/design/errors"
-              >Error Handling in Node.js</a
-            >
-            - Joyent
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/errors.html"
-              >Node.js Error Handling</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Weekend:</strong> Practical task and
-          optional reading</label
-        >
-        <ul class="task-list">
-          <li>
-            <label
-              ><input type="checkbox" />Implement a custom logger using
-              <em>EventEmitter</em> and async patterns.</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://blog.bitsrc.io/mastering-asynchronous-javascript-cb2d7b92f19e"
-                >Mastering Asynchronous JavaScript</a
-              >
-              - Bits and Pieces</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://blog.logrocket.com/complete-guide-node-js-event-loop/"
-                >Understanding the Node.js Event Loop</a
-              >
-              - LogRocket</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.section.io/engineering-education/event-driven-architecture-nodejs/"
-                >Event-Driven Architecture in Node.js</a
-              >
-              - Section</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html"
-                >Promise Patterns and Anti-patterns</a
-              >
-              - PouchDB Blog</label
-            >
-          </li>
-        </ul>
-      </li>
-    </ul>
-    <h2 id="week-3-streams-tcp-networking---sept-30---oct-4-2025">
-      Week 3: Streams &amp; TCP Networking - Sept 30 - Oct 4, 2025
-    </h2>
-    <ul class="task-list">
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Monday:</strong> Stream types
-          <em>(Readable/Writable/Duplex/Transform)</em> &amp;
-          implementation</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Understanding the four stream
-              types</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Creating custom streams</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Stream modes and flowing states</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Stream composition patterns</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.freecodecamp.org/news/node-js-streams-everything-you-need-to-know-c9141306be93/"
-              >Node.js Streams: Everything you need to know</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/stream.html">Node.js Stream API</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Tuesday:</strong> Stream piping,
-          backpressure handling &amp; error management</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Using .pipe() method effectively</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Understanding and handling
-              backpressure</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Stream error propagation</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Pipeline method for better error
-              handling</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://nodejs.org/en/guides/backpressuring-in-streams"
-              >Backpressure in Node.js Streams</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a
-              href="https://nodejs.org/api/stream.html#streampipelinesource-transforms-destination-callback"
-              >Stream Pipeline</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Wednesday:</strong> TCP
-          server/client with <em>net</em> module &amp; connection
-          handling</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Creating TCP servers and clients</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Socket connection lifecycle</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Handling multiple connections</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Connection pooling concepts</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://medium.com/@mohamed.albanna/building-a-tcp-chat-server-with-node-js-c9c7533b2bc7"
-              >Building a TCP Chat Server with Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/net.html">Node.js Net API</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Thursday:</strong> Socket data flow,
-          connection lifecycle &amp; cleanup</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Socket events and state
-              management</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Data transmission patterns</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Connection termination handling</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Resource cleanup and memory
-              management</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.tutorialspoint.com/nodejs/nodejs_tcp_socket.htm"
-              >TCP Socket Programming in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/net.html#class-netsocket"
-              >Node.js Net Socket</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Friday:</strong> UDP basics with
-          <em>dgram</em> module &amp; broadcast communication</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />UDP vs TCP differences</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Creating UDP sockets</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Broadcast and multicast messaging</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Error handling in UDP
-              communication</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://www.geeksforgeeks.org/node-js-udp-datagram/"
-              >UDP in Node.js using dgram module</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/dgram.html">Node.js dgram API</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Weekend:</strong> Practical task and
-          optional reading</label
-        >
-        <ul class="task-list">
-          <li>
-            <label
-              ><input type="checkbox" />Create a TCP chat server with streaming
-              file transfer capabilities.</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://nodejs.org/en/guides/backpressuring-in-streams/"
-                >The Definitive Guide to Node.js Streams</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.geeksforgeeks.org/differences-between-tcp-and-udp/"
-                >TCP vs UDP: Understanding the Difference</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.toptal.com/nodejs/why-the-hell-would-i-use-node-js"
-                >Building Real-time Applications with Node.js</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.tutorialspoint.com/nodejs/nodejs_net_module.htm"
-                >Network Programming Fundamentals</a
-              ></label
-            >
-          </li>
-        </ul>
-      </li>
-    </ul>
-    <h2 id="week-4-core-modules-https---oct-7-11-2025">
-      Week 4: Core Modules &amp; HTTPS - Oct 7-11, 2025
-    </h2>
-    <ul class="task-list">
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Monday:</strong> Path module
-          <em>(cross-platform paths, parsing, joining)</em> &amp; OS module
-          (system info)</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Cross-platform path handling</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Path parsing and manipulation</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />System information retrieval</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Platform-specific operations</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.digitalocean.com/community/tutorials/nodejs-how-to-use__dirname"
-              >Node.js Path Module: Working with File Paths</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/path.html">Node.js Path API</a> |
-            <a href="https://nodejs.org/api/os.html">Node.js OS API</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Tuesday:</strong> URL module
-          <em>(modern parsing, URLSearchParams)</em> &amp; query string
-          handling</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Modern URL parsing with WHATWG URL
-              API</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />URLSearchParams for query
-              manipulation</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Legacy querystring module</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />URL validation and construction</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://www.geeksforgeeks.org/node-js-url-module/"
-              >Working with URLs in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/url.html">Node.js URL API</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Wednesday:</strong> Crypto module
-          <em>(hashing, random bytes, encryption basics)</em></label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Hash functions and message
-              digests</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Cryptographic random number
-              generation</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Basic encryption/decryption</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />HMAC and digital signatures</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.section.io/engineering-education/nodejs-crypto-module/"
-              >Node.js Crypto Module: A Tutorial</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/crypto.html">Node.js Crypto API</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Thursday:</strong> HTTPS server
-          setup <em>(certificates, TLS)</em> &amp; secure connections</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Creating HTTPS servers</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />TLS certificate management</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />SSL/TLS configuration options</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Secure connection handling</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://www.tutorialspoint.com/nodejs/nodejs_https.htm"
-              >Create a HTTPS Server in Node.js</a
-            >
-            - TutorialsPoint
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/https.html">Node.js HTTPS API</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Friday:</strong> HTTP deep dive
-          <em>(headers, status codes, request/response lifecycle)</em></label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />HTTP request/response anatomy</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Header manipulation and
-              validation</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Status code semantics</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Request/response lifecycle
-              management</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://blog.logrocket.com/creating-a-crud-api-with-node-express-and-grpc/"
-              >Understanding HTTP in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/http.html">Node.js HTTP API</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Weekend:</strong> Practical task and
-          optional reading</label
-        >
-        <ul class="task-list">
-          <li>
-            <label
-              ><input type="checkbox" />Create an HTTPS server with file
-              upload/download and basic authentication.</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://blog.logrocket.com/node-js-crypto-module-a-tutorial/"
-                >Node.js HTTPS and SSL/TLS Complete Guide</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.smashingmagazine.com/2019/02/node-api-http-es6-javascript/"
-                >Essential Node.js Core Modules</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.section.io/engineering-education/nodejs-crypto-module/"
-                >Cryptography in Node.js</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://nodeweekly.com/issues/295"
-                >Building Secure Node.js Applications</a
-              ></label
-            >
-          </li>
-        </ul>
-      </li>
-    </ul>
-    <h2 id="week-5-child-processes-configuration---oct-14-18-2025">
-      Week 5: Child Processes &amp; Configuration - Oct 14-18, 2025
-    </h2>
-    <ul class="task-list">
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Monday:</strong> Process spawning
-          <em>(exec, spawn, fork)</em> &amp; differences</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Understanding process creation
-              methods</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />When to use each spawning method</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Process communication patterns</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Performance considerations</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.freecodecamp.org/news/node-js-child-processes-everything-you-need-to-know-e69498fe970a/"
-              >Node.js Child Process Spawn vs Fork vs Exec</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/child_process.html"
-              >Node.js Child Process API</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Tuesday:</strong> Inter-process
-          communication (IPC) &amp; data exchange</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Setting up IPC channels</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Message passing between processes</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Serialization and data formats</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />IPC error handling</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.digitalocean.com/community/tutorials/nodejs-inter-process-communication"
-              >Inter Process Communication in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a
-              href="https://nodejs.org/api/child_process.html#subprocesssendmessage-sendhandle-options-callback"
-              >Node.js IPC</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Wednesday:</strong> Child process
-          streams <em>(stdout/stderr)</em> &amp; termination handling</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Stream handling from child
-              processes</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Capturing and processing output</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Graceful process termination</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Signal handling and cleanup</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://blog.risingstack.com/node-js-child-processes/"
-              >Managing Child Processes in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/child_process.html#subprocessstdout"
-              >Node.js Process Streams</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Thursday:</strong> Environment
-          variables <em>(process.env)</em> &amp; configuration management</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Reading and setting environment
-              variables</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Configuration patterns and best
-              practices</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Environment-specific settings</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Security considerations for
-              config</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.twilio.com/blog/working-with-environment-variables-in-node-js-html"
-              >Environment Variables in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/process.html#processenv"
-              >Node.js Process env</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Friday:</strong> Parallel processing
-          patterns &amp; worker orchestration</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Designing parallel processing
-              workflows</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Load distribution strategies</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Worker pool management</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Task queuing and scheduling</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://blog.logrocket.com/parallel-processing-node-js-worker-threads/"
-              >Parallel Processing in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a
-              href="https://nodejs.org/api/child_process.html#child-process-examples"
-              >Node.js Child Process Examples</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Weekend:</strong> Practical task and
-          optional reading</label
-        >
-        <ul class="task-list">
-          <li>
-            <label
-              ><input type="checkbox" />Write a parallel file processor with
-              configurable workers and environment-based settings.</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://blog.logrocket.com/how-to-optimize-node-js-performance-with-clustering/"
-                >Scaling Node.js Applications</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.npmjs.com/package/config"
-                >Node.js Configuration Best Practices</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.freecodecamp.org/news/how-to-use-environment-variables-in-node-js/"
-                >Environment Variables Security in Node.js</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://blog.logrocket.com/node-js-child-processes/"
-                >Process Management Patterns</a
-              ></label
-            >
-          </li>
-        </ul>
-      </li>
-    </ul>
-    <h2 id="week-6-worker-threads-memory---oct-21-25-2025">
-      Week 6: Worker Threads &amp; Memory - Oct 21-25, 2025
-    </h2>
-    <ul class="task-list">
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Monday:</strong> Worker Threads vs
-          Child Processes <em>(use cases &amp; performance)</em></label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Architectural differences and
-              trade-offs</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Memory sharing capabilities</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Performance characteristics</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Use case selection criteria</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://blog.logrocket.com/parallel-processing-node-js-worker-threads/"
-              >Worker Threads vs Child Processes in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/worker_threads.html"
-              >Node.js Worker Threads API</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Tuesday:</strong> Worker creation,
-          data passing &amp; SharedArrayBuffer/Atomics</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Creating and managing worker
-              threads</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Message passing and data
-              serialization</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Shared memory with
-              SharedArrayBuffer</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Atomic operations for thread
-              safety</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.digitalocean.com/community/tutorials/how-to-use-multithreading-in-node-js"
-              >Getting Started with Node.js Worker Threads</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a
-              href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer"
-              >SharedArrayBuffer</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Wednesday:</strong> CPU-bound vs
-          I/O-bound task optimization</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Identifying task characteristics</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Optimization strategies for different
-              workloads</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Threading vs event loop decisions</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Performance measurement and
-              tuning</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://medium.com/@lanceolson/cpu-bound-vs-i-o-bound-b7b1d7d7b7c2"
-              >CPU vs I/O Bound Tasks in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/en/guides/simple-profiling"
-              >Node.js Performance Guide</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Thursday:</strong> Memory
-          management, garbage collection &amp; leak detection</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />V8 memory model and heap
-              structure</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Garbage collection phases</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Memory leak identification</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Memory profiling techniques</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://blog.risingstack.com/finding-a-memory-leak-in-node-js/"
-              >Memory Management in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/process.html#processmemoryusage"
-              >Node.js Memory Usage</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Friday:</strong> Worker error
-          handling &amp; graceful termination</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Error propagation between threads</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Unhandled error management</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Clean worker shutdown procedures</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Resource cleanup strategies</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://nodejs.org/en/guides/worker-threads/"
-              >Error Handling in Worker Threads</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/worker_threads.html#event-error"
-              >Worker Thread Events</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Weekend:</strong> Practical task and
-          optional reading</label
-        >
-        <ul class="task-list">
-          <li>
-            <label
-              ><input type="checkbox" />Implement CPU-intensive image processing
-              with memory optimization.</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://blog.appsignal.com/2020/07/01/a-deep-dive-into-v8-memory-management-and-optimization.html"
-                >V8 Memory Management Deep Dive</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://blog.logrocket.com/node-js-multithreading-worker-threads-why-they-matter/"
-                >Multithreading vs Multiprocessing in Node.js</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://blog.risingstack.com/node-js-performance-garbage-collection/"
-                >Understanding Garbage Collection in Node.js</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer"
-                >SharedArrayBuffer and Atomics Guide</a
-              ></label
-            >
-          </li>
-        </ul>
-      </li>
-    </ul>
-    <h2 id="week-7-error-handling-logging---oct-28---nov-1-2025">
-      Week 7: Error Handling &amp; Logging - Oct 28 - Nov 1, 2025
-    </h2>
-    <ul class="task-list">
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Monday:</strong> Async error
-          patterns
-          <em>(try/catch, unhandledRejection, uncaughtException)</em></label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Async function error handling</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Global error event handling</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Promise rejection management</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Error boundary patterns</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://www.joyent.com/node-js/production/design/errors"
-              >Error Handling Best Practices in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a
-              href="https://nodejs.org/api/process.html#event-uncaughtexception"
-              >Node.js Error Events</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Tuesday:</strong> Process lifecycle
-          (signals, exit codes, graceful shutdown)</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Signal handling (SIGTERM, SIGINT)</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Exit code conventions</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Graceful shutdown patterns</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Resource cleanup on termination</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://blog.risingstack.com/graceful-shutdown-node-js-kubernetes/"
-              >Graceful Shutdown in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/process.html#signal-events"
-              >Node.js Process Signals</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Wednesday:</strong> Structured
-          logging strategies &amp; log levels</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Log level hierarchies</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Structured vs unstructured
-              logging</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />JSON logging formats</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Log aggregation patterns</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://blog.logrocket.com/node-js-logging-best-practices-essential-guide/"
-              >Node.js Logging Best Practices</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/console.html"
-              >Node.js Console API</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Thursday:</strong> Input validation
-          &amp; sanitization techniques</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Data validation strategies</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Sanitization methods</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Schema validation</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Security considerations</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/forms"
-              >Express Forms and Validation</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/en/guides/security/"
-              >Node.js Security Best Practices</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Friday:</strong> Error propagation
-          &amp; centralized error handling</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Error middleware patterns</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Centralized error processing</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Error context preservation</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Error reporting and monitoring</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.digitalocean.com/community/tutorials/error-handling-in-node-js"
-              >Centralized Error Handling in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/domain.html"
-              >Node.js Domain Module</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Weekend:</strong> Practical task and
-          optional reading</label
-        >
-        <ul class="task-list">
-          <li>
-            <label
-              ><input type="checkbox" />Build a robust service with
-              comprehensive error handling and structured logging.</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.joyent.com/node-js/production/design/errors"
-                >Advanced Error Handling Strategies</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://blog.logrocket.com/node-js-logging-best-practices-essential-guide/"
-                >Production-Ready Logging in Node.js</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://blog.risingstack.com/graceful-shutdown-node-js-kubernetes/"
-                >Graceful Shutdown Patterns</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html"
-                >Input Validation and Security</a
-              ></label
-            >
-          </li>
-        </ul>
-      </li>
-    </ul>
-    <h2 id="week-8-testing-debugging---nov-4-8-2025">
-      Week 8: Testing &amp; Debugging - Nov 4-8, 2025
-    </h2>
-    <ul class="task-list">
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Monday:</strong> Built-in test
-          runner <em>(Node.js 18+)</em> &amp; assertion testing</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Using node:test module</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Writing test suites and
-              assertions</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Test organisation and structure</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Mock and stub techniques</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.digitalocean.com/community/tutorials/how-to-test-a-node-js-module-with-mocha-and-assert"
-              >Testing Node.js with Assert</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/test.html">Node.js Test Runner</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Tuesday:</strong> Package.json deep
-          dive &amp; NPM scripts configuration</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Package.json anatomy and fields</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Script lifecycle and hooks</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Dependency management</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Publishing and versioning</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.freecodecamp.org/news/how-to-use-package-json-the-ultimate-guide/"
-              >Complete Guide to package.json</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a
-              href="https://docs.npmjs.com/cli/v10/configuring-npm/package-json"
-              >NPM package.json</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Wednesday:</strong> Debugging tools
-          <em>(node inspect, Chrome DevTools inspector)</em></label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Command-line debugging with node
-              inspect</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Visual debugging with Chrome
-              DevTools</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Breakpoint management</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Variable inspection techniques</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://nodejs.org/en/guides/debugging-getting-started"
-              >Debugging Node.js Applications</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/debugger.html">Node.js Debugger</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Thursday:</strong> Advanced console
-          methods &amp; util.inspect for object debugging</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Console methods beyond log</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Object inspection and formatting</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Performance timing</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Debug output customization</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://developer.mozilla.org/en-US/docs/Web/API/Console"
-              >Console Web API Reference</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/console.html"
-              >Node.js Console API</a
-            >
-            |
-            <a href="https://nodejs.org/api/util.html#utilinspectobject-options"
-              >Util.inspect</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Friday:</strong> Source maps, stack
-          traces &amp; performance debugging</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Source map generation and usage</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Stack trace interpretation</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Performance profiling</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />CPU and memory debugging</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://nodejs.medium.com/source-maps-in-node-js-482872b56116"
-              >Source Maps and Debugging in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/inspector.html">V8 Inspector API</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Weekend:</strong> Practical task and
-          optional reading</label
-        >
-        <ul class="task-list">
-          <li>
-            <label
-              ><input type="checkbox" />Create a tested API with file-based JSON
-              storage and comprehensive debugging setup.</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://github.com/goldbergyoni/javascript-testing-best-practices"
-                >Node.js Testing Best Practices</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://blog.risingstack.com/post-mortem-diagnostics-debugging-node-js-at-scale/"
-                >Debugging Node.js in Production</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://docs.npmjs.com/cli/v9/configuring-npm/package-json"
-                >Package.json Complete Reference</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://nodejs.org/en/guides/debugging-getting-started/"
-                >Chrome DevTools for Node.js</a
-              ></label
-            >
-          </li>
-        </ul>
-      </li>
-    </ul>
-    <h2 id="week-9-performance-optimization---nov-11-15-2025">
-      Week 9: Performance &amp; Optimization - Nov 11-15, 2025
-    </h2>
-    <ul class="task-list">
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Monday:</strong> Performance
-          measurement <em>(perf_hooks, event loop delay monitoring)</em></label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Performance timing APIs</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Event loop lag measurement</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Benchmark creation and analysis</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Performance mark and measure</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://blog.risingstack.com/measuring-http-timings-node-js/"
-              >Performance Monitoring in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/perf_hooks.html"
-              >Node.js Performance Hooks</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Tuesday:</strong> CPU profiling
-          &amp; memory usage analysis</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />V8 profiler integration</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />CPU flame graphs</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Memory heap analysis</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Profile interpretation techniques</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://nodejs.org/en/guides/simple-profiling"
-              >Profiling Node.js Applications</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/inspector.html"
-              >Node.js Inspector Profiling</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Wednesday:</strong> Async operation
-          optimization &amp; bottleneck identification</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Async bottleneck identification</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Promise performance patterns</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Event loop optimization</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Concurrent operation strategies</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://nodejs.org/en/guides/dont-block-the-event-loop/"
-              >Node.js Performance Best Practices</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/en/guides/dont-block-the-event-loop/"
-              >Node.js Performance Best Practices</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Thursday:</strong> Database
-          connection pooling concepts &amp; caching strategies</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Connection pool management</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Cache implementation patterns</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Memory vs external caching</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Cache invalidation strategies</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.digitalocean.com/community/tutorials/how-to-implement-caching-in-node-js-using-redis"
-              >Caching in Node.js with Redis</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/cluster.html"
-              >Node.js Cluster for Scaling</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Friday:</strong> Production
-          performance patterns &amp; monitoring</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />APM integration patterns</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Key performance indicators</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Alerting and monitoring setup</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Performance optimization
-              workflows</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://kinsta.com/blog/node-js-clustering/"
-              >Node.js Clustering Guide</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/report.html"
-              >Node.js Diagnostic Reports</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Weekend:</strong> Practical task and
-          optional reading</label
-        >
-        <ul class="task-list">
-          <li>
-            <label
-              ><input type="checkbox" />Profile and optimise a data-intensive
-              application with caching.</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://nodejs.org/en/guides/dont-block-the-event-loop/"
-                >Node.js Performance Optimization Guide</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://nodejs.org/en/guides/dont-block-the-event-loop/"
-                >Event Loop Performance Monitoring</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.digitalocean.com/community/tutorials/how-to-implement-caching-in-node-js-using-redis"
-                >Caching Strategies for Node.js</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.digitalocean.com/community/tutorials/how-to-scale-node-js-applications-with-clustering"
-                >Scaling Node.js with Clustering</a
-              ></label
-            >
-          </li>
-        </ul>
-      </li>
-    </ul>
-    <h2 id="week-10-clustering-process-management---nov-18-22-2025">
-      Week 10: Clustering &amp; Process Management - Nov 18-22, 2025
-    </h2>
-    <ul class="task-list">
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Monday:</strong> Process module
-          <em>(system info, environment, lifecycle management)</em></label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Process information and metrics</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Environment variable management</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Process lifecycle events</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Resource usage monitoring</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.digitalocean.com/community/tutorials/how-to-use-the-node-js-repl"
-              >Understanding the Node.js Process Object</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/process.html"
-              >Node.js Process API</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Tuesday:</strong> Cluster module
-          architecture &amp; worker spawning</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Master-worker architecture</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Worker process creation</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Load distribution mechanisms</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Cluster event handling</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://kinsta.com/blog/node-js-clustering/"
-              >Why Node.js clustering is key for optimized applications</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/cluster.html"
-              >Node.js Cluster API</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Wednesday:</strong> Load balancing
-          strategies &amp; request distribution</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Round-robin load balancing</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Sticky sessions handling</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Health check implementation</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Performance optimization</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://javascript.plainenglish.io/scaling-beyond-limits-my-hands-on-experience-with-node-js-cluster-module-4690444d00b6"
-              >Scaling Beyond Limits: My Hands-On Experience with Cluster
-              Module</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/cluster.html#how-it-works"
-              >Cluster Load Balancing</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Thursday:</strong> Worker lifecycle
-          management &amp; graceful restarts</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Worker health monitoring</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Automatic restart mechanisms</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Zero-downtime deployments</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Memory leak recovery</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://leapcell.medium.com/understanding-node-js-cluster-a-comprehensive-guide-7f1771d658ff"
-              >Understanding Node.js Cluster: A Comprehensive Guide</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/cluster.html#event-disconnect"
-              >Cluster Events</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Friday:</strong> Inter-worker
-          communication &amp; shared state management</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Message passing between workers</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Shared state strategies</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Coordination patterns</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Data synchronisation</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://medium.com/@mjdrehman/implementing-node-js-cluster-for-improved-performance-f800146e58e1"
-              >Implementing Node.js Cluster for Improved Performance</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a
-              href="https://nodejs.org/api/cluster.html#workersendmessage-sendhandle-callback"
-              >Worker Communication</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Weekend:</strong> Practical task and
-          optional reading</label
-        >
-        <ul class="task-list">
-          <li>
-            <label
-              ><input type="checkbox" />Create a clustered HTTP server with
-              basic authentication and session management.</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps"
-                >Production Process Management</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.nginx.com/blog/introduction-to-microservices/"
-                >Microservices Introduction</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.digitalocean.com/community/tutorials/how-to-set-up-zero-downtime-deployment-with-pm2-and-nginx-on-ubuntu"
-                >Zero Downtime Deployments</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.section.io/engineering-education/session-management-in-nodejs/"
-                >Session Management in Clustered Apps</a
-              ></label
-            >
-          </li>
-        </ul>
-      </li>
-    </ul>
-    <h2 id="week-11-advanced-networking-security---nov-25-29-2025">
-      Week 11: Advanced Networking &amp; Security - Nov 25-29, 2025
-    </h2>
-    <ul class="task-list">
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Monday:</strong> HTTP optimization
-          <em>(keep-alive, connection pooling, chunked encoding)</em></label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />HTTP/1.1 persistent connections</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Connection pool management</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Transfer encoding strategies</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Performance optimization
-              techniques</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods"
-              >HTTP Methods Overview</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/http.html#class-httpagent"
-              >HTTP Agent</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Tuesday:</strong> Large file
-          handling <em>(streaming uploads/downloads, multipart)</em></label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Streaming file processing</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Multipart form handling</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Upload progress tracking</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Memory-efficient file operations</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.digitalocean.com/community/tutorials/nodejs-uploading-files-multer-express"
-              >Handling File Uploads in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a
-              href="https://nodejs.org/api/fs.html#filehandlecreatereadstreamoptions"
-              >Node.js Streams for Files</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Wednesday:</strong> WebSocket
-          implementation
-          <em>(pure Node.js, upgrade events, protocols)</em></label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />HTTP upgrade mechanism</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />WebSocket protocol implementation</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Frame parsing and construction</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Protocol negotiation</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://medium.com/@martin.sikora/node-js-websocket-simple-chat-tutorial-2def3a841b61"
-              >Building WebSockets from Scratch in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/http.html#event-upgrade"
-              >HTTP Upgrade Event</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Thursday:</strong> Rate limiting
-          &amp; request throttling
-          <em>(memory-based, sliding window)</em></label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Rate limiting algorithms</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Memory-based counters</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Sliding window implementation</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Distributed rate limiting</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://blog.logrocket.com/rate-limiting-node-js/"
-              >Implementing Rate Limiting in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/timers.html">Node.js Timers</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Friday:</strong> Security practices
-          <em>(CORS, validation middleware, headers, sanitization)</em></label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />CORS configuration and handling</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Security header implementation</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Input validation middleware</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />XSS and injection prevention</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://blog.risingstack.com/node-js-security-checklist/"
-              >Node.js Security Best Practices</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/en/guides/security/"
-              >Node.js Security Guide</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Weekend:</strong> Practical task and
-          optional reading</label
-        >
-        <ul class="task-list">
-          <li>
-            <label
-              ><input type="checkbox" />Implement a secure WebSocket chat server
-              with rate limiting and validation.</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://blog.heroku.com/websockets-security"
-                >WebSocket Security Best Practices</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://developer.mozilla.org/en-US/docs/Web/HTTP/HTTP2"
-                >HTTP/2 Protocol Guide</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://github.com/shieldfy/API-Security-Checklist"
-                >API Security Checklist</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://auth0.com/blog/real-time-apps-with-nodejs/"
-                >Building Secure Real-time Apps</a
-              ></label
-            >
-          </li>
-        </ul>
-      </li>
-    </ul>
-    <h2 id="week-12-internals-api-design---dec-2-6-2025">
-      Week 12: Internals &amp; API Design - Dec 2-6, 2025
-    </h2>
-    <ul class="task-list">
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Monday:</strong> Node.js internals
-          (libuv, event loop deep dive, thread pool)</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />libuv architecture overview</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Event loop implementation details</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Thread pool operations</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />C++ addon integration</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://blog.insiderattack.net/event-loop-and-the-big-picture-nodejs-event-loop-part-1-1cb67a182810"
-              >Node.js Under the Hood: Event Loop and Thread Pool</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/en/guides/"
-              >Node.js Architecture Guide</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Tuesday:</strong> Process lifecycle
-          &amp; native addon overview</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Application lifecycle management</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Native addon architecture</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />N-API introduction</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Performance considerations</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://medium.com/@malditobarbudo/understanding-node-js-internals-b6b6dde1e4c1"
-              >Understanding Node.js Internals</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/n-api.html">Node.js N-API</a>
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Wednesday:</strong> Backend
-          reliability patterns <em>(health checks, circuit breakers)</em></label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Health endpoint implementation</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Circuit breaker pattern</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Retry mechanisms</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Fault tolerance strategies</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://blog.risingstack.com/designing-microservices-architecture-for-failure/"
-              >Building Resilient Node.js Applications</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://github.com/goldbergyoni/nodebestpractices"
-              >Node.js Best Practices</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Thursday:</strong> REST API design
-          principles &amp; HTTP best practices</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />RESTful architecture principles</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Resource-based URL design</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />HTTP method semantics</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />API versioning strategies</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.freecodecamp.org/news/rest-api-design-best-practices-build-a-rest-api/"
-              >REST API Design Best Practices</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/http.html#http-methods"
-              >HTTP Methods</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Friday:</strong> Middleware
-          architecture &amp; request/response pipeline</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Middleware pattern implementation</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Request/response lifecycle</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Pipeline composition</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Error handling middleware</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.digitalocean.com/community/tutorials/nodejs-middleware"
-              >Understanding Middleware in Node.js</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/http.html#class-httpincomingmessage"
-              >HTTP Request/Response</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Weekend:</strong> Practical task and
-          optional reading</label
-        >
-        <ul class="task-list">
-          <li>
-            <label
-              ><input type="checkbox" />Build a mini backend framework
-              <em>(router, middleware, auth, validation, logging)</em> using
-              only Node.js core modules.</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://nodejs.dev/learn/introduction-to-nodejs"
-                >Node.js Introduction Guide</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://martinfowler.com/articles/microservices.html"
-                >Microservices Architecture</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://github.com/microsoft/api-guidelines"
-                >API Design Guidelines</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://martinfowler.com/articles/microservices.html"
-                >Resilient System Design</a
-              ></label
-            >
-          </li>
-        </ul>
-      </li>
-    </ul>
-    <h2 id="week-13-production-deployment---dec-9-13-2025">
-      Week 13: Production &amp; Deployment - Dec 9-13, 2025
-    </h2>
-    <ul class="task-list">
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Monday:</strong> Process managers
-          <em>(PM2 concepts)</em> &amp; daemon management</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Process manager benefits</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />PM2 architecture overview</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Service management patterns</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Process monitoring strategies</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps"
-              >PM2 Production Setup</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/en/guides/getting-started-guide/"
-              >Node.js Production Deployment</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Tuesday:</strong> Environment-based
-          configuration &amp; secrets management</label
-        >
-        <ul>
-          <li>
-            <label
-              ><input type="checkbox" />Environment variable patterns</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Configuration file strategies</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Secret management best practices</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Runtime configuration loading</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://nodejs.org/en/guides/getting-started-guide/"
-              >Node.js Production Guide</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/process.html#processenv"
-              >Node.js Environment Variables</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Wednesday:</strong> Monitoring,
-          health checks &amp; log rotation</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Application monitoring setup</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Health check endpoints</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Log rotation strategies</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Metrics collection patterns</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://nodejs.org/en/guides/nodejs-docker-webapp/"
-              >Node.js Docker Guide</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/api/diagnostics_channel.html"
-              >Node.js Diagnostics</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Thursday:</strong> Deployment
-          strategies &amp; container basics <em>(Docker overview)</em></label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Deployment pattern overview</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Container benefits and basics</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Docker for Node.js applications</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Container orchestration concepts</label
-            >
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a
-              href="https://www.digitalocean.com/community/tutorials/how-to-deploy-a-node-js-application-on-ubuntu"
-              >Deploying Node.js Applications</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/en/guides/nodejs-docker-webapp/"
-              >Node.js Docker Guide</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Friday:</strong> Production security
-          checklist &amp; performance monitoring</label
-        >
-        <ul>
-          <li>
-            <label><input type="checkbox" />Security hardening checklist</label>
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" />Performance baseline
-              establishment</label
-            >
-          </li>
-          <li>
-            <label><input type="checkbox" />Continuous monitoring setup</label>
-          </li>
-          <li>
-            <label><input type="checkbox" />Incident response planning</label>
-          </li>
-          <li>
-            <strong>Reading:</strong>
-            <a href="https://blog.risingstack.com/node-js-security-checklist/"
-              >Node.js Production Security</a
-            >
-          </li>
-          <li>
-            <strong>Specs:</strong>
-            <a href="https://nodejs.org/en/guides/security/"
-              >Node.js Security Best Practices</a
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <label
-          ><input type="checkbox" /><strong>Weekend:</strong> Practical task and
-          optional reading</label
-        >
-        <ul class="task-list">
-          <li>
-            <label
-              ><input type="checkbox" />Deploy your capstone project with proper
-              logging, monitoring, and health checks.</label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://nodejs.org/en/guides/nodejs-docker-webapp/"
-                >Docker for Node.js Developers</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://www.digitalocean.com/community/tutorials/how-to-deploy-a-node-js-application-on-ubuntu"
-                >Production Deployment Strategies</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://kubernetes.io/docs/concepts/overview/"
-                >Container Orchestration Basics</a
-              ></label
-            >
-          </li>
-          <li>
-            <label
-              ><input type="checkbox" /><a
-                href="https://github.com/goldbergyoni/nodebestpractices#-6-security-best-practices"
-                >Node.js Production Checklist</a
-              ></label
-            >
-          </li>
-        </ul>
-      </li>
-    </ul>
-  </body>
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<h1 id="learning-plan">Learning plan</h1>
+<h2 id="week-calendar-sept-16---dec-13-2025">13-Week Calendar (Sept 16 -
+Dec 13, 2025)</h2>
+<table>
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 5%" />
+<col style="width: 5%" />
+<col style="width: 5%" />
+<col style="width: 5%" />
+<col style="width: 5%" />
+<col style="width: 7%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr>
+<th>Week</th>
+<th>Mo</th>
+<th>Tu</th>
+<th>We</th>
+<th>Th</th>
+<th>Fr</th>
+<th>Task</th>
+<th>Topic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>01</strong></td>
+<td>X</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>File System</td>
+</tr>
+<tr>
+<td><strong>02</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Async Programming &amp; Events</td>
+</tr>
+<tr>
+<td><strong>03</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Streams &amp; TCP Networking</td>
+</tr>
+<tr>
+<td><strong>04</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Core Modules &amp; HTTPS</td>
+</tr>
+<tr>
+<td><strong>05</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Child Processes &amp; Configuration</td>
+</tr>
+<tr>
+<td><strong>06</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Worker Threads &amp; Memory</td>
+</tr>
+<tr>
+<td><strong>07</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Error Handling &amp; Logging</td>
+</tr>
+<tr>
+<td><strong>08</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Testing &amp; Debugging</td>
+</tr>
+<tr>
+<td><strong>09</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Performance &amp; Optimisation</td>
+</tr>
+<tr>
+<td><strong>10</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Clustering &amp; Process Management</td>
+</tr>
+<tr>
+<td><strong>11</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Advanced Networking &amp; Security</td>
+</tr>
+<tr>
+<td><strong>12</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Internals &amp; API Design</td>
+</tr>
+<tr>
+<td><strong>13</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Production &amp; Deployment</td>
+</tr>
+</tbody>
+</table>
+<h2 id="week-1-file-system-fs-module---sept-16-20-2025">Week 1: File
+System (fs module) - Sept 16-20, 2025</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" checked="" /><strong>Monday:</strong>
+File descriptors &amp; basic operations <em>(fs.open, fs.close, fs.read,
+fs.write)</em></label>
+<ul>
+<li><label><input type="checkbox" checked="" />File descriptor lifecycle
+and management</label></li>
+<li><label><input type="checkbox" checked="" />Synchronous vs
+asynchronous file operations</label></li>
+<li><label><input type="checkbox" checked="" />Error handling in file
+operations</label></li>
+<li><label><input type="checkbox" checked="" />File permissions and
+flags</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.digitalocean.com/community/tutorials/how-to-work-with-files-using-the-fs-module-in-node-js">File
+System Operations in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/fs.html#file-descriptors">Node.js fs
+module</a></li>
+</ul></li>
+<li><label><input type="checkbox" checked="" /><strong>Tuesday:</strong>
+File streams <em>(fs.createReadStream, fs.createWriteStream)</em> &amp;
+piping</label>
+<ul>
+<li><label><input type="checkbox" checked="" />Creating readable and
+writable file streams</label></li>
+<li><label><input type="checkbox" checked="" />Stream options and
+configuration</label></li>
+<li><label><input type="checkbox" checked="" />Piping between
+streams</label></li>
+<li><label><input type="checkbox" checked="" />Handling large files
+efficiently</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.freecodecamp.org/news/node-js-streams-everything-you-need-to-know-c9141306be93/">Node.js
+Streams: Everything you need to know</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/stream.html">Node.js Streams API</a></li>
+</ul></li>
+<li><label><input type="checkbox"
+checked="" /><strong>Wednesday:</strong> Directory operations
+<em>(fs.readdir, fs.mkdir, fs.rmdir, fs.stat)</em></label>
+<ul>
+<li><label><input type="checkbox" checked="" />Reading directory
+contents</label></li>
+<li><label><input type="checkbox" checked="" />Creating and removing
+directories</label></li>
+<li><label><input type="checkbox" checked="" />File and directory
+statistics</label></li>
+<li><label><input type="checkbox" checked="" />Recursive directory
+operations</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.tutorialspoint.com/nodejs/nodejs_file_system.htm">Working
+with Directories in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/fs.html#fsmkdirpath-options-callback">Node.js
+fs module - Directory methods</a></li>
+</ul></li>
+<li><label><input type="checkbox"
+checked="" /><strong>Thursday:</strong> File watching <em>(fs.watch,
+fs.watchFile)</em> &amp; change detection</label>
+<ul>
+<li><label><input type="checkbox" checked="" />Monitoring file system
+changes</label></li>
+<li><label><input type="checkbox" checked="" />Difference between watch
+methods</label></li>
+<li><label><input type="checkbox" checked="" />Handling watch
+events</label></li>
+<li><label><input type="checkbox" checked="" />Cross-platform
+considerations</label></li>
+<li><label><input type="checkbox" checked="" />Async
+iterables</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.digitalocean.com/community/tutorials/nodejs-file-system-watching">File
+System Watching with Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/fs.html#fswatchfilename-options-listener">Node.js
+fs.watch</a></li>
+</ul></li>
+<li><label><input type="checkbox" checked="" /><strong>Friday:</strong>
+Buffers &amp; binary data handling</label>
+<ul>
+<li><label><input type="checkbox" checked="" />Buffer creation and
+manipulation</label></li>
+<li><label><input type="checkbox" checked="" />Encoding and decoding
+data</label></li>
+<li><label><input type="checkbox" checked="" />Binary data
+operations</label></li>
+<li><label><input type="checkbox" checked="" />Memory management with
+buffers</label></li>
+<li><strong>Reading:</strong> <a
+href="https://ruanmartinelli.com/blog/a-complete-guide-to-buffers">A
+Complete Guide to Buffers in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/buffer.html">Node.js Buffer API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Weekend:</strong> Practical
+task and optional reading</label>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Project: File Monitor
+CLI</strong> - Monitors directory for changes, logs events with
+timestamps to file, shows file stats, displays first 100 bytes of text
+files, handles graceful shutdown</label></li>
+<li><label><input type="checkbox" /><a
+href="https://nodejs.org/en/guides/backpressuring-in-streams">Node.js
+File System Deep Dive</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.digitalocean.com/community/tutorials/how-to-work-with-files-using-the-fs-module-in-node-js">Working
+with the File System in Node.js</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://medium.com/@nodejs/mastering-node-js-file-i-o-8b4a8f8b1b8a">Mastering
+Node.js File I/O</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://nodejs.org/en/guides/buffer-constructor-deprecation/">Buffer
+Performance and Best Practices</a></label></li>
+</ul></li>
+</ul>
+<h2 id="week-2-async-programming-events---sept-23-27-2025">Week 2: Async
+Programming &amp; Events - Sept 23-27, 2025</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Monday:</strong> Promises
+fundamentals <em>(creation, chaining)</em></label>
+<ul>
+<li><label><input type="checkbox" />Promise constructor and states,
+Promise.all/race/allSettled</label></li>
+<li><label><input type="checkbox" />Chaining with .then() and
+.catch()</label></li>
+<li><label><input type="checkbox" />Promise static methods</label></li>
+<li><label><input type="checkbox" />Error propagation in promise
+chains</label></li>
+<li><strong>Reading:</strong> <a
+href="https://medium.com/@madhavdaga/javascript-promises-zero-to-hero-plus-cheat-sheet-64d75051cffa">JavaScript
+Promises: Zero To Hero Plus Cheat Sheet</a></li>
+<li><strong>Specs:</strong> <a
+href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise">MDN
+Promise</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Tuesday:</strong>
+async/await syntax, error handling &amp; best practices</label>
+<ul>
+<li><label><input type="checkbox" />Converting promises to
+async/await</label></li>
+<li><label><input type="checkbox" />Try/catch with async
+functions</label></li>
+<li><label><input type="checkbox" />Parallel vs sequential
+execution</label></li>
+<li><label><input type="checkbox" />Common pitfalls and best
+practices</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.digitalocean.com/community/tutorials/nodejs-async-await">Async/Await
+in Node.js – How to Master it?</a></li>
+<li><strong>Specs:</strong> <a
+href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function">MDN
+async function</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Wednesday:</strong> Event
+loop phases <em>(timers, I/O callbacks, idle/prepare, poll, check,
+close)</em></label>
+<ul>
+<li><label><input type="checkbox" />Understanding the event loop
+architecture</label></li>
+<li><label><input type="checkbox" />Six phases of the event
+loop</label></li>
+<li><label><input type="checkbox" />Process.nextTick() vs
+setImmediate()</label></li>
+<li><label><input type="checkbox" />Microtasks and
+macrotasks</label></li>
+<li><strong>Reading:</strong> <a
+href="https://nodejs.org/en/guides/event-loop-timers-and-nexttick">The
+Node.js Event Loop, Timers, and process.nextTick()</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/en/guides/event-loop-timers-and-nexttick">Node.js
+Event Loop Guide</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Thursday:</strong>
+EventEmitter class &amp; custom event-driven patterns</label>
+<ul>
+<li><label><input type="checkbox" />Creating custom EventEmitter
+instances</label></li>
+<li><label><input type="checkbox" />Emitting and listening to
+events</label></li>
+<li><label><input type="checkbox" />Event handling patterns</label></li>
+<li><label><input type="checkbox" />Memory leaks and listener
+management</label></li>
+<li><strong>Reading:</strong> <a
+href="https://blog.logrocket.com/how-build-custom-node-js-event-emitters/">How
+to build custom Node.js event emitters</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/events.html">Node.js Events API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Friday:</strong> Error
+handling patterns <em>(try/catch vs error-first callbacks)</em></label>
+<ul>
+<li><label><input type="checkbox" />Error-first callback
+convention</label></li>
+<li><label><input type="checkbox" />Promise rejection
+handling</label></li>
+<li><label><input type="checkbox" />Async function error
+handling</label></li>
+<li><label><input type="checkbox" />Global error handling
+strategies</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.joyent.com/node-js/production/design/errors">Error
+Handling in Node.js</a> - Joyent</li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/errors.html">Node.js Error
+Handling</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Weekend:</strong> Practical
+task and optional reading</label>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Project: Event-Driven
+Logger</strong> - Custom EventEmitter-based logger with multiple log
+levels, async file writing, promise-based API, event filtering, and
+timestamp formatting</label></li>
+<li><label><input type="checkbox" /><a
+href="https://blog.bitsrc.io/mastering-asynchronous-javascript-cb2d7b92f19e">Mastering
+Asynchronous JavaScript</a> - Bits and Pieces</label></li>
+<li><label><input type="checkbox" /><a
+href="https://blog.logrocket.com/complete-guide-node-js-event-loop/">Understanding
+the Node.js Event Loop</a> - LogRocket</label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.section.io/engineering-education/event-driven-architecture-nodejs/">Event-Driven
+Architecture in Node.js</a> - Section</label></li>
+<li><label><input type="checkbox" /><a
+href="https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html">Promise
+Patterns and Anti-patterns</a> - PouchDB Blog</label></li>
+</ul></li>
+</ul>
+<h2 id="week-3-streams-tcp-networking---sept-30---oct-4-2025">Week 3:
+Streams &amp; TCP Networking - Sept 30 - Oct 4, 2025</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Monday:</strong> Stream
+types <em>(Readable/Writable/Duplex/Transform)</em> &amp;
+implementation</label>
+<ul>
+<li><label><input type="checkbox" />Understanding the four stream
+types</label></li>
+<li><label><input type="checkbox" />Creating custom streams</label></li>
+<li><label><input type="checkbox" />Stream modes and flowing
+states</label></li>
+<li><label><input type="checkbox" />Stream composition
+patterns</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.freecodecamp.org/news/node-js-streams-everything-you-need-to-know-c9141306be93/">Node.js
+Streams: Everything you need to know</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/stream.html">Node.js Stream API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Tuesday:</strong> Stream
+piping, backpressure handling &amp; error management</label>
+<ul>
+<li><label><input type="checkbox" />Using .pipe() method
+effectively</label></li>
+<li><label><input type="checkbox" />Understanding and handling
+backpressure</label></li>
+<li><label><input type="checkbox" />Stream error
+propagation</label></li>
+<li><label><input type="checkbox" />Pipeline method for better error
+handling</label></li>
+<li><strong>Reading:</strong> <a
+href="https://nodejs.org/en/guides/backpressuring-in-streams">Backpressure
+in Node.js Streams</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/stream.html#streampipelinesource-transforms-destination-callback">Stream
+Pipeline</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Wednesday:</strong> TCP
+server/client with <em>net</em> module &amp; connection handling</label>
+<ul>
+<li><label><input type="checkbox" />Creating TCP servers and
+clients</label></li>
+<li><label><input type="checkbox" />Socket connection
+lifecycle</label></li>
+<li><label><input type="checkbox" />Handling multiple
+connections</label></li>
+<li><label><input type="checkbox" />Connection pooling
+concepts</label></li>
+<li><strong>Reading:</strong> <a
+href="https://medium.com/@mohamed.albanna/building-a-tcp-chat-server-with-node-js-c9c7533b2bc7">Building
+a TCP Chat Server with Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/net.html">Node.js Net API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Thursday:</strong> Socket
+data flow, connection lifecycle &amp; cleanup</label>
+<ul>
+<li><label><input type="checkbox" />Socket events and state
+management</label></li>
+<li><label><input type="checkbox" />Data transmission
+patterns</label></li>
+<li><label><input type="checkbox" />Connection termination
+handling</label></li>
+<li><label><input type="checkbox" />Resource cleanup and memory
+management</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.tutorialspoint.com/nodejs/nodejs_tcp_socket.htm">TCP
+Socket Programming in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/net.html#class-netsocket">Node.js Net
+Socket</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Friday:</strong> UDP basics
+with <em>dgram</em> module &amp; broadcast communication</label>
+<ul>
+<li><label><input type="checkbox" />UDP vs TCP differences</label></li>
+<li><label><input type="checkbox" />Creating UDP sockets</label></li>
+<li><label><input type="checkbox" />Broadcast and multicast
+messaging</label></li>
+<li><label><input type="checkbox" />Error handling in UDP
+communication</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.geeksforgeeks.org/node-js-udp-datagram/">UDP in
+Node.js using dgram module</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/dgram.html">Node.js dgram API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Weekend:</strong> Practical
+task and optional reading</label>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Project: TCP Chat &amp; File
+Server</strong> - Multi-client chat server with username registration,
+private messaging, file upload/download with progress tracking, and
+graceful connection handling</label></li>
+<li><label><input type="checkbox" /><a
+href="https://nodejs.org/en/guides/backpressuring-in-streams/">The
+Definitive Guide to Node.js Streams</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.geeksforgeeks.org/differences-between-tcp-and-udp/">TCP
+vs UDP: Understanding the Difference</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.toptal.com/nodejs/why-the-hell-would-i-use-node-js">Building
+Real-time Applications with Node.js</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.tutorialspoint.com/nodejs/nodejs_net_module.htm">Network
+Programming Fundamentals</a></label></li>
+</ul></li>
+</ul>
+<h2 id="week-4-core-modules-https---oct-7-11-2025">Week 4: Core Modules
+&amp; HTTPS - Oct 7-11, 2025</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Monday:</strong> Path module
+<em>(cross-platform paths, parsing, joining)</em> &amp; OS module
+(system info)</label>
+<ul>
+<li><label><input type="checkbox" />Cross-platform path
+handling</label></li>
+<li><label><input type="checkbox" />Path parsing and
+manipulation</label></li>
+<li><label><input type="checkbox" />System information
+retrieval</label></li>
+<li><label><input type="checkbox" />Platform-specific
+operations</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.digitalocean.com/community/tutorials/nodejs-how-to-use__dirname">Node.js
+Path Module: Working with File Paths</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/path.html">Node.js Path API</a> | <a
+href="https://nodejs.org/api/os.html">Node.js OS API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Tuesday:</strong> URL module
+<em>(modern parsing, URLSearchParams)</em> &amp; query string
+handling</label>
+<ul>
+<li><label><input type="checkbox" />Modern URL parsing with WHATWG URL
+API</label></li>
+<li><label><input type="checkbox" />URLSearchParams for query
+manipulation</label></li>
+<li><label><input type="checkbox" />Legacy querystring
+module</label></li>
+<li><label><input type="checkbox" />URL validation and
+construction</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.geeksforgeeks.org/node-js-url-module/">Working with
+URLs in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/url.html">Node.js URL API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Wednesday:</strong> Crypto
+module <em>(hashing, random bytes, encryption basics)</em></label>
+<ul>
+<li><label><input type="checkbox" />Hash functions and message
+digests</label></li>
+<li><label><input type="checkbox" />Cryptographic random number
+generation</label></li>
+<li><label><input type="checkbox" />Basic
+encryption/decryption</label></li>
+<li><label><input type="checkbox" />HMAC and digital
+signatures</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.section.io/engineering-education/nodejs-crypto-module/">Node.js
+Crypto Module: A Tutorial</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/crypto.html">Node.js Crypto API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Thursday:</strong> HTTPS
+server setup <em>(certificates, TLS)</em> &amp; secure
+connections</label>
+<ul>
+<li><label><input type="checkbox" />Creating HTTPS servers</label></li>
+<li><label><input type="checkbox" />TLS certificate
+management</label></li>
+<li><label><input type="checkbox" />SSL/TLS configuration
+options</label></li>
+<li><label><input type="checkbox" />Secure connection
+handling</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.tutorialspoint.com/nodejs/nodejs_https.htm">Create a
+HTTPS Server in Node.js</a> - TutorialsPoint</li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/https.html">Node.js HTTPS API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Friday:</strong> HTTP deep
+dive <em>(headers, status codes, request/response
+lifecycle)</em></label>
+<ul>
+<li><label><input type="checkbox" />HTTP request/response
+anatomy</label></li>
+<li><label><input type="checkbox" />Header manipulation and
+validation</label></li>
+<li><label><input type="checkbox" />Status code semantics</label></li>
+<li><label><input type="checkbox" />Request/response lifecycle
+management</label></li>
+<li><strong>Reading:</strong> <a
+href="https://blog.logrocket.com/creating-a-crud-api-with-node-express-and-grpc/">Understanding
+HTTP in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/http.html">Node.js HTTP API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Weekend:</strong> Practical
+task and optional reading</label>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Project: Secure File
+Server</strong> - HTTPS server with JWT authentication, encrypted file
+upload/download, password hashing, rate limiting, and secure
+headers</label></li>
+<li><label><input type="checkbox" /><a
+href="https://blog.logrocket.com/node-js-crypto-module-a-tutorial/">Node.js
+HTTPS and SSL/TLS Complete Guide</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.smashingmagazine.com/2019/02/node-api-http-es6-javascript/">Essential
+Node.js Core Modules</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.section.io/engineering-education/nodejs-crypto-module/">Cryptography
+in Node.js</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://nodeweekly.com/issues/295">Building Secure Node.js
+Applications</a></label></li>
+</ul></li>
+</ul>
+<h2 id="week-5-child-processes-configuration---oct-14-18-2025">Week 5:
+Child Processes &amp; Configuration - Oct 14-18, 2025</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Monday:</strong> Process
+spawning <em>(exec, spawn, fork)</em> &amp; differences</label>
+<ul>
+<li><label><input type="checkbox" />Understanding process creation
+methods</label></li>
+<li><label><input type="checkbox" />When to use each spawning
+method</label></li>
+<li><label><input type="checkbox" />Process communication
+patterns</label></li>
+<li><label><input type="checkbox" />Performance
+considerations</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.freecodecamp.org/news/node-js-child-processes-everything-you-need-to-know-e69498fe970a/">Node.js
+Child Process Spawn vs Fork vs Exec</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/child_process.html">Node.js Child Process
+API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Tuesday:</strong>
+Inter-process communication (IPC) &amp; data exchange</label>
+<ul>
+<li><label><input type="checkbox" />Setting up IPC channels</label></li>
+<li><label><input type="checkbox" />Message passing between
+processes</label></li>
+<li><label><input type="checkbox" />Serialization and data
+formats</label></li>
+<li><label><input type="checkbox" />IPC error handling</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.digitalocean.com/community/tutorials/nodejs-inter-process-communication">Inter
+Process Communication in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/child_process.html#subprocesssendmessage-sendhandle-options-callback">Node.js
+IPC</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Wednesday:</strong> Child
+process streams <em>(stdout/stderr)</em> &amp; termination
+handling</label>
+<ul>
+<li><label><input type="checkbox" />Stream handling from child
+processes</label></li>
+<li><label><input type="checkbox" />Capturing and processing
+output</label></li>
+<li><label><input type="checkbox" />Graceful process
+termination</label></li>
+<li><label><input type="checkbox" />Signal handling and
+cleanup</label></li>
+<li><strong>Reading:</strong> <a
+href="https://blog.risingstack.com/node-js-child-processes/">Managing
+Child Processes in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/child_process.html#subprocessstdout">Node.js
+Process Streams</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Thursday:</strong>
+Environment variables <em>(process.env)</em> &amp; configuration
+management</label>
+<ul>
+<li><label><input type="checkbox" />Reading and setting environment
+variables</label></li>
+<li><label><input type="checkbox" />Configuration patterns and best
+practices</label></li>
+<li><label><input type="checkbox" />Environment-specific
+settings</label></li>
+<li><label><input type="checkbox" />Security considerations for
+config</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.twilio.com/blog/working-with-environment-variables-in-node-js-html">Environment
+Variables in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/process.html#processenv">Node.js Process
+env</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Friday:</strong> Parallel
+processing patterns &amp; worker orchestration</label>
+<ul>
+<li><label><input type="checkbox" />Designing parallel processing
+workflows</label></li>
+<li><label><input type="checkbox" />Load distribution
+strategies</label></li>
+<li><label><input type="checkbox" />Worker pool management</label></li>
+<li><label><input type="checkbox" />Task queuing and
+scheduling</label></li>
+<li><strong>Reading:</strong> <a
+href="https://blog.logrocket.com/parallel-processing-node-js-worker-threads/">Parallel
+Processing in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/child_process.html#child-process-examples">Node.js
+Child Process Examples</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Weekend:</strong> Practical
+task and optional reading</label>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Project: Parallel File
+Processor</strong> - Batch processes files using configurable child
+processes, reads settings from config files and environment variables,
+handles IPC communication, and provides progress reporting</label></li>
+<li><label><input type="checkbox" /><a
+href="https://blog.logrocket.com/how-to-optimize-node-js-performance-with-clustering/">Scaling
+Node.js Applications</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.npmjs.com/package/config">Node.js Configuration Best
+Practices</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.freecodecamp.org/news/how-to-use-environment-variables-in-node-js/">Environment
+Variables Security in Node.js</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://blog.logrocket.com/node-js-child-processes/">Process
+Management Patterns</a></label></li>
+</ul></li>
+</ul>
+<h2 id="week-6-worker-threads-memory---oct-21-25-2025">Week 6: Worker
+Threads &amp; Memory - Oct 21-25, 2025</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Monday:</strong> Worker
+Threads vs Child Processes <em>(use cases &amp;
+performance)</em></label>
+<ul>
+<li><label><input type="checkbox" />Architectural differences and
+trade-offs</label></li>
+<li><label><input type="checkbox" />Memory sharing
+capabilities</label></li>
+<li><label><input type="checkbox" />Performance
+characteristics</label></li>
+<li><label><input type="checkbox" />Use case selection
+criteria</label></li>
+<li><strong>Reading:</strong> <a
+href="https://blog.logrocket.com/parallel-processing-node-js-worker-threads/">Worker
+Threads vs Child Processes in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/worker_threads.html">Node.js Worker Threads
+API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Tuesday:</strong> Worker
+creation, data passing &amp; SharedArrayBuffer/Atomics</label>
+<ul>
+<li><label><input type="checkbox" />Creating and managing worker
+threads</label></li>
+<li><label><input type="checkbox" />Message passing and data
+serialization</label></li>
+<li><label><input type="checkbox" />MessageChannel for structured
+communication</label></li>
+<li><label><input type="checkbox" />Shared memory with
+SharedArrayBuffer</label></li>
+<li><label><input type="checkbox" />Atomic operations for thread
+safety</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.digitalocean.com/community/tutorials/how-to-use-multithreading-in-node-js">Getting
+Started with Node.js Worker Threads</a></li>
+<li><strong>Specs:</strong> <a
+href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer">SharedArrayBuffer</a>
+| <a
+href="https://nodejs.org/api/worker_threads.html#class-messagechannel">MessageChannel</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Wednesday:</strong>
+CPU-bound vs I/O-bound task optimization</label>
+<ul>
+<li><label><input type="checkbox" />Identifying task
+characteristics</label></li>
+<li><label><input type="checkbox" />Optimization strategies for
+different workloads</label></li>
+<li><label><input type="checkbox" />Threading vs event loop
+decisions</label></li>
+<li><label><input type="checkbox" />Performance measurement and
+tuning</label></li>
+<li><strong>Reading:</strong> <a
+href="https://medium.com/@lanceolson/cpu-bound-vs-i-o-bound-b7b1d7d7b7c2">CPU
+vs I/O Bound Tasks in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/en/guides/simple-profiling">Node.js Performance
+Guide</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Thursday:</strong> Memory
+management, garbage collection &amp; leak detection</label>
+<ul>
+<li><label><input type="checkbox" />V8 memory model and heap
+structure</label></li>
+<li><label><input type="checkbox" />Garbage collection
+phases</label></li>
+<li><label><input type="checkbox" />Memory leak
+identification</label></li>
+<li><label><input type="checkbox" />Memory profiling
+techniques</label></li>
+<li><strong>Reading:</strong> <a
+href="https://blog.risingstack.com/finding-a-memory-leak-in-node-js/">Memory
+Management in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/process.html#processmemoryusage">Node.js
+Memory Usage</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Friday:</strong> Worker
+error handling &amp; graceful termination</label>
+<ul>
+<li><label><input type="checkbox" />Error propagation between
+threads</label></li>
+<li><label><input type="checkbox" />Unhandled error
+management</label></li>
+<li><label><input type="checkbox" />Clean worker shutdown
+procedures</label></li>
+<li><label><input type="checkbox" />Resource cleanup
+strategies</label></li>
+<li><strong>Reading:</strong> <a
+href="https://nodejs.org/en/guides/worker-threads/">Error Handling in
+Worker Threads</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/worker_threads.html#event-error">Worker
+Thread Events</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Weekend:</strong> Practical
+task and optional reading</label>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Project: Multi-threaded
+Image Processor</strong> - Processes images using worker threads with
+MessageChannel communication, SharedArrayBuffer for pixel data, applies
+filters in parallel, monitors memory usage, handles worker errors, and
+provides progress tracking</label></li>
+<li><label><input type="checkbox" /><a
+href="https://blog.appsignal.com/2020/07/01/a-deep-dive-into-v8-memory-management-and-optimization.html">V8
+Memory Management Deep Dive</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://blog.logrocket.com/node-js-multithreading-worker-threads-why-they-matter/">Multithreading
+vs Multiprocessing in Node.js</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://blog.risingstack.com/node-js-performance-garbage-collection/">Understanding
+Garbage Collection in Node.js</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer">SharedArrayBuffer
+and Atomics Guide</a></label></li>
+</ul></li>
+</ul>
+<h2 id="week-7-error-handling-logging---oct-28---nov-1-2025">Week 7:
+Error Handling &amp; Logging - Oct 28 - Nov 1, 2025</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Monday:</strong> Async error
+patterns <em>(try/catch, unhandledRejection,
+uncaughtException)</em></label>
+<ul>
+<li><label><input type="checkbox" />Async function error
+handling</label></li>
+<li><label><input type="checkbox" />Global error event
+handling</label></li>
+<li><label><input type="checkbox" />Promise rejection
+management</label></li>
+<li><label><input type="checkbox" />Error boundary patterns</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.joyent.com/node-js/production/design/errors">Error
+Handling Best Practices in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/process.html#event-uncaughtexception">Node.js
+Error Events</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Tuesday:</strong> Process
+lifecycle (signals, exit codes, graceful shutdown)</label>
+<ul>
+<li><label><input type="checkbox" />Signal handling (SIGTERM,
+SIGINT)</label></li>
+<li><label><input type="checkbox" />Exit code conventions</label></li>
+<li><label><input type="checkbox" />Graceful shutdown
+patterns</label></li>
+<li><label><input type="checkbox" />Resource cleanup on
+termination</label></li>
+<li><strong>Reading:</strong> <a
+href="https://blog.risingstack.com/graceful-shutdown-node-js-kubernetes/">Graceful
+Shutdown in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/process.html#signal-events">Node.js Process
+Signals</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Wednesday:</strong>
+Structured logging strategies &amp; log levels</label>
+<ul>
+<li><label><input type="checkbox" />Log level hierarchies</label></li>
+<li><label><input type="checkbox" />Structured vs unstructured
+logging</label></li>
+<li><label><input type="checkbox" />JSON logging formats</label></li>
+<li><label><input type="checkbox" />Log aggregation
+patterns</label></li>
+<li><strong>Reading:</strong> <a
+href="https://blog.logrocket.com/node-js-logging-best-practices-essential-guide/">Node.js
+Logging Best Practices</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/console.html">Node.js Console API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Thursday:</strong> Input
+validation &amp; sanitization techniques</label>
+<ul>
+<li><label><input type="checkbox" />Data validation
+strategies</label></li>
+<li><label><input type="checkbox" />Sanitization methods</label></li>
+<li><label><input type="checkbox" />Schema validation</label></li>
+<li><label><input type="checkbox" />Security considerations</label></li>
+<li><strong>Reading:</strong> <a
+href="https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/forms">Express
+Forms and Validation</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/en/guides/security/">Node.js Security Best
+Practices</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Friday:</strong> Error
+propagation &amp; centralized error handling</label>
+<ul>
+<li><label><input type="checkbox" />Error middleware
+patterns</label></li>
+<li><label><input type="checkbox" />Centralized error
+processing</label></li>
+<li><label><input type="checkbox" />Error context
+preservation</label></li>
+<li><label><input type="checkbox" />Error reporting and
+monitoring</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.digitalocean.com/community/tutorials/error-handling-in-node-js">Centralized
+Error Handling in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/domain.html">Node.js Domain Module</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Weekend:</strong> Practical
+task and optional reading</label>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Project: Resilient Web
+Service</strong> - HTTP API with centralized error handling, structured
+JSON logging, graceful shutdown, input validation middleware, health
+checks, and automatic error recovery</label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.joyent.com/node-js/production/design/errors">Advanced
+Error Handling Strategies</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://blog.logrocket.com/node-js-logging-best-practices-essential-guide/">Production-Ready
+Logging in Node.js</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://blog.risingstack.com/graceful-shutdown-node-js-kubernetes/">Graceful
+Shutdown Patterns</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html">Input
+Validation and Security</a></label></li>
+</ul></li>
+</ul>
+<h2 id="week-8-testing-debugging---nov-4-8-2025">Week 8: Testing &amp;
+Debugging - Nov 4-8, 2025</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Monday:</strong> Built-in
+test runner <em>(Node.js 18+)</em> &amp; assertion testing</label>
+<ul>
+<li><label><input type="checkbox" />Using node:test module</label></li>
+<li><label><input type="checkbox" />Writing test suites and
+assertions</label></li>
+<li><label><input type="checkbox" />Test organisation and
+structure</label></li>
+<li><label><input type="checkbox" />Mock and stub
+techniques</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.digitalocean.com/community/tutorials/how-to-test-a-node-js-module-with-mocha-and-assert">Testing
+Node.js with Assert</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/test.html">Node.js Test Runner</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Tuesday:</strong>
+Package.json deep dive &amp; NPM scripts configuration</label>
+<ul>
+<li><label><input type="checkbox" />Package.json anatomy and
+fields</label></li>
+<li><label><input type="checkbox" />Script lifecycle and
+hooks</label></li>
+<li><label><input type="checkbox" />Dependency management</label></li>
+<li><label><input type="checkbox" />Publishing and
+versioning</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.freecodecamp.org/news/how-to-use-package-json-the-ultimate-guide/">Complete
+Guide to package.json</a></li>
+<li><strong>Specs:</strong> <a
+href="https://docs.npmjs.com/cli/v10/configuring-npm/package-json">NPM
+package.json</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Wednesday:</strong>
+Debugging tools <em>(node inspect, Chrome DevTools
+inspector)</em></label>
+<ul>
+<li><label><input type="checkbox" />Command-line debugging with node
+inspect</label></li>
+<li><label><input type="checkbox" />Visual debugging with Chrome
+DevTools</label></li>
+<li><label><input type="checkbox" />Breakpoint management</label></li>
+<li><label><input type="checkbox" />Variable inspection
+techniques</label></li>
+<li><strong>Reading:</strong> <a
+href="https://nodejs.org/en/guides/debugging-getting-started">Debugging
+Node.js Applications</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/debugger.html">Node.js Debugger</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Thursday:</strong> Advanced
+console methods &amp; util.inspect for object debugging</label>
+<ul>
+<li><label><input type="checkbox" />Console methods beyond
+log</label></li>
+<li><label><input type="checkbox" />Object inspection and
+formatting</label></li>
+<li><label><input type="checkbox" />Performance timing</label></li>
+<li><label><input type="checkbox" />Debug output
+customization</label></li>
+<li><strong>Reading:</strong> <a
+href="https://developer.mozilla.org/en-US/docs/Web/API/Console">Console
+Web API Reference</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/console.html">Node.js Console API</a> | <a
+href="https://nodejs.org/api/util.html#utilinspectobject-options">Util.inspect</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Friday:</strong> Source
+maps, stack traces &amp; performance debugging</label>
+<ul>
+<li><label><input type="checkbox" />Source map generation and
+usage</label></li>
+<li><label><input type="checkbox" />Stack trace
+interpretation</label></li>
+<li><label><input type="checkbox" />Performance profiling</label></li>
+<li><label><input type="checkbox" />CPU and memory
+debugging</label></li>
+<li><strong>Reading:</strong> <a
+href="https://nodejs.medium.com/source-maps-in-node-js-482872b56116">Source
+Maps and Debugging in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/inspector.html">V8 Inspector API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Weekend:</strong> Practical
+task and optional reading</label>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Project: Tested JSON
+API</strong> - REST API with file-based JSON storage, comprehensive test
+suite using built-in test runner, debug configuration for VS Code/Chrome
+DevTools, and automated testing scripts</label></li>
+<li><label><input type="checkbox" /><a
+href="https://github.com/goldbergyoni/javascript-testing-best-practices">Node.js
+Testing Best Practices</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://blog.risingstack.com/post-mortem-diagnostics-debugging-node-js-at-scale/">Debugging
+Node.js in Production</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://docs.npmjs.com/cli/v9/configuring-npm/package-json">Package.json
+Complete Reference</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://nodejs.org/en/guides/debugging-getting-started/">Chrome
+DevTools for Node.js</a></label></li>
+</ul></li>
+</ul>
+<h2 id="week-9-performance-optimization---nov-11-15-2025">Week 9:
+Performance &amp; Optimization - Nov 11-15, 2025</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Monday:</strong> Performance
+measurement <em>(perf_hooks, event loop delay monitoring)</em></label>
+<ul>
+<li><label><input type="checkbox" />Performance timing APIs</label></li>
+<li><label><input type="checkbox" />Event loop lag
+measurement</label></li>
+<li><label><input type="checkbox" />Benchmark creation and
+analysis</label></li>
+<li><label><input type="checkbox" />Performance mark and
+measure</label></li>
+<li><strong>Reading:</strong> <a
+href="https://blog.risingstack.com/measuring-http-timings-node-js/">Performance
+Monitoring in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/perf_hooks.html">Node.js Performance
+Hooks</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Tuesday:</strong> CPU
+profiling &amp; memory usage analysis</label>
+<ul>
+<li><label><input type="checkbox" />V8 profiler integration</label></li>
+<li><label><input type="checkbox" />CPU flame graphs</label></li>
+<li><label><input type="checkbox" />Memory heap analysis</label></li>
+<li><label><input type="checkbox" />Profile interpretation
+techniques</label></li>
+<li><strong>Reading:</strong> <a
+href="https://nodejs.org/en/guides/simple-profiling">Profiling Node.js
+Applications</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/inspector.html">Node.js Inspector
+Profiling</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Wednesday:</strong> Async
+operation optimization &amp; bottleneck identification</label>
+<ul>
+<li><label><input type="checkbox" />Async bottleneck
+identification</label></li>
+<li><label><input type="checkbox" />Promise performance
+patterns</label></li>
+<li><label><input type="checkbox" />Event loop optimization</label></li>
+<li><label><input type="checkbox" />Concurrent operation
+strategies</label></li>
+<li><strong>Reading:</strong> <a
+href="https://nodejs.org/en/guides/dont-block-the-event-loop/">Node.js
+Performance Best Practices</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/en/guides/dont-block-the-event-loop/">Node.js
+Performance Best Practices</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Thursday:</strong> Database
+connection pooling concepts &amp; caching strategies</label>
+<ul>
+<li><label><input type="checkbox" />Connection pool
+management</label></li>
+<li><label><input type="checkbox" />Cache implementation
+patterns</label></li>
+<li><label><input type="checkbox" />Memory vs external
+caching</label></li>
+<li><label><input type="checkbox" />Cache invalidation
+strategies</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.digitalocean.com/community/tutorials/how-to-implement-caching-in-node-js-using-redis">Caching
+in Node.js with Redis</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/cluster.html">Node.js Cluster for
+Scaling</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Friday:</strong> Production
+performance patterns &amp; monitoring</label>
+<ul>
+<li><label><input type="checkbox" />APM integration
+patterns</label></li>
+<li><label><input type="checkbox" />Key performance
+indicators</label></li>
+<li><label><input type="checkbox" />Alerting and monitoring
+setup</label></li>
+<li><label><input type="checkbox" />Performance optimization
+workflows</label></li>
+<li><strong>Reading:</strong> <a
+href="https://kinsta.com/blog/node-js-clustering/">Node.js Clustering
+Guide</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/report.html">Node.js Diagnostic
+Reports</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Weekend:</strong> Practical
+task and optional reading</label>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Project: High-Performance
+Data API</strong> - Data processing API with in-memory LRU cache,
+performance monitoring using perf_hooks, CPU profiling integration,
+benchmark suite, and optimization metrics dashboard</label></li>
+<li><label><input type="checkbox" /><a
+href="https://nodejs.org/en/guides/dont-block-the-event-loop/">Node.js
+Performance Optimization Guide</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://nodejs.org/en/guides/dont-block-the-event-loop/">Event
+Loop Performance Monitoring</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.digitalocean.com/community/tutorials/how-to-implement-caching-in-node-js-using-redis">Caching
+Strategies for Node.js</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.digitalocean.com/community/tutorials/how-to-scale-node-js-applications-with-clustering">Scaling
+Node.js with Clustering</a></label></li>
+</ul></li>
+</ul>
+<h2 id="week-10-clustering-process-management---nov-18-22-2025">Week 10:
+Clustering &amp; Process Management - Nov 18-22, 2025</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Monday:</strong> Process
+module <em>(system info, environment, lifecycle management)</em></label>
+<ul>
+<li><label><input type="checkbox" />Process information and
+metrics</label></li>
+<li><label><input type="checkbox" />Environment variable
+management</label></li>
+<li><label><input type="checkbox" />Process lifecycle
+events</label></li>
+<li><label><input type="checkbox" />Resource usage
+monitoring</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.digitalocean.com/community/tutorials/how-to-use-the-node-js-repl">Understanding
+the Node.js Process Object</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/process.html">Node.js Process API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Tuesday:</strong> Cluster
+module architecture &amp; worker spawning</label>
+<ul>
+<li><label><input type="checkbox" />Master-worker
+architecture</label></li>
+<li><label><input type="checkbox" />Worker process creation</label></li>
+<li><label><input type="checkbox" />Load distribution
+mechanisms</label></li>
+<li><label><input type="checkbox" />Cluster event handling</label></li>
+<li><strong>Reading:</strong> <a
+href="https://kinsta.com/blog/node-js-clustering/">Why Node.js
+clustering is key for optimized applications</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/cluster.html">Node.js Cluster API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Wednesday:</strong> Load
+balancing strategies &amp; request distribution</label>
+<ul>
+<li><label><input type="checkbox" />Round-robin load
+balancing</label></li>
+<li><label><input type="checkbox" />Sticky sessions
+handling</label></li>
+<li><label><input type="checkbox" />Health check
+implementation</label></li>
+<li><label><input type="checkbox" />Performance
+optimization</label></li>
+<li><strong>Reading:</strong> <a
+href="https://javascript.plainenglish.io/scaling-beyond-limits-my-hands-on-experience-with-node-js-cluster-module-4690444d00b6">Scaling
+Beyond Limits: My Hands-On Experience with Cluster Module</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/cluster.html#how-it-works">Cluster Load
+Balancing</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Thursday:</strong> Worker
+lifecycle management &amp; graceful restarts</label>
+<ul>
+<li><label><input type="checkbox" />Worker health
+monitoring</label></li>
+<li><label><input type="checkbox" />Automatic restart
+mechanisms</label></li>
+<li><label><input type="checkbox" />Zero-downtime
+deployments</label></li>
+<li><label><input type="checkbox" />Memory leak recovery</label></li>
+<li><strong>Reading:</strong> <a
+href="https://leapcell.medium.com/understanding-node-js-cluster-a-comprehensive-guide-7f1771d658ff">Understanding
+Node.js Cluster: A Comprehensive Guide</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/cluster.html#event-disconnect">Cluster
+Events</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Friday:</strong>
+Inter-worker communication &amp; shared state management</label>
+<ul>
+<li><label><input type="checkbox" />Message passing between
+workers</label></li>
+<li><label><input type="checkbox" />Shared state strategies</label></li>
+<li><label><input type="checkbox" />Coordination patterns</label></li>
+<li><label><input type="checkbox" />Data synchronisation</label></li>
+<li><strong>Reading:</strong> <a
+href="https://medium.com/@mjdrehman/implementing-node-js-cluster-for-improved-performance-f800146e58e1">Implementing
+Node.js Cluster for Improved Performance</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/cluster.html#workersendmessage-sendhandle-callback">Worker
+Communication</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Weekend:</strong> Practical
+task and optional reading</label>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Project: Clustered Web
+Server</strong> - Multi-process HTTP server with load balancing, shared
+session store, worker health monitoring, graceful restart capability,
+and sticky session handling</label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps">Production
+Process Management</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.nginx.com/blog/introduction-to-microservices/">Microservices
+Introduction</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.digitalocean.com/community/tutorials/how-to-set-up-zero-downtime-deployment-with-pm2-and-nginx-on-ubuntu">Zero
+Downtime Deployments</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.section.io/engineering-education/session-management-in-nodejs/">Session
+Management in Clustered Apps</a></label></li>
+</ul></li>
+</ul>
+<h2 id="week-11-advanced-networking-security---nov-25-29-2025">Week 11:
+Advanced Networking &amp; Security - Nov 25-29, 2025</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Monday:</strong> HTTP
+optimization <em>(keep-alive, connection pooling, chunked
+encoding)</em></label>
+<ul>
+<li><label><input type="checkbox" />HTTP/1.1 persistent
+connections</label></li>
+<li><label><input type="checkbox" />Connection pool
+management</label></li>
+<li><label><input type="checkbox" />Transfer encoding
+strategies</label></li>
+<li><label><input type="checkbox" />Performance optimization
+techniques</label></li>
+<li><strong>Reading:</strong> <a
+href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods">HTTP
+Methods Overview</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/http.html#class-httpagent">HTTP
+Agent</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Tuesday:</strong> Large file
+handling <em>(streaming uploads/downloads, multipart)</em></label>
+<ul>
+<li><label><input type="checkbox" />Streaming file
+processing</label></li>
+<li><label><input type="checkbox" />Multipart form handling</label></li>
+<li><label><input type="checkbox" />Upload progress
+tracking</label></li>
+<li><label><input type="checkbox" />Memory-efficient file
+operations</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.digitalocean.com/community/tutorials/nodejs-uploading-files-multer-express">Handling
+File Uploads in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/fs.html#filehandlecreatereadstreamoptions">Node.js
+Streams for Files</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Wednesday:</strong>
+WebSocket implementation <em>(pure Node.js, upgrade events,
+protocols)</em></label>
+<ul>
+<li><label><input type="checkbox" />HTTP upgrade mechanism</label></li>
+<li><label><input type="checkbox" />WebSocket protocol
+implementation</label></li>
+<li><label><input type="checkbox" />Frame parsing and
+construction</label></li>
+<li><label><input type="checkbox" />Protocol negotiation</label></li>
+<li><strong>Reading:</strong> <a
+href="https://medium.com/@martin.sikora/node-js-websocket-simple-chat-tutorial-2def3a841b61">Building
+WebSockets from Scratch in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/http.html#event-upgrade">HTTP Upgrade
+Event</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Thursday:</strong> Rate
+limiting &amp; request throttling <em>(memory-based, sliding
+window)</em></label>
+<ul>
+<li><label><input type="checkbox" />Rate limiting
+algorithms</label></li>
+<li><label><input type="checkbox" />Memory-based counters</label></li>
+<li><label><input type="checkbox" />Sliding window
+implementation</label></li>
+<li><label><input type="checkbox" />Distributed rate
+limiting</label></li>
+<li><strong>Reading:</strong> <a
+href="https://blog.logrocket.com/rate-limiting-node-js/">Implementing
+Rate Limiting in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/timers.html">Node.js Timers</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Friday:</strong> Security
+practices <em>(CORS, validation middleware, headers,
+sanitization)</em></label>
+<ul>
+<li><label><input type="checkbox" />CORS configuration and
+handling</label></li>
+<li><label><input type="checkbox" />Security header
+implementation</label></li>
+<li><label><input type="checkbox" />Input validation
+middleware</label></li>
+<li><label><input type="checkbox" />XSS and injection
+prevention</label></li>
+<li><strong>Reading:</strong> <a
+href="https://blog.risingstack.com/node-js-security-checklist/">Node.js
+Security Best Practices</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/en/guides/security/">Node.js Security
+Guide</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Weekend:</strong> Practical
+task and optional reading</label>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Project: Secure WebSocket
+Chat</strong> - Real-time chat server with custom WebSocket
+implementation, JWT authentication, rate limiting per client, message
+validation, CORS handling, and security headers</label></li>
+<li><label><input type="checkbox" /><a
+href="https://blog.heroku.com/websockets-security">WebSocket Security
+Best Practices</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://developer.mozilla.org/en-US/docs/Web/HTTP/HTTP2">HTTP/2
+Protocol Guide</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://github.com/shieldfy/API-Security-Checklist">API Security
+Checklist</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://auth0.com/blog/real-time-apps-with-nodejs/">Building
+Secure Real-time Apps</a></label></li>
+</ul></li>
+</ul>
+<h2 id="week-12-internals-api-design---dec-2-6-2025">Week 12: Internals
+&amp; API Design - Dec 2-6, 2025</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Monday:</strong> Node.js
+internals (libuv, event loop deep dive, thread pool)</label>
+<ul>
+<li><label><input type="checkbox" />libuv architecture
+overview</label></li>
+<li><label><input type="checkbox" />Event loop implementation
+details</label></li>
+<li><label><input type="checkbox" />Thread pool operations</label></li>
+<li><label><input type="checkbox" />C++ addon integration</label></li>
+<li><strong>Reading:</strong> <a
+href="https://blog.insiderattack.net/event-loop-and-the-big-picture-nodejs-event-loop-part-1-1cb67a182810">Node.js
+Under the Hood: Event Loop and Thread Pool</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/en/guides/">Node.js Architecture Guide</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Tuesday:</strong> Process
+lifecycle &amp; native addon overview</label>
+<ul>
+<li><label><input type="checkbox" />Application lifecycle
+management</label></li>
+<li><label><input type="checkbox" />Native addon
+architecture</label></li>
+<li><label><input type="checkbox" />N-API introduction</label></li>
+<li><label><input type="checkbox" />Performance
+considerations</label></li>
+<li><strong>Reading:</strong> <a
+href="https://medium.com/@malditobarbudo/understanding-node-js-internals-b6b6dde1e4c1">Understanding
+Node.js Internals</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/n-api.html">Node.js N-API</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Wednesday:</strong> Backend
+reliability patterns <em>(health checks, circuit breakers)</em></label>
+<ul>
+<li><label><input type="checkbox" />Health endpoint
+implementation</label></li>
+<li><label><input type="checkbox" />Circuit breaker pattern</label></li>
+<li><label><input type="checkbox" />Retry mechanisms</label></li>
+<li><label><input type="checkbox" />Fault tolerance
+strategies</label></li>
+<li><strong>Reading:</strong> <a
+href="https://blog.risingstack.com/designing-microservices-architecture-for-failure/">Building
+Resilient Node.js Applications</a></li>
+<li><strong>Specs:</strong> <a
+href="https://github.com/goldbergyoni/nodebestpractices">Node.js Best
+Practices</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Thursday:</strong> REST API
+design principles &amp; HTTP best practices</label>
+<ul>
+<li><label><input type="checkbox" />RESTful architecture
+principles</label></li>
+<li><label><input type="checkbox" />Resource-based URL
+design</label></li>
+<li><label><input type="checkbox" />HTTP method semantics</label></li>
+<li><label><input type="checkbox" />API versioning
+strategies</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.freecodecamp.org/news/rest-api-design-best-practices-build-a-rest-api/">REST
+API Design Best Practices</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/http.html#http-methods">HTTP
+Methods</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Friday:</strong> Middleware
+architecture &amp; request/response pipeline</label>
+<ul>
+<li><label><input type="checkbox" />Middleware pattern
+implementation</label></li>
+<li><label><input type="checkbox" />Request/response
+lifecycle</label></li>
+<li><label><input type="checkbox" />Pipeline composition</label></li>
+<li><label><input type="checkbox" />Error handling
+middleware</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.digitalocean.com/community/tutorials/nodejs-middleware">Understanding
+Middleware in Node.js</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/http.html#class-httpincomingmessage">HTTP
+Request/Response</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Weekend:</strong> Practical
+task and optional reading</label>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Project: Mini Web
+Framework</strong> - Lightweight framework with URL router, middleware
+pipeline, authentication system, request/response helpers, static file
+serving, and plugin architecture using only core Node.js
+modules</label></li>
+<li><label><input type="checkbox" /><a
+href="https://nodejs.dev/learn/introduction-to-nodejs">Node.js
+Introduction Guide</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://martinfowler.com/articles/microservices.html">Microservices
+Architecture</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://github.com/microsoft/api-guidelines">API Design
+Guidelines</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://martinfowler.com/articles/microservices.html">Resilient
+System Design</a></label></li>
+</ul></li>
+</ul>
+<h2 id="week-13-production-deployment---dec-9-13-2025">Week 13:
+Production &amp; Deployment - Dec 9-13, 2025</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Monday:</strong> Process
+managers <em>(PM2 concepts)</em> &amp; daemon management</label>
+<ul>
+<li><label><input type="checkbox" />Process manager
+benefits</label></li>
+<li><label><input type="checkbox" />PM2 architecture
+overview</label></li>
+<li><label><input type="checkbox" />Service management
+patterns</label></li>
+<li><label><input type="checkbox" />Process monitoring
+strategies</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps">PM2
+Production Setup</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/en/guides/getting-started-guide/">Node.js
+Production Deployment</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Tuesday:</strong>
+Environment-based configuration &amp; secrets management</label>
+<ul>
+<li><label><input type="checkbox" />Environment variable
+patterns</label></li>
+<li><label><input type="checkbox" />Configuration file
+strategies</label></li>
+<li><label><input type="checkbox" />Secret management best
+practices</label></li>
+<li><label><input type="checkbox" />Runtime configuration
+loading</label></li>
+<li><strong>Reading:</strong> <a
+href="https://nodejs.org/en/guides/getting-started-guide/">Node.js
+Production Guide</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/process.html#processenv">Node.js
+Environment Variables</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Wednesday:</strong>
+Monitoring, health checks &amp; log rotation</label>
+<ul>
+<li><label><input type="checkbox" />Application monitoring
+setup</label></li>
+<li><label><input type="checkbox" />Health check endpoints</label></li>
+<li><label><input type="checkbox" />Log rotation strategies</label></li>
+<li><label><input type="checkbox" />Metrics collection
+patterns</label></li>
+<li><strong>Reading:</strong> <a
+href="https://nodejs.org/en/guides/nodejs-docker-webapp/">Node.js Docker
+Guide</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/api/diagnostics_channel.html">Node.js
+Diagnostics</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Thursday:</strong>
+Deployment strategies &amp; container basics <em>(Docker
+overview)</em></label>
+<ul>
+<li><label><input type="checkbox" />Deployment pattern
+overview</label></li>
+<li><label><input type="checkbox" />Container benefits and
+basics</label></li>
+<li><label><input type="checkbox" />Docker for Node.js
+applications</label></li>
+<li><label><input type="checkbox" />Container orchestration
+concepts</label></li>
+<li><strong>Reading:</strong> <a
+href="https://www.digitalocean.com/community/tutorials/how-to-deploy-a-node-js-application-on-ubuntu">Deploying
+Node.js Applications</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/en/guides/nodejs-docker-webapp/">Node.js Docker
+Guide</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Friday:</strong> Production
+security checklist &amp; performance monitoring</label>
+<ul>
+<li><label><input type="checkbox" />Security hardening
+checklist</label></li>
+<li><label><input type="checkbox" />Performance baseline
+establishment</label></li>
+<li><label><input type="checkbox" />Continuous monitoring
+setup</label></li>
+<li><label><input type="checkbox" />Incident response
+planning</label></li>
+<li><strong>Reading:</strong> <a
+href="https://blog.risingstack.com/node-js-security-checklist/">Node.js
+Production Security</a></li>
+<li><strong>Specs:</strong> <a
+href="https://nodejs.org/en/guides/security/">Node.js Security Best
+Practices</a></li>
+</ul></li>
+<li><label><input type="checkbox" /><strong>Weekend:</strong> Practical
+task and optional reading</label>
+<ul class="task-list">
+<li><label><input type="checkbox" /><strong>Project: Production
+Deployment</strong> - Deploy previous week’s framework as containerized
+application with Docker, environment-based configuration, structured
+logging, health check endpoints, process monitoring, and automated
+restart policies</label></li>
+<li><label><input type="checkbox" /><a
+href="https://nodejs.org/en/guides/nodejs-docker-webapp/">Docker for
+Node.js Developers</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://www.digitalocean.com/community/tutorials/how-to-deploy-a-node-js-application-on-ubuntu">Production
+Deployment Strategies</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://kubernetes.io/docs/concepts/overview/">Container
+Orchestration Basics</a></label></li>
+<li><label><input type="checkbox" /><a
+href="https://github.com/goldbergyoni/nodebestpractices#-6-security-best-practices">Node.js
+Production Checklist</a></label></li>
+</ul></li>
+</ul>
+</body>
 </html>
