@@ -36,6 +36,13 @@ spec:
             limits:
               memory: "128Mi"
               cpu: "500m"
+          securityContext:
+            readOnlyRootFilesystem: true
+            allowPrivilegeEscalation: false
+            runAsNonRoot: true
+            capabilities:
+              drop:
+                - ALL
           ports:
             - containerPort: 3000
           env:
