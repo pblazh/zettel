@@ -13,3 +13,9 @@ Nice to have:
 Add fuzz testing.
 
 Use mocks for external dependencies.
+
+## Node.js
+
+- Add performance test with benchmark.js or node:perf_hooks.
+- Add property-based tests with fast-check.
+- Mock external dependencies with sinon/Jest.
