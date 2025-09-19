@@ -31,8 +31,8 @@ tags: []
   - [x] Synchronous vs asynchronous file operations
   - [x] Error handling in file operations
   - [x] File permissions and flags
-  - **Reading:** [File System Operations in Node.js](https://www.digitalocean.com/community/tutorials/how-to-work-with-files-using-the-fs-module-in-node-js)
-  - **Specs:** [Node.js fs module](https://nodejs.org/api/fs.html#file-descriptors)
+  - **Reading:** [How To Work with Files using the fs Module in Node.js](https://www.digitalocean.com/community/tutorials/how-to-work-with-files-using-the-fs-module-in-node-js)
+  - **Specs:** [File system | Node.js Documentation](https://nodejs.org/api/fs.html#file-descriptors)
 
 - [x] **Tuesday:** File streams _(fs.createReadStream, fs.createWriteStream)_ & piping
   - [x] Creating readable and writable file streams
@@ -40,15 +40,15 @@ tags: []
   - [x] Piping between streams
   - [x] Handling large files efficiently
   - **Reading:** [Node.js Streams: Everything you need to know](https://www.freecodecamp.org/news/node-js-streams-everything-you-need-to-know-c9141306be93/)
-  - **Specs:** [Node.js Streams API](https://nodejs.org/api/stream.html)
+  - **Specs:** [Stream | Node.js Documentation](https://nodejs.org/api/stream.html)
 
 - [x] **Wednesday:** Directory operations _(fs.readdir, fs.mkdir, fs.rmdir, fs.stat)_
   - [x] Reading directory contents
   - [x] Creating and removing directories
   - [x] File and directory statistics
   - [x] Recursive directory operations
-  - **Reading:** [Working with Directories in Node.js](https://www.tutorialspoint.com/nodejs/nodejs_file_system.htm)
-  - **Specs:** [Node.js fs module - Directory methods](https://nodejs.org/api/fs.html#fsmkdirpath-options-callback)
+  - **Reading:** [Node.js - File System](https://www.tutorialspoint.com/nodejs/nodejs_file_system.htm)
+  - **Specs:** [File system | Node.js Documentation](https://nodejs.org/api/fs.html#fsmkdirpath-options-callback)
 
 - [x] **Thursday:** File watching _(fs.watch, fs.watchFile)_ & change detection
   - [x] Monitoring file system changes
@@ -56,20 +56,20 @@ tags: []
   - [x] Handling watch events
   - [x] Cross-platform considerations
   - [x] Async iterables
-  - **Reading:** [File System Watching with Node.js](https://nodejs.org/api/fs.html#fswatchfilename-options-listener)
-  - **Specs:** [Node.js fs.watch](https://nodejs.org/api/fs.html#fswatchfilename-options-listener)
+  - **Reading:** [File system | Node.js Documentation](https://nodejs.org/api/fs.html#fswatchfilename-options-listener)
+  - **Specs:** [File system | Node.js Documentation](https://nodejs.org/api/fs.html#fswatchfilename-options-listener)
 
 - [x] **Friday:** Buffers & binary data handling
   - [x] Buffer creation and manipulation
   - [x] Encoding and decoding data
   - [x] Binary data operations
   - [x] Memory management with buffers
-  - **Reading:** [A Complete Guide to Buffers in Node.js](https://nodejs.org/api/buffer.html)
-  - **Specs:** [Node.js Buffer API](https://nodejs.org/api/buffer.html)
+  - **Reading:** [Buffer | Node.js Documentation](https://nodejs.org/api/buffer.html)
+  - **Specs:** [Buffer | Node.js Documentation](https://nodejs.org/api/buffer.html)
 
 - [ ] **Weekend:** Practical task and optional reading
   - [x] **Project: File Monitor CLI** - Monitors directory for changes, logs events with timestamps to file, shows file stats, displays first 100 bytes of text files, handles graceful shutdown
-  - [ ] [Working with the File System in Node.js](https://www.digitalocean.com/community/tutorials/how-to-work-with-files-using-the-fs-module-in-node-js)
+  - [ ] [How To Work with Files using the fs Module in Node.js](https://www.digitalocean.com/community/tutorials/how-to-work-with-files-using-the-fs-module-in-node-js)
 
 ## Week 2: Async Programming & Events - Sept 23-27, 2025
 
@@ -78,24 +78,24 @@ tags: []
   - [ ] Generator objects and iteration protocol
   - [ ] Async generators with async function* and yield
   - [ ] for-await-of loops and async iteration
-  - **Reading:** [JavaScript Generators and Async Iterators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators)
-  - **Specs:** [MDN Generator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Generator)
+  - **Reading:** [Iterators and generators - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators)
+  - **Specs:** [Generator - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Generator)
 
 - [ ] **Tuesday:** Real-time Communication _(WebSockets, Server-Sent Events, Socket.io)_
   - [ ] WebSocket protocol and implementation from scratch
   - [ ] Server-Sent Events (SSE) for one-way communication
   - [ ] Socket.io setup and event handling
   - [ ] Real-time data synchronization patterns
-  - **Reading:** [Building WebSockets from Scratch in Node.js](https://medium.com/@martin.sikora/node-js-websocket-simple-chat-tutorial-2def3a841b61)
-  - **Specs:** [WebSocket API](https://nodejs.org/api/http.html#event-upgrade)
+  - **Reading:** [Node.js & WebSocket — Simple chat tutorial](https://medium.com/@martin.sikora/node-js-websocket-simple-chat-tutorial-2def3a841b61)
+  - **Specs:** [HTTP | Node.js Documentation](https://nodejs.org/api/http.html#event-upgrade)
 
 - [ ] **Wednesday:** Event loop phases _(timers, I/O callbacks, idle/prepare, poll, check, close)_
   - [ ] Understanding the event loop architecture
   - [ ] Six phases of the event loop
   - [ ] Process.nextTick() vs setImmediate()
   - [ ] Microtasks and macrotasks
-  - **Reading:** [The Node.js Event Loop, Timers, and process.nextTick()](https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick)
-  - **Specs:** [Node.js Event Loop Guide](https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick)
+  - **Reading:** [The Node.js Event Loop](https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick)
+  - **Specs:** [The Node.js Event Loop](https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick)
 
 - [ ] **Thursday:** EventEmitter class & custom event-driven patterns
   - [ ] Creating custom EventEmitter instances
@@ -103,14 +103,14 @@ tags: []
   - [ ] Event handling patterns
   - [ ] Memory leaks and listener management
   - **Reading:** [How to build custom Node.js event emitters](https://blog.logrocket.com/how-build-custom-node-js-event-emitters/)
-  - **Specs:** [Node.js Events API](https://nodejs.org/api/events.html)
+  - **Specs:** [Events | Node.js Documentation](https://nodejs.org/api/events.html)
 
 - [ ] **Friday:** Error handling patterns _(try/catch vs error-first callbacks)_
   - [ ] Error-first callback convention
   - [ ] Promise rejection handling
   - [ ] Async function error handling
   - [ ] Global error handling strategies
-  - **Reading:** [Error Handling in Node.js](https://www.toptal.com/nodejs/node-js-error-handling)
+  - **Reading:** [Best Practices for Node.js Error-handling](https://www.toptal.com/nodejs/node-js-error-handling)
   - **Specs:** [Node.js Error Handling](https://nodejs.org/api/errors.html)
 
 - [ ] **Weekend:** Practical task and optional reading
@@ -175,7 +175,7 @@ tags: []
   - [ ] Stream events and lifecycle
   - [ ] Error handling in streams
   - **Reading:** [Node.js Streams: Everything you need to know](https://www.freecodecamp.org/news/node-js-streams-everything-you-need-to-know-c9141306be93/)
-  - **Specs:** [Node.js Streams API](https://nodejs.org/api/stream.html)
+  - **Specs:** [Stream | Node.js Documentation](https://nodejs.org/api/stream.html)
 
 - [ ] **Tuesday:** Stream piping & pipeline _(pipe(), pipeline(), pump())_
   - [ ] Connecting streams with pipe()
@@ -298,7 +298,7 @@ tags: []
   - [ ] Buffer pools and reuse patterns
   - [ ] Large data handling techniques
   - **Reading:** [Node.js Buffer Management](https://nodejs.org/api/buffer.html)
-  - **Specs:** [Node.js Buffer API](https://nodejs.org/api/buffer.html)
+  - **Specs:** [Buffer | Node.js Documentation](https://nodejs.org/api/buffer.html)
 
 - [ ] **Friday:** Worker orchestration & management _(pools, queuing, scheduling)_
   - [ ] Worker pool management and lifecycle
@@ -420,7 +420,7 @@ tags: []
   - [ ] WebSocket frame structure and parsing
   - [ ] Protocol negotiation and extensions
   - [ ] Connection lifecycle management
-  - **Reading:** [Building WebSockets from Scratch in Node.js](https://medium.com/@martin.sikora/node-js-websocket-simple-chat-tutorial-2def3a841b61)
+  - **Reading:** [Node.js & WebSocket — Simple chat tutorial](https://medium.com/@martin.sikora/node-js-websocket-simple-chat-tutorial-2def3a841b61)
   - **Specs:** [HTTP Upgrade Event](https://nodejs.org/api/http.html#event-upgrade)
 
 - [ ] **Tuesday:** Server-Sent Events (SSE) _(unidirectional real-time data)_
@@ -437,7 +437,7 @@ tags: []
   - [ ] Event-driven messaging systems
   - [ ] Message persistence and reliability
   - **Reading:** [Event-Driven Architecture in Node.js](https://nodejs.org/en/learn/asynchronous-work/javascript-asynchronous-programming-and-callbacks)
-  - **Specs:** [Node.js Events API](https://nodejs.org/api/events.html)
+  - **Specs:** [Events | Node.js Documentation](https://nodejs.org/api/events.html)
 
 - [ ] **Thursday:** Socket.io integration _(rooms, namespaces, broadcasting)_
   - [ ] Socket.io setup and configuration

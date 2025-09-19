@@ -14,7 +14,15 @@
       "WebFetch(domain:developer.mozilla.org)",
       "WebFetch(domain:pouchdb.com)",
       "Bash(curl:*)",
-      "Bash(pandoc:*)"
+      "Bash(pandoc:*)",
+      "WebFetch(domain:nodejs.org)",
+      "WebFetch(domain:www.freecodecamp.org)",
+      "WebFetch(domain:nodejs.org)",
+      "WebFetch(domain:www.tutorialspoint.com)",
+      "WebFetch(domain:www.digitalocean.com)",
+      "WebFetch(domain:medium.com)",
+      "Bash(chmod:*)",
+      "Bash(/tmp/improved_link_checker.sh:*)"
     ],
     "deny": []
   }
