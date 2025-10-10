@@ -10,8 +10,8 @@ tags: []
 
 | Week   | Mo  | Tu  | We  | Th  | Fr  | Task | Topic                           |
 | ------ | --- | --- | --- | --- | --- | ---- | ------------------------------- |
-| **01** | X   | X   |     |     |     |      | File System                     |
-| **02** |     |     |     |     |     |      | Async Programming & Events      |
+| **01** | X   | X   | X   | X   | X   | X    | File System                     |
+| **02** | X   |     |     |     |     |      | Async Programming & Events      |
 | **03** |     |     |     |     |     |      | Core Modules & Net/TCP Basics   |
 | **04** |     |     |     |     |     |      | Streams & Advanced Networking   |
 | **05** |     |     |     |     |     |      | Child Processes & Configuration |
@@ -67,17 +67,17 @@ tags: []
   - **Reading:** [Buffer | Node.js Documentation](https://nodejs.org/api/buffer.html)
   - **Specs:** [Buffer | Node.js Documentation](https://nodejs.org/api/buffer.html)
 
-- [ ] **Weekend:** Practical task and optional reading
+- [x] **Weekend:** Practical task and optional reading
   - [x] **Project: File Monitor CLI** - Monitors directory for changes, logs events with timestamps to file, shows file stats, displays first 100 bytes of text files, handles graceful shutdown
-  - [ ] [How To Work with Files using the fs Module in Node.js](https://www.digitalocean.com/community/tutorials/how-to-work-with-files-using-the-fs-module-in-node-js)
+  - [x] [How To Work with Files using the fs Module in Node.js](https://www.digitalocean.com/community/tutorials/how-to-work-with-files-using-the-fs-module-in-node-js)
 
 ## Week 2: Async Programming & Events - Sept 23-27, 2025
 
-- [ ] **Monday:** Generators & async generators _(function*, yield, async iteration)_
-  - [ ] Generator functions and yield keyword
-  - [ ] Generator objects and iteration protocol
-  - [ ] Async generators with async function* and yield
-  - [ ] for-await-of loops and async iteration
+- [x] **Monday:** Generators & async generators _(function\*, yield, async iteration)_
+  - [x] Generator functions and yield keyword
+  - [x] Generator objects and iteration protocol
+  - [x] Async generators with async function\* and yield
+  - [x] for-await-of loops and async iteration
   - **Reading:** [Iterators and generators - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators)
   - **Specs:** [Generator - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Generator)
 
@@ -211,6 +211,7 @@ tags: []
 
 - [ ] **Weekend:** Practical task and optional reading
   - [ ] **Project: Stream Processing Pipeline** - Data processing pipeline with custom transform streams, file parsing/generation, real-time data transformation, error recovery, and performance monitoring
+  - [ ] [Streams abortion](https://betterstack.com/community/guides/scaling-nodejs/understanding-abortcontroller/)
   - [ ] [Advanced Stream Patterns](https://nodejs.org/api/stream.html)
   - [ ] [TCP Protocol Deep Dive](https://nodejs.org/api/net.html)
   - [ ] [Network Programming Fundamentals](https://www.tutorialspoint.com/nodejs/nodejs_net_module.htm)

@@ -5,5 +5,5 @@ DATE=$(date "+%Y-%m-%d")
 
 echo "${LAST_FILE} -> ${NEW_FILE}"
 
-tabula -i ${LAST_FILE} -o ${DATE}.csv -a -e "let A1=\"${DATE}\"; let B1:B3=REL(1,0); let E2:E4,E9 = 0"
+tabula -i ${LAST_FILE} -o ${DATE}.csv -a -e "let A1=\"${DATE}\"; let B1:B3=REF(REL(1,0)); let E2:E4,E9 = 0"
 ${EDITOR} ${DATE}.csv

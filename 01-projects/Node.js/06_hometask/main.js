@@ -13,7 +13,7 @@ async function log(root, ev) {
     stat = await fs.stat(filepath);
 
     if (stat.isFile() && filepath.endsWith(".txt")) {
-      const file = await fs.open(filepath);
+      const file = await fs.open(filename);
       const buffer = Buffer.allocUnsafe(contentLength);
       const { bytesRead } = await file.read(buffer);
       content = buffer.toString("utf-8", 0, Math.min(bytesRead, contentLength));
