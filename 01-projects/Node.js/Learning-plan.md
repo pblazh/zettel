@@ -71,7 +71,7 @@ tags: []
   - [x] **Project: File Monitor CLI** - Monitors directory for changes, logs events with timestamps to file, shows file stats, displays first 100 bytes of text files, handles graceful shutdown
   - [x] [How To Work with Files using the fs Module in Node.js](https://www.digitalocean.com/community/tutorials/how-to-work-with-files-using-the-fs-module-in-node-js)
 
-## Week 2: Async Programming & Events - Sept 23-27, 2025
+## Week 2: Async Programming & Events - Oct 20-26, 2025
 
 - [x] **Monday:** Generators & async generators _(function\*, yield, async iteration)_
   - [x] Generator functions and yield keyword
@@ -120,7 +120,7 @@ tags: []
   - [ ] [Event-Driven Architecture in Node.js](https://nodejs.org/en/learn/asynchronous-work/javascript-asynchronous-programming-and-callbacks) - Section
   - [ ] [Promise Patterns and Anti-patterns](https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html) - PouchDB Blog
 
-## Week 3: Core Modules & Net/TCP Basics - Sept 30 - Oct 4, 2025
+## Week 3: Core Modules & Net/TCP Basics - Oct 27 - Nov 2, 2025
 
 - [ ] **Monday:** Net module _(TCP servers/clients, sockets, connection handling)_
   - [ ] Creating TCP servers with net.createServer()
@@ -167,7 +167,7 @@ tags: []
   - [ ] [Building Real-time Applications with Node.js](https://nodejs.org/en/learn/getting-started/websocket)
   - [ ] [Network Programming Fundamentals](https://www.tutorialspoint.com/nodejs/nodejs_net_module.htm)
 
-## Week 4: Streams & Advanced Networking - Oct 7-11, 2025
+## Week 4: Streams & Advanced Networking - Nov 3-9, 2025
 
 - [ ] **Monday:** Stream fundamentals _(readable, writable, duplex, transform)_
   - [ ] Stream types and their characteristics
@@ -217,7 +217,7 @@ tags: []
   - [ ] [Network Programming Fundamentals](https://www.tutorialspoint.com/nodejs/nodejs_net_module.htm)
   - [ ] [Stream Performance Optimization](https://www.freecodecamp.org/news/node-js-streams-everything-you-need-to-know-c9141306be93/)
 
-## Week 5: Child Processes & Configuration - Oct 14-18, 2025
+## Week 5: Child Processes & Configuration - Nov 10-16, 2025
 
 - [ ] **Monday:** Process spawning _(exec, spawn, fork)_ & differences
   - [ ] Understanding process creation methods
@@ -266,7 +266,7 @@ tags: []
   - [ ] [Process Management Patterns](https://medium.com/@abhishekbharadwaz22/demystifying-node-js-memory-management-a-deep-dive-into-v8-and-child-process-optimization-a75efae5c1c4)
   - [ ] [Child Process Communication Patterns](https://www.freecodecamp.org/news/node-js-child-processes-everything-you-need-to-know-e69498fe970a/)
 
-## Week 6: Worker Threads & Memory - Oct 21-25, 2025
+## Week 6: Worker Threads & Memory - Nov 17-23, 2025
 
 - [ ] **Monday:** Worker Threads vs Child Processes _(use cases & performance)_
   - [ ] Architectural differences and trade-offs
@@ -316,7 +316,7 @@ tags: []
   - [ ] [V8 Performance Optimization](https://blog.platformatic.dev/optimizing-nodejs-performance-v8-memory-management-and-gc-tuning)
   - [ ] [Memory Profiling in Node.js](https://medium.com/@nagasai317/understanding-max-old-space-size-in-node-js-a-deep-dive-into-memory-management-7955e9d79ad0)
 
-## Week 7: Error Handling & Logging - Oct 28 - Nov 1, 2025
+## Week 7: Error Handling & Logging - Nov 24-30, 2025
 
 - [ ] **Monday:** Async error patterns _(try/catch, unhandledRejection, uncaughtException)_
   - [ ] Async function error handling
@@ -365,7 +365,7 @@ tags: []
   - [ ] [Graceful Shutdown Patterns](https://blog.risingstack.com/graceful-shutdown-node-js-kubernetes/)
   - [ ] [Input Validation and Security](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html)
 
-## Week 8: Testing & Debugging - Nov 4-8, 2025
+## Week 8: Testing & Debugging - Dec 8-14, 2025
 
 - [ ] **Monday:** Built-in test runner _(Node.js 18+)_ & assertion testing
   - [ ] Using node:test module
@@ -414,7 +414,7 @@ tags: []
   - [ ] [Package.json Complete Reference](https://nodejs.org/en/learn/getting-started/introduction-to-nodejs)
   - [ ] [Chrome DevTools for Node.js](https://nodejs.org/api/debugger.html)
 
-## Week 9: Real-time Communication - Nov 11-15, 2025
+## Week 9: Real-time Communication - Dec 15-21, 2025
 
 - [ ] **Monday:** WebSocket protocol implementation _(handshake, frames, protocol details)_
   - [ ] HTTP upgrade mechanism for WebSockets
@@ -463,7 +463,7 @@ tags: []
   - [ ] [Building Scalable Real-time Systems](https://nodejs.org/en/learn/getting-started/websocket)
   - [ ] [Event-Driven Architecture Patterns](https://nodejs.org/en/learn/asynchronous-work/javascript-asynchronous-programming-and-callbacks)
 
-## Week 10: Performance & Optimization - Nov 18-22, 2025
+## Week 10: Performance & Optimization - Dec 22-28, 2025
 
 - [ ] **Monday:** Performance measurement _(perf_hooks, event loop delay monitoring)_
   - [ ] Performance timing APIs
@@ -512,7 +512,7 @@ tags: []
   - [ ] [Caching Strategies for Node.js](https://www.digitalocean.com/community/tutorials/how-to-implement-caching-in-node-js-using-redis)
   - [ ] [Scaling Node.js with Clustering](https://www.digitalocean.com/community/tutorials/how-to-scale-node-js-applications-with-clustering)
 
-## Week 11: Clustering & Process Management - Nov 25-29, 2025
+## Week 11: Clustering & Process Management - Dec 29, 2025 - Jan 4, 2026
 
 - [ ] **Monday:** Process module _(system info, environment, lifecycle management)_
   - [ ] Process information and metrics
@@ -561,7 +561,7 @@ tags: []
   - [ ] [Zero Downtime Deployments](https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps)
   - [ ] [Session Management in Clustered Apps](https://nodejs.org/en/learn/getting-started/security-best-practices)
 
-## Week 12: Advanced Networking & Security - Dec 2-6, 2025
+## Week 12: Advanced Networking & Security - Jan 5-11, 2026
 
 - [ ] **Monday:** HTTP optimization _(keep-alive, connection pooling, chunked encoding)_
   - [ ] HTTP/1.1 persistent connections
@@ -610,7 +610,7 @@ tags: []
   - [ ] [API Security Checklist](https://github.com/shieldfy/API-Security-Checklist)
   - [ ] [Building Secure Real-time Apps](https://nodejs.org/en/learn/getting-started/websocket)
 
-## Week 13: Internals, API Design & Deployment - Dec 9-13, 2025
+## Week 13: Internals, API Design & Deployment - Jan 12-18, 2025
 
 - [ ] **Monday:** Node.js internals _(libuv, event loop deep dive, thread pool)_
   - [ ] libuv architecture overview
@@ -658,7 +658,7 @@ tags: []
   - [ ] [Microservices Architecture](https://martinfowler.com/articles/microservices.html)
   - [ ] [API Design Guidelines](https://github.com/microsoft/api-guidelines)
   - [ ] [Node.js Production Checklist](https://github.com/goldbergyoni/nodebestpractices#-6-security-best-practices)
-## Week 14: Misk - Dec 9-13, 2025
+## Week 14: Misk - Jan 19-25, 2026
 - [ ] Read about Defer vs Async vs DomReady event
 - [ ] read Semaphore vs spinlock
 - [ ] Effector, MobX
