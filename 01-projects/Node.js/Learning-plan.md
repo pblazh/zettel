@@ -81,19 +81,19 @@ tags: []
   - **Reading:** [Iterators and generators - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators)
   - **Specs:** [Generator - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Generator)
 
-- [ ] **Tuesday:** Real-time Communication _(WebSockets, Server-Sent Events, Socket.io)_
-  - [ ] WebSocket protocol and implementation from scratch
-  - [ ] Server-Sent Events (SSE) for one-way communication
-  - [ ] Socket.io setup and event handling
+- [x] **Tuesday:** Real-time Communication _(WebSockets, Server-Sent Events, Socket.io)_
+  - [x] WebSocket protocol and implementation from scratch
+  - [x] Server-Sent Events (SSE) for one-way communication
+  - [x] Socket.io setup and event handling
   - [ ] Real-time data synchronization patterns
   - **Reading:** [Node.js & WebSocket — Simple chat tutorial](https://medium.com/@martin.sikora/node-js-websocket-simple-chat-tutorial-2def3a841b61)
   - **Specs:** [HTTP | Node.js Documentation](https://nodejs.org/api/http.html#event-upgrade)
 
-- [ ] **Wednesday:** Event loop phases _(timers, I/O callbacks, idle/prepare, poll, check, close)_
-  - [ ] Understanding the event loop architecture
-  - [ ] Six phases of the event loop
-  - [ ] Process.nextTick() vs setImmediate()
-  - [ ] Microtasks and macrotasks
+- [x] **Wednesday:** Event loop phases _(timers, I/O callbacks, idle/prepare, poll, check, close)_
+  - [x] Understanding the event loop architecture
+  - [x] Six phases of the event loop
+  - [x] Process.nextTick() vs setImmediate()
+  - [x] Microtasks and macrotasks
   - **Reading:** [The Node.js Event Loop](https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick)
   - **Specs:** [The Node.js Event Loop](https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick)
 
@@ -658,3 +658,10 @@ tags: []
   - [ ] [Microservices Architecture](https://martinfowler.com/articles/microservices.html)
   - [ ] [API Design Guidelines](https://github.com/microsoft/api-guidelines)
   - [ ] [Node.js Production Checklist](https://github.com/goldbergyoni/nodebestpractices#-6-security-best-practices)
+## Week 14: Misk - Dec 9-13, 2025
+- [ ] Read about Defer vs Async vs DomReady event
+- [ ] read Semaphore vs spinlock
+- [ ] Effector, MobX
+- [ ] Read about TCP three way handshake
+- [ ] Paging API offset / token
+- [ ] What is reactor pattern in node.js
