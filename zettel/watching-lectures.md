@@ -92,7 +92,7 @@ tags: [note, CS, watching]
 - [ ] [It's Like Coding in the Dark: the Need for Learning Culture in Engineering Teams](https://www.youtube.com/watch?v=mVec1TzQIMM)
 - [ ] [How to Recommend Tools for Finding and Fixing Software Errors](https://www.youtube.com/watch?v=P_x3M57paZ8)
 - [ ] [Stop Writing Dead Programs](https://www.youtube.com/watch?v=8Ab3ArE8W3s)
-
+- [ ] [I solved 541 Leetcode problems. But you need only 150](https://www.youtube.com/watch?v=xF554Tlzo-c&list=WL&index=32](https://www.youtube.com/watch?v=xF554Tlzo-c&list=WL&index=32)
 ## Functional programming
 
 - [ ] [Monad I Love You Now Get Out Of My Type System](https://www.youtube.com/watch?v=2PxsyWqZ5dI)

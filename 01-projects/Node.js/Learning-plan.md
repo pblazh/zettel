@@ -2,6 +2,8 @@
 id: Learning-plan
 aliases: []
 tags: []
+created: 2025.09.19 10:15
+updated: 2025.10.23 02:04
 ---
 
 # Learning plan
@@ -97,28 +99,27 @@ tags: []
   - **Reading:** [The Node.js Event Loop](https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick)
   - **Specs:** [The Node.js Event Loop](https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick)
 
-- [ ] **Thursday:** EventEmitter class & custom event-driven patterns
-  - [ ] Creating custom EventEmitter instances
-  - [ ] Emitting and listening to events
-  - [ ] Event handling patterns
-  - [ ] Memory leaks and listener management
+- [x] **Thursday:** EventEmitter class & custom event-driven patterns
+  - [x] Creating custom EventEmitter instances
+  - [x] Emitting and listening to events
+  - [x] Event handling patterns
+  - [x] Memory leaks and listener management
   - **Reading:** [How to build custom Node.js event emitters](https://blog.logrocket.com/how-build-custom-node-js-event-emitters/)
   - **Specs:** [Events | Node.js Documentation](https://nodejs.org/api/events.html)
 
-- [ ] **Friday:** Error handling patterns _(try/catch vs error-first callbacks)_
-  - [ ] Error-first callback convention
-  - [ ] Promise rejection handling
-  - [ ] Async function error handling
-  - [ ] Global error handling strategies
+- [x] **Friday:** Error handling patterns _(try/catch vs error-first callbacks)_
+  - [x] Error-first callback convention
+  - [x] Promise rejection handling
+  - [x] Async function error handling
+  - [x] Global error handling strategies
   - **Reading:** [Best Practices for Node.js Error-handling](https://www.toptal.com/nodejs/node-js-error-handling)
   - **Specs:** [Node.js Error Handling](https://nodejs.org/api/errors.html)
 
 - [ ] **Weekend:** Practical task and optional reading
   - [ ] **Project: Event-Driven Logger** - Custom EventEmitter-based logger with multiple log levels, async file writing, promise-based API, event filtering, and timestamp formatting
-  - [ ] [Mastering Asynchronous JavaScript](https://nodejs.org/en/learn/asynchronous-work/discover-promises-in-nodejs) - Bits and Pieces
-  - [ ] [Understanding the Node.js Event Loop](https://blog.logrocket.com/complete-guide-node-js-event-loop/) - LogRocket
-  - [ ] [Event-Driven Architecture in Node.js](https://nodejs.org/en/learn/asynchronous-work/javascript-asynchronous-programming-and-callbacks) - Section
-  - [ ] [Promise Patterns and Anti-patterns](https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html) - PouchDB Blog
+  - [x] [Mastering Asynchronous JavaScript](https://nodejs.org/en/learn/asynchronous-work/discover-promises-in-nodejs) - Bits and Pieces
+  - [x] [Understanding the Node.js Event Loop](https://blog.logrocket.com/complete-guide-node-js-event-loop/) - LogRocket
+  - [x] [Promise Patterns and Anti-patterns](https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html) - PouchDB Blog
 
 ## Week 3: Core Modules & Net/TCP Basics - Oct 27 - Nov 2, 2025
 
@@ -658,10 +659,14 @@ tags: []
   - [ ] [Microservices Architecture](https://martinfowler.com/articles/microservices.html)
   - [ ] [API Design Guidelines](https://github.com/microsoft/api-guidelines)
   - [ ] [Node.js Production Checklist](https://github.com/goldbergyoni/nodebestpractices#-6-security-best-practices)
+
 ## Week 14: Misk - Jan 19-25, 2026
+
 - [ ] Read about Defer vs Async vs DomReady event
 - [ ] read Semaphore vs spinlock
 - [ ] Effector, MobX
 - [ ] Read about TCP three way handshake
 - [ ] Paging API offset / token
 - [ ] What is reactor pattern in node.js
+- [ ] [Asynchronous iteration](https://2ality.com/2016/10/asynchronous-iteration.html)
+- [ ] [Tasks, microtasks, queues and schedules](https://jakearchibald.com/2015/tasks-microtasks-queues-and-schedules)
