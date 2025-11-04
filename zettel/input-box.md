@@ -2,7 +2,7 @@
 aliases: 
 tags: 
 created: 2023.11.12 11:07
-updated: 2024.07.17 07:37
+updated: 2025.10.24 11:19
 ---
 
 # Input Box
@@ -43,16 +43,16 @@ updated: 2024.07.17 07:37
 - [ ] [Count-min sketch algorithm](https://www.geeksforgeeks.org/count-min-sketch-in-java-with-examples/)
 - [ ] [Hierarchical timing wheels algorithm](https://blog.acolyer.org/2015/11/23/hashed-and-hierarchical-timing-wheels/)
 - [ ] [Operational transformation algorithm](https://dev.to/sudoboink/the-basics-of-operational-transformation-288j)
-- [ ] PostgreSQL 16 изнутри 
-- [ ] read about mocking service [https://mswjs.io/](https://mswjs.io/) 
+- [ ] PostgreSQL 16 изнутри
+- [ ] read about mocking service [https://mswjs.io/](https://mswjs.io/)
 - [ ] [A Complete Visual Guide to Understanding the Node.js Event Loop](https://www.builder.io/blog/visual-guide-to-nodejs-event-loop)
 - [ ] [Приручаем многопоточность в Node.js](https://habr.com/ru/companies/tensor/articles/689144/)
-- [ ] Read about e-tag, cashing headers 
+- [ ] Read about e-tag, cashing headers
 - [ ] [Read about 6 properties of RESTful](https://www.javaguides.net/2018/06/rest-architectural-properties.html)
 - [ ] [read about Jotai](https://jotai.org/)
 - [ ] [Read about Swagger](https://swagger.io)
 - [ ] [SSTable (Sorted string table)](https://www.igvita.com/2012/02/06/sstable-and-log-structured-storage-leveldb/)
-- [ ] [Rope data structure](https://en.wikipedia.org/wiki/Rope_(data_structure)
+- [ ] [Rope data structure](<https://en.wikipedia.org/wiki/Rope_(data_structure)>
 - [ ] [Micro front-end comparison](https://blog.bitsrc.io/microfrontend-pattern-comparison-c50a9d2e4172)
 - [ ] [Architectural Styles and the Design of Network-based Software Architectures](app://obsidian.md/zettel/Architectural%yles%20and%20the%20Design%20of%20Network-based%20Software%20Architectures.md)
 - [ ] [Bigtable. A Distributed Storage System for Structured Data](app://obsidian.md/zettel/Bigtable.%20A%20Distributed%orage%20System%20for%20Structured%20Data.md)
@@ -150,6 +150,67 @@ updated: 2024.07.17 07:37
 - [ ] [What is Inversion of Control and Why Does it Matter?](https://www.cosmicpython.com/blog/2019-04-15-inversion-of-control.html)
 - [ ] [Зачем нужно внедрение зависимостей в JS](https://habr.com/ru/articles/748132/)
 - [ ] [Использование функций регулярных выражений в PostgreSQL](https://habr.com/ru/articles/747934/)
+- [ ] [Evolving Isomorphic Data-Fetching](https://youtube.com/live/8ObxzMSIqKA?si=tz1ilsSFUkpCqqlN)
+- [ ] [Easy Google Coding Interview With Ben Awad](https://www.youtube.com/watch?v=vHKzIPwWQkg&t=1s)
+- [ ] [A Comparison of Pathfinding Algorithms](https://www.youtube.com/watch?v=GC-nBgi9r0U)
+- [ ] [A Jane Street Software Engineering Mock Interview](https://www.youtube.com/watch?v=V8DGdPkBBxg)
+- [ ] [Climbing Stairs - Dynamic Programming](https://www.youtube.com/watch?v=Y0lT9Fck7qI)
+- [ ] [Integrals](https://youtu.be/2lFUgZjhOH8)
+- [ ] [Coding Interview @ Bloomberg #1](https://www.youtube.com/watch?v=jma9hFQSCDk)
+- [ ] [Coding Interview @ Bloomberg #2](https://www.youtube.com/watch?v=5xuvqBjRkok)
+- [ ] [Dynamic Programming - Learn to Solve Algorithmic Problems](https://www.youtube.com/watch?v=oBt53YbR9Kk)
+- [ ] [Ex-Google Software Engineer Speeds Through 3 Coding Interview Problems](https://www.youtube.com/watch?v=dOX0tNIP22U&list=WL&index=102)
+- [ ] [FAANG System Design Interview](https://www.youtube.com/watch?v=M4lR_Va97cQ)
+- [ ] [Fibonacci Heaps or "How to invent an extremely clever data structure"](https://www.youtube.com/watch?v=6JxvKfSV9Ns)
+- [ ] [Google Coding Interview With A Facebook Software Engineer](https://www.youtube.com/watch?v=PIeiiceWe_w)
+- [ ] [Google Coding Interview With A High School Student](https://www.youtube.com/watch?v=qz9tKlF431k&list=WL&index=20)
+- [ ] [Google Coding Interview With A Normal Software Engineer](https://www.youtube.com/watch?v=rw4s4M3hFfs)
+- [ ] [Google Systems Design Interview With An Ex-Googler](https://www.youtube.com/watch?v=q0KGYwNbf-0)
+- [ ] [Graph Algorithms for Technical Interviews](https://www.youtube.com/watch?v=tWVWeAqZ0WU)
+- [ ] [Greedy Algorithms Tutorial](https://www.youtube.com/watch?v=bC7o8P_Ste4)
+- [ ] [How Dijkstra's Algorithm Works](https://www.youtube.com/watch?v=EFg3u_E6eHU)
+- [ ] [How to send a self-correcting message (Hamming codes)](https://www.youtube.com/watch?v=X8jsijhllIA)
+- [ ] [Medium Google Coding Interview With Ben Awad](https://www.youtube.com/watch?v=4tYoVx0QoN0&list=WL&index=28)
+- [ ] [Solving A Classic Interview Logic Puzzle](https://www.youtube.com/watch?v=i-xqRDwpilM)
+- [ ] [Speeds Through 3 Coding Interview Problems](https://www.youtube.com/watch?v=dOX0tNIP22U)
+- [ ] [System Design Interview - Distributed Cache](https://www.youtube.com/watch?v=iuqZvajTOyA)
+- [ ] [The hidden beauty of the A* algorithm](https://www.youtube.com/watch?v=A60q6dcoCjw)
+- [ ] [Top 6 Coding Interview Concepts](https://www.youtube.com/watch?v=ft0owvS5tQA&list=WL&index=100&t=564s)
+- [ ] [Задача из Собеседования в Google на Динамическое Программирование](https://www.youtube.com/watch?v=GhiRlhPlJ9Q)
+- [ ] [Задача из Собеседования в Microsoft (Бинарные Деревья)](https://www.youtube.com/watch?v=R4UHOLZ-bEk)
+- [ ] [Задача из Собеседования на 160,000 Евро в Год](https://www.youtube.com/watch?v=JtMuXmmDl9s&list=WL&index=19&t=57s)
+- [ ] [Проектирование архитектуры сервиса доставки еды](https://www.youtube.com/watch?v=mr3pywHOz7I&list=WL&index=79&t=13s)
+- [ ] [ТОП 10 задач SQL для СПІВБЕСІДИ](https://www.youtube.com/watch?v=KDqk3BDBtqo&list=WL&index=97)
+- [ ] Backstage Software Catalog and Developer Platform
+- [ ] before responding about most interesting/difficult task etc, ask about what are you doing to give the task most interesting for you
+- [ ] Read about Prometheus and Graphana
+- [ ] read about InversifyJS
+- [ ] you will always succeed in let's try and see what happens. you should rather define failure criteria as a first thing
+- [ ] [Before you continue to YouTube](https://www.youtube.com/shorts/nDshSrcXSe4)
+- [ ] [GitHub - yangshun/tech-interview-handbook: 💯 Curated coding interview preparation materials for busy software engineers](https://github.com/yangshun/tech-interview-handbook)
+- [ ] [Tech interview handbook](https://www.techinterviewhandbook.org/software-engineering-interview-guide/)
+- [ ] Get "System Design Interview" books by Alex Xu
+- [ ] Plan course on neetcode
+- [ ] Create a learning plan from the JS job requirements list
+- [ ] Move Medium read it later list to Obsidian
+- [ ] Do market analysis on inpzu.pl
+- [ ] Find out a good app to draw architecture and play with it
+- [ ] Code home assistant to not switch off if it was just switched on
+- [ ] Read 6 properties of RESTful
+- [ ] Describe main pillars of OOP
+- [ ] How does 𝐆𝐨𝐨𝐠𝐥𝐞 𝐀𝐮𝐭𝐡𝐞𝐧𝐭𝐢𝐜𝐚𝐭𝐨𝐫 work?
+- [ ] [The DNS course](https://www.nslookup.io/dns-course/)
+- [ ] [Apple’s interview questions database](https://levelup.gitconnected.com/apples-interview-questions-database-784d72f8d061)
+- [ ] Read about new objects in python3 -> diamond problem -> MRO change
+- [ ] Read about the push / pull model in event architecture
+- [ ] Register to Xing.com
+- [ ] [memlab](https://facebook.github.io/memlab/)
+- [ ] [GitHub - systemdesign42/system-design: Building the best system design resource in the internet](https://github.com/systemdesign42/system-design)
+- [ ] [ID3 algorithm - Wikipedia](https://en.m.wikipedia.org/wiki/ID3_algorithm)
+- [ ] React scheduler API
+- [ ] [GitHub - framer/motion: Open source, production-ready animation and gesture library for React](https://github.com/framer/motion)
+- [ ] Using yield and generators for concurrency
+- [ ] Web animation api
 
 # Archived
 

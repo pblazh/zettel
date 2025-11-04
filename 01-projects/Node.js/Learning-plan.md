@@ -3,7 +3,7 @@ id: Learning-plan
 aliases: []
 tags: []
 created: 2025.09.19 10:15
-updated: 2025.10.23 02:04
+updated: 2025.10.28 02:41
 ---
 
 # Learning plan
@@ -115,49 +115,51 @@ updated: 2025.10.23 02:04
   - **Reading:** [Best Practices for Node.js Error-handling](https://www.toptal.com/nodejs/node-js-error-handling)
   - **Specs:** [Node.js Error Handling](https://nodejs.org/api/errors.html)
 
-- [ ] **Weekend:** Practical task and optional reading
-  - [ ] **Project: Event-Driven Logger** - Custom EventEmitter-based logger with multiple log levels, async file writing, promise-based API, event filtering, and timestamp formatting
+- [x] **Weekend:** Practical task and optional reading
+  - [x] **Project: Event-Driven Logger** - Custom EventEmitter-based logger with multiple log levels, async file writing, promise-based API, event filtering, and timestamp formatting
   - [x] [Mastering Asynchronous JavaScript](https://nodejs.org/en/learn/asynchronous-work/discover-promises-in-nodejs) - Bits and Pieces
   - [x] [Understanding the Node.js Event Loop](https://blog.logrocket.com/complete-guide-node-js-event-loop/) - LogRocket
   - [x] [Promise Patterns and Anti-patterns](https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html) - PouchDB Blog
 
 ## Week 3: Core Modules & Net/TCP Basics - Oct 27 - Nov 2, 2025
 
-- [ ] **Monday:** Net module _(TCP servers/clients, sockets, connection handling)_
-  - [ ] Creating TCP servers with net.createServer()
-  - [ ] TCP client connections with net.createConnection()
-  - [ ] Socket events and data handling
-  - [ ] Connection management and cleanup
+- [x] **Monday:** Net module _(TCP servers/clients, sockets, connection handling)_
+  - [x] Creating TCP servers with net.createServer()
+  - [x] TCP client connections with net.createConnection()
+  - [x] Socket events and data handling
+  - [x] Connection management and cleanup
   - **Reading:** [Node.js Net Module: TCP Networking](https://www.tutorialspoint.com/nodejs/nodejs_net_module.htm)
   - **Specs:** [Node.js Net API](https://nodejs.org/api/net.html)
 
-- [ ] **Tuesday:** URL module _(modern parsing, URLSearchParams)_ & query string handling
-  - [ ] Modern URL parsing with WHATWG URL API
-  - [ ] URLSearchParams for query manipulation
-  - [ ] Legacy querystring module
-  - [ ] URL validation and construction
+- [x] **Tuesday:** URL module _(modern parsing, URLSearchParams)_ & query string handling
+  - [x] Modern URL parsing with WHATWG URL API
+  - [x] URLSearchParams for query manipulation
+  - [x] Legacy querystring module
+  - [x] URL validation and construction
   - **Reading:** [Working with URLs in Node.js](https://nodejs.org/api/url.html)
   - **Specs:** [Node.js URL API](https://nodejs.org/api/url.html)
 
-- [ ] **Wednesday:** Crypto module _(hashing, random bytes, encryption basics)_
-  - [ ] Hash functions and message digests
-  - [ ] Cryptographic random number generation
-  - [ ] Basic encryption/decryption
-  - [ ] HMAC and digital signatures
+- [x] **Wednesday:** Crypto module _(hashing, random bytes, encryption basics)_
+  - [x] Hash functions and message digests
+  - [x] Cryptographic random number generation
+  - [x] Basic encryption/decryption
+  - [x] HMAC and digital signatures
   - **Reading:** [Node.js Crypto Module: A Tutorial](https://nodejs.org/api/crypto.html)
   - **Specs:** [Node.js Crypto API](https://nodejs.org/api/crypto.html)
-- [ ] **Thursday:** HTTPS server setup _(certificates, TLS)_ & secure connections
-  - [ ] Creating HTTPS servers
-  - [ ] TLS certificate management
-  - [ ] SSL/TLS configuration options
-  - [ ] Secure connection handling
+  
+- [x] **Thursday:** HTTPS server setup _(certificates, TLS)_ & secure connections
+  - [x] Creating HTTPS servers
+  - [x] TLS certificate management
+  - [x] SSL/TLS configuration options
+  - [x] Secure connection handling
   - **Reading:** [Create a HTTPS Server in Node.js](https://nodejs.org/api/https.html)
   - **Specs:** [Node.js HTTPS API](https://nodejs.org/api/https.html)
-- [ ] **Friday:** UDP basics with _dgram_ module & broadcast communication
-  - [ ] UDP vs TCP differences
-  - [ ] Creating UDP sockets
-  - [ ] Broadcast and multicast messaging
-  - [ ] Error handling in UDP communication
+  
+- [x] **Friday:** UDP basics with _dgram_ module & broadcast communication
+  - [x] UDP vs TCP differences
+  - [x] Creating UDP sockets
+  - [x] Broadcast and multicast messaging
+  - [x] Error handling in UDP communication
   - **Reading:** [UDP in Node.js using dgram module](https://nodejs.org/api/dgram.html)
   - **Specs:** [Node.js dgram API](https://nodejs.org/api/dgram.html)
 
@@ -170,11 +172,11 @@ updated: 2025.10.23 02:04
 
 ## Week 4: Streams & Advanced Networking - Nov 3-9, 2025
 
-- [ ] **Monday:** Stream fundamentals _(readable, writable, duplex, transform)_
-  - [ ] Stream types and their characteristics
-  - [ ] Stream modes (flowing vs non-flowing)
-  - [ ] Stream events and lifecycle
-  - [ ] Error handling in streams
+- [x] **Monday:** Stream fundamentals _(readable, writable, duplex, transform)_
+  - [x] Stream types and their characteristics
+  - [x] Stream modes (flowing vs non-flowing)
+  - [x] Stream events and lifecycle
+  - [x] Error handling in streams
   - **Reading:** [Node.js Streams: Everything you need to know](https://www.freecodecamp.org/news/node-js-streams-everything-you-need-to-know-c9141306be93/)
   - **Specs:** [Stream | Node.js Documentation](https://nodejs.org/api/stream.html)
 
