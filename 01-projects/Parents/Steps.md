@@ -8,6 +8,8 @@
     - [ ] Kopia dowodu osobistego małżonka lub innego dokumentu potwierdzającego posiadanie obywatelstwa polskiego
     - [ ] Dokumenty potwierdzające stopień pokrewieństwa
     - [ ] **Dokumenty potwierdzające wspólne zamieszkiwanie z członkiem rodziny w innym kraju**
+        - meldunek
+        - wynajęcie lokalu
     - [ ] **Dokumenty potwierdzające zależność finansową**
     - [ ] Dokument poświadczający posiadanie wystarczających środków finansowych na pokrycie kosztów utrzymania i powrotu
         - [ ] 600 zł
