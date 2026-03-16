@@ -1,0 +1,10 @@
+fmt E1:E44,F1:F44 = "%.2f"
+let E1:E42 = REF(REL(-2,0)) * REF(REL(-1,0))
+
+let E43 = SUM(E1:E42)
+let E44 = E43 * 1.08
+
+let F1 = E1
+let F2:F42 = SUM(REF(REL(0,-1)), REF(REL(-1,0)))
+// let G2:G42 = SUM(REF("E1:" + REL(-2,0)))
+

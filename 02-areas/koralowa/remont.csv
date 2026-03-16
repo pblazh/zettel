@@ -1,0 +1,46 @@
+01 , Demontaż kominów od szczytu dachu do podstawy                                                     , 2.00   , 900.00   , 1800.00   , 1800.00
+02 , Obróbka blacharska pozostałego komina z materiałem                                                , 1.00   , 1700.00  , 1700.00   , 3500.00
+03 , Izolacja dachu płaskiego nad kuchnią i łazienką                                                   , 1.00   , 3000.00  , 3000.00   , 6500.00
+04 , Nowy dach nad częścia płaską konstrukcja oraz poszycie nowa blachą z materiałem                   , 1.00   , 21000.00 , 21000.00  , 27500.00
+05 , Malowanie dachu - mycie. czyszczenie. odtłuszczanie. malowanie z materiałem                       , 1.00   , 11000.00 , 11000.00  , 38500.00
+06 , Odkopanie fundamentów izolacja                                                                    , 1.00   , 2000.00  , 2000.00   , 40500.00
+07 , Elewacja -częściowo wełna 10cm. częściowo styropian 10 cm - wraz z tynkiem akrylowym z materiałem , 1.00   , 55000.00 , 55000.00  , 95500.00
+08 , Podbitka pod dachem z blachy trapezowej z materiałem                                              , 1.00   , 4500.00  , 4500.00   , 100000.00
+09 , Naprawa belek podwalinowych domu- uzupełnienie. podnoszenie domu z materiałem                     , 1.00   , 12700.00 , 12700.00  , 112700.00
+10 , Przygotowanie otworów drzwiowych i okiennych                                                      , 1.00   , 1800.00  , 1800.00   , 114500.00
+#------
+11 , Obrabianie szpalet okiennych od wewnątrz                                                          , 8.00   , 160.00   , 1280.00   , 115780.00
+12 , Tynkowanie ścian zakładanie siatki wzmacniającej                                                  , 306.77 , 45.00    , 13804.65  , 129584.65
+13 , Szpachlowanie ścian i sufitów                                                                     , 296.26 , 45.00    , 13331.70  , 142916.35
+14 , Montaż narożników aluminiowych. przy oknach. na narożach ścian                                    , 56.00  , 18.00    , 1008.00   , 143924.35
+15 , Gruntowanie ścian i sufitów pod szpachlowanie. flizowanie                                         , 400.45 , 7.00     , 2803.15   , 146727.50
+16 , Flizowanie Łazienek oraz posadzki                                                                 , 69.66  , 140.00   , 9752.40   , 156479.90
+17 , Szlifowanie fliz pod kątem 45*                                                                    , 3.90   , 45.00    , 175.50    , 156655.40
+18 , Przerabianie instalacji elektrycznej                                                              , 0.00   , 00.00    , 0.00      , 156655.40
+19 , Bruzdowanie pod instalacja. rozprowadzenie instalacji                                             , 1.00   , 1900.00  , 1900.00   , 158555.40
+20 , Oświetlenie sufitowe i kinkiety                                                                   , 15.00  , 85.00    , 1275.00   , 159830.40
+21 , Gniazdka 230V z montażem osprzętu                                                                 , 30.00  , 85.00    , 2550.00   , 162380.40
+22 , Przełączniki z montażem osprzętu                                                                  , 10.00  , 85.00    , 850.00    , 163230.40
+23 , Montaż lamp oraz oświetlenia                                                                      , 15.00  , 55.00    , 825.00    , 164055.40
+24 , Instalacja TV i Internet                                                                          , 2.00   , 70.00    , 140.00    , 164195.40
+25 , Instalacja led                                                                                    , 2.00   , 85.00    , 170.00    , 164365.40
+26 , Montaz oświetlenia led                                                                            , 2.00   , 70.00    , 140.00    , 164505.40
+27 , Nowa rozdzielnia elektryczna                                                                      , 1.00   , 1300.0   , 1300.00   , 165805.40
+28 , Montaz instalacji wod-kan                                                                         , 4.00   , 480.0    , 1920.00   , 167725.40
+29 , Centralne do weryfikacji i ustalenia jaki zakres                                                  , 0.00   , 0.00     , 0.00      , 167725.40
+30 , Wylewka samopoziomująca                                                                           , 78.43  , 58.00    , 4548.94   , 172274.34
+31 , Malowanie ścian i sufitów                                                                         , 296.26 , 17.00    , 5036.42   , 177310.76
+32 , Sylikonowanie. akrylowannie                                                                       , 1.00   , 1450.0   , 1450.00   , 178760.76
+33 , Montaż zaworów wody                                                                               , 8.00   , 24.00    , 192.00    , 178952.76
+34 , Montaz umywalek oraz zlewu wraz z podłączeniem                                                    , 2.00   , 50.00    , 100.00    , 179052.76
+35 , Montaz odpływów linowych wraz z wykonaniem spadków                                                , 1.00   , 450.00   , 450.00    , 179502.76
+36 , Montaz baterii umywalka. prysznic                                                                 , 3.00   , 50.00    , 150.00    , 179652.76
+37 , Zaopatrzenie 15% wartości materiałów                                                              , 1.00   , 4800.00  , 4800.00   , 184452.76
+38 , Kontener                                                                                          , 4.00   , 1800.00  , 7200.00   , 191652.76
+39 , Montaz kanału wentylacyjnego do łazienki oraz kuchni                                              , 1.00   , 600.00   , 600.00    , 192252.76
+40 , Inne drobne prace rozliczone w kosztorysie powykonawczym                                          , 1.00   , 10000.00 , 10000.00  , 202252.76
+41 , Prace porządkowe. zabezpieczające                                                                 , 1.00   , 1700.00  , 1700.00   , 203952.76
+42 , Materiały brudne typu klej. sylikony. szpachle. płyty. materiał instalacyjny itp..                , 1.00   , 42000.00 , 42000.00  , 245952.76
+43 , Robocizna (wykończenie wraz z materiałem brudnym) NETTO                                           ,        ,          , 245952.76 , 0
+44 , BRUTTO 8%                                                                                         ,        ,          , 265628.98 , 0
+#tabula #include "remont.tbl"
