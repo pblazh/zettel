@@ -29,11 +29,6 @@ tags:
 - Security:
 	- post-Ingenium improvements
 	  
-	  
-	  
-	  None of their attempts works, as the steps they succeeded in were not enough. But why not close those steps as well  
-
-- 
 - extracted frame to image comparison
 - They were not scared by obfuscation as they said it's light. We could push it a bit harder, easy thing to do, just to test if it does not affect performance.
 - They didn't find what data we collect about device except the user-agent, but just in case we could move this function in better protected file
